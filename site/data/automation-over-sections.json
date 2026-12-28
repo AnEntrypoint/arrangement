@@ -182,7 +182,7 @@
   "Turn it by hand and find the zone where it does something. Limit its lowest and highest value to that zone, so the whole travel is of use.",
   "Tie at most three or four things that belong to the same gesture to one control, each with its own range. Listen to each alone first. You then draw one line instead of four.",
   "Write the values for the start of each section: low in one place, high in another. Then join them. Each move takes 8 to 32 bars.",
-  "Loop 8 bars and record the control by hand, several takes. Keep the best and repair slips. Try one at half tempo to shape every accent.",
+  "Loop 8 bars and record the control by hand, several takes. Keep the best and repair slips. Riding only the decay of a two-note percussion gives it a phrase. Try one at half tempo to shape every accent.",
   "Add a small drift inside the bar on long leads: a little pan or filter, below the point where one notices an effect.",
   "Keep wild movement at depth zero for most of the phrase. Open it on the last beat or two, or at the end of each 4 or 8 bars.",
   "At each section start check where every control stands. Bypass build filters while they are not in use, so the kick and bass of the main part stay uncoloured.",
@@ -350,7 +350,7 @@
   },
   {
    "name": "One gesture across several sounds",
-   "change": "Put the same curve on two or three leads. The first plays its opening, the next carries on in the middle. The ear follows one move while the timbre changes."
+   "change": "Put the same curve on two or three leads. The first plays its opening, the next carries on in the middle. The ear hears one line that changes its material. Good for the last bar before a new lead."
   },
   {
    "name": "From tuned to raw",
@@ -362,27 +362,40 @@
   },
   {
    "name": "Free against locked",
-   "change": "A free sweep under a gate locked to the beat gives odd changes with order. Both locked turns static, both free turns loose. Wobble that speeds up and slows down over a strict arpeggio can mark a transition."
+   "change": "A free sweep under a gate locked to the beat gives odd changes with order. Both locked turns static, both free turns loose. Over a strict arpeggio let a free wobble run nearly in step. Toward the join speed it up, slow it down fast, close the filter a little and open it in the new part."
   },
   {
    "name": "Brightness and width together",
-   "change": "One slow move per part opens the filter and detunes the voices a little: from dark mono to bright and wide."
+   "change": "One slow move per part opens the filter and detunes the voices a little: from dark mono to bright and wide, with little gain in level."
+  },
+  {
+   "name": "Fades that cross",
+   "change": "Give each layer its own level curve against one intensity control instead of a switch. The heaviest starts low and is full at about 90%, what must make room falls against it. Then sweep the control slowly from bottom to top and correct the crossings by ear."
+  },
+  {
+   "name": "One move, many effects",
+   "change": "Several transition effects share one control and do nothing at 0. Draw the move once, then try one effect after the other under it. Works on kick and bass too."
+  },
+  {
+   "name": "Over the border",
+   "change": "Let the moves on the leads run on across the section line, carried by a random sequence. The drop dissolves into the small break."
   }
  ],
  "notes": [
-  "A 16-step sequence with one filter curve over many bars can carry a whole arrangement. Few layers with much movement work only if the sound is already full in lows, mids, width and texture. With thin sounds the same plan feels empty.",
+  "A 16-step sequence with one filter curve over many bars can carry a whole arrangement. Few layers with much movement work only if the sound is already full in lows, mids, width and texture. With thin sounds the same plan feels empty. Changing the treatment (dirt, echo) of one plain line over time is the old goa way.",
   "Move the average of a riff's filter values and keep its contour: each repeat a little lower, then the way back up with a wider range. A falling one-bar sweep under random steps gives them direction.",
   "More room with less top moves a part back, the opposite brings it forward. Move along one line, from chorus-like thickening to deep reverb, instead of switching effects.",
   "Spare step rows can drive brightness, release or a second tone in place of notes. Steps left at zero make the others stand out, and rows of unequal length repeat later.",
   "A filter that opens over a phrase can lengthen the notes at the same time: line and density rise together.",
   "Change the speed of movements, echoes and envelopes in multiples of the beat and they always land on the grid.",
-  "One steady noise part with its level at zero lets two lines, brightness and volume, draw every splash and riser of an intro. Set it lower than seems right.",
+  "One steady noise part with its level at zero lets two lines, brightness and volume, draw every splash, fall and riser of an intro. Set it lower than seems right.",
   "Let the lowest few percent of an effect control also fade its mix, so zero is truly off and one line does both jobs. One filter control per layer fades voices in and out through the track.",
   "A 13-step gate over a drone with a hand-moved filter shifts its accents each round until you reset it. See odd-lengths.",
   "Raise the tone of a bass line a little on its higher notes and vary it slightly between sections. For a voice, moving the formant (the vowel colour) sweeps without losing level.",
   "One control for how much the layers wander lets a sound sit still behind a vocal and stand alone in a break.",
   "Filter steps limited to notes of the key become a second melody. Take it back if it takes over.",
-  "Keep the moves inside the note clip while you still copy sections, so notes and tone travel together. A small fast motion on top of a long slow sweep makes it livelier."
+  "Keep the moves inside the note clip while you still copy sections, so notes and tone travel together. A small fast motion on top of a long slow sweep makes it livelier.",
+  "Let two changes peak together, for example an octave jump just as the wobble speeds up. One event reads as a gesture, two at different moments as restless."
  ],
  "related": [
   "variation-over-bars",

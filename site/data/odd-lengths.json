@@ -258,6 +258,15 @@
    "above": "falls apart into single notes",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Filter movement over a lead of 1 bar",
+   "sweet": "3 bars (5 s at 145)",
+   "range": "3 to 11 bars, odd",
+   "below": "2 or 4 bars close with the phrase",
+   "above": "too slow to be heard as a pattern",
+   "moves": "a second filter with 5 bars: lead and both filters meet only after 15 bars",
+   "basis": "once"
   }
  ],
  "right": [
@@ -352,7 +361,8 @@
   "Mix fixed steps with chance steps in a 6-step gate for a part that is sometimes strict and sometimes loose. Small random changes of note length keep a long goa build from ever repeating exactly. See random-to-phrases.",
   "Accents from two rhythms at once, the plain clock and an evenly spread pattern, shift slowly from bar to bar. This fits acid lines.",
   "A one-shot (a sound played once) looped in very short random lengths turns some hits into rolls. Let its decay follow a fixed one-bar pattern so that the chaos has a frame.",
-  "No odd loop length in your sequencer? Write the figure out by hand over the next bars, each copy starting where the last one ended."
+  "No odd loop length in your sequencer? Write the figure out by hand over the next bars, each copy starting where the last one ended, and let the last notes run over into the next phrase.",
+  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths."
  ],
  "related": [
   "triplets-and-other-metres",

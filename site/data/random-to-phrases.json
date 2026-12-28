@@ -174,7 +174,7 @@
   "Tie every random source to the clock, new values on sixteenths or quarters. For a loose feel keep a little lateness, not a free clock.",
   "Turn echo and reverb off so that no tails get cut later. Record for a few minutes with kick and bass running and turn the controls while it records.",
   "Move the take out of the way, to the end of the project or to a muted track. Loop bar after bar and mark the 1, 2 or 4 bars that groove.",
-  "Repeat the best piece. Mute weak hits and what covers the main snare or kick, correct single notes, add short fades at every cut.",
+  "Be strict: half of a take or more may go. Repeat the best piece. Mute weak hits and what covers the main snare or kick, correct single notes, add short fades at every cut.",
   "Sort the pieces into a calm and a busy phrase. Place them in gaps of the other parts, with as much rest as sound.",
   "Put echo and reverb back on. Keep the leftover take for fills and for a later section."
  ],
@@ -295,7 +295,7 @@
   {
    "hear": "Restless all through the track",
    "cause": "a generator runs from start to end",
-   "fix": "use placed pieces, and let the wild version appear only at phrase ends"
+   "fix": "use placed pieces, and let the wild version appear only at phrase ends. One such lane in the background can keep supplying fills"
   },
   {
    "hear": "Dull although it is random",
@@ -352,6 +352,10 @@
   {
    "name": "One held note as a whole bed",
    "change": "Two voices from one random source, a written two-bar lead and a pad, all fed by one held key. Arrange by removing layers. See one-sound-many-roles."
+  },
+  {
+   "name": "A line from a number",
+   "change": "Put a note on every fifth sixteenth. Move its pitch up by 7 semitones or another number, to the nearest scale note. Fill the gaps with the root, or root and octave in turn, then change a few notes. Shift all by 1 or 2 sixteenths so it starts off the beat, shorten low notes, lengthen high ones. For later sections change only the top note."
   }
  ],
  "notes": [
@@ -366,12 +370,13 @@
   "Percussion: trigger about 6 similar closed hats in random order (a fixed cycle of 4 can be heard as a pattern), or play random slices of a drum loop in sixteenths, lows cut near 250 Hz. For more order put one rhythm on one slice, mute some notes, move a few to other slices.",
   "Chance works better between two drums than between a drum and nothing.",
   "Loops read from random spots, without slicing, give offbeat grooves nobody would plan. A firm kick and snare must run under them.",
-  "Gate a pad after its reverb: steps at 100 percent make the rhythm, others at lower chance add hits.",
+  "Gate a pad after its reverb: steps at 100 percent make the rhythm, others at 20 to 50 add hits. Use fixed steps where a fill or the drop must fall exactly.",
   "Repeaters: give musical lengths a high chance and very fast ones a low one.",
-  "As chance thins a line, raise its echo. Many notes need less.",
+  "As chance thins a line, raise its echo.",
   "Use the simple take as the main version, the complicated one for flourishes later. Two or three good loops, each printed once stepped and once gliding, are enough to alternate through a section, and one can serve as a looped effect.",
   "Acid and psychedelic lines need only a small repeating random loop. Pieces that live on chord changes need a plan, see chords-over-a-track.",
-  "Random pitch gives drum fills in bass music and creeping lines in forest styles."
+  "Random pitch gives drum fills in bass music and creeping lines in forest styles.",
+  "To plan with wild audio cut it to an exact bar, slice it at eighths and lay the slices out as notes. Then single hits can be muted, moved or looped. If it is already busy, add no more effects."
  ],
  "related": [
   "variation-over-bars",

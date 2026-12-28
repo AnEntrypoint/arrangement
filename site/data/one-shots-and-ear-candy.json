@@ -10,7 +10,7 @@
    "name": "One-shots through a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: strange spacious sounds in the open sections, out when momentum builds, short ones between the leads, bleeps out of the last main part. Bar counts are ours. Same 272 bars as on leads-over-a-track.",
+   "text": "Taught: strange spacious sounds in the open sections, out when momentum builds, short ones between the leads, bleeps out of the last main part. Bar counts are ours, the same 272 bars as on kick-and-bass-over-a-track.",
    "sections": [
     {
      "name": "Intro",
@@ -364,6 +364,15 @@
    "above": "smears into the next event",
    "moves": "up to 8 bars in breaks",
    "basis": "estimate"
+  },
+  {
+   "name": "Strong odd sound (metal, feedback)",
+   "sweet": "4 beats, as a step into the next bar",
+   "range": "1 beat to 1 bar",
+   "below": "too short to register",
+   "above": "wears out, or becomes a feature of its own",
+   "moves": "",
+   "basis": "once"
   }
  ],
  "right": [
@@ -385,7 +394,7 @@
   {
    "hear": "A shot is not noticed",
    "cause": "it lands with a stab or a kick",
-   "fix": "move it to a beat where nothing plays"
+   "fix": "move it to a beat where nothing plays, best after the whole small figure of the stabs. The bar becomes a chain of events"
   },
   {
    "hear": "The melody gets confused",
@@ -406,6 +415,11 @@
    "hear": "Someone knows the sample",
    "cause": "a stock melodic loop",
    "fix": "keep stock impacts and risers, make loops and synth hits yourself"
+  },
+  {
+   "hear": "A hit seems accidental",
+   "cause": "it has no relation to anything before it",
+   "fix": "take a hit out of an existing part and let it echo, move the shot to a transition, or mute it and keep it for later. Judge it in the running track"
   }
  ],
  "variants": [
@@ -415,7 +429,7 @@
   },
   {
    "name": "One patch, a family",
-   "change": "Change one or two controls per hit, or the force of each note, and render. The hits are related and different."
+   "change": "Change one or two controls per hit, or the force of each note, and render. The hits are related and different. Make versions of versions (filter move, octave, faster movement) and spread them over the track: with only three leads they keep the space between alive. A movement that runs freely, not restarted per note, makes each placement differ by itself."
   },
   {
    "name": "Second track of the same notes",
@@ -427,7 +441,7 @@
   },
   {
    "name": "Pure bleeps off the scale",
-   "change": "Random high sine notes stand out without being loud when all else is rich and in key. Use them to fill a gap between phrases or to lead from a main part into a break."
+   "change": "Random high sine notes stand out without being loud when all else is rich and in key, if they stay rare. Use them to fill a gap between phrases or to lead from a main part into a break."
   },
   {
    "name": "Same stab across octaves",
@@ -440,19 +454,32 @@
   {
    "name": "Loose timing",
    "change": "In organic and tribal styles effect hits may sit slightly off the grid. Lock the last hit of a fill to the off-beat eighth note, so that the ear finds the pulse again."
+  },
+  {
+   "name": "Two sounds carry the bare stretch",
+   "change": "Before a break: a chord hit off the beat, then a run of sine bleeps without clear pitch as the answer. Write both roughly in the running track before finishing either."
+  },
+  {
+   "name": "New job in the break",
+   "change": "A shot copied from the main part into the break sounds lazy. Let it echo away there, then use that washed print quietly behind the arpeggio of the next part."
+  },
+  {
+   "name": "One stab of a loop",
+   "change": "From a string or chord loop keep the one hit you like and repeat that alone. A whole loop would fight bass and pad. Copy its place in the bar too, for example just before the first kick of bar 2."
   }
  ],
  "notes": [
   "Keep main leads and small effects in two separate groups. Effects do the step into the next bar, so the leads need not.",
   "Print one large stab with its reverb as a short sample and keep it aside for the strongest places. Whether it is used is decided last.",
   "Split a small figure over several sounds, some dry and short, some long, one with echo, and double single hits for stress. Each can then enter or leave by itself, and one group control fades them all.",
-  "A recorded sweep of a minute is raw material. Take one or two seconds from its start or middle.",
+  "A recorded sweep of a minute is raw material: take one or two seconds. Of a hit with random movement render several passes and place the one that fits, else the track changes at every play. Reversed it is also a small riser.",
   "A formless noise fits once it has a pulse: chop part of it with a gate, or put it on one long note with two curves of 1 to 2 bars.",
   "Sparkles at a free rate sound like a cloud, locked to the grid they belong to the groove.",
   "Failed notes, squeaks and breath from recordings give a moment of tension. Keep them in a folder.",
   "Copy the movement of a natural call (long sweep, short shake, pause, jump), not its sound.",
   "A dark chord stab: put the top note of the triad at the bottom and use it once per phrase as its first hit.",
-  "Drop short pieces of a lead tuned down an octave around a section with another curve each time. Two sounds give many hits."
+  "Drop short pieces of a lead tuned down an octave around a section with another curve each time. Two sounds give many hits.",
+  "A nearly empty break may hold one tiny drop sound that comes nowhere else. Judge it with the whole part looped, best with a fresh ear."
  ],
  "related": [
   "call-and-response",

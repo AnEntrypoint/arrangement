@@ -175,7 +175,7 @@
   "Or build a pattern from gaps: 3 hits in 16 steps lie 5, 5 and 6 apart, 7 hits lie 3, 2, 2, 3, 2, 2 and 2 apart. Rotate the start until it fits the kick.",
   "For a melody, count groups of three with a two or four now and then over the sixteenths, and change the note at each new group. A few scale notes are enough.",
   "Set accents. A few hits near full level, all about equal, some off the beat. The rest clearly softer.",
-  "Print a stab or chopped voice and slide the whole file half a beat later. Compare on the beat and between the beats, then decide.",
+  "Print a stab or chopped voice and slide the whole file half a beat later. Compare on the beat and between the beats, then decide. Do the same with the start of each sweep. In a break move an entry 1 or 2 beats later before you replace its sound.",
   "Teach, then break. Play a one-shot (a sound played once) twice in the same place. The third time move it or change its length. Do this every few bars.",
   "Let some new parts enter on beat 3, or a few beats after beat 1, or start with only their echo.",
   "Once in the track move a change itself: markers and new part one bar early.",
@@ -238,12 +238,12 @@
   },
   {
    "name": "Entry off the first beat",
-   "sweet": "beat 3",
+   "sweet": "beat 3, in breaks also beat 2",
    "range": "an eighth late to 1 bar late",
    "below": "reads as sloppy",
    "above": "reads as another block",
    "moves": "first bars of a drop stay clean",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Short fill in triplets",
@@ -297,7 +297,7 @@
   {
    "hear": "Drunken groove",
    "cause": "bass hits loose as well",
-   "fix": "put most bass hits on the grid and keep one early hit on purpose"
+   "fix": "put most bass hits on the grid and keep one hit just before the beat on purpose. Fix what disturbs, keep what sways"
   },
   {
    "hear": "Shifted pattern slides out of time",
@@ -329,7 +329,7 @@
   },
   {
    "name": "False start",
-   "change": "Start the break lead and the first kicks of the build off the grid by the same amount. The drop on the true grid then seems to come early. Needs exact work."
+   "change": "Start the break lead and the first kicks of the build off the grid by the same amount. The drop on the true grid then seems to come early. Shift only slightly, and all must return to the grid together. Not where a DJ has to mix."
   },
   {
    "name": "Two beats of nothing",
@@ -346,11 +346,15 @@
   {
    "name": "Late lead after a clean drop",
    "change": "First bars of the drop nearly empty, lead some bars later. See after-the-drop."
+  },
+  {
+   "name": "One ping in the hole",
+   "change": "Music stops, silence, a single hit off the expected place, then the beat."
   }
  ],
  "notes": [
   "In dance styles the kick stays on all four beats and snare, percussion and synths move. Shift the kick itself only in breaks.",
-  "Try a sound that by plan belongs on the bar line a little earlier. Cut, slide, listen and keep what falls into place.",
+  "Try a sound that by plan belongs on the bar line a little earlier, for example a stab just before the first kick of bar 2. If you borrow an idea, copy its place in the bar too.",
   "If a bass turns out a step or two off after the drums are added, listen before you correct it. It may groove better.",
   "Two different one-shots that take turns do more than one repeated.",
   "Prepare blank blocks of several lengths and build the arrangement from them. Intro in eights, breakdown and lead-in in twos. See blank-blocks-and-markers.",

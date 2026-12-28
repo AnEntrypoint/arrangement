@@ -158,13 +158,13 @@
   }
  ],
  "steps": [
-  "Start full: put a note on every sixteenth (or eighth) for 2 bars, on one pitch or with the final notes. At this stage you hear all modulation. The rhythm comes last.",
+  "Start full: put a note on every sixteenth (or eighth) for 2 bars, on one pitch or with the final notes. At this stage you hear all modulation. The rhythm comes last. Or search with all notes short, think only of which and where, and set the lengths afterwards.",
   "Loop it with kick and bass, never alone.",
   "Mute about half of the notes. Begin with those that land on a kick or on another part. Mute, do not delete: the muted ones are your next variation.",
   "If you mute at random, listen for two or three passes, then bring all notes back before the next try. Otherwise the mutes add up until nothing is left.",
   "Make two or three of the remaining notes longer, about 2 to 4 sixteenths, and leave the rest short. Decide the length against the kick first, for example a quarter or half a bar, then fit the filter or envelope movement to the same length.",
-  "Make at least one gap of 3 or 4 sixteenths, so an echo can answer.",
-  "For the next section change one thing by a clear step: about double or half the notes, or mostly short to mostly long.",
+  "Make at least one gap of 3 or 4 sixteenths, so an echo, for example one that swings left and right, can answer.",
+  "For the next section change one thing by a clear step: about double or half the notes, or mostly short to mostly long. Put the step at a break or build, not in the middle of a section.",
   "Set the echo against the density: more feedback and mix as notes go away, less as they come back.",
   "Print a good random pass and keep it."
  ],
@@ -301,6 +301,11 @@
    "hear": "Clicks at the cuts",
    "cause": "Slices end at full level",
    "fix": "A short fade-out at the end of each slice."
+  },
+  {
+   "hear": "A played take begins empty and ends crowded",
+   "cause": "one adds more and more while playing",
+   "fix": "move accents from the end to the bare beginning"
   }
  ],
  "variants": [
@@ -339,6 +344,14 @@
   {
    "name": "Running notes around a melody",
    "change": "Two fast root notes before every melody note for the form after the drop. See two-versions-of-a-part."
+  },
+  {
+   "name": "From a full bar to an echo",
+   "change": "To lead a part out, shorten its loop from one bar to 6 sixteenths while the filter closes. That is the rhythm of a dotted quarter echo (a dotted eighth gives 3), so the played notes pass for a dying echo. The full bar then returns like the original."
+  },
+  {
+   "name": "Slow pulse, fast inside",
+   "change": "A slow tempo of about 75 beats a minute for weight, with a faster rhythm laid over it for drive. Size and action together."
   }
  ],
  "notes": [

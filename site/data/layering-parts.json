@@ -10,7 +10,7 @@
    "name": "One dub loop filled layer by layer",
    "tempo": 100,
    "basis": "estimate",
-   "text": "Taught: the order and kind of the parts. The eight-bar steps and the tempo are ours. This is a way to find material. For the track take two or three of these parts at a time.",
+   "text": "Taught: the order and kind of the parts. The eight-bar steps and the tempo are ours. This is a way to find material. For the track take two or three at a time.",
    "sections": [
     {
      "name": "Bass",
@@ -267,7 +267,7 @@
   "Send the layers to one group with a shared effect, and give each layer one control for its level or filter.",
   "Thin the copies. Let a second pluck play only 2 or 3 hits of the phrase, or an octave copy only every second bar.",
   "Lay the entries: the main layer first, one more every 4 or 8 bars, all of them only in the last 8 bars before a break or in the main part.",
-  "Use an extra attack layer (a short click or pluck at the note start) only in full sections. Mute it in empty ones.",
+  "Use an extra attack layer (a short click or pluck at the note start) quietly in full sections, mute it in empty ones. In a transition it carries the rhythm while a sweep takes the body away.",
   "Mute layers in random pairs. Every pair should work: drums and pad alone may be your ending. See bank-of-variations.",
   "Drums put exactly on the attacks of an odd sound seem to come out of it. Two layers that hide each other: change the sound of one, cut its lows, or take that hit out."
  ],
@@ -446,6 +446,18 @@
   {
    "name": "Noise and tone by hand",
    "change": "Keep one unpitched and one pitched layer ready and ride them in under a part."
+  },
+  {
+   "name": "One stack as a whole intro",
+   "change": "Slow drums with long tails in two alternating patterns, space on sends, a low one-note pulse, a pad with chords, a gliding lead one octave above the pad. Slower and in another key the same stack opens another track."
+  },
+  {
+   "name": "Order of a techno loop",
+   "change": "Low drone on one note, mid bass on the same notes but shorter and swung, kick, ducking, clap with printed echo, growls in several prints, offbeat hat, shaker, one reverb over all, and a simple long lead last."
+  },
+  {
+   "name": "Neighbour from a copy",
+   "change": "For a quick sketch copy a track, lengthen attack and release, go an octave up, open the filter: the theme sound becomes its pad."
   }
  ],
  "notes": [
@@ -458,7 +470,8 @@
   "Fade a rough copy of a sound in over the last 4 to 8 bars before a wild section. Prepared layers may wait: strong colours need not start with their section.",
   "One control for note length on the group changes the character while the rhythm stays.",
   "Print a complex sound as a sum and as single layers, best on all twelve notes. Then a disturbing layer can go later. See print-and-cut.",
-  "Four live voices with one job each are enough for a stage: singing squelch, metallic rhythm, quick hits, vowel sounds."
+  "Four live voices with one job each are enough for a stage: singing squelch, metallic rhythm, quick hits, vowel sounds.",
+  "Judge a new layer only with the section playing. What pleases alone often fails there. For a last melodic layer one stab of a loop serves better than the whole loop."
  ],
  "related": [
   "free-register",

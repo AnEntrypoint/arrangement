@@ -3,14 +3,14 @@
  "title": "Voices and samples",
  "section": "parts",
  "summary": "Where speech, singing, chants and other recognisable samples go in a track, how much of them to use, and how to turn them into hooks, answers and transitions.",
- "choose": "Use a voice when the track needs a face, a scene or a hook, and there is a stretch where little else plays. Leave it out when a lead already has the attention, or use it there only as rhythm without readable words. If a break has no place for a voice, a synth can carry it, see leads-over-a-track. Use only material you may use.",
+ "choose": "Use a voice when the track needs a face, a scene or a hook, and there is a stretch where little else plays. Leave it out when a lead already has the attention, or use it there only as rhythm without readable words. Without a voice a synth can carry the break, see leads-over-a-track. Use only material you may use.",
  "why": "People listen to a voice before anything else, so a few words weigh more than a new synth. A part of a phrase that comes back complete later feels like an answer. Chopped so far that no word is left, speech still keeps its lively rhythm.",
  "layouts": [
   {
    "name": "One voice through a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: a few clear words in the intro, single vowels before the drop (the return of the full groove), a first part of a phrase in one break and the rest in a later one, chops as answers. Bar counts are ours. Same 272 bars as on leads-over-a-track.",
+   "text": "Taught: a few clear words in the intro, single vowels before the drop (the return of the full groove), a first part of a phrase in one break and the rest in a later one, chops as answers. Bar counts are ours, the same 272 bars as on kick-and-bass-over-a-track.",
    "sections": [
     {
      "name": "Intro",
@@ -252,8 +252,8 @@
   "Tune it. Find the note that most of the phrase hovers around and shift the whole phrase so that this note becomes the root (the key note of the track). Then lower or raise only the notes that clash, for example the third and seventh of a major phrase in a minor track.",
   "Set the tempo by tapping it, stretch to yours, and line up word starts with the beat. Leave a few syllables loose.",
   "Cut the lows, and cut the phrase into words. Choose the 2 to 6 words that carry the mood.",
-  "Place the readable version in the intro or break. Mute the synth that would enter there. Send only the last word to a long echo.",
-  "Make chops while the bass phrase loops. Put each consonant on a sixteenth (a quarter of a beat), then mute sixteenths one by one until the rhythm answers the bass. Shuffle syllables so that no word is read.",
+  "Place the readable version in the intro or break. Mute the synth that would enter there. Send only the last word to a long echo, and repeat that throw at a later phrase end as a gesture that returns.",
+  "Make chops while the bass phrase loops. Stretch a held phrase, keep the good fragments, put each consonant on a sixteenth (a quarter of a beat), then mute sixteenths one by one until the rhythm answers the bass. Shuffle syllables so that no word is read.",
   "Save half of the phrase for the later, bigger break.",
   "In the 8 to 16 bars before the chant arrives, place single vowels of it, one every 2 to 4 bars.",
   "Print the good takes and stop editing when the dialogue with the bass works."
@@ -413,7 +413,7 @@
   },
   {
    "name": "Stutter played by hand",
-   "change": "Hold one key on a grain player (it repeats tiny pieces) and move position, length and direction. Keep the best of several takes, throw single words into the echo. First readable, then frozen."
+   "change": "Hold one key on a grain player (it repeats tiny pieces) and move position, length and direction. Keep the best of several takes, throw single words into the echo."
   },
   {
    "name": "Percussion turns into voice",
@@ -442,18 +442,34 @@
   {
    "name": "One choir in four roles",
    "change": "It opens the track, returns at the drop, gives its reverb tail for sweeps and comes back glitched near the end. See one-sound-many-roles."
+  },
+  {
+   "name": "Spoken line or one word over a bare loop",
+   "change": "Two short sentences go round and round over kick, percussion and one unchanged bass whose filter opens and closes over the bar. Wins when people already talk about the line. One word repeated can give the track its subject. If it stays out of key, run it through a vocoder on the track's notes, but keep it readable."
+  },
+  {
+   "name": "Two words, swapped",
+   "change": "Alternate two orders of a two-word sample, with another throat size (formant) at each repeat. It lasts a whole section."
+  },
+  {
+   "name": "Breathy instrument in place of a voice",
+   "change": "One recorded note of a reed or flute near the human voice can do the job in intros and breaks."
+  },
+  {
+   "name": "Whole, then chopped",
+   "change": "The full phrase in the break, its chopped form as the hook of the drop. The listener has just heard where it comes from."
   }
  ],
  "notes": [
   "Fix the key before you choose phrases. A sample with one pitch, such as a didgeridoo, must match the bass note and cannot follow chord changes.",
   "Treatment tells the style: pitched down reads as techno, in grains as psychedelic. Choose it for the scene, not only for the words.",
   "Smooth travel through a voice sound is heard as speech, steps as groove, random as variation. Hits with vowel sounds can echo the rhythm of the vocal phrase elsewhere in the track. Judge it with kick and bass running.",
-  "Synthetic speech is good enough behind a heavy effect. Spread one word per third of a slow curve and the phrase fits any length.",
+  "Synthetic speech will do behind a heavy effect. Spread one word per third of a slow curve and the phrase fits any length.",
   "One held note can speak a phrase: one curve of 1 bar on the vowel, one of 2 bars on the filter.",
   "Slow movement of the throat size is a sweep that keeps the level.",
   "For chops that are always in key use a sampler that flattens pitch, and choose the syllable by the force of the note. Write the hook in that lane.",
   "Seldom keep the whole chopped sequence. A whispered repeat or a two-beat stutter is a hint. Place bits first and the whole phrase later, with some reversed.",
-  "Bend the pitch only at the end of a phrase and end it together with the sweep.",
+  "Bend pitch only at the end of a phrase, ending with the sweep.",
   "A sound whose movement is turned to zero can sit behind a vocal, turned up it stands alone in a break.",
   "Moving a few notes of a phrase gives a second ending. Sing chants in long lines, they can still be chopped later. Voice as a drone is on pads-and-atmospheres."
  ],

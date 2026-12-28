@@ -209,7 +209,7 @@
   "Have ready: a loop of 8 to 32 bars with kick, bass and at least one part that plays all the time. Save a full copy aside.",
   "Delete half of the length of each running part. In what stays, open gaps of 3 to 4 grid steps.",
   "Slide the pieces so that part A and part B alternate. No two of them speak at once, apart from a short overlap.",
-  "No second part yet? Write the phrase as one line, then split it: slides to one sound, short notes to a copy of it with another filter and more echo.",
+  "No second part yet? Write the whole rhythm as one line on a plain sound over kick and bass, then split it over two or more channels: slides to one sound, short notes to a copy of it with another filter and more echo. Let chance pick sounds, never the places of the hits.",
   "Let the call start on beat 1 on the root (the key note) and the answer on beat 2 or later. Swap the two sounds and keep the better order.",
   "Shape the ends: down the first time, up the second time.",
   "Lengthen the echo on the group until it fills the gaps, about 6 sixteenths with more feedback (repeats). Then raise both parts a little, since they no longer add up.",
@@ -241,8 +241,8 @@
    "range": "2 to 5",
    "below": "2 need strong changes of the phrase",
    "above": "nobody knows who speaks",
-   "moves": "2 in minimal styles",
-   "basis": "once"
+   "moves": "2 in minimal styles, 4 or 5 when they swap every half beat",
+   "basis": "several"
   },
   {
    "name": "Length of one turn",
@@ -304,7 +304,7 @@
    "range": "every bar to every 8 bars",
    "below": "replaces the bass line",
    "above": "reads as a fill",
-   "moves": "",
+   "moves": "it needs a slow decay, some attack or a slide from an octave above, since the kick covers its start",
    "basis": "once"
   }
  ],
@@ -362,7 +362,7 @@
   },
   {
    "name": "Chord asks, bleep answers",
-   "change": "One sound with harmony, one without key. Plain chord first, the big wet one second. Wins in minimal parts."
+   "change": "One sound with harmony, one without key. The chord lies off the beat, the bleeps follow. Of two chords the dry one comes first and the big wet one second, so its tail falls into the empty space. Wins in minimal parts before a break."
   },
   {
    "name": "Alternate cuts of one take",
@@ -395,6 +395,26 @@
   {
    "name": "Voice against bass",
    "change": "Chopped syllables where the bass repeats or stops, see voices-and-samples."
+  },
+  {
+   "name": "Half-beat relay",
+   "change": "Print the same bass notes with 4 or 5 sounds, slice all at every half beat and mute until one piece speaks at a time. Then leave the recorded order and keep the best moments. Enough for a whole drop."
+  },
+  {
+   "name": "Three characters of the classic groove",
+   "change": "A grinding figure runs as the base, slightly varied when it returns. One acid stab and one vowel stab answer, one hit each."
+  },
+  {
+   "name": "Orderly against wild",
+   "change": "Keep one sound. The answer gets a new random pitch on each note, up to 24 semitones, and a 50% chance per note. A contrast, not a new part."
+  },
+  {
+   "name": "Tune against rhythm",
+   "change": "Into the gaps of a melodic lead put a rhythmic metallic sound. Between sparse stabs pitched sweeps answer well: they keep the thread and are no second tune."
+  },
+  {
+   "name": "Enter under the one that leaves",
+   "change": "Let the answer start while the lead is fading under its filter, at the end of a phrase and before the full lead is back. No hole, and room for the newcomer."
   }
  ],
  "notes": [
@@ -402,7 +422,7 @@
   "One bar can hold it all: a figure on the first three steps, the same on the next three, then a short tune with much echo to the end.",
   "Give the melodic voice echo and reverb and the rhythmic one only reverb. Slides take more space than short notes.",
   "A few hits are enough for the answer: a copy of the main lead with 2 or 3 notes, lows cut, long reverb. After other events a slightly different phrase answers.",
-  "Answers in a break: a chord stab after the main phrase, then a squelch.",
+  "In a break start from the one sound that carries it and imagine the answer before you look for it: a couple of chord stabs after the phrase, then perhaps one squelch. A few placed events, no second running pattern.",
   "When a bass takes over the rhythm and filter of another, fade the borrowed version out towards the join, so that the raw one leads on.",
   "A noise filtered to the notes of the scale can answer in key. It may take over as a second tune, so keep it short.",
   "One held note through several sounds that switch each other on and off can give almost a full track to remove from."

@@ -243,7 +243,7 @@
   "Change one thing per pass, for example only the octave or only the bend. Give all passes one colour and the same echo.",
   "Make the answer: copy the patch, remove the extra oscillators, shorten the notes, thin to 2 or 3 hits a bar.",
   "Make the background: the same riff with only three hits in a longer bar and much more echo feedback.",
-  "Make the joins from it before you arrange: reversed tail, one sliced fill, one long echo, one low hit.",
+  "Make the joins from it before you arrange: reversed tail or note that swells into the drop, one sliced fill, one long echo, one low hit.",
   "Fill the plan with these only. Two neighbouring sections never use the same role.",
   "Show the plain form in the intro or the first 32 bars, and again in the main break. The strange forms come between and after.",
   "Only when the plan is full, listen for a place that needs a new sound, and add one."
@@ -361,6 +361,11 @@
    "hear": "Printed piece sits off the groove",
    "cause": "rhythm still that of the old section",
    "fix": "cut it to the hits of the new one"
+  },
+  {
+   "hear": "Copied hits make the break sound lazy",
+   "cause": "a one-shot carried over unchanged from the main part",
+   "fix": "let it echo away there, and use that washed print quietly behind the next part"
   }
  ],
  "variants": [
@@ -387,12 +392,37 @@
   {
    "name": "Pieces that answer",
    "change": "Take bits from two passes that differ in octave and set them in turn, bar by bar."
+  },
+  {
+   "name": "Dense for the step, sparse for the stretch",
+   "change": "In a section of atmosphere use one or two stabs of the sound with much echo, and its running pattern only as transition. A section meant as the peak keeps the running form."
+  },
+  {
+   "name": "Rhythm turns into harmony",
+   "change": "Send a percussive part through a resonator tuned to notes of the key plus a large reverb. Draw effect and reverb amount up over the bars into the break: the drop pattern becomes its chords. Print it, keep the dry one for the other parts."
+  },
+  {
+   "name": "Atmosphere, rise, rhythm",
+   "change": "Replace jumping random notes in a rising part by one long sweep upward. Then slowly raise a stepped movement on its filter, so the sweep becomes a sequence. The next part arrives without a new entry."
+  },
+  {
+   "name": "The part is its own riser",
+   "change": "Move one parameter of a running synth slowly over the whole section. Or lengthen a sampler loop that is so short it sounds as a tone, until it falls into single clicks. See risers."
+  },
+  {
+   "name": "Runner-up as link",
+   "change": "A better lead turns up late: give it the drop, and use the older one, whole or glitched, for transitions and fills. A pattern too weak to run can give its last piece, with a long echo, as a one-shot."
+  },
+  {
+   "name": "New voice for the bars before the build",
+   "change": "Print the finished melody and put a second sound on the same notes. A new section without new material."
   }
  ],
  "notes": [
   "Printing to audio lets you cut the rhythm to fit each section.",
   "Relatives fit together with little mixing, because they share their tone.",
-  "For a longer list of forms see bank-of-variations and effect-sequences. For the theme behind the sound see hooks-and-themes."
+  "For a longer list of forms see bank-of-variations and effect-sequences. For the theme behind the sound see hooks-and-themes.",
+  "A new sound that resembles one already present ties in at once. A foreign one needs a reason."
  ],
  "related": [
   "one-palette",

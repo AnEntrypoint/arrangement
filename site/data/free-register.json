@@ -393,7 +393,7 @@
   {
    "hear": "A high pad is shrill",
    "cause": "heard alone, or an octave too high",
-   "fix": "judge it with the low pad running, then try 12 semitones down"
+   "fix": "judge it with the low pad running, then try 12 semitones down. A lead sits well one octave above the pad, two is often too far"
   }
  ],
  "variants": [
@@ -432,7 +432,9 @@
   "A high-pass (removes lows) on a lead leaves room below and gives a nasal goa tone. A low-pass gives warmth. Put the sweeps of the arrangement on a second filter behind the synth.",
   "For heavy chords also cut the top until it sounds like a filter, then go back a little.",
   "Old jungle bass lines often lay an octave or more higher than today. For that character move the sub up, see breakbeat-and-jungle.",
-  "Soft muted strokes between the notes of a sparse part keep it moving without taking a new place."
+  "Soft muted strokes between the notes of a sparse part keep it moving without taking a new place.",
+  "Set the lowest layer to one voice, so that chords played above put only one note into the lows.",
+  "Decide which layer leads, then dull the others before adding parts. In relaxed styles take the punchy highs out of the kick, so that pads, keys and strings carry the top."
  ],
  "related": [
   "layering-parts",

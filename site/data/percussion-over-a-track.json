@@ -2,15 +2,15 @@
  "slug": "percussion-over-a-track",
  "title": "Percussion over the whole track",
  "section": "parts",
- "summary": "When hats, clap, loops and odd percussion enter, thin out and return. A small constant group carries the pulse, one or two moving layers keep it alive, and the open hat is saved for the main part.",
- "choose": "For any track with a steady kick. Where a chopped break is the main rhythm, start from breakbeat-and-jungle. If the groove of kick and bass does not work yet, fix that first on kick-and-bass-over-a-track, since more percussion only hides it.",
- "why": "Hats and clap tell the body how fast the track feels. Adding one raises energy without a new musical idea, and taking one away makes room. Because the main hits never change, the ear accepts nearly anything irregular above them as syncopation and not as a mistake.",
+ "summary": "When hats, clap, loops and odd percussion enter, thin out and return. A small constant group carries the pulse, one or two moving layers keep it alive, the open hat waits for the main part.",
+ "choose": "For any track with a steady kick. Where a chopped break is the main rhythm, start from breakbeat-and-jungle. Fix the groove of kick and bass first (kick-and-bass-over-a-track), more percussion only hides it.",
+ "why": "Hats and clap tell the body how fast the track feels. Adding one raises energy without a new idea, taking one away makes room. While the main hits never change, the ear takes nearly anything irregular above them as syncopation, not as a mistake.",
  "layouts": [
   {
    "name": "Percussion through a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: thin the full group backwards, open hat out before the main part, a closed hat in its place. Bar counts are ours. Same 272 bars as on kick-and-bass-over-a-track, bass-line-development and leads-over-a-track.",
+   "text": "Taught: thin the full group backwards, open hat out before the main part, a closed hat in its place. Bar counts are ours, the same 272 bars as on kick-and-bass-over-a-track.",
    "sections": [
     {
      "name": "Intro",
@@ -255,7 +255,7 @@
  "steps": [
   "Have ready: kick and bass that groove alone. Put kick and snare in one pattern, all small percussion in another, and the snare roll in a separate effects group.",
   "Write the constant group for the main part: clap or snare on beats 2 and 4, open hat on every offbeat, closed hat on all sixteenths. Keep closed hats at mixed, lower velocities (how hard a note is played).",
-  "Add one moving layer: a loop, a random hat or hand drums. Play 8 to 16 bars, keep the best 2 to 4. Lock kick, bass and clap before you let chance touch anything.",
+  "Add one moving layer: a loop, a random hat or hand drums. Play 8 to 16 bars, keep the best 2 to 4. Of one random bar loop only the half that grooves better. Lock kick, bass and clap before you let chance touch anything.",
   "Fill the holes last. Find steps where neither kick, hat, snare nor loop plays and put one quiet, soft hit there.",
   "Copy the finished group back over the whole earlier track. Switch elements off one by one while listening, and only then delete. The open hat goes first. Whether the clap stays sets the pace.",
   "Put a closed hat on the offbeat where the open hat is missing, on its own channel. Remove it on the bar where the open one enters.",
@@ -377,7 +377,7 @@
   {
    "hear": "Clunky, heavy beat",
    "cause": "huge snare",
-   "fix": "smaller snare, or a hat on 2 and 4"
+   "fix": "smaller snare, or a hat on 2 and 4 to keep the clock, with the snare saved for later"
   },
   {
    "hear": "Loop is tiring",
@@ -388,12 +388,17 @@
    "hear": "Too busy with the synths",
    "cause": "every gap filled",
    "fix": "let percussion answer only where the synth rests. Use the full funky mix in the break"
+  },
+  {
+   "hear": "Loop feel even in a slow intro",
+   "cause": "one pattern copied on and on",
+   "fix": "write two patterns and alternate them, or play 8 or 16 bars by hand, then snap to sixteenths (thirty-seconds for rolls). Keep the good mistakes"
   }
  ],
  "variants": [
   {
    "name": "Open for closed",
-   "change": "Same pattern, but every fourth hat step becomes an open hat. Enough to mark a new section."
+   "change": "Every fourth hat step becomes an open hat. Enough to mark a new section. Keep both versions ready as blocks and lift or lower a section by choosing one."
   },
   {
    "name": "Rhythm across the bar",
@@ -405,11 +410,11 @@
   },
   {
    "name": "Drums that copy a part",
-   "change": "Put hits exactly on the notes of the bass or on the attacks of an odd sound. The new drums seem to grow out of it."
+   "change": "Put hits on the notes of the bass or on the attacks of an odd sound. For a score, copy the notes of the main theme, delete the quiet ones and give the accents to a low drum on the root."
   },
   {
-   "name": "Loop as transition",
-   "change": "Use the loop of the sparse sections again as a transition, or let a bongo loop slow down into the next part."
+   "name": "Loop with two jobs",
+   "change": "A sparse section needs some movement of its own: give it a drum loop, and use the same loop as the lead-in elsewhere. Or let a bongo loop slow down into the next part."
   },
   {
    "name": "Tuned percussion",
@@ -421,11 +426,11 @@
   },
   {
    "name": "Not a drum at all",
-   "change": "Any short plucked or distorted sound can take a drum's place. A loop run 2 or 4 times as fast in small grains gives a tuned second layer, a watery copy that ducks under kick and snare fills the space behind."
+   "change": "Any short plucked or distorted sound can take a drum's place. A loop run 2 or 4 times as fast in small grains gives a tuned second layer."
   },
   {
    "name": "Mouth, foley and blown sounds",
-   "change": "Record over the beat, cut to hits, tune, place between the beats. Reverse a long one as the way in."
+   "change": "Record over the beat, cut to hits, tune, place between the beats. Reverse a long one as lead-in."
   },
   {
    "name": "First hat of the bar out",
@@ -433,22 +438,39 @@
   },
   {
    "name": "Funky drummer",
-   "change": "Three hat levels: accent, normal, every second hit softer. Move soft ones to the snare as ghosts, none right after the main snare. One idea at a time in the main part."
+   "change": "Three hat levels: accent, normal, every second hit softer. Move soft ones to the snare as ghosts, none right after the main snare."
   },
   {
    "name": "Chopped break",
-   "change": "Cut the break into 16 or 32 equal parts, play them in order first, then double a kick or move a small group. Equal parts let you swap the source under the same pattern."
+   "change": "Cut the break into 16 or 32 equal parts, play them in order first, then double a kick or move a small group. The source can then be swapped under the same pattern. The running loop is for the groove, its big single hits are for the break, where they have room."
+  },
+  {
+   "name": "Hats in three small steps",
+   "change": "Offbeat hat, then a high-passed shaker ducked by the kick, then sixteenths from a copy of the same hat with another envelope. It sounds like one player getting busier. Bring the hat in only when the track should gain drive."
+  },
+  {
+   "name": "Loop in place of the kick and bass hint",
+   "change": "For an intro, or for percussion entering after beat 1 of the main part: a resonant filter and a bit crusher on a loop, both opened by one control."
+  },
+  {
+   "name": "Big drums in jobs",
+   "change": "Main hits, accents, and a last layer of rolls that closes the phrase, each on its own track. Let the accents play in one pass and rest in the next. Take a roll out where a main hit lies on it. An extra layer that only works on top of the base gives two steps of energy from one groove."
+  },
+  {
+   "name": "Swap at the peak",
+   "change": "If full density is too much, replace the earlier drums with a new family. The peak is then a change of colour. Hear everything at once first and decide there what must go."
   }
  ],
  "notes": [
-  "Swing the hats, leave kick and snare straight. Movement belongs to note length and tone: a hat that opens and closes over 1 or 2 bars needs no new notes.",
+  "Swing the hats, leave kick and snare straight. Fix the swing on the first rhythmic part and give it to every later one. A hat that opens and closes over 1 or 2 bars moves without new notes.",
   "Accents are a few hits near full, all about equal, some off the beat. Start with everything low and lift single notes.",
-  "In fast straight styles pull the main hits of a loop to the grid and leave the small ones loose. Groovier music can stay loose.",
-  "Chance: 4 bars, record, change, record again. Lay about four results in a row as one evolving phrase. Snap wild hits to thirty-seconds with a little looseness and judge them with the kick. Swap clap for clap, or let chance choose between two drums, not between a hit and silence.",
-  "Played takes get busier toward the end. Move some accents to the start.",
-  "A shared room on shakers all through ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick lets hat loops breathe.",
-  "Finished loops are good sketches. Replace their snare and main hats later, since separate hits can be thinned and a loop cannot.",
-  "Acoustic kits fit fills and breaks in psytrance. The main groove needs only an open hat, a closed hat and a clap."
+  "In fast straight styles pull only the main hits of a loop to the grid.",
+  "Chance: 4 bars, record, change, record again. Lay about four results in a row as one phrase. Snap wild hits to thirty-seconds with a little looseness and judge them with the kick. Swap clap for clap, or let chance choose between two drums, not between a hit and silence.",
+  "Played takes get busier toward the end: move some accents to the start.",
+  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick lets hat loops breathe.",
+  "Finished loops are good sketches. Mute their kick and bass at once, replace snare and main hats later, since separate hits can be thinned and a loop cannot.",
+  "In psytrance acoustic kits fit fills and breaks. The main groove needs only open hat, closed hat and clap.",
+  "The fuller the arrangement, the plainer the drums. With a kick on every beat nobody hears the attack of a punchy snare: a simple one or a burst of noise leaves room."
  ],
  "related": [
   "kick-and-bass-over-a-track",

@@ -4,13 +4,13 @@
  "section": "parts",
  "summary": "How one bass goes from a simple pattern to its richest form over a track, and how to vary it inside a phrase without losing the drive.",
  "choose": "For tracks where the bass runs most of the time. If the bass is a sung or slid melody of its own, use melody-development. When the leads are busy, keep the bass almost flat and let them do the moving.",
- "why": "More notes and more movement read as more energy, even at the same level. A flat line makes each changed note an event. A line that moves all the time becomes a tune, competes with the leads and leaves nothing for the last drop (where full kick and bass land).",
+ "why": "More notes and movement read as more energy at the same level. A flat line makes each changed note an event. A line that always moves becomes a tune, fights the leads and leaves nothing for the last drop (where full kick and bass land).",
  "layouts": [
   {
    "name": "Bass ladder over a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "The rungs and their order are taught: one offbeat note, gallop, break, flat roll, then the moving line in pieces and at last in full. The bar counts are ours. Same 272 bars as on kick-and-bass-over-a-track, percussion-over-a-track and leads-over-a-track.",
+   "text": "The rungs and their order are taught, the bar counts are ours. Same 272 bars as on kick-and-bass-over-a-track, percussion-over-a-track and leads-over-a-track.",
    "sections": [
     {
      "name": "Intro",
@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 120. Bars 105 to 112 a dark, filtered hint of the moving line. Bars 113 to 118 the same line through a high-pass filter that sinks. Bars 119 and 120 no bass."
+     "does": "Bars 105 to 112 a dark, filtered hint of the moving line. Bars 113 to 118 the same line through a high-pass filter that sinks. Bars 119 and 120 no bass."
     },
     {
      "name": "First drop, bare",
@@ -160,7 +160,7 @@
    "name": "Offbeat to roll in the open, without a break",
    "tempo": 142,
    "basis": "estimate",
-   "text": "The method is taught: keep the offbeat notes and let the missing sixteenths grow in by velocity (how hard a note is played). The lengths are ours.",
+   "text": "Taught: keep the offbeat notes, let the missing sixteenths grow in by velocity (how hard a note is played). Lengths are ours.",
    "sections": [
     {
      "name": "Offbeat",
@@ -254,15 +254,15 @@
   }
  ],
  "steps": [
-  "Have ready: a kick, one bass sound, the key, and a drum loop to judge against. Finish the bass with the kick before other parts cover it.",
+  "Have ready: a kick, one bass sound, the key, and a drum loop to judge against.",
   "Write the richest line first. Take 2 bars with three sixteenths after each kick, all on the root, and cut them into 8 clips of one beat.",
-  "Keep one clip flat. In each of the others move one note, at most two: by +1, -2, +2, +3 or +7 semitones or an octave, inside the scale. Leave the first note after the kick on the root.",
-  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Alternate which note moves: third, second, third, none. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority.",
-  "Make a true separate copy of the winner, not a linked one, and give it its own colour. Now flat and moving stretches can be seen at a glance.",
+  "Keep one clip flat. In each of the others move one note, at most two: by +1, -2, +2, +3 or +7 semitones or an octave, inside the scale. +1 and -2 are the safest. Leave the first note after the kick on the root.",
+  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority.",
+  "Make a true separate copy of the winner, not a linked one, and give it its own colour. Flat and moving stretches can then be seen at a glance.",
   "Work backwards. In the main part replace most changed beats by flat ones. For the second groove keep only the last two sixteenths of each beat, for the first groove one long note between the kicks.",
   "Lay the ladder: offbeat from bar 33, gallop from bar 65, flat roll on the first drop at bar 121, the moving line in full only from bar 217.",
   "Hint at the moving line in the break, and run it through a sinking high-pass in the build. Then drop into the flat roll.",
-  "Change patterns across a break, or fade the added notes in by velocity over about 8 bars. Do not switch in the middle of a running groove.",
+  "Change patterns across a break, or fade the added notes in by velocity over about 8 bars. Do not switch in the middle of a running groove: the ear has not been reset and hears a jolt. There use only a small variant.",
   "At the end of a phrase add one gesture: an octave slide, a last-beat change, or a bar with little sub so that the next beat 1 has weight."
  ],
  "settings": [
@@ -313,7 +313,7 @@
   },
   {
    "name": "Change at the phrase end",
-   "sweet": "every 4 bars (6.8 s at 142)",
+   "sweet": "every 4 bars (6.8 s at 142), in the last beat",
    "range": "every 2 to 16 bars",
    "below": "fussy",
    "above": "loop is noticed",
@@ -376,17 +376,17 @@
   {
    "hear": "Momentum breaks near the end",
    "cause": "a gliding bass section with no way back",
-   "fix": "write a second transition to the normal bass, or leave the section out"
+   "fix": "put a new bass groove in the middle of the track, where there is room to return, with a second transition back. The last part keeps the plain groove"
   }
  ],
  "variants": [
   {
    "name": "The change of bass is the drop",
-   "change": "Offbeat bass for intro and transition, full bass for the main part. Two or three patterns are enough for a track."
+   "change": "A light figure (offbeat, gallop or half roll) for the first 2 minutes, the full roll from the main drop. The gap between groovy and full is the impact. Two or three patterns are enough: name them straight, groovy and melodic. Or copy an earlier section as an independent copy and rewrite only the bass, denser and more melodic: that alone says the main part has come."
   },
   {
    "name": "Answering stab",
-   "change": "Every 2 bars take out the bass under the first kick and put one long note there that starts an octave up and slides down. It sits between offbeat and gallop. See call-and-response."
+   "change": "Every 2 bars take out the bass under the first kick and put another bass sound there, on its own track so it can be left out anywhere. The kick covers its start, so it needs length: slow decay, some attack, or a slide down from an octave above. Works with any groove. See call-and-response."
   },
   {
    "name": "Slide into the root",
@@ -414,20 +414,36 @@
   },
   {
    "name": "Fills from the bass itself",
-   "change": "Record its mid layer through stutter effects, put a few fragments into the holes, leave the sub alone. Or repeat one hit in thirty-seconds at a phrase end."
+   "change": "Record its mid layer through stutter effects, put a few fragments into the holes, leave the sub alone. Or repeat one hit in thirty-seconds at a phrase end. Draw repeats by hand, each a little different and bunched towards one end, so they speed up or slow down."
+  },
+  {
+   "name": "Half roll and full roll from the same notes",
+   "change": "Change only the ducking. Very deep on the first note after the kick gives the half roll, which leaves the kick room and gallops. Almost none gives the full roll, a wall of sound, whose first note then needs no sub. Switch by section, rewrite nothing."
+  },
+  {
+   "name": "One note until an event",
+   "change": "Hold the bass on one note through the first stretch. After a drop-out with percussion and a drum roll it returns with a small progression, heard as the next stage. The early part also stays neutral in key for mixing."
+  },
+  {
+   "name": "Moving first half, still second half",
+   "change": "First part over a bass that follows the changes, second over a bass that stays on one note. The still part sounds more progressive and leaves room above it, since no chord change can clash. Melody lives in the first, sounds in the second."
+  },
+  {
+   "name": "Two hits and a lick",
+   "change": "From a busy phrase keep the two strongest hits and one small answer, mute the rest and repeat. Enough for a hip hop loop, with air for drums and a voice. Two notes a semitone apart can carry a riff too, if rhythm and sound do the telling."
   }
  ],
  "notes": [
-  "A plain bass line can breathe without new notes: alternate long and short decays (long, short, short, long), or open the filter a little slower for bounce.",
+  "A plain bass line can breathe without new notes: alternate long and short decays (long, short, short, long), open the filter a little slower for bounce, or let one rounded filter curve rise and fall over the whole bar instead of over each note.",
   "A weak line cannot be saved by its sound: notes first, then slides, ducking, tone last.",
-  "Raise the brightness slightly on higher notes and differ a little between sections.",
-  "Record a slow, long phrase over half-time drums, then return them to normal speed. The phrases come out longer.",
+  "Make higher notes slightly brighter.",
+  "Record over half-time drums, then return them to normal speed: the phrases come out longer and lazier.",
   "Write a sub line one octave up, where small speakers show the pitch, then move it down.",
-  "In dub leave gaps and overlap notes for slides (legato on, or each slide has a second attack). Bends drawn per note give every slide its own shape and enliven a one-note line. In garage accent the second beat, with few notes.",
-  "A key change in the bass shifts the momentum, so place it after a break. With busy drums a steady pulse wins.",
-  "When a sketch bores you, rewrite only the bass and keep the drums: it feels like another track.",
+  "In dub and psydub the groove is in what the bass leaves out. Give the gaps to the lows of another part (below about 325 Hz), and overlap notes for slides (legato on, or each slide has a second attack). Bends drawn per note give every slide its own shape and enliven a one-note line. In garage accent the second beat, with few notes.",
+  "A key change in the bass shifts the momentum, so place it after a break.",
+  "A sketch that bores you feels like another track with only the bass rewritten.",
   "In a reference track look at key and note pattern first, the bass sound is mostly the usual one. Keep approved one-beat clips in C and transpose them to each track.",
-  "A bass that turns out one or two steps late once the drums are in may groove better. Listen before correcting."
+  "A bass one or two steps late may groove better. Listen first."
  ],
  "related": [
   "kick-and-bass-over-a-track",

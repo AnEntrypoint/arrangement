@@ -412,6 +412,11 @@
    "hear": "The groove limps in a drum section",
    "cause": "bent or free echo times",
    "fix": "even times with drums, bent or speeding ones only in breaks"
+  },
+  {
+   "hear": "An entry in a break is right but dull",
+   "cause": "it comes on the expected bar line",
+   "fix": "move it 1 or 2 beats later before you replace the sound"
   }
  ],
  "variants": [
@@ -441,7 +446,7 @@
   },
   {
    "name": "Tail that moves",
-   "change": "After the hit sweep only the tail with a high-pass, or let the falling level move filter and pitch. For separate hits, not for running lines. Print the best one."
+   "change": "After the hit sweep only the tail upward with a high-pass, so the attack stays whole, or let the falling level move filter and pitch. For separate hits, not for running lines. Print the best one."
   },
   {
    "name": "A thin main groove",
@@ -450,6 +455,14 @@
   {
    "name": "Limiter behind the echo",
    "change": "It holds the notes down and brings the repeats up. For a short tune spread over 16 bars with quarter echoes."
+  },
+  {
+   "name": "Phrase as filler",
+   "change": "In a thin break use a quick little melody drowned in echo, not another pad. Reversed it is a riser to the next part."
+  },
+  {
+   "name": "One ping in the silence",
+   "change": "Music stops, silence, one hit, beat."
   }
  ],
  "notes": [

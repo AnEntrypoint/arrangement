@@ -16,7 +16,7 @@
      "name": "Intro",
      "bars": 16,
      "energy": 2,
-     "does": "Voice 5 (texture) and the theme sound once."
+     "does": "Voice 5 (texture, made from the track's own sounds) and the theme sound once."
     },
     {
      "name": "Kick in",
@@ -305,7 +305,7 @@
   "Make bass, plucks and atmosphere out of the two or three oddest recordings, not only a decoration on top.",
   "Write 3 or 4 rhythms for every voice: sparse, main, busy, and one for breaks. Do this before you look for another sound.",
   "Lay the voices over the plan. Each keeps the stage for at least 32 bars in some form.",
-  "For every new idea ask first: can one of the voices play it?",
+  "For every new idea ask first: can one of the voices play it? If a new sound stays, let it resemble one of the cast, so it ties in at once.",
   "Then mute, move, take out and double the speed of single parts, and compare two or three orders.",
   "Choose one foreign sound and give it one place. Everything else stays inside the family."
  ],
@@ -432,11 +432,20 @@
   {
    "name": "Power or character",
    "change": "A proven kit gives level and punch fast. Own sources give a face. Decide before you start. A mix: plain kick and bass, everything above from own sources."
+  },
+  {
+   "name": "One instrument for every part",
+   "change": "Drums included. A strict exercise that gives a coherent sound by itself. Fast modern styles may still want a special source for the kick."
+  },
+  {
+   "name": "Related second lead",
+   "change": "Copy the first lead and put it through a heavy filter and reverb effect: same notes, other space, for another section."
   }
  ],
  "notes": [
   "To use one of the voices in several jobs see one-sound-many-roles. To arrange by leaving out see taking-away.",
-  "Clever links that need explaining do not count. The listener follows the ear."
+  "Clever links that need explaining do not count. The listener follows the ear.",
+  "Choosing costs time that the track needs. Keep about five favourites per type of effect, one synth you know well, and delete once a year what stayed unused."
  ],
  "related": [
   "one-sound-many-roles",

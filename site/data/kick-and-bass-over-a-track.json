@@ -260,7 +260,7 @@
   "Take kick and bass out at the break. In the build let the kick return thinned, then silence the bass for the last 2 bars while the kick goes on so that the pulse is not lost.",
   "On beat 1 of the drop bring the clean kick and the full bass with every filter off. Keep the first 8 bars nearly bare.",
   "Place kick fills in the last bar before a change, at most one in 16 bars. Mute the bass wherever an extra kick falls, never lay extra kicks over the running loop, and fade each cut by 2 to 5 ms against clicks.",
-  "End with 8 bars of kick and plain bass, then 8 bars of kick and hat. Fade the lows with a gentle low cut. Keep a resonant filter sweep for drastic moves."
+  "End with 8 bars of kick and plain bass, then 8 bars of kick and hat. To thin the pair here, before a break or on the way in, move a gentle low cut slowly: open, it sounds like nothing, so nobody hears it start. Keep a resonant filter for a sweep meant as an effect."
  ],
  "settings": [
   {
@@ -334,6 +334,15 @@
    "above": "runs into the bass and booms",
    "moves": "longer tails fit progressive patterns with more room",
    "basis": "once"
+  },
+  {
+   "name": "Filtered kick and bass before a part with a very different low end",
+   "sweet": "4 to 8 bars (7 to 14 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "the new lows arrive as a jolt",
+   "above": "sounds like another intro",
+   "moves": "use the same device again later, it becomes a familiar signal",
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -377,6 +386,11 @@
    "hear": "Kick loses its place in 3/4 or another odd metre",
    "cause": "all kicks weigh the same",
    "fix": "give sub only to the first kick of every few bars, make the others thin, and put a long bass note on the heavy one"
+  },
+  {
+   "hear": "A jolt where the kick or bass pattern changes",
+   "cause": "the ground changed in the middle of a running groove",
+   "fix": "move the change behind the next break and build, where the ear has been reset. In the open allow only a small variant. A bass that changes key in the open breaks the momentum in the same way"
   }
  ],
  "variants": [
@@ -398,7 +412,7 @@
   },
   {
    "name": "Sub and kick only",
-   "change": "Common in techno. With no mid bass, synths may reach down to about 100 Hz. With a full psytrance bass keep them above about 250 Hz."
+   "change": "Common in techno, where one note and one rhythm run through the whole track. Settle sub and mid layer before arranging, then take all change from filter, effects and other layers. Swing on the mid layer alone gives life over a straight sub. With no mid bass, synths may reach down to about 100 Hz. With a full psytrance bass keep them above about 250 Hz."
   },
   {
    "name": "Quarter-note bass",
@@ -406,7 +420,7 @@
   },
   {
    "name": "One bass hit every 2 bars",
-   "change": "In chopped, broken music let one big bass hit land with the kick every 2 bars as the anchor. See glitch-hop-and-bass-music."
+   "change": "In chopped, broken music let one big bass hit land with the kick about every 2 bars as the anchor and put a chopped line between. The hit marks the phrase, so the line may be wild. See glitch-hop-and-bass-music."
   },
   {
    "name": "Same kick, other click",
@@ -415,13 +429,23 @@
   {
    "name": "Melodic drum fills the holes",
    "change": "If the bass leaves gaps, let a tuned drum keep its lows and duck only its part below about 325 Hz whenever the bass plays."
+  },
+  {
+   "name": "Droning bass",
+   "change": "Classic goa: straight sixteenths under a sub that never stops, ducked by the kick. The low end is a floor and gets less attention, the melodies carry the track. See goa-trance."
+  },
+  {
+   "name": "One long kick per bar",
+   "change": "In syncopated breaks put reverb only on the kick on beat 1, all others short and dry. The bar line is felt again. Its tail must end before the snare."
   }
  ],
  "notes": [
   "A kick and sub that sound good and groove together are half of the work or more. Settle them before writing on top.",
   "The bass note that meets the kick stays on the root (the key note) for at least two sixteenths. What moves can sit on a second, quieter track.",
   "In drum and bass the bass sound is the attraction. In psytrance it is plain on purpose and other parts carry the character. At slow tempos each bass note must carry more.",
-  "Keep the lows mono while kick and bass play. In intros and breaks wide lows do no harm."
+  "Keep the lows mono while kick and bass play. In intros and breaks wide lows do no harm.",
+  "Decide now which later part needs the space just above the bass. If low growling synths will come, roll off the top of the bass already at this stage.",
+  "Group kick and bass, since they leave together: a break is then one move."
  ],
  "related": [
   "bass-line-development",

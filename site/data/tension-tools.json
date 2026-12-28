@@ -353,6 +353,10 @@
   {
    "name": "Chord that solves itself",
    "change": "All notes start off pitch and reach the chord as the kick enters. See tension-notes for how."
+  },
+  {
+   "name": "Rise under the untouched part",
+   "change": "Blend a copy of the part that climbs or slows down at a low level under the original. The pattern goes on while something below pulls up or down. No separate riser is needed."
   }
  ],
  "notes": [

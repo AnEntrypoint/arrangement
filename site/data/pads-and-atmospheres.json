@@ -2,15 +2,15 @@
  "slug": "pads-and-atmospheres",
  "title": "Pads and atmospheres",
  "section": "parts",
- "summary": "Long sounds behind the music: pads (held chords or notes), drones (one endless note) and textures. They fill the intro and the breaks, step back when kick and bass work, and make the calm places of a track belong together.",
- "choose": "Use them where kick and bass are absent, and quietly behind the groove where it feels bare. Do not add a pad to a driving stretch that already works, and do not start one on the first beat of a drop (the return of the full groove). If the hole is only a beat or two long, a tail or a single hit does it better, see echo-and-reverb-tails and one-shots-and-ear-candy.",
- "why": "A long sound says where we are, not what happens next. When it returns, the listener knows the place again. When it stops exactly on the bar line, the next hit seems larger. A bed made from the track's own sounds shares its key and colour.",
+ "summary": "Long sounds behind the music: pads (held chords or notes), drones (one endless note) and textures. They fill intro and breaks, step back when kick and bass work, and tie the calm places together.",
+ "choose": "Use them where kick and bass are absent, and quietly behind the groove where it feels bare. Add none to a driving stretch that already works, start none on the first beat of a drop (the return of the full groove). A hole of a beat or two wants a tail or a single hit, see echo-and-reverb-tails and one-shots-and-ear-candy.",
+ "why": "A long sound says where we are, not what happens next. When it returns, the place is known again. When it stops on the bar line, the next hit seems larger. A bed made from the track's own sounds shares its key and colour.",
  "layouts": [
   {
    "name": "Pads and beds through a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: atmosphere in the intro and again in the breaks, a low note only while kick and bass are silent, a fade after the drop, a gate (level chopped in rhythm) in driving parts. Bar counts are ours. Same 272 bars as on leads-over-a-track and kick-and-bass-over-a-track.",
+   "text": "Taught: atmosphere in the intro and again in the breaks, a low note only while kick and bass are silent, a fade after the drop, a gate (level chopped in rhythm) in driving parts. Bar counts are ours, the same 272 bars as on kick-and-bass-over-a-track.",
    "sections": [
     {
      "name": "Intro",
@@ -58,7 +58,7 @@
      "name": "Main break",
      "bars": 24,
      "energy": 2,
-     "does": "Bars 169 to 192. Everything at its widest. The high layer from bar 177, an octave above its first version."
+     "does": "Bars 169 to 192. Everything at its widest, lows too, which turn mono when the kick returns. The high layer from bar 177, an octave above its first version."
     },
     {
      "name": "Main build",
@@ -260,7 +260,7 @@
  ],
  "steps": [
   "Have ready: the main part with kick, bass, one lead or arpeggio (chord notes played one by one), and the key. Mark the bars where kick and bass are silent. These are the places for long sounds.",
-  "Make the bed from what is there. Render 4 to 8 bars of the lead or the whole synth group, stretch it to between 2 and 20 times its length, and add reverb. Or send a short piece of any sound into a synced echo with much feedback (repeats) and record that. Render it without reverb too, so that you can choose the amount for each place.",
+  "Make the bed from what is there. Render 4 to 8 bars of the lead or the whole synth group, stretch it to between 2 and 20 times its length, and add reverb. Or send a short piece of any sound into a synced echo with much feedback (repeats) and record that. Or let a grain player scan a long recording at random places, pitch untouched, and keep the best bits. Render it without reverb too, and choose the amount per place.",
   "Lay the bed across the whole track, cut it every 8 bars, and mute blocks until the track breathes. Keep it in the intro, the breaks and the outro first.",
   "In the intro and breaks hold one low root note (the key note) under it, about C2 or the nearest root. End it on the bar where kick or bass returns.",
   "For the main break copy the arpeggio's chords, hold them as long notes, move single notes by an octave and open a filter (tone goes from dark to bright) over 8 to 16 bars.",
@@ -294,7 +294,7 @@
    "range": "1 to 4",
    "below": "fine in a groove, thin in a main break",
    "above": "no room for a lead",
-   "moves": "fewer as other parts join",
+   "moves": "fewer as other parts join, 1 or 2 beds in an intro so that events have room",
    "basis": "several"
   },
   {
@@ -406,66 +406,83 @@
    "hear": "A hole at each chord change",
    "cause": "one voice cuts the tail of the last note",
    "fix": "let releases overlap, or glide only the notes that differ"
+  },
+  {
+   "hear": "Chords arrive with a jolt together with kick and bass",
+   "cause": "they start on the same line",
+   "fix": "start the layer some bars earlier with a long fade. Longer, not louder"
   }
  ],
  "variants": [
   {
    "name": "One chord, many prints",
-   "change": "Record one large chord through several pads. Print it with long echo, with long reverb and reversed. Used all over, it gives the track one colour."
+   "change": "Record one large chord through several pads. Print it with long echo, long reverb and reversed. It gives the track one colour."
   },
   {
    "name": "Bed from single chords",
-   "change": "Send one hit of each chord of a played part into a huge reverb and record only the reverb. Cut the recordings at the chord changes and shift their starts until they flow. The bed can stand alone before the instrument enters."
+   "change": "Send one hit of each chord into a huge reverb and record only the reverb. Cut the recordings at the chord changes and shift their starts until they flow."
   },
   {
    "name": "Old part lives on in the new one",
-   "change": "Raise reverb and echo on the last sound of part A and let it be the bed of part B. Do the reverse on the way back. Glues parts that do not fit."
+   "change": "Raise reverb and echo on the last sound of part A and let it be the bed of part B, and the reverse on the way back."
   },
   {
    "name": "Bed fades into its own source",
-   "change": "Blur a harsh lead so that each tone fades in, render it, and let it swell into the real lead."
+   "change": "Blur a harsh lead so that each tone fades in, and let the print swell into the real lead."
   },
   {
    "name": "Glide in place of a new chord",
-   "change": "Hold the chord and slide only the notes that differ, in semitones, hidden in the slow attack."
+   "change": "Hold the chord and slide only the notes that differ, hidden in the slow attack. Or draw slow upward bends into long notes over many bars, a gentle riser for an intro."
   },
   {
    "name": "Notes that start apart",
-   "change": "Begin the chord notes at different times, each with its own slow filter. For beatless music."
+   "change": "In beatless music start the chord notes apart, each with its own slow filter."
   },
   {
    "name": "Pad becomes the riser",
-   "change": "Run the held pad through a shifter of pitch or frequency with a rising curve. Or use an endless rise that never arrives. See risers."
+   "change": "Run the held pad through a pitch or frequency shifter with a rising curve. See risers."
   },
   {
    "name": "Loop split in two",
-   "change": "From a rhythmic loop keep only the attacks for a tuned echo, which plays new notes, and turn the tails into the pad."
+   "change": "Send the attacks of a rhythmic loop into a tuned echo and turn the tails into the pad."
   },
   {
    "name": "Gated choir",
-   "change": "A choir with a chopped level fills an intro or an empty stretch in goa style. Put reverb before the gate, so that each slice is full of room. Some steps always sound, others only now and then."
+   "change": "A choir with a chopped level fills an intro or an empty stretch in goa style. Put reverb before the gate, so that each slice is full of room. Give the main steps full chance and the ones between 20 to 50%: the rhythm stays, no two bars are equal. Fix all steps where a fill or drop must fall exactly."
   },
   {
    "name": "Random bed",
-   "change": "Random notes of one scale over 32 steps, root most likely, shaped by hand. Only root and fifth if it must stay behind. A gate at the end gives a chaotic wash a rhythm."
+   "change": "Random notes of one scale over 32 steps, root most likely. Only root and fifth if it must stay behind. A gate gives the wash a rhythm."
   },
   {
    "name": "Swell with the phrase",
-   "change": "In slow and orchestral music let long sounds swell towards the most important moment of the bar and fall after it."
+   "change": "In slow music let long sounds swell towards the most important moment of the bar and fall after it."
+  },
+  {
+   "name": "Same pad, new curve",
+   "change": "Let the pad return with its filter drawn the other way, for example rising where it fell before. Same notes and sound, another meaning."
+  },
+  {
+   "name": "One reverb over all",
+   "change": "A copy of the shaker with heavy reverb through the whole track joins the sections, also where parts drop out. For dark techno."
+  },
+  {
+   "name": "One part, four sounds",
+   "change": "Let one chord part drive a deep dark sound, a high noisy one and two in the middle. It is heard as one huge pad, and everything else can stay single."
   }
  ],
  "notes": [
-  "Two ways: add no pad and only lift reverb and feedback on a lead at the end of a part (quick, always fits), or build three bands from new sounds (fuller in a long intro).",
-  "In an intro that repeats and feels empty, add a pad and move the lead later. Two root notes an octave apart are enough at the start, higher notes come as the intro grows.",
-  "Judge a high layer with the low one playing, and keep it simple. A pad that is too high moves by an octave, not to another note.",
-  "Raise the third of a minor chord by an octave: wide, clear, and every move is heard. Slowly moving slices of the spectrum on a held chord are heard as falling notes, so the chord moves without new notes.",
-  "A long background lead with more echo than note is also a bed.",
-  "A pad that stood for calm should leave slowly just before the middle of a rising track, before the heavy layers come.",
-  "After a wild glitch passage lead into a pad on root and scale, so the ear finds the key again.",
-  "A high cut drawn over the entire track, open where the pad leads and closed where others join, makes room without changing level. See automation-over-sections.",
-  "Keep textures as the sum and as separate layers, so one can be dropped. Shifting a bed by one semitone into the key does no harm, larger shifts are heard.",
-  "For a dark scene sort recordings into two groups: some become drones, others stay recognisable events on top.",
-  "Give drone and lead their own swells. If both swell together they are heard as one chord."
+  "Quickest: add no pad, only lift reverb and feedback on a lead at the end of a part. Fuller, for a long intro: three bands of new sounds.",
+  "In an intro that feels empty, add a pad and move the lead later. Two root notes an octave apart are enough at first. Then double the clip, adding higher notes in the second pass: progress with one layer.",
+  "Judge a high layer with the low one playing. A pad that is too high moves by an octave, not to another note.",
+  "Raise the third of a minor chord by an octave: wide, clear, and every move is heard. Slowly moving slices of the spectrum make a held chord move without new notes.",
+  "A background lead with more echo than note is also a bed.",
+  "A pad that stood for calm should leave slowly before the heavy layers come.",
+  "After wild glitches a pad on the root gives the key back.",
+  "A high cut drawn over the entire track, open where the pad leads, makes room without changing level. See automation-over-sections.",
+  "Keep textures as the sum and as separate layers, so one can be dropped. Shifting a bed by one semitone does no harm, more is heard. The same take twice in a row is heard at once as a repeat.",
+  "For a dark scene make some recordings drones, leave others as clear events on top.",
+  "Give drone and lead separate swells, or they are heard as one chord."
  ],
  "related": [
   "breakdowns",

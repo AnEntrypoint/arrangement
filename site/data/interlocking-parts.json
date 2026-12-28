@@ -214,7 +214,7 @@
  "steps": [
   "Have ready: a finished loop of kick, bass and drums, 1 or 2 bars long, that already works. Fix the swing and the key.",
   "Find the open steps. Loop it and listen where it asks for something, mostly where drums are silent or where a bass note jumps up.",
-  "Sing a rhythm for the first part and draw it with a plain sound. Three to five hits a bar are enough. Give it its real sound once it moves.",
+  "Sing a rhythm for the first part and draw it with a plain sound. Or write the rhythm of all parts as one line and share it out over channels afterwards. Three to five hits a bar are enough. Give it its real sound once it moves.",
   "Copy this pattern to the next track and mute the notes there. They stay visible as taken places. Write the second part only between them.",
   "Do the same for a third part and leave at least a quarter of the steps empty.",
   "Alternate unlike sounds: after a low dark hit a high bright one, after a short pluck a chord, a slide or a sweep.",
@@ -342,7 +342,7 @@
   {
    "hear": "A stab vanishes",
    "cause": "it starts exactly with the kick",
-   "fix": "put it on another step, or a little late with a soft start"
+   "fix": "put it on another step, or a little late with a soft start. An effect that shares a stab's step goes after the whole figure of the stabs"
   },
   {
    "hear": "Mechanical",
@@ -357,7 +357,7 @@
   {
    "hear": "The bass groove is lost",
    "cause": "low synth plays a rhythm under busy drums",
-   "fix": "plain even pulse in the low part, two or three octaves down"
+   "fix": "plain even pulse in the low part, two or three octaves down. One busy rhythm layer, one still one"
   },
   {
    "hear": "A held sound does not fit",
@@ -413,6 +413,10 @@
   {
    "name": "Third part from two",
    "change": "Let the pitch of the lead move the filter of the pad, or let the slides of the sub (lowest bass) show where a middle bass should answer, its lows cut."
+  },
+  {
+   "name": "Accents by level",
+   "change": "Two or three loops at once: with a volume shape lift another sixteenth in each. They fit together like one."
   }
  ],
  "notes": [

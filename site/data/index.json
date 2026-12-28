@@ -742,7 +742,7 @@
    "section": "parts",
    "page": "parts/percussion-over-a-track.html",
    "data": "data/percussion-over-a-track.json",
-   "summary": "When hats, clap, loops and odd percussion enter, thin out and return. A small constant group carries the pulse, one or two moving layers keep it alive, and the open hat is saved for the main part.",
+   "summary": "When hats, clap, loops and odd percussion enter, thin out and return. A small constant group carries the pulse, one or two moving layers keep it alive, the open hat waits for the main part.",
    "layouts": 2,
    "terms": [
     "percussion",
@@ -764,7 +764,7 @@
    "section": "parts",
    "page": "parts/leads-over-a-track.html",
    "data": "data/leads-over-a-track.json",
-   "summary": "When a lead (the line the listener follows) is hinted at, enters, changes, shares the space and leaves. A few leads that take turns carry a track further than many that pile up.",
+   "summary": "When a lead (the line the listener follows) is hinted at, enters, changes, shares the space and leaves. A few that take turns carry further than many that pile up.",
    "layouts": 2,
    "terms": [
     "lead",
@@ -784,7 +784,7 @@
    "section": "parts",
    "page": "parts/pads-and-atmospheres.html",
    "data": "data/pads-and-atmospheres.json",
-   "summary": "Long sounds behind the music: pads (held chords or notes), drones (one endless note) and textures. They fill the intro and the breaks, step back when kick and bass work, and make the calm places of a track belong together.",
+   "summary": "Long sounds behind the music: pads (held chords or notes), drones (one endless note) and textures. They fill intro and breaks, step back when kick and bass work, and tie the calm places together.",
    "layouts": 2,
    "terms": [
     "pad",

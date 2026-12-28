@@ -88,10 +88,9 @@ def basis(b): return f'<span class="b {b}" title="{BASIS[b]}">{b}</span>'
 def chart(l):
     sec, tempo, at, starts = l['sections'], l['tempo'], 0, []
     for s in sec: starts.append(at); at += s['bars']
-    low = at / 15
-    cols = ' '.join(f'{max(s["bars"], low):.2f}fr' for s in sec)
+    cols = ' '.join(f'minmax(66px,{s["bars"]:g}fr)' for s in sec)
     out = [f'<figure class="lay"><figcaption><b>{e(l["name"])}</b> {basis(l["basis"])}<br>{t(l["text"])} <span class="dim">{at:g} bars at {tempo:g} beats a minute, {clock(at, tempo)}.</span></figcaption>']
-    out.append(f'<div class="wide"><table class="time" style="--cols:{cols}"><thead><tr><th scope="col">Part</th>' + ''.join(f'<th scope="col"><b>{e(s["name"])}</b><span>{s["bars"]:g} bars</span><span>{clock(a, tempo)}</span></th>' for s, a in zip(sec, starts)) + '</tr></thead><tbody>')
+    out.append(f'<div class="wide"><table class="time" style="--cols:{cols};--n:{len(sec)}"><thead><tr><th scope="col">Part</th>' + ''.join(f'<th scope="col"><b>{e(s["name"])}</b><span>{s["bars"]:g} bars</span><span>{clock(a, tempo)}</span></th>' for s, a in zip(sec, starts)) + '</tr></thead><tbody>')
     out.append('<tr class="en"><th scope="row">Energy</th>' + ''.join(f'<td><i style="height:{s["energy"] * 10}%"></i><span>{s["energy"]}</span></td>' for s in sec) + '</tr>')
     for q in l.get('parts', []):
         out.append(f'<tr><th scope="row">{e(q["name"])}</th>' + ''.join(f'<td class="l{v}"><span>{LEVEL[v] if v else ""}</span></td>' for v in q['on']) + '</tr>')

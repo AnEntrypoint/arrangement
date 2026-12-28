@@ -551,6 +551,10 @@
   {
    "name": "Percussion loop out of plain noise",
    "change": "Gate high-passed noise on every sixteenth and move the length of the hits. Split the row over two layers, on-beats and offbeats, and set the offbeats some milliseconds late by ear, from about 10, with the rest of the track running. Leave that swing alone. Drive both lengths with the same stepped curve of 8 beats, started at different points. Now and then let a very short echo ring as an accent, and let a third layer with a moving filter take over every second or third hit. Fade from the noise to a synth in key and the same groove becomes a part."
+  },
+  {
+   "name": "Same gate, percussion turns into synth",
+   "change": "The rhythm sits in the gate, so any source can run through it. Add a synth in the key of the track and one control that goes from the noise percussion to the synth: the same groove changes its job in the next section. See one-sound-many-roles."
   }
  ],
  "notes": [

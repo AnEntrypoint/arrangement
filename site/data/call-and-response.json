@@ -10,7 +10,7 @@
    "name": "A main part of 40 bars as a dialogue",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: divide a long part into short pieces, let variations and other parts answer, bring more pieces later, percussion may answer too. Bar counts and pairs are ours. It fits bars 129 to 168 of the plan on leads-over-a-track.",
+   "text": "Taught: divide a long part into short pieces, let variations and other parts answer, bring more pieces later, percussion may answer too. Bar counts and pairs are ours. It fits bars 129 to 168 of the plan on leads-over-a-track, so percussion joins at bar 137 and the second voice at bar 145.",
    "sections": [
     {
      "name": "Lead and echo",
@@ -19,22 +19,22 @@
      "does": "Lead asks for 1 bar, 3 bars of echo. The second time its end is changed."
     },
     {
-     "name": "Lead and second voice",
-     "bars": 8,
-     "energy": 7,
-     "does": "Lead 2 bars, second voice 2 bars, twice. The answer starts on beat 2."
-    },
-    {
      "name": "Percussion answers",
      "bars": 8,
-     "energy": 8,
+     "energy": 7,
      "does": "Lead plays a simpler phrase. A fill of hand drums takes the second half of every 2 bars."
+    },
+    {
+     "name": "Lead and second voice",
+     "bars": 8,
+     "energy": 8,
+     "does": "Lead 2 bars, second voice 2 bars, twice. The answer starts on beat 2."
     },
     {
      "name": "Three voices",
      "bars": 8,
      "energy": 8,
-     "does": "Lead 1 bar, second voice 1 bar, lead 1 bar, one-shots 1 bar. Twice."
+     "does": "Lead 1 bar, second voice 1 bar, lead 1 bar, one-shots (single short sounds) 1 bar. Twice."
     },
     {
      "name": "Quick exchange",
@@ -54,8 +54,8 @@
      "name": "Lead",
      "on": [
       2,
-      2,
       1,
+      2,
       3,
       3,
       0
@@ -65,8 +65,8 @@
      "name": "Second voice",
      "on": [
       0,
-      2,
       0,
+      2,
       2,
       3,
       0
@@ -76,8 +76,8 @@
      "name": "Hand drums",
      "on": [
       1,
-      1,
       3,
+      1,
       1,
       1,
       1
@@ -87,8 +87,8 @@
      "name": "One-shots",
      "on": [
       0,
-      0,
       1,
+      0,
       2,
       1,
       1
@@ -398,11 +398,11 @@
   },
   {
    "name": "Half-beat relay",
-   "change": "Print the same bass notes with 4 or 5 sounds, slice all at every half beat and mute until one piece speaks at a time. Then leave the recorded order and keep the best moments. Enough for a whole drop."
+   "change": "Print (record as audio) the same bass notes with 4 or 5 sounds, slice all at every half beat and mute until one piece speaks at a time. Then leave the recorded order and keep the best moments. Enough for a whole drop."
   },
   {
    "name": "Three characters of the classic groove",
-   "change": "A grinding figure runs as the base, slightly varied when it returns. One acid stab and one vowel stab answer, one hit each."
+   "change": "A grinding figure runs as the base, slightly varied when it returns. One acid stab (squelching) and one vowel-like stab answer, one hit each."
   },
   {
    "name": "Orderly against wild",

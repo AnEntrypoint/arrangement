@@ -804,7 +804,7 @@
    "section": "parts",
    "page": "parts/one-shots-and-ear-candy.html",
    "data": "data/one-shots-and-ear-candy.json",
-   "summary": "One-shots are single sounds played once: a zap, a squelch, a stab (short hard chord or note), a bleep. They work like punctuation between the main parts, mark places in the form and hide the loop.",
+   "summary": "One-shots are single sounds played once: a zap (a tone that falls very fast), a squelch (a wet, bending filter sound), a stab (short hard chord or note), a bleep. They work like punctuation between the main parts, mark places in the form and hide the loop.",
    "layouts": 2,
    "terms": [
     "one-shot",
@@ -1124,7 +1124,7 @@
    "section": "motion",
    "page": "motion/effect-sequences.html",
    "data": "data/effect-sequences.json",
-   "summary": "Effects switched on and off in rhythm, step by step, so that one plain sound or loop turns into a phrase, a fill or a glitch break.",
+   "summary": "Effects switched on and off in rhythm, step by step, so that one plain sound or loop turns into a phrase, a fill or a glitch break (a bar or two of cut and stuttering sound).",
    "layouts": 3,
    "terms": [
     "glitch",
@@ -1148,7 +1148,7 @@
    "section": "motion",
    "page": "motion/tension-tools.html",
    "data": "data/tension-tools.json",
-   "summary": "Ways to make the listener lean forward without a new section: climbing notes, spreading detune, bends, endless rises, cut drums, a thin sound or plain silence. Which tool gives which feeling, how long, and when to let go.",
+   "summary": "Ways to make the listener lean forward without a new section: climbing notes, spreading detune (copies of a sound drifting apart in pitch), bends, endless rises, cut drums, a thin sound or plain silence. Which tool gives which feeling, how long, and when to let go.",
    "layouts": 2,
    "terms": [
     "tension",
@@ -1691,7 +1691,7 @@
    "section": "work",
    "page": "work/order-of-work.html",
    "data": "data/order-of-work.json",
-   "summary": "Which job comes when, from the first idea to the mix, and how to split the hours. Make sounds, arrange and mix as three separate stages, and write the fullest section before the intro.",
+   "summary": "Which job comes when, from the first idea to the mix, and how to split the hours. Make sounds, arrange and mix as three separate stages, and write the fullest section before the intro. The steps are the main way for a floor track. Other orders, by starting point, by style and by kind of session, stand under Other ways.",
    "layouts": 0,
    "terms": [
     "workflow",
@@ -1710,7 +1710,7 @@
    "section": "work",
    "page": "work/loop-to-track.html",
    "data": "data/loop-to-track.json",
-   "summary": "The complete path from one good loop to a track of 6 to 8 minutes: make a second loop, move the full section to about 3 minutes, copy it backwards with parts taken out, then cut the breaks, the joins and the ending.",
+   "summary": "The complete path from one good loop to a track of 6 to 8 minutes: make a second loop, put the full section at about 3 minutes, copy it backwards with parts taken out, then make the breaks, the joins and the ending.",
    "layouts": 2,
    "terms": [
     "loop",
@@ -1728,7 +1728,7 @@
    "section": "work",
    "page": "work/first-sketch.html",
    "data": "data/first-sketch.json",
-   "summary": "How to get from an idea to something you can judge within an hour, with borrowed and stand-in parts, before any sound is polished.",
+   "summary": "How to get from an idea to something you can judge within an hour, with borrowed and stand-in parts (ready sounds that only hold a place), before any sound is polished.",
    "layouts": 1,
    "terms": [
     "sketch",
@@ -1802,7 +1802,7 @@
    "section": "work",
    "page": "work/bank-of-variations.html",
    "data": "data/bank-of-variations.json",
-   "summary": "Make and print several versions of each important part before laying out the track, then arrange by choosing. Sounds from one source stay related, so variety does not cost unity.",
+   "summary": "Make and print (render to audio) several versions of each important part before laying out the track, then arrange by choosing. Sounds from one source stay related, so variety does not cost unity.",
    "layouts": 2,
    "terms": [
     "variations",

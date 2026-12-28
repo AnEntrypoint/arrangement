@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 112 without kick and bass. Bar 113: thinned kick returns, bass high-passed. Bars 119 and 120: bass out, kick goes on."
+     "does": "Bars 97 to 112 without kick and sub, though a dark filtered hint of the bass may run from bar 105. Bar 113: thinned kick returns, bass high-passed. Bar 119: bass out, kick goes on. Bar 120: both silent, the gap before the drop."
     },
     {
      "name": "First drop, bare",
@@ -64,7 +64,7 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. Thinned kick, high-passed bass. Bars 207 and 208: bass out. The kick stops for the last beat."
+     "does": "Bars 193 to 208. Thinned kick, high-passed bass. Bar 207: bass out, kick goes on. Bar 208: both silent, the gap."
     },
     {
      "name": "Second drop, bare",
@@ -82,7 +82,7 @@
      "name": "Outro",
      "bars": 16,
      "energy": 4,
-     "does": "Bars 257 to 264 kick and plain bass, bars 265 to 272 kick and hat only, lows fading by a gentle low cut."
+     "does": "Bars 257 to 264 kick and the rolling bass on one note, bars 265 to 272 kick and hat only, the lows of the kick thinned by a gentle low cut."
     }
    ],
    "parts": [
@@ -254,13 +254,13 @@
  "steps": [
   "Have ready: one kick, one bass loop of 1 or 2 bars, one hat, each on its own track, plus an empty second kick track for fills. Loop kick, bass and hat for 8 bars. If that alone does not make you move, repair it before adding anything.",
   "Fix who plays where. For a rolling bass divide the bar into 16 steps (sixteenths): kick on steps 1, 5, 9 and 13, bass on the other 12. The two then never start together.",
-  "Give the first bass note after each kick no sub, or play it softly. The kick's tail can end and the loudness seems unchanged. If it sticks out, duck it lightly, not fully: the other two carry the most energy.",
+  "Give the first bass note after each kick no sub, or play it softly. The kick's tail can end and the loudness seems unchanged. If it sticks out, duck it (let each kick push its level down for a moment) lightly, not fully: the other two carry the most energy.",
   "Make a thinned copy of the kick for the intro and the builds: 3 to 6 dB softer, lows cut below about 120 Hz. Lay it from bar 17 to 32 and open the filter slowly, stopping before it sounds like the real kick.",
   "Bring the clean kick and a simple bass at bar 33. What you hold back from here on is the full bass pattern, not the kick.",
-  "Take kick and bass out at the break. In the build let the kick return thinned, then silence the bass for the last 2 bars while the kick goes on so that the pulse is not lost.",
+  "Take kick and bass out at the break. In the build let the kick return thinned, then silence the bass for the last 2 bars. The kick goes on in the first of them so that the pulse is not lost, and stops for the last 2 to 4 beats, see gap-before-the-drop.",
   "On beat 1 of the drop bring the clean kick and the full bass with every filter off. Keep the first 8 bars nearly bare.",
   "Place kick fills in the last bar before a change, at most one in 16 bars. Mute the bass wherever an extra kick falls, never lay extra kicks over the running loop, and fade each cut by 2 to 5 ms against clicks.",
-  "End with 8 bars of kick and plain bass, then 8 bars of kick and hat. To thin the pair here, before a break or on the way in, move a gentle low cut slowly: open, it sounds like nothing, so nobody hears it start. Keep a resonant filter for a sweep meant as an effect."
+  "End with 8 bars of kick and plain bass, then 8 bars of kick and hat. To thin the pair here, before a break or on the way in, move a gentle low cut slowly: open, it sounds like nothing, so nobody hears it start. Keep a resonant filter (one that whistles at its edge) for a sweep meant as an effect."
  ],
  "settings": [
   {
@@ -297,7 +297,7 @@
    "below": "passes unnoticed",
    "above": "the groove is lost and the drop comes early",
    "moves": "shorter in the middle of a part, longer before a peak",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Level of the fill kicks",
@@ -323,7 +323,7 @@
    "range": "half to all of a sixteenth",
    "below": "thin, no weight",
    "above": "notes merge and cover the kick",
-   "moves": "change it when the tempo changes. Short is tight, a little longer rolls more: then print the bass to control its tail. Shorten the note first, release second",
+   "moves": "change it when the tempo changes. Short is tight, a little longer rolls more: then print the bass (record it as audio) to control its tail. Shorten the note first, release second",
    "basis": "several"
   },
   {
@@ -333,7 +333,7 @@
    "below": "a click without body",
    "above": "runs into the bass and booms",
    "moves": "short and tight in newer psytrance, about one sixteenth in minimal tech with the sub taking over, longer in progressive patterns with more room. Decide before you write the bass, since a long tail takes the sixteenth after the kick",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Filtered kick and bass before a part with a very different low end",

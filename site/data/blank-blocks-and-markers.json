@@ -10,7 +10,7 @@
    "name": "Seven minutes in blocks",
    "tempo": 145,
    "basis": "estimate",
-   "text": "Taught: this order of blocks for a full-on track, the main hook at about 3 minutes, a bass-and-kick stretch first and one with percussion after it, blocks that get shorter after the main part, and three lanes where a stronger colour is more energy. All bar counts are ours.",
+   "text": "Taught: this order of blocks for a full-on track (fast, busy psytrance), the main hook (the short idea people remember) at about 3 minutes, a bass-and-kick stretch first and one with percussion after it, blocks that get shorter after the main part, and three lanes where a stronger colour is more energy. All bar counts are ours. It is a shorter plan than the 272 bars on track-form: only one long break, and the main part comes 2 blocks of 8 earlier.",
    "sections": [
     {
      "name": "Intro",
@@ -203,14 +203,14 @@
  ],
  "steps": [
   "Have ready: loop A and loop B, tempo, and a rough total length. Show two rulers, bars and minutes.",
-  "Set the start of the track 8 bars into the timeline, on a strong grid line. A riser or a stray hit may later come before beat 1, and nothing has to move.",
+  "Move the start of the track 8 bars into the timeline, on a strong grid line, and let the bar count begin there. If the program can't do that, add 8 to every bar number on this page. A riser (climbing sound) or a stray hit may later come before beat 1, and nothing has to move.",
   "Make three empty tracks: low end, percussion, synths and effects.",
   "Draw the main part first, 32 bars at about 3 minutes (bar 105 at 145).",
-  "Draw what comes before it, backwards: riser 8, breakdown 16, percussion 32, kick and bass 32, intro 16. If the break goes straight up to the theme one block of 16 is enough. If you want calm and then a climb take two.",
-  "Draw what follows: main parts of 24 to 40 bars with short breaks of 8, a build, the final part, an outro.",
+  "Draw what comes before it, backwards: riser and roll 8 bars, breakdown 16, percussion 32, kick and bass 32, intro 16. If the break climbs straight up to the theme one block of 16 is enough for both. If you want calm and then a climb take two.",
+  "Draw what follows: short break 8, changed main part 24, short break 8, final build 16, final part 40, outro 24. That makes 256 bars, 7:04 at 145.",
   "Colour each block per lane, stronger for more energy. Look for places where one lane goes down as another goes up: synths high while drums are out, drums and bass high while synths rest. Give the plain form of a part one colour and its varied forms another: gaps and crowding show before you listen.",
   "Check the minutes: when is the first beat, when the main part, how long is the longest stretch without kick. Move blocks now, it costs seconds.",
-  "Fill the blocks, main part first. Any riser and falling effect will do for the moment. Leave a spare bar or more before the end of the intro, and move it to meet the drop when its length is settled. Take the automation of the groups along.",
+  "Fill the blocks, main part first. Any riser and falling effect will do for the moment. Leave a spare bar or more before the end of the intro, and move it to meet the drop when its length is settled. If you move a filled block, take the automation (drawn control moves) of its groups along.",
   "Play the whole track and only drop markers with one word where something is missing. Then go from marker to marker."
  ],
  "settings": [
@@ -252,7 +252,7 @@
   },
   {
    "name": "Sizes of blocks",
-   "sweet": "1, 2, 4 and 8 phrases",
+   "sweet": "1, 2, 4 and 8 phrases (a phrase is one pass of your pattern: 1 bar in a step sequencer, often 2 or 4 bars on a timeline)",
    "range": "half a phrase to 8 phrases",
    "below": "restless",
    "above": "ear expects each change",
@@ -269,13 +269,13 @@
    "basis": "once"
   },
   {
-   "name": "Room before beat 1 of the track",
+   "name": "Empty room before beat 1 of the track",
    "sweet": "1 bar for a swell or a reversed splash, 8 bars for a riser",
    "range": "1 to 16 bars",
    "below": "all has to be shifted for one riser",
    "above": "only empty screen",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "Shades of colour",
@@ -306,7 +306,7 @@
   {
    "hear": "The plan looks good, the track feels rigid",
    "cause": "something changes at every sixteenth bar and nowhere else",
-   "fix": "mix blocks of 1, 2, 4 and 8 phrases, still on the grid"
+   "fix": "mix blocks of 1, 2, 4 and 8 phrases (passes of your pattern), still on the grid"
   },
   {
    "hear": "The drop comes too soon",
@@ -366,7 +366,7 @@
  ],
  "notes": [
   "Bars tell where phrases turn, minutes tell where in the track you are. At 145 a block of 16 bars lasts 26 s, at 90 it lasts 43 s.",
-  "Intros go well in units of 8, breakdowns and the lead-in to a drop in units of 2.",
+  "Intros go well in blocks of 8 phrases, breakdowns and the lead-in to a drop in blocks of 2.",
   "Written notes on the timeline, such as softer or needs answer, keep small repairs from stopping the flow.",
   "Marks for hats, breaks, drops and good places to mix are also what a DJ needs, see dj-friendly-tracks.",
   "The plan is only blocks. Change it as soon as the music says otherwise. Save each large change of it as a new project.",

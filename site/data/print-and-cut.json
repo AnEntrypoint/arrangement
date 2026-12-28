@@ -179,21 +179,21 @@
   }
  ],
  "steps": [
-  "Have ready: a kick, bass and percussion loop, and one sound or effect with a few controls. Name the job: fill, bed, lead or break effect. Reverb may stay in the print if the ends are clean, echo never.",
-  "Take echo and reverb off the sound. Put them, and the ducking from the kick, on the group or audio track that will hold the cuts. Put a limiter (a ceiling for level) after wild feedback.",
+  "Have ready: a kick, bass and percussion loop, and one sound or effect with a few controls. Name the job: fill, bed, lead or break effect.",
+  "Take echo and reverb off the sound. Put them, and the ducking (level dip under each kick), on the group or audio track that will hold the cuts. What you want to cut is printed without echo, a short reverb may stay if every piece ends in silence. The exception is an echo that is itself the event: it is printed alone and cut where it should stop. Put a limiter (a ceiling for level) after wild feedback.",
   "Choose up to 4 controls. Move each alone first. Hold one key or repeat a riff of 1 bar.",
   "Let the loop run and record 2 to 4 minutes, one control at a time. Record a second take with other controls. If chance is used, let it pick a new value per note, not per time, so that every note is stable and can be cut. Switching by hand through about six stored gate shapes while it records gives variation without drawing. 25 to 40 seconds are enough for one phrase, take clearly more than you need.",
-  "Listen through once. The best part often comes late, so expect to drop the first minutes. Mark 5 to 10 moments. Put a reverb on the track while you choose, to hear what the slices will be, and mute weak ones on the fly. A hard choice still leaves plenty.",
-  "Cut at the start of a hit. Mute weak slices while it plays, then delete. Give all pieces the shortest fades (about 1 ms or more) in one go when nothing moves any more. Make lengths unequal.",
+  "Listen through once. The best part often comes late, so expect to drop the first third. Mark 5 to 10 moments. Put a reverb on the track while you choose, to hear what the slices will be, and mute weak ones on the fly. A hard choice still leaves plenty.",
+  "Cut at the start of a hit. Mute weak slices while it plays, then delete. Make lengths unequal. When nothing moves any more give all pieces short fades in one go: 3 to 10 ms, about 1 ms where a hit must keep its punch.",
   "Order by what a slice does: one that rises goes to the end of a bar, a small motif may repeat, gaps make the rhythm. Build one calm and one busy phrase, each with its own colour and name. From then on arrange phrases.",
-  "Put the same echo and reverb back on the audio track (easily forgotten), so that tails run over the cuts and fill the gaps.",
+  "Put the same echo and reverb on the audio track (easily forgotten), so that tails run over the cuts and fill the gaps.",
   "Save the preset or the whole channel, mute and hide the source, keep the uncut take off to the side. Do the same with the setup of a riser: with another kick loop it serves the next track.",
-  "Place: single hits first, calm phrase in the groove, busy phrase in the main part, raw long pieces in the break."
+  "Place them as in the first layout: single hits on the last beat of a section in the first groove, the calm phrase in the second groove, long raw pieces with echo in the break, the busy phrase in the drop."
  ],
  "settings": [
   {
    "name": "Length of a take",
-   "sweet": "2 to 4 minutes (71 to 142 bars at 142)",
+   "sweet": "a few minutes, about 2 to 4 (71 to 142 bars at 142)",
    "range": "8 bars to a whole track",
    "below": "only the first ideas, few happy accidents",
    "above": "hours of listening back",
@@ -211,7 +211,7 @@
   },
   {
    "name": "What is kept",
-   "sweet": "one bar, or about 2 seconds, per take",
+   "sweet": "one bar, or about 2 seconds, from each good moment",
    "range": "one hit to 16 bars",
    "below": "no character left",
    "above": "the raw take is heard, not a part",
@@ -355,76 +355,24 @@
    "change": "Keep the part as notes, print the last bar of the phrase on the same track, and cut, repeat or reverse that. Wins when the part may still change."
   },
   {
-   "name": "Speeding slices",
-   "change": "Repeat one slice with gaps that shrink or grow smoothly in place of the grid, and land on the beat. Copy and mirror it to slow down, then speed up. Slowing first and then running straight on the grid comes home best. Move the start point to find the piece worth repeating. Halving a slice again and again gives a quick rush."
+   "name": "Slices as notes",
+   "change": "Cut the printed chaos to an exact bar first, or the slices sit slightly off. Slice it in eighths into a sampler and lay the slices out as notes: mute, move, loop. Chance becomes a written pattern. If it is already this busy add no more effects. Notes on quarters with a gap after each, sliced on the same grid, give the cleanest pieces."
   },
   {
    "name": "Reversed second version",
    "change": "Print a finished phrase with all layers and reverse it. Key and density stay, loud places swell in where they struck."
   },
   {
-   "name": "One knob per hit",
-   "change": "Hit a note, print, turn one knob, print again. In minutes a folder of related one-shots. Or give each hit of a printed loop its own effect and keep an untouched copy beside it."
-  },
-  {
-   "name": "Drawn effect chain",
-   "change": "Three effect chains in a switch. Draw which is on, piece by piece. Print the best order, then cut it, see effect-sequences."
-  },
-  {
-   "name": "Bed from the track itself",
-   "change": "Print the lead or synth group for 16 bars or more, freeze or stretch it extremely, play it as long grains (tiny overlapping pieces). It fits in key and colour. Print it dry too, so it can become bed, riser or instrument."
-  },
-  {
-   "name": "Loop reduced to a figure",
-   "change": "Keep only the one or two hits that carry a melodic loop, mute the rest and repeat. Lay the same cut pattern over other loops. Or keep only the end of the bar."
-  },
-  {
-   "name": "Runaway echo as a clip",
-   "change": "Push feedback past 100% for a moment, pull it back before it takes over, correct the drawn curve, print. One drum hit with that tail is a fill that ends when you want."
-  },
-  {
-   "name": "Random notes as a store",
-   "change": "Record a random line as notes for a while, drag the take away from the section, and bring back chosen bits, staggered against the other parts. See random-to-phrases."
-  },
-  {
-   "name": "Stack as one file",
-   "change": "Print bass, pads and textures together when they act as one instrument. Breaks are made by cutting one clip. The price: layers can't enter one by one, so keep the source tracks."
-  },
-  {
-   "name": "Split a loop",
-   "change": "Separate an own loop into drums, bass and rest. Drum part for small edits, bass part as texture, dub echo on the rest, new drums under it."
-  },
-  {
-   "name": "Signature lick, changed a few times",
-   "change": "Print several passes of a known short lick. In a few of its returns cut out single notes, turn one backwards so that it still lands on its place, or treat another. A few times in the entire track is enough, not at each return: the lick stays recognised."
-  },
-  {
-   "name": "Slices as notes",
-   "change": "Cut the printed chaos to an exact bar first, or the slices sit slightly off. Slice it in eighths into a sampler and lay the slices out as notes: mute, move, loop. Chance becomes a written pattern. If it is already this busy add no more effects. Notes on quarters with a gap after each, sliced on the same grid, give the cleanest pieces."
-  },
-  {
-   "name": "Relay of sounds",
-   "change": "Print the same bass notes with 4 or 5 sounds, slice all at every half beat, mute until one piece sounds at a time. Then leave the recorded order and keep the best moments of each. Enough for an entire drop."
-  },
-  {
-   "name": "Many passes of one random hit",
-   "change": "A single hit with chance in it differs at each play. Print several, keep the one that fits this place, use a reversed one as a small riser elsewhere."
+   "name": "Three energies from one loop",
+   "change": "A loop with long and short hits: slice at each hit. Mostly short ones at random places seem faster, only long ones calm, the original stands between. A tiny fade at each slice end."
   },
   {
    "name": "Second lead from the first",
    "change": "Print the lead loop, mute the original, and make new lines only by cutting: slice at every kick and move pieces one grid step to either side until a new rhythm stands. Then slice every 3 or 6 steps in place of 4 for an accent against the kick. The lines stay related, so one can lead into the other under a filter."
   },
   {
-   "name": "Three energies from one loop",
-   "change": "A loop with long and short hits: slice at each hit. Mostly short ones at random places seem faster, only long ones calm, the original stands between. A tiny fade at each slice end."
-  },
-  {
-   "name": "Treated twin",
-   "change": "Copy a loop, cut one copy into hits with an effect on each, leave the other as it was, and choose per section which one plays."
-  },
-  {
-   "name": "Three returns",
-   "change": "Record dry sound, echo and reverb on separate tracks. For a main lead two prints do: one dry, one only effect. Fade them out at different times, let only the dry one enter, thin the lows of the wet one alone. For a join cut one, let another run on over the edge, reverse the third."
+   "name": "Relay of sounds",
+   "change": "Print the same bass notes with 4 or 5 sounds, slice all at every half beat, mute until one piece sounds at a time. Then leave the recorded order and keep the best moments of each. Enough for an entire drop."
   },
   {
    "name": "Every second piece out",
@@ -435,16 +383,72 @@
    "change": "Copy the take, cut both at the same places and alternate: a piece from one, the next from the other. Same take, so it stays in time. See call-and-response."
   },
   {
+   "name": "Speeding slices",
+   "change": "Repeat one slice with gaps that shrink or grow smoothly in place of the grid, and land on the beat. Copy and mirror it to slow down, then speed up. Slowing first and then running straight on the grid comes home best. Move the start point to find the piece worth repeating. Halving a slice again and again gives a quick rush."
+  },
+  {
    "name": "Stutter into a note",
    "change": "On the dry print repeat a tiny slice right before an important note. Echo and reverb come after the cut."
+  },
+  {
+   "name": "Three returns",
+   "change": "Record dry sound, echo and reverb on separate tracks. For a main lead two prints do: one dry, one only effect. Fade them out at different times, let only the dry one enter, thin the lows of the wet one alone. For a join cut one, let another run on over the edge, reverse the third."
+  },
+  {
+   "name": "Treated twin",
+   "change": "Copy a loop, cut one copy into hits with an effect on each, leave the other as it was, and choose per section which one plays."
+  },
+  {
+   "name": "Runaway echo as a clip",
+   "change": "Push feedback past 100% for a moment, pull it back before it takes over, correct the drawn curve, print. One drum hit with that tail is a fill that ends when you want."
+  },
+  {
+   "name": "Split a loop",
+   "change": "Separate an own loop into drums, bass and rest. Drum part for small edits, bass part as texture, dub echo on the rest, new drums under it."
+  },
+  {
+   "name": "Stack as one file",
+   "change": "Print bass, pads and textures together when they act as one instrument. Breaks are made by cutting one clip. The price: layers can't enter one by one, so keep the source tracks."
+  },
+  {
+   "name": "Loop reduced to a figure",
+   "change": "Keep only the one or two hits that carry a melodic loop, mute the rest and repeat. Lay the same cut pattern over other loops. Or keep only the end of the bar."
+  },
+  {
+   "name": "Bed from the track itself",
+   "change": "Print the lead or synth group for 16 bars or more, freeze or stretch it extremely, play it as long grains (tiny overlapping pieces). It fits in key and colour. Print it dry too, so it can become bed, riser or instrument."
+  },
+  {
+   "name": "One knob per hit",
+   "change": "Hit a note, print, turn one knob, print again. In minutes a folder of related one-shots (single hits). Or give each hit of a printed loop its own effect and keep an untouched copy beside it."
   },
   {
    "name": "Set of shots",
    "change": "Print each shot dry and at equal level in a low and a high octave, several takes of each if its start is random, one with other curves, and use the best. Own echo and equaliser per channel."
   },
   {
-   "name": "Track from a running patch",
-   "change": "Let a patch run, play its faders, print some minutes, take the best loop and set a beat to it. Its mood tells the style. The same with an instrument played to a click: long takes first, judging later."
+   "name": "Many passes of one random hit",
+   "change": "A single hit with chance in it differs at each play. Print several, keep the one that fits this place, use a reversed one as a small riser elsewhere."
+  },
+  {
+   "name": "Random notes as a store",
+   "change": "Record a random line as notes for a while, drag the take away from the section, and bring back chosen bits, staggered against the other parts. See random-to-phrases."
+  },
+  {
+   "name": "Signature lick, changed a few times",
+   "change": "Print several passes of a known short lick. In a few of its returns cut out single notes, turn one backwards so that it still lands on its place, or treat another. A few times in the entire track is enough, not at each return: the lick stays recognised."
+  },
+  {
+   "name": "Grid of takes from one gritty lead",
+   "change": "If a lead lives from its changing tone, draw no long curve. Play its controls, print a few passes, lay the pieces in a grid and let them take turns."
+  },
+  {
+   "name": "One channel for each layer",
+   "change": "Several layers of one sequence: record them one by one, each to its own channel, not all through one group. They are easier to cut later, and pieces of one sound, short or long, share one balance."
+  },
+  {
+   "name": "Drawn effect chain",
+   "change": "Three effect chains in a switch. Draw which is on, piece by piece. Print the best order, then cut it, see effect-sequences."
   },
   {
    "name": "Long tail under control",
@@ -455,39 +459,35 @@
    "change": "Print a live noise texture, stretch it to the length needed and slide it until it leads up to the change."
   },
   {
-   "name": "One channel for each layer",
-   "change": "Several layers of one sequence: record them one by one, each to its own channel, not all through one group. They are easier to cut later, and pieces of one sound, short or long, share one balance."
-  },
-  {
-   "name": "Grid of takes from one gritty lead",
-   "change": "If a lead lives from its changing tone, draw no long curve. Play its controls, print a few passes, lay the pieces in a grid and let them take turns."
+   "name": "Track from a running patch",
+   "change": "Let a patch run, play its faders, print some minutes, take the best loop and set a beat to it. Its mood tells the style. The same with an instrument played to a click: long takes first, judging later."
   }
  ],
  "notes": [
   "Print kick and bass as soon as key and sound stand, one clip each: the project gets lighter and the phase between them stays fixed. The percussion loop comes next. After that the key can no longer move freely: put kick and bass against the sounds first, since a shifted print is heard. Do it before placing fills: the groove is always there to fall back on and piecing the track together is easier.",
-  "Print kick into a sampler once it is right. Every hit is the same and repeats are easy. Print impacts at once: one hit gives intro hit, break hit, reversed lead-in.",
+  "Print past the end of a clip, or the tail is cut and can't cross an edge: 8 bars more as a rule, 16 for a part that should ring long, none where it must stop.",
+  "Printing is a decision: who prints the moment a sound pleases decides better and finishes sooner. A few variations printed in the same go leave a choice for arranging.",
+  "Print a synth that plays a single stab in a whole section and switch the synth off. An audio hit is quicker to move, repeat and shift against the bar. Write fades and dips into the audio piece, not on the mixer: a later change of level then upsets nothing.",
+  "Print every long echo throw. As audio you set where it ends and how it fades.",
   "Send the live part and its cut copy to one group with the same echo, reverb and width. The switch between them is not heard. Pick short stretches that groove by themselves as new loops: they hang together, since they come from one playing. One rough equaliser on the group is enough, too much cleaning removes the raw charm. All chops of one sound in one group also keep the timeline free of channels with one tiny clip each.",
   "Small effect sounds: print dry, bring to the same peak level, low cut, own echo for each. Take the lows out of growls so that they can sit anywhere over the bass.",
   "A slice can stop at its end (tight), play on into the rest of the recording (natural break) or loop (ratchet, a fast repeat).",
-  "For a quick sweep use one single ramp up or down on several filters. A sweep on the root note with the lows cut fits anywhere. Stretching a printed sweep wrongly on purpose gives grain before a change.",
+  "Print kick into a sampler once it is right. Every hit is the same and repeats are easy. Print impacts at once: one hit gives intro hit, break hit, reversed lead-in.",
+  "A frozen or growing texture is often best late in its take. Record long, skip the first stretch and lay only the good part.",
+  "The picture of a sound shows gaps, peaks and tails that notes don't show, and gives ideas where to cut.",
+  "Takes of an instrument that was retuned in between clash later. Note which belong together and retune the older ones.",
   "One long note with several sweeps is enough raw material: use the first sweep or the middle, seldom all.",
+  "For a quick sweep use one single ramp up or down on several filters. A sweep on the root note with the lows cut fits anywhere. Stretching a printed sweep wrongly on purpose gives grain before a change.",
   "Pitch jumps in octaves keep a mangled beat rhythmic, since they feel like half and double speed.",
+  "Three pieces to look for in a live take: a short rising bit as link, the tune, one long note as bed.",
+  "Gather all parts as audio before arranging in detail if two sections are already clearly different.",
+  "Record hardware ideas as audio in the session at once. The project then opens later without the cables.",
   "With a scale lock play gestures: circle around a note, let go, keep the good lines.",
   "Two devices, or even one drum voice, can supply nearly everything but kick, bass and hat, see one-palette.",
-  "To give parts to someone else, hand over dry and wet versions. For call-and-response record two instruments in one pass.",
-  "Record hardware ideas as audio in the session at once. The project then opens later without the cables.",
-  "Gather all parts as audio before arranging in detail if two sections are already clearly different.",
-  "Print a synth that plays a single stab in a whole section and switch the synth off. An audio hit is quicker to move, repeat and shift against the bar. Write fades and dips into the audio piece, not on the mixer: a later change of level then upsets nothing.",
-  "Printing is a decision: who prints the moment a sound pleases decides better and finishes sooner. A few variations printed in the same go leave a choice for arranging.",
-  "Print every long echo throw. As audio you set where it ends and how it fades.",
-  "Three pieces to look for in a live take: a short rising bit as link, the tune, one long note as bed.",
-  "Takes of an instrument that was retuned in between clash later. Note which belong together and retune the older ones.",
+  "Your own theme can be treated like a bought loop: one group, one dip for the kick. The gain is that every note in it can still be changed.",
   "The last effect of a join can go back into the sampler and become the next bed, see one-palette.",
   "A break can be made from a print of the running track, see breakdowns. Bass fills: see fills.",
-  "Print past the end of a clip, or the tail is cut and can't cross an edge: 8 bars more as a rule, 16 for a part that should ring long, none where it must stop.",
-  "A frozen or growing texture is often best late in its take. Record long, skip the first stretch and lay only the good part.",
-  "Your own theme can be treated like a bought loop: one group, one dip for the kick. The gain is that every note in it can still be changed.",
-  "The picture of a sound shows gaps, peaks and tails that notes don't show, and gives ideas where to cut.",
+  "To give parts to someone else, hand over dry and wet versions. For call-and-response record two instruments in one pass.",
   "Work with a partner by exchanging audio. Programs, versions and instruments need not match, and a printed part also says that it is meant to sound so."
  ],
  "related": [

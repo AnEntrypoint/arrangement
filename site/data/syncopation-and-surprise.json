@@ -174,9 +174,9 @@
   "Rotate before you add. Move one stiff pattern by one sixteenth, listen for 4 bars, then by two and three. Keep hits and lengths as they are and let the loop wrap round.",
   "Or build a pattern from gaps: 3 hits in 16 steps lie 5, 5 and 6 apart, 7 hits lie 3, 2, 2, 3, 2, 2 and 2 apart. Rotate the start until it fits the kick.",
   "For a melody, count groups of three with a two or four now and then over the sixteenths, and change the note at each new group. A few scale notes are enough.",
-  "Set accents. A few hits near full level, all about equal, some off the beat. The rest clearly softer.",
-  "Print a stab or chopped voice and slide the whole file half a beat later. Compare on the beat and between the beats, then decide. Do the same with the start of each sweep. In a break move an entry 1 or 2 beats later before you replace its sound.",
-  "Teach, then break. Play a one-shot (a sound played once) twice in the same place. The third time move it or change its length. Do this every few bars.",
+  "Set accents. A few hits near full level, all about equal, some off the beat. The rest 10 to 30 percent softer (ours).",
+  "Take a stab (a short chord or hit) or a chopped voice, print it (record it as audio) and slide the whole file half a beat later. Compare on the beat and between the beats, then decide. Do the same with the start of each sweep. In a break move an entry 1 or 2 beats later before you replace its sound.",
+  "Teach, then break. Play a one-shot (a sound played once) twice in the same place. The third time move it or change its length. Do this every 4 to 8 bars (ours).",
   "Let some new parts enter on beat 3, or a few beats after beat 1, or start with only their echo.",
   "Once in the track move a change itself: markers and new part one bar early.",
   "After each shift return to the straight pattern and hold it for as long as the shift lasted, or longer."
@@ -188,7 +188,7 @@
    "range": "1 to 8 sixteenths",
    "below": "still stiff",
    "above": "8 is only half a bar later and often sounds straight again",
-   "moves": "",
+   "moves": "1 or 2 for hats and bass notes, 3 for stabs",
    "basis": "estimate"
   },
   {
@@ -206,7 +206,7 @@
    "range": "1 to 7 times",
    "below": "no rule to break",
    "above": "loop is noticed",
-   "moves": "",
+   "moves": "3 times for the signs that announce a section",
    "basis": "once"
   },
   {
@@ -215,7 +215,7 @@
    "range": "half a bar to 8 bars",
    "below": "sounds like a slip",
    "above": "becomes the new straight",
-   "moves": "",
+   "moves": "shorter in a drop, longer in a break",
    "basis": "estimate"
   },
   {
@@ -233,7 +233,7 @@
    "range": "0 to 2",
    "below": "stiff",
    "above": "the beat is lost",
-   "moves": "",
+   "moves": "2 only in breaks",
    "basis": "estimate"
   },
   {
@@ -317,7 +317,7 @@
   },
   {
    "name": "Shift the gate, keep the notes",
-   "change": "Start an 8-step gate at another step while the melody stays: 8 versions. Split the last pulse in two for a fast ending."
+   "change": "Start an 8-step gate (a volume chop in rhythm) at another step while the melody stays: 8 versions. Split the last pulse in two for a fast ending."
   },
   {
    "name": "Two plain rhythms combined",
@@ -357,7 +357,7 @@
   },
   {
    "name": "Back on the grid just before the drop",
-   "change": "After a free glitch set its last group to a true note value, 1/64 for example. The ear gets the time back an instant before the kick, so the drop lands in time. Not every time. See gap-before-the-drop."
+   "change": "After a free glitch (a stutter of cut sound) set its last group to a true note value, 1/64 for example. The ear gets the time back an instant before the kick, so the drop lands in time. Not every time. See gap-before-the-drop."
   },
   {
    "name": "Weight on beat 2",

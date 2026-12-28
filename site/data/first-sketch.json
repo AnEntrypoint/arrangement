@@ -2,7 +2,7 @@
  "slug": "first-sketch",
  "title": "The first sketch",
  "section": "work",
- "summary": "How to get from an idea to something you can judge within an hour, with borrowed and stand-in parts, before any sound is polished.",
+ "summary": "How to get from an idea to something you can judge within an hour, with borrowed and stand-in parts (ready sounds that only hold a place), before any sound is polished.",
  "choose": "At the start of every track, and whenever an idea would fade while you build sounds. Not in the later stages: once the form stands, stand-ins must go (order-of-work). If you already have a good 8 bar loop, go to loop-to-track.",
  "why": "An idea in your head is overwritten by the next thing you hear. A rough version that exists can be judged, changed and thrown away, a perfect kick without a tune can't.",
  "layouts": [
@@ -109,15 +109,15 @@
   }
  ],
  "steps": [
-  "Have ready: a tempo, a key, a ready drum pattern and bass that match, and the stock of effects or a template (templates). Open the project and play at once. Style, name and folders come later, saving does not.",
+  "Have ready: a tempo, a key, a ready drum pattern and bass that match, and a small stock of effects or a template (templates). Open the project and play at once. Save it from the start. Style, name and folders come later.",
   "Catch the idea first. Hum it several times or record it on a phone before you open the program, then enter it and compare with the recording.",
   "No idea yet? Loop kick and bass and play over them. Write in the one key you know, C minor for instance, and move the whole to the key of the track at the end. Lock the notes to the scale and hit keys freely, or tap one key (the bass note) with input snapped to sixteenths, double taps included, and clean the result by hand.",
-  "Lay down 8 bars of ready kick, bass and percussion, in about two minutes, from a small trusted set: searching a large library in the middle of an idea turns making into comparing. With a tune in mind load a finished beat, don't build one. Kick and bass need only hold together here, their fine tuning waits until other sounds stand around them, even if the snare is a stand-in. A kick that is too loud gets one quick pull on the fader and no more.",
+  "Lay down 8 bars of ready kick, bass and percussion, in about two minutes, from a small trusted set: searching a large library in the middle of an idea turns making into comparing. With a tune already in mind load a finished beat and don't build one. Kick and bass need only hold together here. Fine tuning waits until other sounds stand around them. If the kick is too loud, pull its fader down once and go on.",
   "Write the hook over it with the nearest sound you have. Too fast to play? Drop the tempo to about 60 percent, for example 75 instead of 130, play it in one go, then set the tempo back.",
-  "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory. Snap them to the grid afterwards. Hardware keeps nothing, so there record from the start. A good moment that was not recorded is gone. Mute synth lines that would clash while you play, and loop the best part of the take a few times.",
-  "Put stand-ins for all the rest: one pad, any riser over 16 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on. Take the simplest layout near the first idea and go on. Change it later as the track grows. Good by-products, such as a reversed wash, stay on their own track without a place for now.",
-  "Spread it as in the plan above: groove, tune, air, lift, everything. Listen once through.",
-  "Decide: does it become a track? If yes, take the 12 full bars to loop-to-track. If no, save the hook and the sounds under a name and close it.",
+  "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory, if it has one, and snap them to the grid afterwards. Hardware and some programs keep nothing: there record from the start, since a good moment that was not recorded is gone. Mute synth lines that would clash while you play, and loop the best part of the take a few times.",
+  "Put stand-ins for all the rest: one pad, a riser (climbing sound) of 4 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on. Good by-products, such as a reversed wash, stay on their own track without a place for now.",
+  "Spread it as in the plan above: groove 8 bars, tune 8, fuller tune 8, air 8, lift 4, everything 12. Don't look for a better order now. Listen once through.",
+  "Decide: does it become a track? If yes, take the last 8 full bars (41 to 48) to loop-to-track as its first loop. If no, save the hook and the sounds under a name and close it.",
   "Later, one by one, swap the borrowed parts: mute the ready kick and use yours, then the bass, snare and main hats. Match the level after each swap, since a new kick can be much louder."
  ],
  "settings": [
@@ -131,12 +131,12 @@
    "basis": "several"
   },
   {
-   "name": "Own kick and bass from scratch",
-   "sweet": "leave it for later",
-   "range": "30 to 60 minutes each if you must",
-   "below": "borrowed parts stay in by habit",
+   "name": "Time for your own kick and bass inside this hour",
+   "sweet": "0 minutes: load ready ones, build your own later",
+   "range": "0 to 60 minutes",
+   "below": "there is no below. Only swap the borrowed ones later, or they stay in by habit",
    "above": "the hour is gone before the hook exists",
-   "moves": "",
+   "moves": "from nothing each of the two takes 30 to 60 minutes",
    "basis": "once"
   },
   {
@@ -232,7 +232,7 @@
   {
    "hear": "Random notes stay bleeps",
    "cause": "no key, too wide a range",
-   "fix": "tune to the bass note, widen the range step by step, snap to a scale, print the good lick"
+   "fix": "tune to the bass note, widen the range step by step, snap to a scale, print (render to audio) the good lick"
   },
   {
    "hear": "Many ideas, none fits another",
@@ -247,13 +247,21 @@
   {
    "hear": "A polished bass that does not hit when it enters",
    "cause": "nothing leads up to it, detail came before proportion",
-   "fix": "rough form first, then detail. The other way fails too: keep time for detail, set both before the week begins"
+   "fix": "rough form first, then detail. A rough form without detail fails too, so set aside time for both"
   }
  ],
  "variants": [
   {
-   "name": "Bare groove and a partner",
-   "change": "Send a simple loop, not a full arrangement. It leaves room. Expect several options back, use one, both or none, and change your chords to suit. Unused parts can become another section."
+   "name": "Whole draft against the clock",
+   "change": "30 or 60 minutes for as much of a whole track as possible, as practice. Most stay practice. If one has a really good idea, drop the limit at once and build it out, with pieces from other drafts."
+  },
+  {
+   "name": "Whole track from one loop",
+   "change": "Clone, mute and reorder the loop into a full sequence in a few minutes, without writing anything. It shows whether the loop carries a track and which parts need work, usually the main lead. Curves, joins and new material come after. Order see loop-to-track."
+  },
+  {
+   "name": "Hook over a template",
+   "change": "With drums and bass already there, step through ready patterns on one held note and take only the tune of those you like. Good for a quick idea in a style you want to hit. See synthwave."
   },
   {
    "name": "Generator first",
@@ -264,105 +272,105 @@
    "change": "Record free playing on an expressive sound: pads, then leads, then its struck tones. Take the theme from there. Wins for slow, wide music, since a pad that moves for minutes is easier played than programmed."
   },
   {
+   "name": "Record at half tempo",
+   "change": "You know the notes of a lead but miss the groove because the track is faster than your hands. Halve the project tempo (about 130 to about 75, exact half is not needed), play over the slowed track, take out the recording delay, straighten the timing if you like, then set the tempo back. If the program loses its place at a tempo change, print the track, stretch it to double length, record over that and shorten the notes to 50 percent."
+  },
+  {
+   "name": "Play first, fetch afterwards",
+   "change": "If the record button makes you miss notes, play over the running track without it. When something works, pull the last notes out of the program's look-back recording. Filter moves come along too. Tidy the timing afterwards."
+  },
+  {
    "name": "Listen, then cut",
    "change": "Let a self-running sound go, listen without aim, record what catches you. That piece is the seed. Judging comes later."
-  },
-  {
-   "name": "Theme as own loop",
-   "change": "Write a small theme with acoustic sounds, group it, put drums and bass under it. The notes stay editable. Lower the whole group for each kick by one ducking, as with a bought loop, and transpose it as one to see if it can move."
-  },
-  {
-   "name": "One sound maker for everything",
-   "change": "Drums, bass and tune from one instrument and basic effects, printed and cut. Good for ideas. In precise styles use a proper kick."
-  },
-  {
-   "name": "One held note plays a whole beat",
-   "change": "Kick, clap, cymbal and acid line inside one sound. An exercise, hard to mix later."
-  },
-  {
-   "name": "Portable intro",
-   "change": "Drums, pulse, pad and lead saved as one multi-layer sound. Load it in several projects, slower or in another key it passes for a new piece. Works only if the drums follow the tempo and ignore the key."
-  },
-  {
-   "name": "Step grid instead of note editor",
-   "change": "A plain row of equal steps, in an octave where you don't know the notes by sight, breaks habits. With only pitch and on or off to decide, a line comes sooner. Save the good loop before you change it."
-  },
-  {
-   "name": "Whole track from one loop",
-   "change": "Clone, mute and reorder the loop into a full sequence in a few minutes, without writing anything. It shows whether the loop carries a track and which parts need work, usually the main lead. Curves, joins and new material come after. Order see loop-to-track."
-  },
-  {
-   "name": "Pitch first, lengths later",
-   "change": "While you look for a pattern give all notes one short length and think only of which note and where. Then set each: very short, held, or bent into the next. The lengths alone give a second version of the groove. Deleting and placing single notes in a running loop finds more involved grooves than playing them in."
-  },
-  {
-   "name": "One part on a finished track",
-   "change": "First step for someone who comes from playing records: load a finished track with its true tempo, loop 16 bars, find the root by ear, and lay a short clip of 1 or 2 bars on it, one note, free rhythm. Lift some notes an octave, add a quick filter move per note and a slow one over the loop. One question stays open: does it add something? If the root is hard to find, move the loop. Moved to the key of another track the clip often fits again."
-  },
-  {
-   "name": "Whole draft against the clock",
-   "change": "30 or 60 minutes for as much of a whole track as possible, as practice. Most stay practice. If one has a really good idea, drop the limit at once and build it out, with pieces from other drafts."
-  },
-  {
-   "name": "Two instruments only",
-   "change": "Piano and drums, or drums and one string instrument, for all jobs. A climb is a run up the keys or a reversed note. You find joins that no sample pack offers."
-  },
-  {
-   "name": "Row of copies",
-   "change": "Write one simple lead loop, copy the clip again and again and change something in each: notes an octave up, others to further steps of the scale. Either refine until one is right, or use the row as different parts. See bank-of-variations."
-  },
-  {
-   "name": "Grown from the kick",
-   "change": "A psytrance order at 140: kick, bass fitted to it, a plain percussion loop with a line of random pitched hits, one sequence on a long root note (about four bars, break, changed pattern, break, changed again), two pads, a second sequence that runs over the seam, two or three more lines as lead choices. Then order the parts, then falls and risers, leads on top last."
-  },
-  {
-   "name": "Mood first",
-   "change": "Working for or with someone, send a short piece that shows the mood and make the full track only after the reply. A wrong direction then costs a loop and not an arrangement."
-  },
-  {
-   "name": "Layered seed",
-   "change": "One sound with several layers that a single long note sets going: a short noisy sound gated by chance on sixteenths, a second voice that fills its rests, a line of 32 steps, a high-passed pad in open fifths. Only kick, bass and percussion are missing. It follows key and tempo, so try it at any pitch and speed. Then take layers out."
   },
   {
    "name": "Hits first, then low end",
    "change": "Lay ready stabs and hits on the keys, all on one root, find a groove with a few of them and go straight on to kick and bass on that root. No stop to build a sound."
   },
   {
-   "name": "Borrowed notes",
-   "change": "For a blank day load a ready note pattern into a sound of your own and shape filter and tone while it plays. Give the notes to another instrument too. Check the clip length: stray notes behind its end make it miss the bar."
+   "name": "Pitch first, lengths later",
+   "change": "While you look for a pattern give all notes one short length and think only of which note and where. Then set each: very short, held, or bent into the next. The lengths alone give a second version of the groove. Deleting and placing single notes in a running loop finds more involved grooves than playing them in."
   },
   {
-   "name": "Track of ten beats",
-   "change": "A complete piece in ten beats, with a beginning, an event and an end. Parts may run in double time. It shows which parts are really needed."
+   "name": "Row of copies",
+   "change": "Write one simple lead loop, copy the clip again and again and change something in each: notes an octave up, others to further steps of the scale. Either refine until one is right, or use the row as different parts. See bank-of-variations."
+  },
+  {
+   "name": "Theme as own loop",
+   "change": "Write a small theme with acoustic sounds, group it, put drums and bass under it. The notes stay editable. Let one ducking (a level dip under each kick) act on the whole group, as with a bought loop, and transpose it as one to see if it can move."
   },
   {
    "name": "Step through rhythms on one note",
    "change": "Over kick, bass and percussion hold one note on the root and step through ready sequences until one suits. If the sound fits and the rhythm doesn't, change only the rhythm, or the other way round."
   },
   {
-   "name": "Session for chord loops",
-   "change": "Apart from any track make a handful of chord loops and print them. Later one is cut up with a break or smeared in grains into a pad. Keep the notes too, for when the timing needs work. With all parts on one chord list you can try another progression with the small arrangement playing."
+   "name": "Borrowed notes",
+   "change": "For a blank day load a ready note pattern into a sound of your own and shape filter and tone while it plays. Give the notes to another instrument too. Check the clip length: stray notes behind its end make it miss the bar."
   },
   {
-   "name": "Hook over a template",
-   "change": "With drums and bass already there, step through ready patterns on one held note and take only the tune of those you like. Good for a quick idea in a style you want to hit. See synthwave."
+   "name": "Step grid instead of note editor",
+   "change": "A plain row of equal steps, in an octave where you don't know the notes by sight, breaks habits. With only pitch and on or off to decide, a line comes sooner. Save the good loop before you change it."
+  },
+  {
+   "name": "Grown from the kick",
+   "change": "A psytrance order at 140: kick, bass fitted to it, a plain percussion loop with a line of random pitched hits, one running line on a long root note (about four bars, a break, the pattern changed, a break, changed again), two pads, a second line that runs over the join, two or three more lines as lead choices. Then order the parts, add falling effects and risers, and lay the leads on top last."
+  },
+  {
+   "name": "Layered seed",
+   "change": "One sound with several layers that a single long note sets going: a short noisy sound gated by chance on sixteenths, a second voice that fills its rests, a line of 32 steps, a pad of only root and fifth with its lows cut. Only kick, bass and percussion are missing. It follows key and tempo, so try it at any pitch and speed. Then take layers out."
+  },
+  {
+   "name": "Two instruments only",
+   "change": "Piano and drums, or drums and one string instrument, for all jobs. A climb is a run up the keys or a reversed note. You find joins that no sample pack offers."
+  },
+  {
+   "name": "One sound maker for everything",
+   "change": "Drums, bass and tune from one instrument and basic effects, printed and cut. Good for ideas. In precise styles use a proper kick."
+  },
+  {
+   "name": "Portable intro",
+   "change": "Drums, pulse, pad and lead saved as one multi-layer sound. Load it in several projects, slower or in another key it passes for a new piece. Works only if the drums follow the tempo and ignore the key."
+  },
+  {
+   "name": "Session for chord loops",
+   "change": "Apart from any track make a handful of chord loops and print them. Later one is cut up with a break or stretched and smeared into a pad. Keep the notes too, for when the timing needs work. With all parts on one chord list you can try another progression with the small arrangement playing."
+  },
+  {
+   "name": "Bare groove and a partner",
+   "change": "Send a simple loop, not a full arrangement. It leaves room. Expect several options back, use one, both or none, and change your chords to suit. Unused parts can become another section."
+  },
+  {
+   "name": "Mood first",
+   "change": "Working for or with someone, send a short piece that shows the mood and make the full track only after the reply. A wrong direction then costs a loop and not an arrangement."
+  },
+  {
+   "name": "One part on a finished track",
+   "change": "First step for someone who comes from playing records: load a finished track with its true tempo, loop 16 bars, find the root by ear, and lay a short clip of 1 or 2 bars on it, one note, free rhythm. Lift some notes an octave, add a quick filter move per note and a slow one over the loop. One question stays open: does it add something? If the root is hard to find, move the loop. Moved to the key of another track the clip often fits again."
+  },
+  {
+   "name": "Track of ten beats",
+   "change": "A complete piece in ten beats, with a beginning, an event and an end. Parts may run in double time. It shows which parts are really needed."
+  },
+  {
+   "name": "One held note plays a whole beat",
+   "change": "Kick, clap, cymbal and acid line inside one sound. An exercise, hard to mix later."
   }
  ],
  "notes": [
   "A stand-in stands for a job: here something sweeps, here something runs, here a voice speaks. Naming the job keeps you from adding the same role twice.",
-  "Program drums early, mute them while you write harmony, and try both together an hour later.",
-  "A collection from the stock (loops, hits, recordings, risers in key on the right channels) beats making them now. One riser made while writing costs 5 to 10 minutes of flow, a clap designed from nothing more. Build drum sounds in a project of their own.",
   "The main lead gets its own session later, the stand-in keeps its slot. Chords for an intro are found on a plain sound over the main section, then moved, see intro-material. A side sound does not need one.",
-  "A sketch may lie for months. Try it at another tempo before you delete it. Don't force the form while there are only loose ideas. When you suddenly see the whole, rebuild fast, even if only the intro sounds survive from the old version.",
-  "Export notes as well as audio from a borrowed loop. A copied melody on another sound with its own filter movement becomes yours. Check that the source allows such use.",
-  "Put the rough version into its real setting early. Once it runs there, swapping a loop takes minutes.",
+  "For a sketch take a synth with few, ready wired controls: it pushes you in a direction. One that can do all asks that you know the result beforehand. A start sound with a filter sweep, or a bit of tune with echo, is mostly enough.",
+  "Play on keys to find the idea, draw the notes to place the part. A program that works in patterns is quick for ideas, breaks and effects. Long moves across sections want a timeline.",
+  "When you forget to turn knobs and just play, record: the idea carries.",
   "With kick and percussion only, no key is fixed yet. Loop them and move the riff through several roots before you write the bass, because afterwards every part has to move along.",
+  "Export notes as well as audio from a borrowed loop. A copied melody on another sound with its own filter movement becomes yours. Check that the source allows such use.",
   "With a pile of free recordings, build a rough version of the beat they lead into before you clean them. Then you know which hits matter and what can go.",
   "Limit the first version to sounds recorded the same day, and add a synth only where they fall short, for example for the sub. Or let three elements carry it alone, such as piano, pad and beat.",
-  "When you forget to turn knobs and just play, record: the idea carries.",
-  "Play on keys to find the idea, draw the notes to place the part. A program that works in patterns is quick for ideas, breaks and effects. Long moves across sections want a timeline.",
+  "Program drums early, mute them while you write harmony, and try both together an hour later.",
+  "A collection from the stock (loops, hits, recordings, risers in key on the right channels) beats making them now. One riser made while writing costs 5 to 10 minutes of flow, a clap designed from nothing more. Build drum sounds in a project of their own.",
   "Even on a day for trying a tool make a backing first, about 40 minutes. Sounds made against a groove are easier to judge and have a place.",
-  "For a sketch take a synth with few, ready wired controls: it pushes you in a direction. One that can do all asks that you know the result beforehand. A start sound with a filter sweep, or a bit of tune with echo, is mostly enough."
+  "A sketch may lie for months. Try it at another tempo before you delete it. Don't force the form while there are only loose ideas. When you suddenly see the whole, rebuild fast, even if only the intro sounds survive from the old version.",
+  "Put the rough version into its real setting early. Once it runs there, swapping a loop takes minutes."
  ],
  "related": [
   "order-of-work",

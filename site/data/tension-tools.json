@@ -2,8 +2,8 @@
  "slug": "tension-tools",
  "title": "Tools for tension",
  "section": "motion",
- "summary": "Ways to make the listener lean forward without a new section: climbing notes, spreading detune, bends, endless rises, cut drums, a thin sound or plain silence. Which tool gives which feeling, how long, and when to let go.",
- "choose": "At the end of a phrase, in the last bars of a build, and in the long middle of a track where one part should grow without company. Not in every phrase: a release needs calm before it. For the notes that rub see tension-notes, for a rising noise see risers, for the whole section before a drop (where full kick and bass land) see build-ups.",
+ "summary": "Ways to make the listener lean forward without a new section: climbing notes, spreading detune (copies of a sound drifting apart in pitch), bends, endless rises, cut drums, a thin sound or plain silence. Which tool gives which feeling, how long, and when to let go.",
+ "choose": "Use these tools at the end of a phrase, in the last bars of a build, and in the long middle of a track where one part should grow without company. Not in every phrase: a release needs calm before it. For the notes that rub see tension-notes, for a rising noise see risers, for the whole section before a drop (where full kick and bass land) see build-ups. The steps are the main way. The other ways are sorted by how often they help.",
  "why": "First the ear is given one stable centre, then something leaves it, and the listener waits for the return. The pull comes from the difference, so a sound that is tense from the start has nothing to lean against. The return can be a note, a rhythm, the bass or simply the grid.",
  "layouts": [
   {
@@ -40,7 +40,7 @@
      "name": "Thin bar",
      "bars": 1,
      "energy": 4,
-     "does": "Bar 24. High-pass (lows removed) switched on, top note reached. On the next beat 1 lows and drums return at once."
+     "does": "Bar 24. High-pass switched on, top note reached. On the next beat 1 lows and drums return at once."
     }
    ],
    "parts": [
@@ -178,12 +178,12 @@
  ],
  "steps": [
   "Have ready: a phrase of 8 or 16 bars that is calm and has a clear root, and a decision what comes on the beat after it.",
-  "Choose the feeling. Alarm: a constant slide. Longing: a climbing line. Fear: bends off the scale in full reverb. Suspense without end: an endless rise. Speed: cut drums. Loss of ground: high-pass or silence.",
-  "Leave the first three quarters of the phrase plain.",
+  "Choose the feeling. Alarm: a constant slide. Longing: a climbing line. Fear: bends off the scale in full reverb. Suspense without end: an endless rise. Speed: cut drums. Loss of ground: high-pass (a filter that takes the lows away) or silence.",
+  "Leave the first three quarters of the phrase plain, 12 bars of 16. Only a climbing line may begin sooner, since it stays in order: 8 bars before the release.",
   "Begin with notes: hold the low note and let the upper one climb one scale step a bar, or climb in pairs: two on the root, two a bit higher, back to the root, higher still.",
-  "Add one quiet support, for example a parallel pitch rise far below the main sound, or a gated part whose holes fill up.",
-  "Break order only in the last bar: spread the detune, or bend single chord notes, or scatter random notes.",
-  "In that bar take something away as well, the lows or the drums.",
+  "Add one quiet support, for example a parallel rise in pitch, mixed 12 to 18 dB under the main sound, or a gated part whose holes fill up.",
+  "Break order only in the last bar: spread the detune from about 10 to 40 cents, a cent being a hundredth of a semitone (ours), or bend single chord notes by less than 2 semitones, or scatter random notes over the last 2 beats (ours).",
+  "In that bar take something away as well: the lows for the whole bar, or the drums for the last 1 to 3 beats.",
   "Release. On beat 1 with everything back for a drop. Half a bar early if the next part is a breakdown, so that energy sinks into it.",
   "Mute each tool in turn. Whatever is not missed goes out."
  ],
@@ -207,12 +207,21 @@
    "basis": "estimate"
   },
   {
-   "name": "Rounds of a waiting loop",
-   "sweet": "3 rounds and then the join, so 24 bars (39.7 s at 145) instead of 32",
-   "range": "2 to 4 rounds",
-   "below": "loop is not known yet",
-   "above": "the part only waits for the drop",
-   "moves": "",
+   "name": "Climbing line",
+   "sweet": "1 scale step a bar, an octave in 8 bars (13.2 s at 145)",
+   "range": "a step each beat to a step each 4 bars",
+   "below": "a run, over at once",
+   "above": "climb is not felt",
+   "moves": "two steps a bar in a short build of 4 bars",
+   "basis": "once"
+  },
+  {
+   "name": "Last steps before the top",
+   "sweet": "fifth, sixth, seventh, octave",
+   "range": "2 to 5 steps",
+   "below": "a jump gives nothing to wait for",
+   "above": "the top loses its weight",
+   "moves": "slower steps before the main drop",
    "basis": "once"
   },
   {
@@ -225,20 +234,20 @@
    "basis": "once"
   },
   {
-   "name": "Climbing line",
-   "sweet": "1 scale step a bar, an octave in 8 bars (13.2 s at 145)",
-   "range": "a step each beat to a step each 4 bars",
-   "below": "a run, over at once",
-   "above": "climb is not felt",
+   "name": "Thin bar (high-pass on)",
+   "sweet": "the last 1 bar, switched and not faded",
+   "range": "2 beats to 4 bars",
+   "below": "heard as a filter flick",
+   "above": "the riff turns into an intro",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
-   "name": "Last steps before the top",
-   "sweet": "fifth, sixth, seventh, octave",
-   "range": "2 to 5 steps",
-   "below": "a jump gives nothing to wait for",
-   "above": "the top loses its weight",
+   "name": "Rounds of a waiting loop",
+   "sweet": "3 rounds and then the join, so 24 bars (39.7 s at 145) instead of 32",
+   "range": "2 to 4 rounds",
+   "below": "loop is not known yet",
+   "above": "the part only waits for the drop",
    "moves": "",
    "basis": "once"
   },
@@ -261,15 +270,6 @@
    "basis": "once"
   },
   {
-   "name": "Thin bar (high-pass on)",
-   "sweet": "the last 1 bar, switched and not faded",
-   "range": "2 beats to 4 bars",
-   "below": "heard as a filter flick",
-   "above": "the riff turns into an intro",
-   "moves": "",
-   "basis": "estimate"
-  },
-  {
    "name": "Endless rise mixed under a part",
    "sweet": "12 to 18 dB under it",
    "range": "6 to 24 dB under",
@@ -288,7 +288,7 @@
   {
    "hear": "All sounds are in, yet nothing says this is the top",
    "cause": "layers without a direction in the notes",
-   "fix": "let an upper line climb to the root over the last 8 bars"
+   "fix": "let an upper line climb to the root over the last 8 bars, one scale step a bar"
   },
   {
    "hear": "Tense all the time, then no effect",
@@ -308,7 +308,7 @@
   {
    "hear": "Endless rise bores",
    "cause": "its level is flat",
-   "fix": "print it and draw the swell with volume"
+   "fix": "print it (record it as audio) and draw the swell with volume"
   },
   {
    "hear": "Slide sounds like a passing car",
@@ -323,8 +323,60 @@
  ],
  "variants": [
   {
+   "name": "Last segment once more",
+   "change": "Play the last piece of a phrase again just before the change is due, for example the last bar of 4. The change is held back and energy grows without new material. Quick string runs over that repeat only make it stronger."
+  },
+  {
+   "name": "Octave jump before the bass moves",
+   "change": "Keep the harmony and put only the last part of the phrase an octave up, right before the next root. It announces the change without an effect. For chosen places, not each round."
+  },
+  {
+   "name": "Small figure to a peak",
+   "change": "Carry a short rhythm upward in steps, play it at double density, loop that piece until it is expected, change it slightly, resolve on the last notes. See melody-development."
+  },
+  {
+   "name": "Twice the speed",
+   "change": "Leave the notes and double the speed of the gates. A clear step up in energy with nothing new, see density-and-note-length."
+  },
+  {
+   "name": "Shorter loop in the build",
+   "change": "Set the end of a 16-step arpeggio (a chord played note after note) to 12 steps while kick and track stay in four. Rhythm and energy change, no note is rewritten. See odd-lengths."
+  },
+  {
+   "name": "Wobble that quickens",
+   "change": "Raise the speed of the slow filter wobble on the lead into the change. The notes stay as they are and the lead itself announces what comes, no riser needed. Let pitch and filter read one shared movement, each through its own curve. One change of speed then quickens both and they stay locked."
+  },
+  {
+   "name": "Tune that runs faster",
+   "change": "A simple melody whose speed is free of the beat steps goes slowly faster through the build and returns to normal at the drop. See build-ups."
+  },
+  {
+   "name": "From simple to rich",
+   "change": "Three takes of one part: root and octaves, root and fifths, the full scale. Crossfade from the first to the third over a section. Calm at one end, melodic at the other. Three similar takes would change nothing."
+  },
+  {
+   "name": "Rise under the untouched part",
+   "change": "Blend a copy of the part that climbs or slows down at a low level under the original. The pattern goes on while something below pulls up or down. No separate riser is needed."
+  },
+  {
    "name": "Echo that climbs",
    "change": "A small pitch or frequency shift inside the feedback of a delay. Each repeat is higher or lower, so one hit grows into a rise or a fall. Longer delay times make a staircase, short ones a swarm. Record it and cut the best."
+  },
+  {
+   "name": "Bass phrase with a peak",
+   "change": "A held bass note slightly sharp, slide to the next, then an octave up with the wobble strongest just there. The largest slide down waits for the end of the section."
+  },
+  {
+   "name": "Chord that solves itself",
+   "change": "All notes start off pitch and reach the chord as the kick enters. Hold it short and bend late, or the tension is gone before the drop. See tension-notes for how."
+  },
+  {
+   "name": "Wrong turn where the return is due",
+   "change": "After many true rounds of a chord row, change the chords at the very place where the first root should come back. It pulls into another part. Only at the end of a section, and only if the row was heard often."
+  },
+  {
+   "name": "From chaos into key",
+   "change": "Begin with a noisy, atonal sound and slowly turn up how much of it is tuned. Tension by the amount of pitch, not by loudness or filter. For intros and builds."
   },
   {
    "name": "Endless chord",
@@ -339,72 +391,20 @@
    "change": "Long chords through a volume pulse whose speed you draw: faster, slower, and for the last bar exactly in tempo. The listener loses the beat and finds it when it counts. For intros."
   },
   {
-   "name": "From simple to rich",
-   "change": "Three takes of one part: root and octaves, root and fifths, the full scale. Crossfade from the first to the third over a section. Calm at one end, melodic at the other. Three similar takes would change nothing."
-  },
-  {
-   "name": "Bass phrase with a peak",
-   "change": "A held bass note slightly sharp, slide to the next, then an octave up with the wobble strongest just there. The largest slide down waits for the end of the section."
-  },
-  {
    "name": "Percussion into chord",
-   "change": "A percussive loop through a tuned resonator with reverb that grows. It fades in and stands alone for a moment before kick and bass return."
-  },
-  {
-   "name": "Chord that solves itself",
-   "change": "All notes start off pitch and reach the chord as the kick enters. Hold it short and bend late, or the tension is gone before the drop. See tension-notes for how."
-  },
-  {
-   "name": "Rise under the untouched part",
-   "change": "Blend a copy of the part that climbs or slows down at a low level under the original. The pattern goes on while something below pulls up or down. No separate riser is needed."
-  },
-  {
-   "name": "Last segment once more",
-   "change": "Play the last piece of a phrase again just before the change is due, for example the last bar of 4. The change is held back and energy grows without new material. Quick string runs over that repeat only make it stronger."
-  },
-  {
-   "name": "Octave jump before the bass moves",
-   "change": "Keep the harmony and put only the last part of the phrase an octave up, right before the next root. It announces the change without an effect. For chosen places, not each round."
-  },
-  {
-   "name": "Wrong turn where the return is due",
-   "change": "After many true rounds of a chord row, change the chords at the very place where the first root should come back. It pulls into another part. Only at the end of a section, and only if the row was heard often."
-  },
-  {
-   "name": "Small figure to a peak",
-   "change": "Carry a short rhythm upward in steps, play it at double density, loop that piece until it is expected, change it slightly, resolve on the last notes. See melody-development."
-  },
-  {
-   "name": "Tune that runs faster",
-   "change": "A simple melody whose speed is free of the beat steps goes slowly faster through the build and returns to normal at the drop. See build-ups."
-  },
-  {
-   "name": "From word to tone",
-   "change": "Repeat a slice of speech. Low notes repeat slowly and it stays a word, each octave up doubles the rate, until the repeats melt into a tone. Going up is a ready rise in one sample. End on the root or its fifth. See voices-and-samples."
-  },
-  {
-   "name": "From chaos into key",
-   "change": "Begin with a noisy, atonal sound and slowly turn up how much of it is tuned. Tension by the amount of pitch, not by loudness or filter. For intros and builds."
-  },
-  {
-   "name": "Wobble that quickens",
-   "change": "Raise the speed of the slow filter wobble on the lead into the change. The notes stay as they are and the lead itself announces what comes, no riser needed. Let pitch and filter read one shared movement, each through its own curve. One change of speed then quickens both and they stay locked."
-  },
-  {
-   "name": "One curve, two climbs",
-   "change": "The curve that opens the sweep also raises the depth of the movement or the dirt. The further it goes, the more drastic the sound, and you draw one line."
-  },
-  {
-   "name": "Twice the speed",
-   "change": "Leave the notes and double the speed of the gates. A clear step up in energy with nothing new, see density-and-note-length."
+   "change": "A percussive loop through a tuned resonator (an effect that rings at one pitch) with reverb that grows. It fades in and stands alone for a moment before kick and bass return."
   },
   {
    "name": "Torn tone beside the plain one",
    "change": "Mix a layer with hard sync (a harsh, tearing tone) in slowly beside the plain tone of the lead on the way to the peak. Limit its control to about 75 percent of the travel, so that you can ride it freely. The plain tone must stay, since the torn one loses lows and middle."
   },
   {
-   "name": "Shorter loop in the build",
-   "change": "Set the end of a 16-step arpeggio to 12 steps while kick and track stay in four. Rhythm and energy change, no note is rewritten. See odd-lengths."
+   "name": "One curve, two climbs",
+   "change": "The curve that opens the sweep also raises the depth of the movement or the dirt. The further it goes, the more drastic the sound, and you draw one line."
+  },
+  {
+   "name": "From word to tone",
+   "change": "Repeat a slice of speech. Low notes repeat slowly and it stays a word, each octave up doubles the rate, until the repeats melt into a tone. Going up is a ready rise in one sample. End on the root or its fifth. See voices-and-samples."
   }
  ],
  "notes": [

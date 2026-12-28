@@ -64,7 +64,7 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. Wet share climbs until bar 207, cut on the last beat."
+     "does": "Bars 193 to 208. Wet share (the part of the sound that is only effect) climbs until bar 207 and is cut there. Bar 208 is the gap."
     },
     {
      "name": "Second drop, bare",
@@ -268,7 +268,7 @@
   }
  ],
  "steps": [
-  "Have ready: the dry part, one echo and one long reverb, each on its own return track at 100% wet, and the tempo.",
+  "Have ready: the dry part, one echo and one long reverb, each on its own return track at 100% wet, and the tempo. A return track holds only the effect. Each part reaches it through a send, which sets how much of the part goes there. Wet means the effect, dry the untouched sound.",
   "Write the gap. Play one phrase of 1 or 2 bars, leave as much or up to three times as much free, then nearly the same phrase with one or two notes changed.",
   "Too dense? Keep the main notes and give the short ones a chance of about 50%. Or halve how often a chord change comes.",
   "Keep a quick way to kill the feedback. Pick the echo time by density: dotted eighth for running lines, dotted quarter for lines with gaps, a plain quarter if the bass sits off the beat.",
@@ -277,7 +277,7 @@
   "Let the dry signal pull the return down while it plays (sidechain ducking), so that the tail fills only the rests.",
   "Now draw the send, not the return. Keep it closed through the phrase and open it for the last notes, or for one slice of a long note. The return stays open, so the tail rings on.",
   "When a section is added to, take the wet share down. When parts leave, bring it up.",
-  "Listen into the next section. A little of the old space should still be there, and the first beat of a drop should be clear."
+  "Listen into the next section. A little of the old space should still be there: a tail lies 2 to 4 bars over a busy new part, 4 to 8 over an open one. The first beat of a drop should be clear."
  ],
  "settings": [
   {
@@ -287,7 +287,7 @@
    "below": "the hit is no event",
    "above": "the thread is lost",
    "moves": "shorter in full sections",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Echo for running lines",
@@ -305,7 +305,7 @@
    "below": "gap not filled",
    "above": "repeats seem unconnected",
    "moves": "more feedback than on running lines",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Feedback",
@@ -323,7 +323,7 @@
    "below": "it steps to the front",
    "above": "position in the bar is lost",
    "moves": "often less level at 2 to 3 kHz",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Wet share, front line",

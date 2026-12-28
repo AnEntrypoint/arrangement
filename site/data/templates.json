@@ -3,14 +3,14 @@
  "title": "Templates",
  "section": "work",
  "summary": "A prepared project with groups, ready sounds, stand-in parts and one plain main loop at minute 2 to 3, so that an idea can be written at once and laid out from the middle.",
- "choose": "When you write often in the same style, and above all when you have only an hour or two in the evening. Not for a style you don't know yet (reference-tracks first), and not as a finished track to fill in: a full template makes all tracks alike.",
+ "choose": "When you write often in the same style, and above all when you have only an hour or two in the evening. Not for a style you don't know yet (reference-tracks first), and not as a finished track to fill in: a full template makes all tracks alike. You need it only once per style: for the very first track start at first-sketch or loop-to-track and make the template from what worked.",
  "why": "Loading instruments one by one breaks the flow. With the setup done, attention goes to the hook. A loop placed at its later spot on the timeline also asks for what must come before it.",
  "layouts": [
   {
    "name": "Where a template sits on the timeline",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: the full main loop stands at minute 2 to 3, everything before it stays empty for intro and builds, and the stand-ins only mark jobs. Bar counts are ours. The empty bars are part of the template.",
+   "text": "Taught: the full main loop stands at minute 2 to 3, everything before it stays empty for intro and builds, and the stand-ins only mark jobs. Bar counts are ours. The empty bars are part of the template. Bar 97 is only a parking place. In the plan of loop-to-track the full loop moves on to bar 129 once break, build and bare drop stand in front of it.",
    "sections": [
     {
      "name": "Empty road",
@@ -101,18 +101,18 @@
   "Before starting a track, open an empty project in the tempo of the style. Show two rulers, bars and minutes. Name the file after the style.",
   "Make a kick group and a bass group, put both in one parent, and take all ducking (level dips under the kick) from the kick group. A second kick then ducks the rest too, and the low end moves along the timeline as one block.",
   "Make the main rhythm group: closed hat, open hat on the offbeat, plain snare, a second clap-like snare. Make a second group for odd and atmospheric percussion and leave it nearly empty.",
-  "Give fills a sampler track of their own, with less low end and a little reverb, next to the printed kick. Do the same for the snare.",
+  "Give fills a sampler track of their own, with less low end and a little reverb, next to the printed kick (rendered to audio). Do the same for the snare.",
   "Load a few favourite synths in one lead group, turned down so that later layers have room, with two sends: reverb and a dotted eighth echo (three sixteenths long, 317 ms at 142). Keep more risers, basses and instruments switched off, tuned to one key.",
   "Make an effects group in audio: crash, big drum hit with reverb, riser, white noise sweep, one voice. Add three empty audio tracks with echo and reverb connected.",
-  "Put one sweep control on the kick and bass group (high-pass, some reverb, mix). At zero it must change nothing: compare with it bypassed.",
-  "Write one plain 8 bar loop and put it at bar 97. Add a simple stand-in for each job: something runs, something sweeps, something speaks.",
-  "Loop it a few times. Stop when it is roughly right. Save.",
+  "Put one sweep control on the kick and bass group: one knob that raises a high-pass (takes lows away) and adds some reverb. At zero it must change nothing: compare with the effect switched off.",
+  "Write one plain 8 bar loop of kick, bass, hats and snare and lay it twice from bar 97 (2:42). From bar 113 lay it twice more and add a simple stand-in (a plain sound that marks a job) for each role: something runs, something sweeps, something speaks. Bars 129 to 136 test the sweep, a riser and a reversed crash. Muted spares go behind them.",
+  "Name empty blocks before bar 97: intro, groove, break, build. Loop the whole a few times. Stop when it is roughly right. Save.",
   "At each new track change the key and two or three settings first, then write the hook, then loop-to-track. Write in C if that is the key you know, with one transposer for all parts, and keep a note with key and tempo in the project."
  ],
  "settings": [
   {
    "name": "Place of the main loop",
-   "sweet": "minute 2 to 3 (bar 72 to 107 at 142)",
+   "sweet": "minute 2 to 3 (bar 73 to 105 at 142)",
    "range": "1:00 to 4:00",
    "below": "no room for a way up",
    "above": "the start becomes too long",
@@ -163,15 +163,6 @@
    "above": "old habits and sounds",
    "moves": "",
    "basis": "estimate"
-  },
-  {
-   "name": "Sweep control at rest",
-   "sweet": "0%, exactly neutral",
-   "range": "0%",
-   "below": "not possible",
-   "above": "colours the whole track unheard",
-   "moves": "",
-   "basis": "several"
   },
   {
    "name": "Groups at the top level",
@@ -246,12 +237,17 @@
    "hear": "An old project no longer sounds as it did, and the wish to finish it is gone",
    "cause": "several add-on devices do not load any more",
    "fix": "use the effects that belong to the program for the important jobs, and print or freeze the rest before you close the project. A set or project made only with these opens on a borrowed computer too"
+  },
+  {
+   "hear": "The low end is thin or washed all through the track",
+   "cause": "the sweep control colours the sound even at rest",
+   "fix": "set it to exactly 0% and compare with the effect switched off. If you hear a difference, let it switch the effect out at zero"
   }
  ],
  "variants": [
   {
    "name": "Limited studio",
-   "change": "Only the few sound makers a producer of the early 1990s would have owned, and the program only as a sequencer. The interest must come from notes that evolve. Wins for goa and for anyone whose tracks are all effects and no development."
+   "change": "Only the few sound makers a producer of the early 1990s would have owned, and the program only as a sequencer. The interest must come from notes that evolve. Wins for goa trance and for anyone whose tracks are all effects and no development."
   },
   {
    "name": "Common rhythm group",
@@ -291,7 +287,7 @@
   "Freezing tracks is for the mix, switching off for composing.",
   "Renew by adding what worked in the last track. A good template serves for years.",
   "Keep a bank of sounds you made yourself: at the end of every project save presets and print drums, also those that did not fit there. One base preset per synth, improved a little each day, saves the 10 to 20 minutes that a kick or patch from nothing costs. When you hear a gap and picture the sound for it, you place one at once. Sort them by job. A sound that proves weak in a track leaves the store at once.",
-  "A macro that spreads a loop to full length by your usual steps can belong to the template. The variations are still made by hand, see loop-to-track.",
+  "A macro (several commands on one button) that spreads a loop to full length by your usual steps can belong to the template. The variations are still made by hand, see loop-to-track.",
   "A fussy day is good for this as well: save the finished bass with all settings, load it on a creative day and go on. Gaps of 10 or 20 minutes are for this work: sort folders, remove unused devices and packs. The next session starts at once.",
   "Percussion as one rack with a chosen instrument per channel: you try the next one by changing the channel, not by going through presets.",
   "Where setting up a track takes long, save the whole lane as one block: sound, effects and notes together. It drops into the next project ready to play.",

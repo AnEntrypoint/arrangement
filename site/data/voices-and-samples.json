@@ -64,7 +64,7 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. The whole phrase in bars 201 to 204. In bar 207 one word on the root alone."
+     "does": "Bars 193 to 208. The whole phrase in bars 201 to 204. In bar 208, the gap, one word on the root and nothing else."
     },
     {
      "name": "Second drop, bare",
@@ -379,7 +379,7 @@
   "Make chops while the bass phrase loops. Stretch a held phrase, keep the good fragments, put each consonant on a sixteenth (a quarter of a beat), then mute sixteenths one by one until the rhythm answers the bass. Shuffle syllables so that no word is read.",
   "Save half of the phrase for the later, bigger break.",
   "In the 8 to 16 bars before the chant arrives, place single vowels of it, one every 2 to 4 bars. Do this after the drop is finished, since the hints are cut from its chant. Keep them few.",
-  "Print the good takes and stop editing when the dialogue with the bass works. After placing or shifting a voice play the whole stretch once: a forgotten shift shows only there."
+  "Print (record as audio) the good takes and stop editing when the dialogue with the bass works. After placing or shifting a voice play the whole stretch once: a forgotten shift shows only there."
  ],
  "settings": [
   {
@@ -402,7 +402,7 @@
   },
   {
    "name": "Echo on the last word",
-   "sweet": "mix about 50%, feedback 80 to 95%",
+   "sweet": "mix about 50%, feedback high but under 100% (80 to 95% is our figure)",
    "range": "30 to 70% mix, 60 to 98% feedback",
    "below": "a gap opens behind the word",
    "above": "never ends and builds up at 100%",
@@ -421,11 +421,11 @@
   {
    "name": "Shift in pitch while it stays natural",
    "sweet": "1 semitone or none",
-   "range": "up to 3 semitones",
-   "below": "no harm",
+   "range": "0 to 3 semitones",
+   "below": "nothing changes, no harm",
    "above": "other size of throat, artefacts",
    "moves": "as an effect up to 24",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Pieces of one phrase over the track",
@@ -568,7 +568,7 @@
   },
   {
    "name": "Spoken line or one word over a bare loop",
-   "change": "Two short sentences go round and round over kick, percussion and one unchanged bass whose filter opens and closes over the bar. Wins when people already talk about the line. One word repeated can give the track its subject. If it stays out of key, run it through a vocoder on the track's notes, but keep it readable."
+   "change": "Two short sentences go round and round over kick, percussion and one unchanged bass whose filter opens and closes over the bar. Wins when people already talk about the line. One word repeated can give the track its subject. If it stays out of key, run it through a vocoder (it lets a synth chord speak) on the track's notes, but keep it readable."
   },
   {
    "name": "Two words, swapped",

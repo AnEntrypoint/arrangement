@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 120. Low note and bed return. The pad plays the chords of the arpeggio, filter opening. All cut on the last beat of bar 120."
+     "does": "Bars 97 to 120. Low note and bed return. The pad plays the chords of the arpeggio, filter opening. All cut at bar 120, the gap before the drop."
     },
     {
      "name": "First drop, bare",
@@ -64,7 +64,7 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. The low note stops at bar 193. The pad is thinned from below, and in bar 207 it slides up from the root to the minor sixth. Silence in the last beat."
+     "does": "Bars 193 to 208. The low note stops at bar 193. The pad is thinned from below, and in bar 207 it slides up from the root to the minor sixth (8 semitones up). Silent in bar 208."
     },
     {
      "name": "Second drop, bare",
@@ -260,7 +260,7 @@
  ],
  "steps": [
   "Have ready: the main part with kick, bass, one lead or arpeggio (chord notes played one by one), and the key. Mark the bars where kick and bass are silent. These are the places for long sounds.",
-  "Make the bed from what is there. Render 4 to 8 bars of the lead or the whole synth group, stretch it to between 2 and 20 times its length, and add reverb. Or send a short piece of any sound into a synced echo with much feedback (repeats) and record that. Or let a grain player scan a long recording at random places, pitch untouched, and keep the best bits. Render it without reverb too, and choose the amount per place. Several such prints, one in the middle, one a little left, one a little right, blend into one bed, and the print of the intro gives the break its material without repeating it.",
+  "Make the bed from what is there. Render 4 to 8 bars of the lead or the whole synth group, stretch it to between 2 and 20 times its length, and add reverb. Or send a short piece of any sound into a synced echo with much feedback (repeats) and record that. Or let a grain player (it plays tiny overlapping pieces of a recording) scan a long recording at random places, pitch untouched, and keep the best bits. Render it without reverb too, and choose the amount per place. Several such prints, one in the middle, one a little left, one a little right, blend into one bed, and the print of the intro gives the break its material without repeating it.",
   "Lay the bed across the whole track, cut it every 8 bars, and mute blocks until the track breathes. Keep it in the intro, the breaks and the outro first.",
   "In the intro and breaks hold one low root note (the key note) under it, about C2 or the nearest root. End it on the bar where kick or bass returns.",
   "For the main break copy the arpeggio's chords, hold them as long notes, move single notes by an octave and open a filter (tone goes from dark to bright) over 8 to 16 bars.",
@@ -357,11 +357,11 @@
    "range": "from 1 bar early to the line itself",
    "below": "a hole with no tension",
    "above": "its tail softens the first kick",
-   "moves": "earlier for a harder drop",
+   "moves": "earlier for a harder drop. With a gap before the drop, cut where the gap starts",
    "basis": "once"
   },
   {
-   "name": "Loop length of a crackle bed",
+   "name": "Loop length of a crackle bed (record noise under everything)",
    "sweet": "16 bars or more",
    "range": "8 bars to the whole track",
    "below": "the repeat shows",

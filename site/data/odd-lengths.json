@@ -3,7 +3,7 @@
  "title": "Loops of odd length",
  "section": "motion",
  "summary": "A short pattern whose length does not fit the bar starts at another place on every pass. A riff of a few notes then lasts for minutes, and stays on the grid the whole time.",
- "choose": "For running leads, arpeggios, gates (volume opened and shut in a rhythm), percussion and filter patterns over a plain 4/4 kick and bass. Not for the kick, and rarely for the bass, which show where the bar is. Not for a hook that people should hum, which needs a fixed place in the bar: see hooks-and-themes. For notes that fall between the sixteenths (four to a beat) see triplets-and-other-metres.",
+ "choose": "For running leads, arpeggios (chords played note after note), gates (volume opened and shut in a rhythm), percussion and filter patterns over a plain 4/4 kick and bass. Not for the kick, and rarely for the bass, which show where the bar is. Not for a hook that people should hum, which needs a fixed place in the bar: see hooks-and-themes. For notes that fall between the sixteenths (four to a beat) see triplets-and-other-metres. The steps are the main way, with a riff of six sixteenths. The other ways are sorted by how often they help.",
  "why": "The ear learns the figure at once, but each pass puts the accents on other beats, so it cannot guess the next bar. All parts are strict loops, so it still sounds planned and not random. The moment when figure and bar meet again is felt as an arrival.",
  "layouts": [
   {
@@ -16,7 +16,7 @@
      "name": "Drift",
      "bars": 2,
      "energy": 5,
-     "does": "32 steps: five passes of the riff and the first 2 steps of a sixth, which is cut off."
+     "does": "Bars 1 and 2, 32 steps: five passes of the riff and the first 2 steps of a sixth, which is cut off."
     },
     {
      "name": "Land, drift again",
@@ -160,13 +160,13 @@
  "steps": [
   "Have ready: kick and bass in 4/4 that already hold for 8 bars, and one part that sounds too regular.",
   "Write the riff on one note first, only its rhythm, on a sixteenth grid. Then move single notes one or two scale steps. Six notes within an octave are enough.",
-  "Set the loop of that clip to 6 sixteenths. Leave kick and bass at 16. Every pass now starts on another beat.",
+  "Set the loop of that clip to 6 sixteenths. Leave kick and bass at 16. Every pass now starts at another place in the bar.",
   "Listen for 8 bars with the kick. If single accents clash with the bass, slide the start of the loop by a step until they fall in its gaps.",
   "Decide where it comes home. Restart the pattern on beat 1 every 4 or 8 bars: cut the clip, or play a new held note that restarts the gate.",
   "Change the last copy before each restart: move one or two notes so that the end leads into beat 1. One change in a phrase is enough.",
-  "Add a second odd length on something that is not a note: a filter pattern of 5 steps, or a gate of 14. Let the filter also open slowly over the whole bar or phrase.",
-  "Across the section change the step count by one or two at a time instead of writing new notes.",
-  "When a pass is good, print it to audio or notes, so that it is the same at every playback and can be cut."
+  "Add a second odd length on something that is not a note: a filter pattern of 5 steps, or a gate of 14. Let the filter also open slowly over the whole phrase, by 10 to 20 percent of its travel (ours).",
+  "Across the section change the step count by one or two every 4 or 8 bars (ours), instead of writing new notes.",
+  "When a pass is good, print it (record it as audio or as notes), so that it is the same at every playback and can be cut."
  ],
  "settings": [
   {
@@ -175,24 +175,15 @@
    "range": "3 to 15 sixteenths",
    "below": "ticks rather than sings",
    "above": "almost a full bar, the drift is hardly noticed",
-   "moves": "",
+   "moves": "shorter for percussion, longer for a melody. 5 and 9 are common too",
    "basis": "several"
   },
   {
-   "name": "Length for rising energy",
-   "sweet": "12 sixteenths (3 beats)",
-   "range": "6 to 24 sixteenths",
-   "below": "busy rather than driving",
-   "above": "shift is too slow to feel",
-   "moves": "",
-   "basis": "once"
-  },
-  {
-   "name": "Length for constant change",
-   "sweet": "5, 7, 9, 11 or 13 sixteenths",
-   "range": "5 to 31, odd",
-   "below": "ordinary: 3 and 4 are known at once",
-   "above": "cannot be told from chance",
+   "name": "Drift before a forced landing",
+   "sweet": "1 or 2 bars",
+   "range": "half a bar to 8 bars",
+   "below": "sounds like a plain loop",
+   "above": "lost, the bar seems to be somewhere else",
    "moves": "",
    "basis": "several"
   },
@@ -206,12 +197,30 @@
    "basis": "once"
   },
   {
-   "name": "Drift before a forced landing",
-   "sweet": "1 or 2 bars",
-   "range": "half a bar to 8 bars",
-   "below": "sounds like a plain loop",
-   "above": "lost, the bar seems to be somewhere else",
-   "moves": "",
+   "name": "Parts with an odd length at once",
+   "sweet": "1 in front, 1 or 2 quiet ones",
+   "range": "1 to 4",
+   "below": "an ordinary loop",
+   "above": "the bar is lost",
+   "moves": "fewer when the bass is busy too",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length for rising energy",
+   "sweet": "12 sixteenths (3 beats)",
+   "range": "6 to 24 sixteenths",
+   "below": "busy rather than driving",
+   "above": "shift is too slow to feel",
+   "moves": "shorten from 16 to 12 where the build begins",
+   "basis": "once"
+  },
+  {
+   "name": "Length for constant change",
+   "sweet": "5, 7, 9, 11 or 13 sixteenths",
+   "range": "5 to 31, odd",
+   "below": "ordinary: 3 and 4 are known at once",
+   "above": "cannot be told from chance",
+   "moves": "7 and 11 for loops of 4 or 8 bars",
    "basis": "several"
   },
   {
@@ -229,8 +238,17 @@
    "range": "3 to 13 steps",
    "below": "2 or 4 stay in the same place",
    "above": "no pattern is heard",
-   "moves": "",
+   "moves": "fewer steps when the notes are busy",
    "basis": "several"
+  },
+  {
+   "name": "Filter movement over a lead of 1 bar",
+   "sweet": "3 bars (5 s at 145)",
+   "range": "3 to 11 bars, odd",
+   "below": "2 or 4 bars close with the phrase",
+   "above": "too slow to be heard as a pattern",
+   "moves": "a second filter with 5 bars: lead and both filters meet only after 15 bars",
+   "basis": "once"
   },
   {
    "name": "Step count changed while running",
@@ -242,31 +260,13 @@
    "basis": "once"
   },
   {
-   "name": "Parts with an odd length at once",
-   "sweet": "1 in front, 1 or 2 quiet ones",
-   "range": "1 to 4",
-   "below": "an ordinary loop",
-   "above": "the bar is lost",
-   "moves": "fewer when the bass is busy too",
-   "basis": "estimate"
-  },
-  {
    "name": "Pitch range of a looped riff",
    "sweet": "within one octave",
    "range": "a fifth to two octaves",
    "below": "monotone",
    "above": "falls apart into single notes",
-   "moves": "",
+   "moves": "wider for arpeggios",
    "basis": "estimate"
-  },
-  {
-   "name": "Filter movement over a lead of 1 bar",
-   "sweet": "3 bars (5 s at 145)",
-   "range": "3 to 11 bars, odd",
-   "below": "2 or 4 bars close with the phrase",
-   "above": "too slow to be heard as a pattern",
-   "moves": "a second filter with 5 bars: lead and both filters meet only after 15 bars",
-   "basis": "once"
   }
  ],
  "right": [
@@ -287,7 +287,7 @@
   },
   {
    "hear": "Still sounds like a loop",
-   "cause": "length is 3, 4, 8 or 16, or two layers have the same one",
+   "cause": "the riff has 3, 4, 8 or 16 steps, or two layers have the same one",
    "fix": "take 6, 7, 9 or 12, and another length for the second layer. Mute one step"
   },
   {
@@ -308,6 +308,10 @@
  ],
  "variants": [
   {
+   "name": "Shorten, slide, double",
+   "change": "Cut a loop to less than a bar so that it gallops against the kick, slide the window until the accents suit, then double the length and change the end of the second half. Three quarters of a bar is home after 3 bars and stretches a short acid line (squelching, sliding synth) over a section. Wins when you want the gallop but a fixed bar. Long form early in the track, short one where it should run faster."
+  },
+  {
    "name": "Pitch loop against gate loop",
    "change": "One held note. Pitch pattern of 16 steps (for example up an octave twice, root twice, down an octave twice, with minor scale notes added between and a few slides), gate of 12. Notes meet other hits on every pass, the pair returns after 3 bars. Swap only the gate for a new phrase."
   },
@@ -316,52 +320,36 @@
    "change": "A low held note, a slow filter or phaser moved by hand, and a gate of 13 steps. A whole riff from one note. Good where a melody would be too much."
   },
   {
+   "name": "Hats over three beats",
+   "change": "Write the sixteenth hats with their own pitches and accents over 3 beats and repeat that piece. The accents land elsewhere in every bar and come home after 3 bars. Written accents groove more than random ones. The quick way is random force with a downward range only."
+  },
+  {
+   "name": "A length for each drum lane",
+   "change": "Within a frame of 16 or 32 steps give every percussion lane its own step count. They slip past each other and seem never to end, yet all is written. Leave automatic chance off and press for a new pattern only when you want one. Set the most steps a pass may add, that limits how busy it gets. Kick and snare stay at 16."
+  },
+  {
    "name": "Move the loop points, not the notes",
    "change": "Write a pattern of one or two bars and put loop start and end under two controls, snapped to 16 steps. A loop of 3 or 4 steps repeats a small cell, the full length opens the phrase. Wins for fills."
   },
   {
-   "name": "Shorten, slide, double",
-   "change": "Cut a loop to less than a bar so that it gallops against the kick, slide the window until the accents suit, then double the length and change the end of the second half. Three quarters of a bar is home after 3 bars and stretches a short acid line over a section. Wins when you want the gallop but a fixed bar. Long form early in the track, short one where it should run faster."
-  },
-  {
-   "name": "Stutter at the end",
-   "change": "Behind a sixteenth gate set a second one on 1/32. Hold it open for most of a long pattern and cut only the last steps fast, a quarter of the bar or less (ours). With an uneven length the stutter comes at a new place each time."
-  },
-  {
-   "name": "Rings for an arpeggio",
-   "change": "Give each note its own loop with one hit, each a step later than the last. Then set the loops to 3, 7 and 9 steps. It becomes a figure that hardly repeats. Where two notes meet, move one by a step."
+   "name": "Second rhythm in the effect",
+   "change": "Leave the part alone and gate only the wet level of a crusher (digital roughness), phaser (sweeping filter effect) or delay with another length. See effect-sequences."
   },
   {
    "name": "Interlocking layers",
    "change": "Three sounds held on the root, each with its own gate on a 32-step grid, placed so that they never hit together. Then give each gate another length. See interlocking-parts."
   },
   {
-   "name": "Second rhythm in the effect",
-   "change": "Leave the part alone and gate only the wet level of a crusher, phaser or delay with another length. See effect-sequences."
+   "name": "Stutter at the end",
+   "change": "Behind a sixteenth gate set a second one on 1/32. Hold it open for most of a long pattern and cut only the last steps fast, a quarter of the bar or less (ours). With an uneven length the stutter comes at a new place each time."
   },
   {
-   "name": "Slow loop plus fast loop",
-   "change": "Add a slow loop of 4 steps to a fast one of 4 steps on the same pitch. The sum is a long line with a clear shape. Longer loops get out of hand."
+   "name": "Bend looped at three beats",
+   "change": "Two short overlapping notes, so that the first slides into the second. Move them close together, double them, and only then set the loop to 3 beats. A plain sweep sound becomes a rhythmic figure behind the groove that returns on another beat each time."
   },
   {
    "name": "Selector over four patterns",
    "change": "Four related 16-step patterns, and one control or drawn curve that chooses which plays. A line four times as long that stays in the family. Drawing the choice by hand suits a dance track best, since the changes then fall where the track needs them. A very slow ramp suits calm music."
-  },
-  {
-   "name": "Hats over three beats",
-   "change": "Write the sixteenth hats with their own pitches and accents over 3 beats and repeat that piece. The accents land elsewhere in every bar and come home after 3 bars. Written accents groove more than random ones. The quick way is random force with a downward range only."
-  },
-  {
-   "name": "Chosen echo",
-   "change": "Cut a printed lead to 3 sixteenths, repeat it, and after 3 beats (four slices) take the next piece. The change falls on a beat but not on the bar line. A real echo repeats what went in, here you choose. See echo-and-reverb-tails."
-  },
-  {
-   "name": "Short tune over a long row of chords",
-   "change": "Repeat one short melody of a length that does not divide the bar over the whole chord row. The chords change below it and it falls on other beats. It works as long as tune and chords stay in one scale."
-  },
-  {
-   "name": "Free sweep, strict gate",
-   "change": "A slow movement on the pitch, tied neither to the tempo nor to the note start, under a gate on the grid. Each opening catches another pitch: irregular and still rhythmical. Only one of the two may be loose, or the pulse goes."
   },
   {
    "name": "Octaves on a slower clock",
@@ -372,37 +360,49 @@
    "change": "Notes over 8 steps, the choice of sound or accent over 5: the pair returns after 40 sixteenths, 2.5 bars. A trigger row of 7 on top stretches it to 280 steps, 17.5 bars. Tiny parts that hardly repeat. The way it loops is a little awkward, so best without a strict beat."
   },
   {
+   "name": "Short tune over a long row of chords",
+   "change": "Repeat one short melody of a length that does not divide the bar over the whole chord row. The chords change below it and it falls on other beats. It works as long as tune and chords stay in one scale."
+  },
+  {
+   "name": "Rings for an arpeggio",
+   "change": "Give each note its own loop with one hit, each a step later than the last. Then set the loops to 3, 7 and 9 steps. It becomes a figure that hardly repeats. Where two notes meet, move one by a step."
+  },
+  {
+   "name": "Slow loop plus fast loop",
+   "change": "Add a slow loop of 4 steps to a fast one of 4 steps on the same pitch. The sum is a long line with a clear shape. Longer loops get out of hand."
+  },
+  {
+   "name": "Chosen echo",
+   "change": "Cut a printed lead to 3 sixteenths, repeat it, and after 3 beats (four slices) take the next piece. The change falls on a beat but not on the bar line. A real echo repeats what went in, here you choose. See echo-and-reverb-tails."
+  },
+  {
+   "name": "Free sweep, strict gate",
+   "change": "A slow movement on the pitch, tied neither to the tempo nor to the note start, under a gate on the grid. Each opening catches another pitch: irregular and still rhythmical. Only one of the two may be loose, or the pulse goes."
+  },
+  {
    "name": "Ten beats",
    "change": "An exercise in form: a whole piece of exactly ten beats, two and a half bars, with a beginning, an event and an end. Parts may run in double time."
-  },
-  {
-   "name": "Bend looped at three beats",
-   "change": "Two short overlapping notes, so that the first slides into the second. Move them close together, double them, and only then set the loop to 3 beats. A plain sweep sound becomes a rhythmic figure behind the groove that returns on another beat each time."
-  },
-  {
-   "name": "A length for each drum lane",
-   "change": "Within a frame of 16 or 32 steps give every percussion lane its own step count. They slip past each other and seem never to end, yet all is written. Leave automatic chance off and press for a new pattern only when you want one. Set the most steps a pass may add, that limits how busy it gets. Kick and snare stay at 16."
   }
  ],
  "notes": [
   "When a pattern on sixteenths comes home: 3, 6, 12 and 24 steps after 3 bars, 5, 10 and 20 after 5 bars, 7 and 14 after 7 bars, and any odd number after as many bars as it has steps.",
+  "No odd loop length in your sequencer? Write the figure out by hand over the next bars, each copy starting where the last one ended, and let the last notes run over into the next phrase.",
+  "A loop that is not restarted by the note goes on from where it is when you move its start or end. That drifts and is good under the hands. Restarted with each note it gives a phrase that can be counted and repeated.",
+  "Keep the bass plain and let one percussion loop in another length supply the cross rhythm. If the bass should move, give it a 5-step pitch loop over a fixed 16-step rhythm: the hits stay, the note order changes.",
   "A figure of nine equal notes suits a running lead over changing chords: it agrees with them without spelling them out, so it holds tension longer than an arpeggio that restarts on every chord.",
   "Two arpeggios of different length can be stacked safely if they share their notes and lie an octave apart: complex rhythm, simple harmony. Copy the first, move it up, change it a little and try 5, 11 or 12 steps.",
   "Equal lengths at different speeds come back together with the slowest one. Unequal lengths of 5, 7 and 11 stretch it much further. So notes in sixteenths can run under tone rows in eighths, quarters and halves.",
-  "Keep the bass plain and let one percussion loop in another length supply the cross rhythm. If the bass should move, give it a 5-step pitch loop over a fixed 16-step rhythm: the hits stay, the note order changes.",
-  "Percussion of short ticks works well as 32-step loops with another length for each layer. Cut the tails first. Limit how few and how many steps may be filled.",
   "Give level, pitch and filter different counts of hits in 16 and different lengths, one bar for one and two or more for the next. The bar then never repeats as one shape. Print several takes with other start points.",
+  "Percussion of short ticks works well as 32-step loops with another length for each layer. Cut the tails first. Limit how few and how many steps may be filled.",
   "Extra step rows can switch things on and off for single notes: brightness, a second oscillator, an effect. An arpeggio of 7 steps with such a row of 11 comes round only after 77 sixteenths, nearly 5 bars. Leave most steps at zero so that the others stand out, and use rows of 3, 4 and 5 steps.",
   "A pattern that advances once per played note follows your rhythm, and rests use up no steps. A clocked one runs by itself. The first suits riffs, the second arpeggios.",
   "Mix fixed steps with chance steps in a 6-step gate for a part that is sometimes strict and sometimes loose. Small random changes of note length keep a long goa build from ever repeating exactly. See random-to-phrases.",
   "Accents from two rhythms at once, the plain clock and an evenly spread pattern, shift slowly from bar to bar. This fits acid lines. Extra kicks come the same way: thin the main kick to one in 8 sixteenths and add a second count with an odd number. An extra hit then falls now and then in a new place, without a long written pattern.",
   "A one-shot (a sound played once) looped in very short random lengths turns some hits into rolls. Let its decay follow a fixed one-bar pattern so that the chaos has a frame.",
-  "No odd loop length in your sequencer? Write the figure out by hand over the next bars, each copy starting where the last one ended, and let the last notes run over into the next phrase.",
-  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths. A main break of 31 bars in place of 32 brings the drop before the listener has counted to the end. A DJ who loops it must cut at the real return.",
   "A chopped voice in triplets wants a gate on triplet steps and a count that three divides, such as 12. Other counts work but do not close with the bar.",
+  "A gate and a melody that run off one cycle need step counts that fit each other, such as 8 and 16. Otherwise notes slide into each other. Take an odd count only where you want the drift.",
   "Voices of a sound that take turns are a count too. Eight slightly different voices under chords of six notes colour every chord anew, six voices repeat the same colours each time. Unequal counts for drift, equal ones for a fixed pattern.",
-  "A loop that is not restarted by the note goes on from where it is when you move its start or end. That drifts and is good under the hands. Restarted with each note it gives a phrase that can be counted and repeated.",
-  "A gate and a melody that run off one cycle need step counts that fit each other, such as 8 and 16. Otherwise notes slide into each other. Take an odd count only where you want the drift."
+  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths. A main break of 31 bars in place of 32 brings the drop before the listener has counted to the end. A DJ who loops it must cut at the real return."
  ],
  "related": [
   "triplets-and-other-metres",

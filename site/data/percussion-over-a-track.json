@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 112 loop and ghost notes play freely. Bars 113 to 120 the loop sinks while a snare roll grows."
+     "does": "Bars 97 to 112 loop and ghost notes (soft hits between the main ones) play freely. Bars 113 to 119 the loop sinks while a snare roll grows. Bar 120 is empty."
     },
     {
      "name": "First drop, bare",
@@ -64,13 +64,13 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 200 clap and sixteenth hats. Bars 201 to 208 they sink under the snare roll."
+     "does": "Bars 193 to 200 clap and sixteenth hats. Bars 201 to 207 they sink under the snare roll. Bar 208 is empty."
     },
     {
      "name": "Second drop, bare",
      "bars": 8,
      "energy": 8,
-     "does": "Same as the first bare drop."
+     "does": "Bars 209 to 216. As the first bare drop, clap from bar 213."
     },
     {
      "name": "Final part",
@@ -260,9 +260,9 @@
   "Copy the finished group back over the whole earlier track. Switch elements off one by one while listening, and only then delete. The open hat goes first. Whether the clap stays sets the pace.",
   "Put a closed hat on the offbeat where the open hat is missing, on its own channel. Remove it on the bar where the open one enters.",
   "Let one element enter at a time, 8 to 16 bars apart, some of them halfway through a part. Lead a big one in with 1 bar of snare roll rising in velocity or filter.",
-  "In the build fade the percussion group down over 8 bars while the snare roll grows out of it.",
+  "In the build fade the percussion group down over 7 to 12 bars while the snare roll grows out of it.",
   "On the drop open with kick, bass and open hat. Bring the clap 4 bars later, the sixteenth hats after 8, the loop after 16.",
-  "Put a crash only where a new part starts. In the outro remove in the opposite order: loop, sixteenths, clap, hat. No crash at the small changes inside a part."
+  "Put a crash only where a large new part starts, about 4 in a track. In the outro remove in the opposite order: loop, sixteenths, clap, hat. No crash at the small changes inside a part."
  ],
  "settings": [
   {
@@ -299,7 +299,7 @@
    "below": "crowded, no entry counts",
    "above": "static",
    "moves": "shorter in fast, full styles",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Layers that move",
@@ -335,14 +335,14 @@
    "below": "straight",
    "above": "limps, a sixteenth is only 106 ms at 142",
    "moves": "0 in fast straight styles",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Level of ghost hits",
    "sweet": "10 to 15 dB under the clap",
    "range": "6 to 20 dB under",
-   "below": "not even felt",
-   "above": "they compete with the main hits",
+   "below": "they compete with the main hits",
+   "above": "not even felt",
    "moves": "",
    "basis": "estimate"
   },
@@ -436,7 +436,7 @@
   },
   {
    "name": "Tuned percussion",
-   "change": "Tune hits or a resonator to the root or fifth in several octaves. Sparse hand drums with echo then work as a melodic line in breaks."
+   "change": "Tune hits or a resonator (a very short tuned echo) to the root or fifth in several octaves. Sparse hand drums with echo then work as a melodic line in breaks."
   },
   {
    "name": "Hands at half speed",
@@ -468,7 +468,7 @@
   },
   {
    "name": "Loop in place of the kick and bass hint",
-   "change": "For an intro, or for percussion entering after beat 1 of the main part: a resonant filter and a bit crusher on a loop, both opened by one control."
+   "change": "For an intro, or for percussion entering after beat 1 of the main part: a resonant filter and a bit crusher (it makes sound coarse and digital) on a loop, both opened by one control."
   },
   {
    "name": "Big drums in jobs",

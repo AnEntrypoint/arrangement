@@ -126,7 +126,7 @@
      "name": "Let go",
      "bars": 4,
      "energy": 4,
-     "does": "Drums out. Echo send up on the last lead note."
+     "does": "Drums out. Echo send (how much of a sound goes to the echo) up on the last lead note."
     },
     {
      "name": "Space",
@@ -300,7 +300,7 @@
  "steps": [
   "Have ready: a loop of 4 to 8 bars with kick and bass on fixed players of their own, percussion and one or two synths, all on one clock so that a full stop and restart lands together, plus a plain groove you can always return to.",
   "Give each voice one role: bass ground, squelchy tune, rhythm, short hits, voice-like sounds.",
-  "Put mutes on kick, dry synth, hats and reverb. Mute the trigger of a voice, not its audio: the tail rings out and the voice comes back in time.",
+  "Put mutes on kick, dry synth, hats and reverb. Mute the trigger of a voice (the signal that starts its notes), not its audio: the tail rings out and the voice comes back in time.",
   "Map 2 to 4 knobs, the same for every sound: brightness, movement, echo, and one that drives two or three effect settings at once. Two hands turn two of them at a time, the others wait for a second pass.",
   "Limit each knob to the usable part of its travel. Put a limiter behind.",
   "Learn each control alone. Choose two or three gestures and practise them like a tune. Then play one pass without thinking of what each knob does. It gives moves nobody would plan.",
@@ -365,7 +365,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Launch grid for clips",
+   "name": "Launch grid (how long a pressed clip waits before it starts)",
    "sweet": "1 or 2 bars on stage, a quarter bar for loose jams",
    "range": "none to 8 bars",
    "below": "entries off the beat",

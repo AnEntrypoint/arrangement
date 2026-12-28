@@ -103,7 +103,7 @@
   {
    "name": "Versions of one part",
    "sweet": "4 or 5",
-   "range": "2 to 8",
+   "range": "2 to 10",
    "below": "you defend the first idea",
    "above": "nothing gets chosen",
    "moves": "",
@@ -269,7 +269,7 @@
   "The role of a sound is found late: if it does not stand out it is background, if it does it is a lead.",
   "A single atmospheric hit that one hardly notices may stay. It adds air. A loop that one hardly notices usually may not.",
   "Several written hooks in a track are fine. When you copy a pattern from another track, change it and keep both to compare.",
-  "Before printing a part save its preset or channel, or keep the notes switched off in a hidden folder. A track with every channel printed and nothing left to change gets thrown away. See print-and-cut.",
+  "Before printing a part (rendering it to audio) save its preset or channel, or keep the notes switched off in a hidden folder. A track with every channel printed and nothing left to change gets thrown away. See print-and-cut.",
   "A part may be good and still not work here. A simpler one in its place often helps the track more, because it fights with less.",
   "A shelf beside the timeline, such as a grid of clips, takes ideas that do not fit now. The timeline stays clean and later sections have a stock.",
   "Never open a running project in a test version of the program. Start a new sketch there, since the old one may not open again."

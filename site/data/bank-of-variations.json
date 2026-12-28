@@ -2,8 +2,8 @@
  "slug": "bank-of-variations",
  "title": "A bank of variations",
  "section": "work",
- "summary": "Make and print several versions of each important part before laying out the track, then arrange by choosing. Sounds from one source stay related, so variety does not cost unity.",
- "choose": "For leads, squelches, growls, stabs, fills, risers and percussion loops. Not for the main kick and the bass that carries the groove: one constant version there, with fills from a small set. If the part itself is weak, versions don't save it (hooks-and-themes).",
+ "summary": "Make and print (render to audio) several versions of each important part before laying out the track, then arrange by choosing. Sounds from one source stay related, so variety does not cost unity.",
+ "choose": "For leads, squelches (short wet filter sounds), growls (rough, moving bass sounds), stabs (short chord hits), fills, risers and percussion loops. Not for the main kick and the bass that carries the groove: one constant version there, with fills from a small set. If the part itself is weak, versions don't save it (hooks-and-themes).",
  "why": "Versions of one sound are heard as one voice that develops, a new sound in every section as a medley. Choosing between things you can hear is also much faster than programming a live synth section by section.",
  "layouts": [
   {
@@ -217,8 +217,9 @@
   "Have ready: one part that works over kick and bass, for example an 8 bar lead. Save the editable original, mute it, and never change it.",
   "Pick what stays and what may change. Keep two of notes, rhythm and tone. Lock what is right (rate, loop length, trigger) and change only one thing per version.",
   "Copy the part over 16 to 32 bars with kick, bass and percussion running. Ride one control by hand (filter, decay, bend) and record audio.",
-  "Change one thing and record again: an octave, a rest, another scale note, another gate pattern, another filter type, a different source sound in the same movement, chorus before the distortion. Four or five rounds.",
-  "Print a dry one and one with echo or reverb of the best, some seconds past the end of the clip so that the tail is whole. The choppy piece stays dry, the sliding one gets the tail, and they answer each other in space. Put all copies in one group with one EQ, colour and name them: thin, normal, busy, echo only, broken. Keep the muted original in the same group, in case you want to go back. Shots and squelches: print them dry and at equal level, then give each channel its own echo and tone, so that they differ in space as well.",
+  "Change one thing and record again: an octave, a rest, another scale note, another gate pattern (it switches the sound on and off in a rhythm), another filter type, a different source sound in the same movement, chorus before the distortion. Four or five rounds.",
+  "Print the best twice: once dry and once with echo or reverb, some seconds past the end of the clip so that the tail is whole. The choppy piece stays dry, the sliding one gets the tail, and they answer each other in space. Single shots and squelches are printed dry and at equal level, each channel then gets its own echo and tone.",
+  "Put all copies in one group with one EQ, colour and name them: thin, normal, busy, echo only, broken. Keep the muted original in the same group, in case you want to go back.",
   "Come back the next day. Cut out the best bars, glue each to a clip of 1, 2, 4 or 8 bars. Keep about one in five on top, move the rest to a store at the right end of the timeline.",
   "Do the same for joins: three bass slides, a few snare, tom and kick rolls, risers of 4 and 8 bars with and without rising pitch, made from the lead or the kick of the track. Two versions per break are enough to have a choice.",
   "Clear the working area. For each section ask which version it needs and put only that one there. Thin in intro and break, normal in the main part, busy in the final part. Sort the store by where each clip leads: driving, melodic, strange, empty. A strange, spacey one is no hook but closes a half well, because the ear is then already on the way into the break.",
@@ -233,7 +234,7 @@
    "below": "the second half repeats the first",
    "above": "choice takes longer than playing",
    "moves": "6 to 12 clips when the bank is only a list to switch between",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Things changed per version",
@@ -269,7 +270,7 @@
    "below": "the mood of making it judges for you",
    "above": "you lost the thread",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Distance between spare bars",
@@ -367,67 +368,15 @@
   },
   {
    "name": "Same sound, other rhythm",
-   "change": "Step through a folder of gate shapes while kick, bass and percussion play. A rhythm that is dull alone may lock in with the track. The first good one is often the best. The same with ready melodies: try them over kick and bass, and when a phrase does not suit the sound, keep the phrase and change the sound. For squelches give level, pitch and filter each its own evenly spread count of hits, some slower than a bar, and move the start points: every combination is another version."
+   "change": "Step through a folder of gate shapes while kick, bass and percussion play. A rhythm that is dull alone may lock in with the track. The first good one is often the best. The same with ready melodies: try them over kick and bass, and when a phrase does not suit the sound, keep the phrase and change the sound. For squelches let level, pitch and filter each follow a pattern of its own with evenly spread hits, for example 5, 7 and 3 in a bar, one of them slower than a bar. Move the start point of one pattern and you have another version."
   },
   {
    "name": "Print, slice, reorder",
    "change": "Cut one bar into 16 slices and play them in a new order. Level and tone match by nature. Works on a synth line and on an old fill. Wandering left and right by about half of the width helps fills."
   },
   {
-   "name": "Growl from one held note",
-   "change": "One long note with several rises and falls of its drive, a new curve per take. Cut only the first sweep or the middle and play those cuts as a riff."
-  },
-  {
-   "name": "Four loops as one phrase",
-   "change": "Print four loops of a changing generator and lay them in a row: one phrase four times as long. Pick the best bars."
-  },
-  {
-   "name": "Steady and gliding",
-   "change": "Reroll a repeating random pitch shape until it pleases, print it once in steps and once smooth. Two or three shapes give up to six clips, one of them a looped effect."
-  },
-  {
-   "name": "Small approved blocks",
-   "change": "Approve blocks of one beat alone, store them in C, then shuffle whole blocks instead of editing notes. Wins for bass patterns. For example two bars cut into eight clips of one beat, each looped over the kick until it is good alone, then swapped while the whole section runs."
-  },
-  {
-   "name": "Switch in performance",
-   "change": "Store numbered versions, original in slot 1, switch at the bar line and record. One automation lane that picks the state can write the variation of a whole track."
-  },
-  {
-   "name": "Split a finished loop",
-   "change": "Separate your own loop into drums, bass and rest. Cut clicks from the drums, use the bass as a rough new texture with less highs, put long echo on the rest, add a new drum pattern."
-  },
-  {
-   "name": "One or two devices only",
-   "change": "Record loops, hits and textures from one source and build all but kick, bass and hat from it. Wins when tracks lack unity, see one-palette."
-  },
-  {
-   "name": "Write a section round a find",
-   "change": "If a chance variation is good, duplicate the track, mute the copy, and write a new section with kick and bass around it instead of changing the original."
-  },
-  {
    "name": "Three named basses",
    "change": "Keep a straight, a groovy and a melodic bass clip under these names. For each section ask which one it needs and drag that in. The bass varies by section and still returns to a known form. Three or four loops cut from one bass tune do the same, see bass-line-development."
-  },
-  {
-   "name": "Basket before the session",
-   "change": "Collect loops, single hits, own recordings, chopped takes and risers in the right key, each in a slot of the channel it belongs to, so that it arrives with that channel's tone and effects and may still be notes. A plain folder lacks both. A riser made in the middle of arranging costs 5 to 10 minutes."
-  },
-  {
-   "name": "Percussion bank in one sitting",
-   "change": "Over the same kick and bass roll percussion patterns and save each that works in its own slot. Then lay them out along the track as loops, or on separate tracks. Print the loops dry, put echo and reverb on the channel, and save the kit: single samples can then be swapped later."
-  },
-  {
-   "name": "Marry two half tracks",
-   "change": "A track almost done with a weak bass and a sketch with only a good kick and bass, same key and tempo: drag the pair across and listen. The more you stay at one tempo, the more often it works."
-  },
-  {
-   "name": "Best of several takes",
-   "change": "A sound with a random start differs at each hit. Print several takes in a low and a high octave and arrange with the best only. Of a siren or whoop print a short one, one with a long echo tail and one with a large reverb: calls, answers and endings from one sound."
-  },
-  {
-   "name": "Record the hunt",
-   "change": "Let the whole session run to audio while you roll and play, and cut out the good moments afterwards. A few sounds are enough, a minimal track needs far fewer than 25."
   },
   {
    "name": "Swap inside the block",
@@ -438,39 +387,91 @@
    "change": "One flat clip and a few with moved notes. Lay a row of flat ones with gaps, drop the varied ones in at random, glue. Make four such phrases, compare, swap single clips. Making is careless, choosing careful. They share their bricks, so they fit different sections. See bass-line-development."
   },
   {
+   "name": "Small approved blocks",
+   "change": "Approve blocks of one beat alone, store them in C, then shuffle whole blocks instead of editing notes. Wins for bass patterns. For example two bars cut into eight clips of one beat, each looped over the kick until it is good alone, then swapped while the whole section runs."
+  },
+  {
+   "name": "Percussion bank in one sitting",
+   "change": "Over the same kick and bass roll percussion patterns and save each that works in its own slot. Then lay them out along the track as loops, or on separate tracks. Print the loops dry, put echo and reverb on the channel, and save the kit: single samples can then be swapped later."
+  },
+  {
+   "name": "Best of several takes",
+   "change": "A sound with a random start differs at each hit. Print several takes in a low and a high octave and arrange with the best only. Of a siren or whoop print a short one, one with a long echo tail and one with a large reverb: calls, answers and endings from one sound."
+  },
+  {
+   "name": "Growl from one held note",
+   "change": "One long note with several rises and falls of its drive, a new curve per take. Cut only the first sweep or the middle and play those cuts as a riff."
+  },
+  {
    "name": "Three roles from one live take",
    "change": "Go through a free take and look for a link (a short rising bit), a tune and a bed (one long held note). Keep each as its own instrument, so it can be moved to the key of the track."
   },
   {
+   "name": "Write a section round a find",
+   "change": "If a chance variation is good, duplicate the track, mute the copy, and write a new section with kick and bass around it instead of changing the original."
+  },
+  {
+   "name": "Basket before the session",
+   "change": "Collect loops, single hits, own recordings, chopped takes and risers in the right key, each in a slot of the channel it belongs to, so that it arrives with that channel's tone and effects and may still be notes. A plain folder lacks both. A riser made in the middle of arranging costs 5 to 10 minutes."
+  },
+  {
+   "name": "Record the hunt",
+   "change": "Let the whole session run to audio while you roll and play, and cut out the good moments afterwards. A few sounds are enough, a minimal track needs far fewer than 25."
+  },
+  {
+   "name": "Split a finished loop",
+   "change": "Separate your own loop into drums, bass and rest. Cut clicks from the drums, use the bass as a rough new texture with less highs, put long echo on the rest, add a new drum pattern."
+  },
+  {
+   "name": "Switch in performance",
+   "change": "Store numbered versions, original in slot 1, switch at the bar line and record. One automation lane that picks the state can write the variation of a whole track."
+  },
+  {
    "name": "Full line in reserve",
    "change": "Beside the thinned and shifted versions record one pass with every step on, as notes in the project and not only as a pattern inside the instrument. Notes can always be taken out later, not put back."
+  },
+  {
+   "name": "Four loops as one phrase",
+   "change": "Print four loops of a changing generator and lay them in a row: one phrase four times as long. Pick the best bars."
+  },
+  {
+   "name": "Steady and gliding",
+   "change": "Reroll a repeating random pitch shape until it pleases, print it once in steps and once smooth. Two or three shapes give up to six clips, one of them a looped effect."
+  },
+  {
+   "name": "One or two devices only",
+   "change": "Record loops, hits and textures from one source and build all but kick, bass and hat from it. Wins when tracks lack unity, see one-palette."
+  },
+  {
+   "name": "Marry two half tracks",
+   "change": "A track almost done with a weak bass and a sketch with only a good kick and bass, same key and tempo: drag the pair across and listen. The more you stay at one tempo, the more often it works."
   }
  ],
  "notes": [
   "Versions with other notes, slides between them or more reverb make the atmosphere where the lead is silent. All go through one group with common reverb and EQ, so place, order and filter change over the track and the tone does not.",
-  "Rolls printed once can be cut, pitched, filtered and faded many times. Placement and combination give different drops from the same few elements. A family of fills: skip a note, double the last hits, change how the velocity (how hard a note is played) ends. Mute the first two notes of a slide or roll and it is the late half of a fill.",
-  "Copies of one clip with one change each (an octave up, another scale note, a rest) can serve as verse, fill and answer, or as steps towards one that is right.",
-  "Reversed prints and single hits can come in as events while the bass goes on.",
   "Two versions of a riff that both work belong in two places, not in a contest. Whenever a pattern goes to a new channel, change something in it at once.",
+  "Play with the order of two or three versions before you make a fourth. Small pieces of the melody fill the gaps between them.",
+  "Copies of one clip with one change each (an octave up, another scale note, a rest) can serve as verse, fill and answer, or as steps towards one that is right.",
+  "One to three extra tracks that lie muted in the groove from the start are stored steps for later sections.",
+  "The quickest second lead is the same clip with a new sound. Let the two take turns.",
+  "Rolls printed once can be cut, pitched, filtered and faded many times. Placement and combination give different drops from the same few elements. A family of fills: skip a note, double the last hits, change how the velocity (how hard a note is played) ends. Mute the first two notes of a slide or roll and it is the late half of a fill.",
+  "Reversed prints and single hits can come in as events while the bass goes on.",
+  "In a track with only two or three leads, versions of versions (another filter move, an octave, a faster wobble) of one short sound, spread out, keep the space between the leads alive.",
+  "Give each find a role at once (drop, fill, bridge) and build it when the frame stands. Test homeless loops at the intro, the first part and the seams before you make something new: one made a week earlier may fit the intro best.",
+  "The first hour of a track can be nothing but collecting and trying which clips go together. Then the layout takes minutes, see loop-to-track.",
+  "Write all clips of a bank in C and transpose the whole player once to the key of the track. You can jump between clips at any time, and a move of root is one control. Single clips may still shift by an octave.",
+  "Give the plain clip its own colour: rhythm of plain and moving bars, gaps and crowding show at a glance.",
+  "Get the sounds right first, then stop touching them and write patterns. Versions make sections only while the sounds stay the same.",
+  "A ready lead with effects and movement taken off is a quick start for a version. One shared echo and reverb makes several of them one part.",
+  "Pieces for riffs: from each printed take use a couple of seconds at most, the first sweep, the start or the middle, whichever suits the place. About four related patches give a store of short zaps from which stabs are cut and laid by hand.",
   "Store shapes and note rows apart from sounds: gate curves, melody steps in whole semitones, filter patterns. Then hold one sound and try rows on it, or the other way round. Any pair gives a new sequence, and one table can hold over a hundred to step or morph between. Decide for each part whether its change should step or creep.",
   "Keep phrases that did not fit with sound, effects and automation, for the next track. Put leftovers of a session in random order into one long clip named with date, key and tempo: it breaks a block later.",
   "Save the setup of a riser as well as its print: with another kick loop in it, it belongs to the next track. Know your own sounds by heart. A gap in the track then calls up one in seconds.",
-  "If others arrange your material, hand over dry and wet prints and leave the order to them.",
-  "In a track with only two or three leads, versions of versions (another filter move, an octave, a faster wobble) of one short sound, spread out, keep the space between the leads alive.",
   "Record the notes of a lucky generator loop into a clip at once, after saving and reopening it is gone. Then switch the inner sequencer off and transpose in one place only.",
-  "The first hour of a track can be nothing but collecting and trying which clips go together. Then the layout takes minutes, see loop-to-track.",
-  "One to three extra tracks that lie muted in the groove from the start are stored steps for later sections.",
-  "Give the plain clip its own colour: rhythm of plain and moving bars, gaps and crowding show at a glance.",
-  "Write all clips of a bank in C and transpose the whole player once to the key of the track. You can jump between clips at any time, and a move of root is one control. Single clips may still shift by an octave.",
-  "Printing a few variations each time you render also softens the loss of control over the sound.",
-  "Play with the order of two or three versions before you make a fourth. Small pieces of the melody fill the gaps between them.",
-  "The quickest second lead is the same clip with a new sound. Let the two take turns.",
-  "Give each find a role at once (drop, fill, bridge) and build it when the frame stands. Test homeless loops at the intro, the first part and the seams before you make something new: one made a week earlier may fit the intro best.",
-  "An idea in another style goes to its own project. The sign: only one channel plays and it does not belong to the track.",
-  "Get the sounds right first, then stop touching them and write patterns. Versions make sections only while the sounds stay the same.",
   "A run of random notes becomes a theme only when it is caught and repeated. Record at the speed of the notes, see random-to-phrases.",
-  "A ready lead with effects and movement taken off is a quick start for a version. One shared echo and reverb makes several of them one part.",
-  "Pieces for riffs: from each printed take use a couple of seconds at most, the first sweep, the start or the middle, whichever suits the place. About four related patches give a store of short zaps from which stabs are cut and laid by hand."
+  "Printing a few variations each time you render also softens the loss of control over the sound.",
+  "If others arrange your material, hand over dry and wet prints and leave the order to them.",
+  "An idea in another style goes to its own project. The sign: only one channel plays and it does not belong to the track."
  ],
  "related": [
   "two-versions-of-a-part",

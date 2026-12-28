@@ -2,7 +2,7 @@
  "slug": "one-shots-and-ear-candy",
  "title": "One-shots and ear candy",
  "section": "parts",
- "summary": "One-shots are single sounds played once: a zap, a squelch, a stab (short hard chord or note), a bleep. They work like punctuation between the main parts, mark places in the form and hide the loop.",
+ "summary": "One-shots are single sounds played once: a zap (a tone that falls very fast), a squelch (a wet, bending filter sound), a stab (short hard chord or note), a bleep. They work like punctuation between the main parts, mark places in the form and hide the loop.",
  "choose": "Use them when kick, bass, leads and percussion are right and the track still feels bare. They also replace leads in very hypnotic styles. When the groove itself is weak, or a bar lacks a tune, a one-shot will not help. See leads-over-a-track. For long sounds into a new section see risers and falling-effects.",
  "why": "The ear learns a place after two hits and waits there for the third. Moving that hit surprises without any new sound. A hit with much space after it counts as an event, a hit in every bar becomes part of the pattern.",
  "layouts": [
@@ -34,13 +34,13 @@
      "name": "Second groove",
      "bars": 32,
      "energy": 6,
-     "does": "Bars 65 to 96. A row of different one-shots on one fixed rhythm from bar 81."
+     "does": "Bars 65 to 96. Short shots only every 4 bars. A row of different one-shots on one fixed rhythm from bar 81."
     },
     {
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 112 big spacious sounds. Bars 113 to 120 none."
+     "does": "Bars 97 to 112 big spacious sounds, a few bleeps between them. Bars 113 to 120 none."
     },
     {
      "name": "First drop, bare",
@@ -58,13 +58,13 @@
      "name": "Main break",
      "bars": 24,
      "energy": 2,
-     "does": "Bars 169 to 192. Big stab every 4 bars, an octave higher each time."
+     "does": "Bars 169 to 192. Big stab every 4 bars, twice up an octave, then again from the bottom. One or two bleeps."
     },
     {
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. None until the one shot in the gap of bar 208."
+     "does": "Bars 193 to 208. None until one shot in the gap of bar 208, if no word or other sound stands there."
     },
     {
      "name": "Second drop, bare",
@@ -76,7 +76,7 @@
      "name": "Final part",
      "bars": 40,
      "energy": 10,
-     "does": "Bars 217 to 256. The row and the short shots, with doubled and reversed hits every 4 bars."
+     "does": "Bars 217 to 256. The row and the short shots, with doubled and reversed hits every 4 bars. Bleeps in bars 253 to 256 lead out."
     },
     {
      "name": "Outro",
@@ -269,8 +269,8 @@
   {
    "name": "How often",
    "sweet": "1 hit or 1 change per 2 bars (3.4 s at 142)",
-   "range": "1 per bar to 1 per 8 bars",
-   "below": "at 1 per 8 bars and rarer, the track feels bare",
+   "range": "1 per 8 bars to 1 per bar",
+   "below": "the track feels bare",
    "above": "echoes pile up and the loop shows",
    "moves": "denser in a final part",
    "basis": "several"
@@ -286,9 +286,9 @@
   },
   {
    "name": "Big stab",
-   "sweet": "1 per 4 bars, about 1 bar long, for example in bar 2 of 4",
-   "range": "1 per 2 bars to 1 per 16 bars",
-   "below": "no longer an event if closer",
+   "sweet": "every 4 bars, about 1 bar long, for example in bar 2 of 4",
+   "range": "every 2 to every 16 bars",
+   "below": "no longer an event",
    "above": "forgotten between hits",
    "moves": "",
    "basis": "once"

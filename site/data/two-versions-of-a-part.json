@@ -3,88 +3,150 @@
  "title": "Two versions of a part",
  "section": "motion",
  "summary": "One thin or calm form and one full or wild form of the same part, made from the same material and placed in different sections. It gives a track development without new sounds.",
- "choose": "Use it when a part is good enough to come back later, and when the second half of a track needs to be more than the first. Take small turns instead when the part only has to last 8 to 32 bars in one place, see variation-over-bars. Take a really new part when the listener should feel that the scene has changed, see switch-up. Do not make a second version of a part that has not yet earned its first one.",
+ "choose": "Use it when a part is good enough to come back later, and when the second half of a track needs to be more than the first. Take small turns instead when the part only has to last 8 to 32 bars in one place, see variation-over-bars. Take a really new part when the listener should feel that the scene has changed, see switch-up. Do not make a second version before the first one works against kick and bass. The steps are the main way: finish the full form, then take away. The other ways are sorted by how often they help.",
  "why": "The listener recognises notes, rhythm or tone and hears growth in the rest. Because one is a cut of the other, the two always fit the same mix and key.",
  "layouts": [
   {
    "name": "One lead in five forms over a track",
-   "tempo": 145,
+   "tempo": 142,
    "basis": "estimate",
-   "text": "The order is taught: thin first, calm in the break, harsh faded in over the build, dense for the return. The bar counts are ours.",
+   "text": "Taught: thin first, calm in the break, harsh faded in over the build, dense for the return, a B form of the same sounds, roles swapped at the end. The sections are the shared plan of track-form, the split over them is ours. The five forms are thin, half or calm, harsh, running and B.",
    "sections": [
     {
-     "name": "Thin announcement",
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "No lead yet, or one single slice of it in a long echo."
+    },
+    {
+     "name": "Kick in",
      "bars": 16,
      "energy": 3,
-     "does": "Every fourth slice of the lead only, with a long echo that fills the holes."
+     "does": "Bars 17 to 32. Thin cut: every fourth slice of the lead only, with a long echo that fills the holes."
     },
     {
      "name": "First groove",
      "bars": 32,
-     "energy": 6,
-     "does": "Half of the notes, or the first half of the melody. The bass leads."
+     "energy": 5,
+     "does": "Bars 33 to 64. The lead rests, the bass leads."
     },
     {
-     "name": "Break",
+     "name": "Second groove",
      "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Half of the notes, or the first half of the melody."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
      "energy": 4,
-     "does": "The full melody, calm take, little modulation."
+     "does": "Bars 97 to 120. The full melody in its calm take, little modulation. In the last 8 bars the harsh take fades in."
     },
     {
-     "name": "Build",
-     "bars": 16,
-     "energy": 6,
-     "does": "The mild take is crossfaded into the harsh one. The filter opens."
-    },
-    {
-     "name": "Return",
-     "bars": 32,
-     "energy": 9,
-     "does": "The running version: fast root notes between the melody notes."
-    },
-    {
-     "name": "B section",
-     "bars": 16,
+     "name": "First drop, bare",
+     "bars": 8,
      "energy": 7,
-     "does": "Same synths, other or lower notes, some muted, sounds take turns."
+     "does": "Bars 121 to 128. One hit of the thin cut, then about 3 bars free, twice. No more."
     },
     {
-     "name": "Last statement",
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. The running form for 24 bars: fast root notes between the melody notes. Then 16 bars of B: same synths, other or lower notes, some muted, the sounds take turns."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. The calm take again, on a soft sound, with the most reverb."
+    },
+    {
+     "name": "Main build",
      "bars": 16,
-     "energy": 9,
-     "does": "Roles swapped: the rhythmic sound plays the melody, the melodic one plays the rhythm."
+     "energy": 5,
+     "does": "Bars 193 to 208. The mild take is crossfaded into the harsh one. The filter opens. Harsh at full in the last 2 bars."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. The running form alone over kick and bass."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Running form, then roles swapped for the last 16 bars: the rhythmic sound plays the melody, the melodic one the rhythm."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 272. The thin cut returns and leaves in its echo."
     }
    ],
    "parts": [
     {
-     "name": "Kick and bass",
+     "name": "Kick",
      "on": [
+      0,
+      1,
       2,
+      2,
+      1,
+      3,
       3,
       0,
       1,
       3,
       3,
-      3
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
      ]
     },
     {
      "name": "Lead, thin cut",
      "on": [
+      1,
       2,
       0,
       0,
       0,
-      0,
       1,
-      0
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
      ]
     },
     {
      "name": "Lead, half or calm",
      "on": [
       0,
+      0,
+      0,
       2,
+      3,
+      0,
+      0,
       3,
       2,
       0,
@@ -98,10 +160,15 @@
       0,
       0,
       0,
+      0,
       1,
+      0,
       3,
       0,
-      2
+      2,
+      2,
+      3,
+      0
      ]
     },
     {
@@ -112,20 +179,30 @@
       0,
       0,
       0,
+      0,
       2,
-      1
+      0,
+      0,
+      0,
+      2,
+      0
      ]
     },
     {
      "name": "Echo and reverb on the lead",
      "on": [
       3,
+      3,
+      0,
       1,
       2,
+      2,
+      1,
       3,
+      2,
       1,
       1,
-      1
+      3
      ]
     }
    ]
@@ -134,7 +211,7 @@
    "name": "A, B and both inside one drop",
    "tempo": 145,
    "basis": "estimate",
-   "text": "A is dense and layered. B is open and takes turns. C uses only what A and B already showed. Lengths are ours.",
+   "text": "Taught: A is dense and layered, B is open and takes turns, C uses only what A and B already showed. Lengths are ours. This is a drop section that stands alone, not the shared plan.",
    "sections": [
     {
      "name": "A",
@@ -146,7 +223,7 @@
      "name": "B",
      "bars": 8,
      "energy": 7,
-     "does": "Same sounds, a few notes lower or on another chord, some muted so that long notes become stabs."
+     "does": "Same sounds, a few notes lower or on another chord, some muted, so that long notes become stabs (short chords or hits)."
     },
     {
      "name": "A again",
@@ -213,10 +290,10 @@
  ],
  "steps": [
   "Finish the full version first, in the main section, where it has to stand up to kick and bass. Write it as one line even if two sounds will share it later.",
-  "Switch echo and reverb off and print a dry pass, or work on the notes. Cuts through a wet recording chop the tails.",
+  "Switch echo and reverb off and print a dry pass (record it as audio), or work on the notes. Cuts through a wet recording chop the tails.",
   "Copy the clip before every change, as an independent copy: a linked one changes with the first, see linked-copies. Keep the first one: it is often the best. Whenever a pattern goes to a new track, alter it there. Compare the versions side by side and go back if the first was better.",
   "Make the thin version by taking away. Cut the pass into equal slices of a sixteenth or an eighth, mute 3 of 4 for an intro or about half for a calm groove, then move one or two slices.",
-  "Put the echo back on the thin version, longer and with more feedback than on the full one, until the repeats just reach the next hit.",
+  "Put the echo back on the thin version, for example a dotted eighth (3 sixteenths, a sixteenth being a quarter of a beat) with 50 to 70 percent feedback (ours), longer than on the full one, until the repeats just reach the next hit.",
   "Make the third form only if a section asks for it: calm for the break, harsh for the build, reversed for the way out.",
   "Keep version one playing while you judge version two. It should answer or lift the first one. If they sound nearly equal, make the difference larger or delete one.",
   "Place them so that the section gains: thin before full, simple before running. Give each 8 or 16 bars before you swap. Inside one long break do the same: plain figure first, melodic one for the build, echo feedback lowered so the tail does not cover the return.",
@@ -229,8 +306,26 @@
    "range": "2 to 5",
    "below": "the part returns unchanged",
    "above": "none is remembered",
-   "moves": "a long track carries more",
+   "moves": "a long track carries more. Small variants of a phrase inside one section are another thing: 3 or 4, see variation-over-bars",
    "basis": "several"
+  },
+  {
+   "name": "Length before the swap",
+   "sweet": "8 or 16 bars (13 or 26 s at 145)",
+   "range": "2 to 32 bars",
+   "below": "call and response rather than two versions",
+   "above": "the change comes after attention has gone",
+   "moves": "slower music takes the longer one",
+   "basis": "estimate"
+  },
+  {
+   "name": "What stays the same",
+   "sweet": "2 of these 3: notes, rhythm, tone",
+   "range": "1 of 3 to all but a detail",
+   "below": "heard as a new part",
+   "above": "not heard as a change",
+   "moves": "keep all but one for a lead people should know, let two go for a side part",
+   "basis": "estimate"
   },
   {
    "name": "Slices kept in the intro version",
@@ -251,22 +346,13 @@
    "basis": "once"
   },
   {
-   "name": "Length before the swap",
-   "sweet": "8 or 16 bars (13 or 26 s at 145)",
-   "range": "2 to 32 bars",
-   "below": "call and response rather than two versions",
-   "above": "the change comes after attention has gone",
-   "moves": "slower music takes the longer one",
-   "basis": "estimate"
-  },
-  {
-   "name": "What stays the same",
-   "sweet": "2 of these 3: notes, rhythm, tone",
-   "range": "1 of 3 to all but a detail",
-   "below": "heard as a new part",
-   "above": "not heard as a change",
-   "moves": "",
-   "basis": "estimate"
+   "name": "Running version of a melody",
+   "sweet": "2 fast root notes before each melody note, low then an octave up",
+   "range": "1 to 3",
+   "below": "little gain in energy",
+   "above": "the melody drowns",
+   "moves": "where a melody note already has the place, drop the low one and keep the upper",
+   "basis": "once"
   },
   {
    "name": "Mild to harsh crossfade in a build",
@@ -276,15 +362,6 @@
    "above": "the ear gets used to it",
    "moves": "",
    "basis": "estimate"
-  },
-  {
-   "name": "Running version of a melody",
-   "sweet": "2 fast root notes before each melody note, low then an octave up",
-   "range": "1 to 3",
-   "below": "little gain in energy",
-   "above": "the melody drowns",
-   "moves": "where a melody note already has the place, drop the low one and keep the upper",
-   "basis": "once"
   },
   {
    "name": "One chop and its silence",
@@ -353,140 +430,96 @@
  ],
  "variants": [
   {
-   "name": "Split by gesture",
-   "change": "Hand the notes of one phrase to two similar sounds, slides to one and wobbles to the other. Different filter curves and amounts of room keep them apart. See call-and-response."
-  },
-  {
-   "name": "One patch, three ways to drive it",
-   "change": "Velocity on the filter gives a composed riff, random sixteenth steps a restless machine line, and a hand on the knob over held notes the sweep for a build. Give the stepped one short and long notes, or it stays a texture."
-  },
-  {
-   "name": "Raise the sustain",
-   "change": "Same synth, same notes: short gated pulses become a singing lead. Lifts the second half of a part without a new layer."
-  },
-  {
-   "name": "Reverse a whole phrase",
-   "change": "Print all layers together, turn the print round and use it as second version. Loud places swell and get sucked away. Works because key and density stay the same."
-  },
-  {
-   "name": "One filter effect on a copy",
-   "change": "Same notes, other colour, by one effect with character, such as a heavy filter and reverb. The fastest second lead."
-  },
-  {
-   "name": "Three takes by harmony",
-   "change": "Root with octaves, root with fifths, full scale. A crossfade between them is a tension control from open to melodic. Better than three similar takes, whose blend changes nothing."
-  },
-  {
-   "name": "Dry and wet prints of the same cuts",
-   "change": "Two tracks with the same cuts, one with echo. Use one, then the other. The space opens and closes in rhythm."
-  },
-  {
-   "name": "Chaos on a knob",
-   "change": "Put pitch randomness on a second control. At zero the line plays in key, turned up it is alien squelch for fills."
-  },
-  {
-   "name": "Two switchable patterns",
-   "change": "Make two related patterns with the same few notes, accents and slides, and switch between them for a part. On a held note, crossfade two gate patterns, switch the melody off and on, and add extra stabs for tension. Drag the two patterns out as clips if your instrument writes them itself: each can then be edited by hand or played by another sound."
-  },
-  {
-   "name": "Rewrite only the bass",
-   "change": "Copy an earlier section and give it a more driving, melodic bass line. Everything else stays and the track still moves on. Or keep the notes and change only how deep the kick ducks the first one, see bass-line-development."
-  },
-  {
    "name": "Build backwards",
    "change": "Finish the main drop, copy it to the left and take parts away. See build-from-the-peak."
   },
   {
    "name": "Short form first",
-   "change": "A much simpler melody for the intro and small passages, the fuller one for the main build. The listener learns the short form, so the long one feels like growth."
+   "change": "A much simpler melody for the intro and small passages, the fuller one for the main build. The listener learns the short form, so the long one feels like growth. A sparse form may hold back the root until its very last note, the running form ends on a low root."
   },
   {
    "name": "Too much to stack, so put it after",
-   "change": "When a good new part does not fit on top, let the section play the melody first and switch to the new rhythmic sequence as its second half. Contrast at the same energy."
-  },
-  {
-   "name": "Orderly and wild",
-   "change": "Keep the sound. One version is melodic, the other gets a random pitch on every note (up to 24 semitones) and a 50% chance per note. The wild one is the counterpart, not the replacement."
+   "change": "When a good new part does not fit on top, let the section play the melody first and switch to the new rhythmic sequence as its second half. Contrast at the same energy. After a melody a straight groove-only version is the strongest contrast."
   },
   {
    "name": "Same notes, other octaves",
-   "change": "For the break keep chords and note names, change the octave of each note and swap the hard sound for a soft pad."
+   "change": "For the break keep chords and note names, change the octave of each note and swap the hard sound for a soft pad. For a lead an octave up is the cheapest second version of all. Or make three heights: one goes down, one up, one lies much lower."
   },
   {
-   "name": "Top notes in reverse order",
-   "change": "Reverse the order of the top notes, keep low notes and rhythm. The dramatic moment moves, the groove stays. Good for a B part."
+   "name": "Raise the sustain",
+   "change": "Same synth, same notes: short pulses, chopped by volume, become a singing lead when the notes are held at full level. Lifts the second half of a part without a new layer."
   },
   {
-   "name": "Sparse from the accents",
-   "change": "Write the accents first, then lower notes that lead into them, then the pitches. The accents alone are the early version, all of it the late one."
+   "name": "Rewrite only the bass",
+   "change": "Copy an earlier section and give it a more driving, melodic bass line. Everything else stays and the track still moves on. Or keep the notes and change only how deep the kick pushes down the first one, see bass-line-development."
   },
   {
-   "name": "Second lead cut from the first",
-   "change": "Print the lead, mute the original and build only by cutting the copy. You can go wild and always return. Set one after the other they fill the same place in the track, for example with a filter opening from the first into the second. See print-and-cut."
+   "name": "Copy, vary, mirror",
+   "change": "Copy a line, vary the copy, then turn the order of the hits round for the third and bend a few notes. Hold one or two hits longer, so that something breathes. Or reverse only the top notes and keep low notes and rhythm: the dramatic moment moves, the groove stays."
   },
   {
-   "name": "Plain loop and treated twin",
-   "change": "Copy a loop to a second track, cut the copy into hits with an effect on each, leave the other as it was. Then choose for each section which of the two plays. Extreme stacks of effects are for finding ideas. If a line runs long, spread a few of its treated passes between plain ones, levels evened by hand."
+   "name": "Copy of the copy",
+   "change": "In place of four bars that repeat through the drop: copy them, change notes and automation a little, copy that copy, change again, and so on. A casual listener hears one idea, a close one keeps finding differences. Only slight changes, or the idea is lost."
   },
   {
    "name": "Same line, one odd note out",
    "change": "Second pass equal to the first except for one hit or note slightly outside the harmony. The idea is known, the detail is news. The smallest change that makes two rounds out of one."
   },
   {
-   "name": "Two endings",
-   "change": "Print a wash or echo tail twice: cut dead for the bar before a break, fading slowly where the music goes on. Own colours, so you choose by eye. Or give a sung phrase two ends by moving its last notes, once down and once up, and set one after the other."
+   "name": "Reverse a whole phrase",
+   "change": "Print all layers together, turn the print round and use it as second version. Loud places swell and get sucked away. Works because key and density stay the same."
+  },
+  {
+   "name": "Another colour on a copy",
+   "change": "Same notes through one effect with character, such as a heavy filter with reverb. The fastest second lead. Or copy the track, keep notes, envelopes and effects and load other samples tuned to the same root."
   },
   {
    "name": "Raw and filtered lead",
-   "change": "A plain version without filter for gated, full passages, one with a band filter for sweeps. One control can hold both: zero is no filter, the first small turn mixes it in, the rest sweeps. Level the two, or the change is a jump in volume."
+   "change": "A plain version without filter for full passages, one with a filter for sweeps. One control can hold both: zero is no filter, the first small turn mixes it in, the rest sweeps. Level the two, or the change is a jump in volume."
   },
   {
-   "name": "Fast before, slow at the drop",
-   "change": "Print a chopped loop twice: quick and wild for the bars before the drop, with a slower movement rate for the drop itself. One idea in two states, and more room when kick and bass are back."
+   "name": "Second lead cut from the first",
+   "change": "Print the lead, mute the original and build only by cutting the copy. You can go wild and always return. A take with two characters can be split over two tracks, a short stab of the first in the gaps of the second. See print-and-cut."
+  },
+  {
+   "name": "Plain loop and treated twin",
+   "change": "Copy a loop to a second track, cut the copy into hits with an effect on each, leave the other as it was. Then choose for each section which of the two plays. Two tracks with the same cuts, one dry and one with echo, open and close the space in rhythm."
+  },
+  {
+   "name": "Split by gesture",
+   "change": "Hand the notes of one phrase to two similar sounds, slides to one and wobbles to the other. Or give a few scattered notes to a second sound, more in each next copy, until the whole line has changed hands. See call-and-response."
+  },
+  {
+   "name": "Orderly and wild",
+   "change": "Keep the sound. One version is melodic, the other gets a random pitch on every note (up to 24 semitones) and a 50 percent chance per note. The wild one is the counterpart, not the replacement. With the randomness on one control, zero is in key and full is a fill."
+  },
+  {
+   "name": "Three takes by harmony",
+   "change": "Root with octaves, root with fifths, full scale. A crossfade between them is a tension control from open to melodic. Better than three similar takes, whose blend changes nothing."
   },
   {
    "name": "Rhythms in slots",
-   "change": "One plain gate pattern, copied to five more slots, a few steps raised or dropped in each. All share a base, so you can jump between them at any time. The same with a control in four zones: no movement, then three different filter rhythms. The set also works on another sound and gives the second lead."
+   "change": "One plain gate pattern, copied to five more slots, a few steps raised or dropped in each. All share a base, so you can jump between them at any time. For an acid line (squelching, sliding synth) make two related patterns with the same few notes, accents and slides, and switch between them for a part."
   },
   {
-   "name": "Copy of the copy",
-   "change": "Instead of four bars and one curve that repeat through the drop: copy the four bars, change notes and automation a little, copy that copy, change again, and so on. A casual listener hears one idea, a close one keeps finding differences. Only slight changes, or the idea is lost."
+   "name": "Fast before, slow at the drop",
+   "change": "Print a chopped loop twice: quick and wild for the bars before the drop, with slower movement for the drop itself. One idea in two states, and more room when kick and bass are back. Stretching a sixteenth pattern to twice its length gives the same calm twin."
   },
   {
-   "name": "Copy, vary, mirror",
-   "change": "For a line of stabs: copy it, vary the copy, then turn the order of the hits round for the third, and bend a few notes. Hold one or two hits longer so that something breathes. Three that belong together out of one."
-  },
-  {
-   "name": "One sound hands over to another",
-   "change": "Copy the pattern, give a few scattered notes to a second sound, more in each next copy, until the whole line has changed."
-  },
-  {
-   "name": "Same figure in three heights",
-   "change": "One version goes down, one up, one lies much lower. An octave up is the cheapest second version of all."
-  },
-  {
-   "name": "Same chain, other sounds",
-   "change": "Copy the track, keep notes, envelopes and effects and load other samples, or step through other sets tuned to the same root. Related at once."
-  },
-  {
-   "name": "Two halves of one print",
-   "change": "A take with two characters: each on its own track with its own effects, a short stab of the first in the gaps of the second."
-  },
-  {
-   "name": "Half speed",
-   "change": "Stretch a finished sixteenth pattern to twice its length. The same contour now runs at half the pace: a calm second version, or a way to end a phrase, with nothing new written."
-  },
-  {
-   "name": "Effect form and tuned form",
-   "change": "One sound twice: first as a free sweep that ignores the key, later with its movement tied to the played note, so that it fits the harmony. An effect and a tonal part from the same source, good for two halves of a section."
-  },
-  {
-   "name": "Tune and rhythm from two sources",
-   "change": "Let one chance source choose pitches and another only decide on or off. If the tune is good, keep it and work on the rhythm, or the other way round. Or record the take again with the chance on another target, filter in place of pitch: same rhythm, other movement, good to cut between."
+   "name": "Two endings",
+   "change": "Print a wash or an echo tail twice: cut dead for the bar before a break, fading slowly where the music goes on. Or give a sung phrase two ends by moving its last notes, once down and once up, and set one after the other."
   },
   {
    "name": "Flowing and stepped",
-   "change": "Save the sound twice. In the first two filter points drift slowly and smoothly by chance, and overlapped notes glide. In the second the same two jump in time, one on every sixteenth, the other on dotted eighths. One drifts, one drives, and both are clearly one lead."
+   "change": "Save the sound twice. In the first the filter drifts slowly and notes glide. In the second the filter jumps in time, on every sixteenth or on dotted eighths. One drifts, one drives, and both are clearly one lead. In the same way a free sweep that ignores the key can come back later with its movement tied to the played note: first an effect, then a tonal part."
+  },
+  {
+   "name": "Sparse from the accents",
+   "change": "Write the accents first, then lower notes that lead into them, then the pitches. The accents alone are the early version, all of it the late one."
+  },
+  {
+   "name": "Three ways to drive one sound",
+   "change": "Note strength on the filter gives a composed riff, random sixteenth steps a restless machine line, and a hand on the filter over held notes the sweep for a build. Give the stepped one short and long notes, or it stays a texture."
   },
   {
    "name": "Three layers, two moods",
@@ -494,22 +527,15 @@
   }
  ],
  "notes": [
-  "After a passage with the melody, a straight groove-only version is the strongest contrast.",
-  "A sparse form of a melody can hold back the root until its very last note. The running form ends on a low root. Put the first before the build or break and the second after it.",
-  "A phrase of root, fifth, root, third, root, fifth, second with a new tone on each note is enough material. Print it plain, filtered in, with echo, and as a roll of 16 uneven repeats for the build.",
-  "Two sounds that groove but carry no strong melody serve better as B than as the main hook. B also works as a transition, because nothing foreign enters.",
+  "Where to put the harder form: a dense rhythm with little echo is a drop part, three hits in a bar with much echo a background. Two sounds that groove but carry no strong melody serve better as B than as the main hook. B also works as a transition, because nothing foreign enters.",
   "When a part repeats the one before, mute something first and listen. Only then fill the hole with an effect.",
-  "For an answer, strip a copy of the stab down to fewer oscillators and shorter envelopes. Relatives fit each other. See one-sound-many-roles.",
-  "One patch can be a pad on long notes and a riff on short single notes with an odd high one. A dense rhythm with little echo is a drop part, three hits in a bar with much echo a background.",
-  "If both recorded takes of a riff work, use both in different places. See bank-of-variations.",
   "Write a glitched lead rich first, then copy it, give it another colour and take the glitches out for the calm sections. Bare from full is easier than the reverse.",
-  "A player that runs through a loop in order with a little randomness makes a transition from known material that never repeats exactly.",
-  "Even a slow drum part needs two patterns in turn. The quickest second one: run other samples through the same cut pattern.",
-  "Make the change rare: the copy with the altered second half comes every now and then, not on each round.",
-  "Two bass clips, rolling and groovy, over one kick are the largest change that a jam without written sections has.",
-  "Same line in two clips with another rate of chance, plain, random, plain. Print the pass you like.",
-  "For near relatives of a sound let chance change only its movement, or everything by a slight amount. Full chance is for hunting special moments and loses the sound you had settled on.",
-  "A control that turns a one-note rhythm into a melody belongs at 0 or at 100 percent. In between it lands outside the scale. Jump at the edge of a section, never sweep."
+  "Make the change rare: a copy with an altered second half comes every now and then, not on each round. If both recorded takes of a riff work, use both in different places, see bank-of-variations.",
+  "A phrase of root, fifth, root, third, root, fifth, second with a new tone on each note is enough material for four forms: plain, filtered in, with echo, and as a roll of 16 uneven repeats for the build.",
+  "For an answer, strip a copy of the stab down to a thinner sound with shorter notes. Relatives fit each other. See one-sound-many-roles.",
+  "With chance as a source, change one thing at a time: keep the tune and renew the rhythm, or record the take again with the chance on the filter in place of the pitch. For near relatives let chance move everything only by a slight amount. Full chance loses the sound you had settled on.",
+  "A control that turns a one-note rhythm into a melody belongs at 0 or at 100 percent. In between it lands outside the scale. Jump at the edge of a section, never sweep.",
+  "Drums: even a slow drum part needs two patterns in turn. The quickest second one is other samples through the same pattern. A loop read in order with a little chance makes a way out of known material that never repeats exactly. In a jam without written sections two bass clips, rolling and groovy, over one kick are the largest change there is."
  ],
  "related": [
   "variation-over-bars",

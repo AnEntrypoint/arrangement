@@ -52,13 +52,13 @@
      "name": "Safe drop",
      "bars": 16,
      "energy": 9,
-     "does": "Own colour, loops until you leave it. Here you can lengthen, filter and stutter."
+     "does": "Own colour, loops until you leave it. Here you can lengthen, filter and stutter (fast repeats of a tiny piece)."
     },
     {
      "name": "Way out",
      "bars": 16,
      "energy": 4,
-     "does": "Bass gone, one synth loop stays on for the next track. Last row marked."
+     "does": "Lows filtered out of kick and bass, one synth loop stays on for the next track. Last row marked."
     }
    ],
    "parts": [
@@ -209,10 +209,10 @@
  ],
  "steps": [
   "Have ready: a finished mix, its key and tempo. Take listening-room routing out of the file.",
-  "Render four stems in one pass from the finished mix: kick and bass, percussion, synths, effects. In one pass the ducking from the kick stays in every stem. Do not master them. Leave headroom.",
+  "Render four stems in one pass from the finished mix: kick and bass, percussion, synths, effects. In one pass the ducking (parts dip in level at each kick) stays in every stem. Do not master them. Leave headroom.",
   "Cut every stem at the same places, mostly every 16 bars, from the true beat 1. If the track has a pickup of some beats before the first kick, either cut it off or start all stems earlier by the same amount, so that each block keeps its lead-in and its fill. 8, 24, 31 or 32 bars may come up. After an odd block listen where the beat really returns and count from there.",
   "Listen to each loop turn round twice. It is right when you can't hear where it starts. If something enters inside, the repeat takes it away again: let it play once, or cut the loop after the entry.",
-  "Set each block to go on to the next after one pass, so the track plays itself. Put the intro in a group of its own that plays once, and let the last block of the main group jump to its first. Copy each main drop to a row apart from the order, in a colour of its own, without the automatic move: you can jump there, stay and return.",
+  "Set each block to go on to the next after one pass, so the track plays itself. Put the intro in a group of its own that plays once, and let the last block of the main group jump to its first. A row holds the blocks of all stems that start together. Copy each main drop to a row apart from the order, in a colour of its own, without the automatic move: you can jump there, stay and return.",
   "Store the tempo in every row, not only in the first, so that you can jump in anywhere.",
   "Colour by energy: light for quiet, dark for full, white for breaks, one colour only for the safe drops. Mark the last row. Keep a few empty clips as mutes.",
   "Map controls in groups of four in the same order: volume, filter, stutter amount. Set every volume knob so that its top is the planned level.",
@@ -277,7 +277,7 @@
   {
    "name": "Cut of a live equaliser",
    "sweet": "about 32 dB, two in a row",
-   "range": "16 to 48 dB",
+   "range": "24 to 48 dB",
    "below": "part still heard",
    "above": "three or more in a row begin to smear",
    "moves": "",
@@ -317,7 +317,7 @@
    "below": "nothing settles",
    "above": "you are surprised how long it has been",
    "moves": "slow material holds longest, see energy-of-a-set",
-   "basis": "once"
+   "basis": "estimate"
   }
  ],
  "right": [
@@ -391,7 +391,7 @@
   },
   {
    "name": "Breaks where the track has none",
-   "change": "A stutter (fast repeats of a tiny piece) runs all the time on kick and bass, percussion and synths at 0% mix. Bring it in for a few beats. Not on the effects stem, which is busy already."
+   "change": "A stutter runs all the time on kick and bass, percussion and synths at 0% mix. Bring it in for a few beats. Not on the effects stem, which is busy already."
   },
   {
    "name": "Rows that wait for you",

@@ -10,7 +10,7 @@
    "name": "Bass ladder over a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "The rungs and their order are taught, the bar counts are ours. Same 272 bars as on kick-and-bass-over-a-track, percussion-over-a-track and leads-over-a-track.",
+   "text": "The rungs and their order are taught, the bar counts are ours. From light to full: offbeat, one long note halfway between two kicks. Gallop, two short notes on the last two sixteenths (quarters of a beat) before the next kick. Half roll, all three sixteenths after the kick, but the first almost silent, so it still sounds like a gallop. Full roll, all three equally strong. A full roll is flat while every note stays on the root (the key note) and moving when some notes leave it. The chart leaves out the half roll, which can stand in for the gallop. Same 272 bars as on kick-and-bass-over-a-track, percussion-over-a-track and leads-over-a-track.",
    "sections": [
     {
      "name": "Intro",
@@ -40,13 +40,13 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 105 to 112 a dark, filtered hint of the moving line. Bars 113 to 118 the same line through a high-pass filter that sinks. Bars 119 and 120 no bass."
+     "does": "Bars 105 to 112 a dark, filtered hint of the moving line. Bars 113 to 118 the same line through a high-pass filter that sinks. No bass in bars 119 and 120."
     },
     {
      "name": "First drop, bare",
      "bars": 8,
      "energy": 7,
-     "does": "Bars 121 to 128. Flat roll: three sixteenths after each kick, all on the root (the key note)."
+     "does": "Bars 121 to 128. Full roll, flat: three sixteenths after each kick, all on the root."
     },
     {
      "name": "Main part",
@@ -257,7 +257,7 @@
   "Have ready: a kick, one bass sound, the key, and a drum loop to judge against.",
   "Write the richest line first. Take 2 bars with three sixteenths after each kick, all on the root, and cut them into 8 clips of one beat.",
   "Keep one clip flat. In each of the others move one note, at most two: by +1, -2, +2, +3 or +7 semitones or an octave, inside the scale. +1 and -2 are the safest. Leave the first note after the kick on the root.",
-  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority. Keep the flat clip as home: return to it again and again and vary what stands between. To get there fast, lay a row of flat clips with gaps, drop changed ones into the gaps at random, glue, and choose by ear afterwards.",
+  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority. Keep the flat clip as home: return to it again and again and vary what stands between. To get there fast, lay a row of flat clips with gaps, drop changed ones into the gaps at random, join them, and choose by ear afterwards.",
   "Make a true separate copy of the winner, not a linked one, and give it its own colour. Flat and moving stretches can then be seen at a glance.",
   "Work backwards. In the main part replace most changed beats by flat ones. For the second groove keep only the last two sixteenths of each beat, for the first groove one long note between the kicks. Taking away keeps every early change a piece of the later line. Writing forwards you would have to invent more and more.",
   "Lay the ladder: offbeat from bar 33, gallop from bar 65, flat roll on the first drop at bar 121, the moving line in full only from bar 217.",
@@ -272,7 +272,7 @@
    "range": "0:30 to 4:00",
    "below": "the lift is spent early",
    "above": "the track seems not to start",
-   "moves": "sooner in short tracks; bar 121 (3:23) in the chart",
+   "moves": "sooner in short tracks, or by growing it in as in the second chart. Bar 121 (3:23) in the first chart, because it waits for the drop",
    "basis": "once"
   },
   {
@@ -335,7 +335,7 @@
    "range": "80 to 420 ms",
    "below": "heard as two notes",
    "above": "eats into the next bar",
-   "moves": "use it once per phrase at most on a plain offbeat bass it may close every bar",
+   "moves": "once per phrase at most. On a plain offbeat bass it may close every bar",
    "basis": "once"
   },
   {
@@ -423,7 +423,7 @@
   },
   {
    "name": "Half roll and full roll from the same notes",
-   "change": "Change only the ducking. Very deep on the first note after the kick gives the half roll, which leaves the kick room and gallops. Almost none gives the full roll, a wall of sound, whose first note then needs no sub. Switch by section, rewrite nothing."
+   "change": "Change only the ducking. Ducking (the kick pushes the bass down for a moment) that is very deep on the first note after the kick gives the half roll and leaves the kick room. Almost none gives the full roll, a wall of sound, whose first note should then have no sub. Switch by section, rewrite nothing."
   },
   {
    "name": "One note until an event",
@@ -451,7 +451,7 @@
   },
   {
    "name": "Sign-off and new groove",
-   "change": "At the seam let the last bass note bend down an octave, then start a gated line in which every third sixteenth jumps up, with a slide now and then. If the jumps reach so high that the bass sounds like a lead, go back to mostly the root."
+   "change": "At the seam let the last bass note bend down an octave, then start a gated line (level chopped in rhythm) in which every third sixteenth jumps up, with a slide now and then. If the jumps reach so high that the bass sounds like a lead, go back to mostly the root."
   },
   {
    "name": "Second line with slides",

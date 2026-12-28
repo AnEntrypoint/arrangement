@@ -10,7 +10,7 @@
   "Write one goal for the week and two or three for the day. Not \"finish the track\", but \"bass of the last drop\", \"fill at bar 96\".",
   "Put a clock on each job, 30 minutes for most. When it rings, the best version so far is the version.",
   "Fix the form first: missing last drop, missing turn, dragging parts. Then transitions. Then sounds. Then the mix. Give every drop a pass of its own: what hangs over the line, tails, loops or curves, is cut.",
-  "Print each part when it feels right, one at a time. Keep its source muted.",
+  "Print each part (render it to audio) when it feels right, one at a time. Keep its source muted.",
   "Give each remaining sound one yes or no: does it fit. Remove more than you add, see versions-and-deleting.",
   "Judge sounds in the full track. One that is nearly there goes in now. With echo and equaliser around it nobody hears the last bit.",
   "Expect a few sessions on transitions, on different days.",
@@ -96,7 +96,7 @@
    "range": "10 to 100",
    "below": "parts may be missing",
    "above": "a sign that adding has replaced deciding",
-   "moves": "fewer in minimal styles",
+   "moves": "fewer in minimal styles. 20 to 50 while writing, see order-of-work",
    "basis": "estimate"
   },
   {

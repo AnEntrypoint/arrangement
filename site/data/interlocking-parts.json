@@ -28,7 +28,7 @@
      "name": "Stab",
      "bars": 8,
      "energy": 6,
-     "does": "Steps 3, 8 and 11. In every second bar step 11 stays empty."
+     "does": "First stab (short hard chord or note) on steps 3, 8 and 11. In every second bar step 11 stays empty."
     },
     {
      "name": "Second stab",
@@ -40,7 +40,7 @@
      "name": "Squelch in the free place",
      "bars": 8,
      "energy": 8,
-     "does": "Step 16, and step 10 of the bars where 11 is empty."
+     "does": "A squelch (wet, bending filter sound) on step 16, and on step 10 of the bars where 11 is empty."
     },
     {
      "name": "Exception",
@@ -212,7 +212,7 @@
   }
  ],
  "steps": [
-  "Have ready: a finished loop of kick, bass and drums, 1 or 2 bars long, that already works. Fix the swing and the key.",
+  "Have ready: a finished loop of kick, bass and drums, 1 or 2 bars long, that already works. Fix the swing (every second sixteenth a little late) and the key.",
   "Find the open steps. Loop it and listen where it asks for something, mostly where drums are silent or where a bass note jumps up. Press stop at the moment you feel the hit: the cursor stands on that step or one after it. Put the sound there, repeat it later, then try the second one a note higher.",
   "Sing a rhythm for the first part and draw it with a plain sound. Or write the rhythm of all parts as one line and share it out over channels afterwards. Three to five hits a bar are enough. Give it its real sound once it moves.",
   "Copy this pattern to the next track and mute the notes there. They stay visible as taken places. Write the second part only between them.",

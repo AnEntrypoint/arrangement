@@ -3,7 +3,7 @@
  "title": "Linked copies and moving sections",
  "section": "work",
  "summary": "A linked copy is a repeat that changes with its original. A true copy is free. Link what must stay equal across the track, free what should develop, and move whole sections with everything that belongs to them.",
- "choose": "From the moment a loop is spread over more than one section. For a sketch of a few minutes plain copies are enough. When a part will not change any more, printing it is safer, see print-and-cut.",
+ "choose": "From the moment a loop is spread over more than one section. For a sketch of a few minutes plain copies are enough. When a part will not change any more, printing it (rendering it to audio) is safer, see print-and-cut.",
  "why": "Dance tracks are blocks that return after breaks. The listener needs the ground to be the same block each time and one or two things to be new. Links keep the first promise, true copies the second, and the maker sees at once which is which.",
  "layouts": [
   {
@@ -171,7 +171,7 @@
  "steps": [
   "Have ready: one good loop of 4 or 8 bars, tracks named, and about five groups that move as one. Put kick and main bass in groups of their own and both into one.",
   "Take the ducking (sidechain, the kick pushing other sounds down) from the kick group, not from one kick track. A roll or a second kick then ducks the rest with no new routing.",
-  "Draw filter and macro moves inside the clip, so that notes and tone travel together. Make the clip as long as its slowest move.",
+  "Draw filter moves and other control moves inside the clip, so that notes and tone travel together. Make the clip as long as its slowest move.",
   "Lay the first main section. Place linked copies of kick, bass and main percussion in every main section, also on the far side of the breaks.",
   "Before you write a livelier version, make a true copy, give it a new colour and name, and only then change it. Change one thing: a few notes, one sound or one hit.",
   "Turn useful filter moves into automation blocks of their own, and reuse them as you would a clip.",
@@ -295,7 +295,7 @@
  "variants": [
   {
    "name": "Change inside the patch",
-   "change": "One long held note and a patch with switchable patterns. The new section is one automated control. Quicker than writing notes, wins for gated pads and arpeggios."
+   "change": "One long held note and a synth sound with switchable patterns. The new section is one automated control. Quicker than writing notes, wins for gated pads and arpeggios."
   },
   {
    "name": "Shared voice loop",

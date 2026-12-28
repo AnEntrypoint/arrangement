@@ -3,7 +3,7 @@
  "title": "Variation over 2, 4 and 8 bars",
  "section": "motion",
  "summary": "How to keep a loop going for a minute or more without it sounding like a loop: repeat enough to be known, then change one small thing at a place the ear can count.",
- "choose": "Use it on every part that runs longer than about 8 bars. Leave kick and main bass mostly unchanged: they are the floor. If a loop bores after two passes, small changes will not save it. Rewrite the notes, or thin it as density-and-note-length says. If the whole section feels long, the cure is a second form of the part, see two-versions-of-a-part, not more small edits.",
+ "choose": "Use it on every part that runs longer than about 8 bars. Leave kick and main bass mostly unchanged: they are the floor. If a loop bores after two passes, small changes will not save it. Rewrite the notes, or thin it as density-and-note-length says. If the whole section feels long, the cure is a second form of the part, see two-versions-of-a-part, not more small edits. The steps below are the main way. The other ways are sorted by how often they help: take one, not several at once.",
  "why": "A listener learns a pattern in two or three passes and then predicts it. While the prediction holds, the groove feels safe and leaves attention for the other parts. One change after several true passes is heard as an answer. Change in every bar gives nothing to predict.",
  "layouts": [
   {
@@ -16,25 +16,25 @@
      "name": "Plain",
      "bars": 3,
      "energy": 5,
-     "does": "The loop exactly as written, three times."
+     "does": "The loop exactly as written, three times (bars 1 to 3)."
     },
     {
      "name": "Small turn",
      "bars": 1,
      "energy": 6,
-     "does": "Same bar, but one hit in beat 4 comes a sixteenth early, or two notes are moved."
+     "does": "Bar 4. Same bar, but one hit in beat 4 comes a sixteenth (a quarter of a beat) early, or two notes are moved."
     },
     {
      "name": "Plain again",
      "bars": 3,
      "energy": 6,
-     "does": "The loop as written. Only the slow filter has moved on."
+     "does": "Bars 5 to 7. The loop as written. Only the slow filter has moved on."
     },
     {
      "name": "Bigger turn",
      "bars": 1,
      "energy": 7,
-     "does": "Beat 4 gets an octave jump, a reversed hit or a short 1/32 roll that leads into bar 9."
+     "does": "Bar 8. Beat 4 gets an octave jump, a reversed hit or a short roll of 1/32 notes (eight to a beat) that leads into bar 9."
     }
    ],
    "parts": [
@@ -161,9 +161,9 @@
   "Copy it to 8 bars. Leave bars 1 to 3 and 5 to 7 exactly as they are. Then make the altered bar from the loop's own notes, so that it needs no new sound.",
   "In bar 4 change one thing only: move one hit to a place where it is not expected, change two notes, or lift one note by an octave. Keep the change in beats 3 and 4.",
   "In bar 8 make a different and slightly bigger change: an octave, a reversed hit, a doubled hit or a roll of 1/32 notes over the last half beat.",
-  "Go through the velocities (how hard each note is struck). Lower every note that is not an accent by 10 to 30 percent, join a few high ones into slides and let velocity move the filter or the note length as well as the level. Tiny timing differences help too. Keep the accents the same in all plain bars.",
-  "Add one slow movement across all 8 bars, such as a filter that opens a little, so that the plain bars differ in colour. A movement that is not restarted by each note does the same without drawing. If it also lengthens the decay of the quick movement on each note, the line seems to build without new notes. See automation-over-sections.",
-  "Make 3 or 4 such versions of the phrase. Print any random one to audio, so it stays the same on every play, and throw away the weak ones.",
+  "Go through the velocities (how hard each note is struck). Lower every note that is not an accent by 10 to 30 percent, join a few high ones into slides (one note glides into the next) and let velocity move the filter or the note length as well as the level. Tiny timing differences help too. Keep the accents the same in all plain bars.",
+  "Add one slow movement across all 8 bars, such as a filter that opens by 10 to 20 percent of its travel (ours), so that the plain bars differ in colour. A movement that is not restarted by each note does the same without drawing. If it also lengthens the decay (the dying away) of the quick movement on each note, the line seems to build without new notes. See automation-over-sections.",
+  "Make 3 or 4 such versions of the phrase. Print any random one (record it as audio), so it stays the same on every play, and throw away the weak ones.",
   "Lay them out over 32 bars: the plain version first and most often, the wildest once, in the last 4 bars.",
   "Loop each join together with the full track. If a change makes you look up from what you were doing, make it smaller. If you cannot find it while listening, make it larger or drop it."
  ],
@@ -210,7 +210,7 @@
    "range": "2 to 8",
    "below": "the pair is seen through within a minute",
    "above": "no version is known well enough to be missed",
-   "moves": "four to eight states suit a gate, trigger or filter rhythm, where only the rhythm differs. Draw one plain pattern, copy it, change a few steps per copy",
+   "moves": "these are small variants of one phrase. Clearly different forms for other sections are fewer, 2 or 3, see two-versions-of-a-part. Four to eight states suit a gate (a volume chop in rhythm), a trigger or a filter rhythm, where only the rhythm differs",
    "basis": "several"
   },
   {
@@ -224,30 +224,12 @@
   },
   {
    "name": "Chance for extra notes",
-   "sweet": "extras 25 to 50 percent, core notes always",
+   "sweet": "extras 20 to 50 percent, core notes always",
    "range": "extras 5 to 75 percent",
    "below": "they seem like mistakes",
    "above": "they are part of the pattern",
    "moves": "give the chance to extras only, never to the notes that carry the groove",
-   "basis": "once"
-  },
-  {
-   "name": "Random against written bars",
-   "sweet": "1 bar as written, 1 bar shuffled in 1/8 pieces",
-   "range": "1 in 8 to 1 in 2 shuffled",
-   "below": "the odd bar seems a mistake",
-   "above": "the beat is lost",
-   "moves": "larger share only in breaks and fills",
-   "basis": "once"
-  },
-  {
-   "name": "Big stab as a marker",
-   "sweet": "once in 4 bars",
-   "range": "once in 2 to 16 bars",
-   "below": "no longer an event",
-   "above": "no link to the last one",
-   "moves": "a new octave every few bars gives a climb",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Played take instead of pasted copies",
@@ -256,6 +238,24 @@
    "below": "you hear the copy",
    "above": "the playing grows busier and drifts",
    "moves": "percussion, hats, filter rides",
+   "basis": "once"
+  },
+  {
+   "name": "Big stab (a short chord or hit) as a marker",
+   "sweet": "once in 4 bars",
+   "range": "once in 2 to 16 bars",
+   "below": "no longer an event",
+   "above": "no link to the last one",
+   "moves": "a new octave every few bars gives a climb",
+   "basis": "once"
+  },
+  {
+   "name": "Shuffled bar beside a written one, on a drum loop",
+   "sweet": "1 bar as written, then 1 bar with its 1/8 pieces in random order",
+   "range": "1 shuffled bar in 8 to 2 in 3",
+   "below": "the odd bar seems a mistake",
+   "above": "the beat is lost",
+   "moves": "half and half for a break or a few rounds. In a running groove 1 bar in 4 keeps the three quarters plain (ours)",
    "basis": "once"
   }
  ],
@@ -287,7 +287,7 @@
   {
    "hear": "One-note line stays dead whatever you do to the sound",
    "cause": "The notes are the problem",
-   "fix": "Move a few notes up or down an octave before you touch the patch again."
+   "fix": "Move a few notes up or down an octave before you touch the sound again."
   },
   {
    "hear": "Good rhythm, but it falls wrongly on the beat",
@@ -302,138 +302,100 @@
  ],
  "variants": [
   {
-   "name": "Clone, then change one thing",
-   "change": "Loop the phrase twice, make the second pass an independent copy and edit a few notes or swap the closed hat for an open one on the same steps, or for one open hat on every fourth step. Twice the length for little work. A lead once plain and once edited, with filter and echo moving over the pair, is enough for a break."
+   "name": "Copy, then change one thing",
+   "change": "Loop the phrase twice, make the second pass an independent copy and edit a few notes in it. Or swap closed hats for open ones on the same steps, or only every fourth. Twice the length for little work, so start here when you have no plan. A lead once plain and once edited, with filter and echo moving over the pair, is enough for a break."
   },
   {
-   "name": "Change only the velocities",
-   "change": "Set all notes low, raise a few, mute some. Let velocity drive decay, cutoff or the kind of note (soft gives a click, hard a full note). Same notes, new groove. Wins on one-pitch lines: acid, squelch, hats."
+   "name": "Change only how hard notes are struck",
+   "change": "Set all notes low, raise a few, mute some. Let the strength drive the decay, the filter or the kind of note (soft gives a click, hard a full note). Same notes, new groove. Or draw the filter movement for each note, first hit up, the others differently. Wins on one-pitch lines: acid (a squelching, sliding synth line), squelch, hats."
   },
   {
-   "name": "Write the notes first, the rhythm second",
-   "change": "Put a note on every sixteenth with octaves, accents and slides. Then switch steps off while kick and bass play. One melody gives many rhythms and seems to evolve. Wins for acid and arpeggios."
+   "name": "Same rhythm, other start",
+   "change": "Play one small rhythm three times in a bar: on beat 1, on the second sixteenth of beat 2, on the last sixteenth of beat 3. Try this before you write a new idea. With a chopped clip keep the trigger rhythm and move the clip under it by a sixteenth or an eighth: other syllables or hits are caught, so the same rhythm says something else at each repeat."
   },
   {
    "name": "Rotate or shorten the pattern",
-   "change": "Shift a row of 8 gates against an unchanged melody: 8 versions, all on the grid. Or move the loop points: a loop of 3 or 4 steps repeats a small cell, the longer loop opens the whole bar again. Snap both to sixteenths. An unsnapped shift slides out of time. Wins when you like sound and notes and need fills."
+   "change": "Shift a row of 8 gate steps against an unchanged melody: 8 versions, all on the grid. Or move the loop points: a loop of 3 or 4 steps repeats a small cell, the longer loop opens the whole bar again. Snap both to sixteenths, because an unsnapped shift slides out of time. Wins when you like sound and notes and need fills."
   },
   {
-   "name": "One motif over the chords",
-   "change": "Copy a one-bar motif over the progression, shift each copy to the root of its bar, put a part of it an octave up at the phrase end, then correct notes that left the scale."
+   "name": "Write notes first, rhythm second",
+   "change": "Put a note on every sixteenth with octaves, accents and slides. Then switch steps off while kick and bass play. One melody gives many rhythms and seems to evolve. Wins for acid lines and arpeggios (chords played note after note)."
   },
   {
-   "name": "Keep rhythm or tone, change the other",
-   "change": "A new filter, vowel or metal colour on each note makes a tune out of one pitch, and a loop of five notes stops sounding like a loop. Swapping only the filter type is the cheapest variation there is. Or keep the tone and step through other gate shapes while the track plays. The first that fits is often the best. With a gate, ride the length of its short and its long steps: the places stay, the pattern breathes."
+   "name": "Keep the rhythm, change the tone, or the other way round",
+   "change": "A new filter, vowel or metal colour on each note makes a tune out of one pitch, and a loop of five notes stops sounding like a loop. Swapping only the type of filter is the cheapest variation there is. Or keep the tone and step through other gate shapes while the track plays. The first that fits is often the best. Turning a few straight pitch steps into slopes, some steep, some gentle, is a third way."
+  },
+  {
+   "name": "New note in the last pass",
+   "change": "Play a lead figure four times. Let the last pass only climb or only fall and hold one or two scale notes not heard so far. The repeat resolves that tension. For a second half reverse or flip the phrase, or only its notes, or only its rhythm, and snap it to the grid again."
+  },
+  {
+   "name": "Follow the chords, or stay on one",
+   "change": "Copy a one-bar motif over the chord row, shift each copy to the root of its bar, put a part of it an octave up at the phrase end, then correct notes that left the scale. A section that must stay on one chord can go through plain minor, suspended second, suspended fourth and minor seventh. Check each over the bass, see chords-over-a-track."
   },
   {
    "name": "Swap or treat single hits",
-   "change": "When a sequence has looped too long, keep it and replace a few hits with similar sounds or send them through another effect, fine-tune copies, reverse some, start others a little later in the sample, or let one slice play forward, one backward and one as a short loop. Set slice points exactly on the attacks. Wins on drums."
+   "change": "On a drum loop or sequence replace a few hits with similar sounds, tune copies slightly, reverse some or send them through another effect. Quick repeats on a few chosen hits work too: slow ones sound like glitches, very fast ones like a tone. Plain hits stay the majority. Set the cuts exactly on the attacks."
+  },
+  {
+   "name": "Cut on the kick, move by a step",
+   "change": "Slice the printed loop at every kick and move single pieces one sixteenth early or late while it plays. Then slice every 3 or 6 sixteenths instead of 4: the accents run against the kick."
   },
   {
    "name": "Choose between written phrases",
    "change": "Keep several two-beat clips, one rising and one falling, and let chance pick one on each beat. Or let a slow control over tens of bars play pattern 1 several times, then 2, 3 and 4, while a longer layer shifts everything by an octave. Let the first block go round a few times before the next one comes."
   },
   {
-   "name": "A loop that slowly rewrites itself",
-   "change": "On every pass a small share of steps gets a new value and the rest stay. At 0 percent it is fixed, at 100 percent random. Start at 5 to 10 percent (our estimate). Wins in long ambient or minimal stretches."
-  },
-  {
-   "name": "Slow layers of notes instead of edits",
-   "change": "The older goa way: arpeggios and note patterns change gradually over long stretches, with no cuts or effects to hide a static line. See goa-trance."
-  },
-  {
-   "name": "Unheard note in the last pass",
-   "change": "Play a lead figure four times. The last pass only climbs or only falls and holds one or two scale notes not heard so far: tension that the repeat resolves. Reverse or flip the whole phrase for the second half, then snap it to the grid again. Or turn round only the notes, or only the rhythm."
-  },
-  {
-   "name": "Same rhythm, other start inside the bar",
-   "change": "Play one small rhythm three times in a bar: on beat 1, on the second sixteenth of beat 2, on the last sixteenth of beat 3. Try this before writing a new idea."
-  },
-  {
-   "name": "A curve per hit",
-   "change": "Draw the filter or pressure curve inside each note, first hit up, others differently. Or step through several drawn pitch curves, one per note. A count that does not divide the bar comes round later."
+   "name": "Loop that slowly rewrites itself",
+   "change": "On every pass a small share of the steps gets a new value and the rest stay. At 0 percent it is fixed, at 100 percent random. Start at 5 to 10 percent (ours). A pattern heard twice before it renews can be taken for a written one. Wins in long ambient or minimal stretches."
   },
   {
    "name": "Rare visit of the wild form",
-   "change": "One steady version carries the passage and now and then a more chaotic one takes over for a moment. The steady one makes the wild one an event. All the time it is too much. Moving through several forms keeps a lead fresh over a whole track."
-  },
-  {
-   "name": "Same notes, other touch",
-   "change": "Short and hard on the accents, plucked in between, long and smooth for pads, fast repeated bowing for crossings. If a passage lacks bite, shorten the notes before you add drums. For strings and sampled players, see orchestral-writing."
-  },
-  {
-   "name": "Cut on the kick, nudge by a step",
-   "change": "Slice the printed loop at every kick and move single pieces one grid step early or late while it plays. Then slice every 3 or 6 sixteenths instead of 4: the accents run against the kick."
-  },
-  {
-   "name": "One chord, several forms",
-   "change": "A section that must stay on one chord can go through plain minor, suspended second, suspended fourth and minor seventh. Check each over the bass. See chords-over-a-track."
-  },
-  {
-   "name": "Quick repeats on chosen hits",
-   "change": "On breaks and hats replace a few hits by repeats of different speeds: slow ones sound like glitches, very fast ones like a tone. Plain hits stay the majority."
+   "change": "One steady version carries the passage and now and then a more chaotic one takes over for a moment. The steady one makes the wild one an event, all the time it is too much. An old version that lost as main lead is good material for this, or for the way into the new one, see bank-of-variations."
   },
   {
    "name": "Play, hole, new rhythm",
-   "change": "A lead plays about four bars, rests, comes back with another trigger rhythm and filter movement, rests, changes again. Sound and root stay. The hole announces each version."
-  },
-  {
-   "name": "Slide the source under the pattern",
-   "change": "Keep the trigger rhythm and move the chopped clip by a sixteenth or an eighth. Other syllables or hits are caught, so the same rhythm says something else at each repeat."
-  },
-  {
-   "name": "Odd one on the second pass",
-   "change": "Repeat the stretch with one hit swapped for a slightly inharmonic one. See two-versions-of-a-part."
+   "change": "A lead plays about four bars, rests, comes back with another gate rhythm and filter movement, rests, changes again. Sound and root stay. The hole announces each version."
   },
   {
    "name": "Detail in one round only",
-   "change": "Write a drum phrase as two rounds and put the cowbell, the tom or the bell of the hat into only one of them. With details in both it is too full. For a played feel keep to what one drummer could do: rim and snare close together seldom convince."
+   "change": "Write a drum phrase as two rounds and put the cowbell, the tom or the bell of the hat into only one of them. With details in both it is too full. On a melodic part swap one hit in the second round for a slightly inharmonic one."
   },
   {
-   "name": "Two short counts",
-   "change": "Notes on 8 steps, their sound or accent on 5: home after 2.5 bars. See odd-lengths."
+   "name": "Two speeds of movement",
+   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser (a slow sweeping filter effect) that takes 8 bars, or one random value a bar that changes how each note rises and falls. The hits differ along the way though the pattern is the same. A held sound bears three: tone jumps on quarters or sixteenths, a slower movement that sets how deep they go, and a very slow one of about 4 bars that changes the speed of the second."
+  },
+  {
+   "name": "Same notes, other touch",
+   "change": "Short and hard on the accents, plucked in between, long and smooth for pads. Longer and shorter notes on one rhythm are already a variation. If a passage lacks bite, shorten the notes before you add drums. See density-and-note-length, for strings orchestral-writing."
+  },
+  {
+   "name": "A longer or a second count",
+   "change": "A gate or filter pattern of 16 steps gets stale: draw another 16 steps behind it, so the round lasts 2 bars and the first bar stays known. Or let the sound change on another count than the notes, see odd-lengths."
+  },
+  {
+   "name": "Slow layers of notes",
+   "change": "The older goa way: arpeggios and note patterns change gradually over long stretches, with no cuts or effects to hide a static line. See goa-trance."
   },
   {
    "name": "Voices that take turns",
-   "change": "Let the notes of a plucked sequence rotate through eight voices with slightly different brightness, decay and tuning. Every note of the unchanged pattern then sounds a little different, with nothing drawn. The decay is heard most, slow sequences show it best. Wins for lines that run long in the background."
-  },
-  {
-   "name": "Double the movement, keep the first bar",
-   "change": "A gate or filter pattern of 16 steps gets stale: draw another 16 steps behind it. Speed and first bar stay, the held note needs no change, and the round lasts 2 bars."
-  },
-  {
-   "name": "Two time scales",
-   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser that takes 8 bars, a curve of 1 or 2 bars on the dirt, or one random value a bar that stretches or shortens how each note rises and falls. The hits differ along the way though the pattern is the same. For a held sound use three: jumps of tone on quarters or sixteenths, a slower movement that sets how deep they go, and a very slow one, about 4 bars, that changes the speed of the second."
-  },
-  {
-   "name": "Heard twice before it renews",
-   "change": "A pattern made by chance is renewed only after two rounds, on one chosen lane, while the rest stays. Heard twice, a random bar can be taken for a pattern."
+   "change": "Let the notes of a plucked line rotate through eight copies of the sound with slightly different brightness, decay and tuning. Every note of the unchanged pattern then differs a little, with nothing drawn. Wins for slow lines that run long in the background."
   }
  ],
  "notes": [
-  "Split a 32-bar main part into pieces that answer each other, for example 8, 4, 8, 4 and 8 bars (lengths ours): theme, answer, theme with a new end, second answer, theme at its fullest.",
-  "Hand-written arpeggios keep simple but stop sounding like a machine when you shift one note after every fourth cycle, change the grid for a moment or add one note. Or change one note on every round and leave the sound alone.",
-  "For bass, small swaps inside a two-beat cell come first: octaves on notes two and three of one beat, another choice in the next. Add scale notes only after that. Keep flat root bars in the majority. See bass-line-development.",
-  "Give each of the four sixteenths in a beat its own effect, length and lateness. Extra hits get slightly different pitch and sample start, as from a player. Swing single notes instead of the whole pattern.",
-  "Ghost notes (very soft hits between the main ones) work only when their level is just right, and each needs its own level and length. Take one away directly after a main snare, so the snare can ring.",
-  "Pan as an accent: hold the part in the centre, throw a few hits left and right within half a bar, then come back. Put the amount on one control per section. Constant panning is not heard as variation.",
-  "Repeatable random velocities belong to the main lead, because the listener should learn it, live random to side parts.",
-  "A sung phrase cut into words can play a new word on every note, in order, backward or shuffled. See voices-and-samples.",
-  "If an event comes too often, use it every second time and put a variation of the same sound in the other place.",
-  "An old version that lost as main lead is spare material. Use it as the way into the new one or as a rare visitor. See bank-of-variations. One clip of chosen glitch edits, copied and with a few pieces moved, serves every return.",
-  "Swapping only the click of a kick changes its era or style and keeps its weight.",
-  "A part that stays flat: cut the sound in pieces and leave gaps before you add a layer. If the edits keep getting worse, stop. The first version often wins.",
-  "Lock kick and bass before you try random versions: over one steady rhythm changes read as development, not as another track. A simple sound will do if no two segments have quite the same notes.",
-  "Let the send levels of a repeating line wander a little at random: its space changes and nothing is drawn. For textures, not as the normal state.",
-  "Two or three versions and a new order each time go further than a fourth version. If the pattern is a catchy, uneven one play it four times first, then a twist from its own notes, such as a small group of three played twice.",
-  "Place the change where you grow tired in listening through, not where the grid says. For played percussion repair only what disturbs and keep every hit different.",
-  "A plain sound needs notes that change, a sound that moves inside may keep its notes. A start point that shifts a little per note keeps a repeated tune alive.",
-  "Bass glides drawn by hand, range one or two octaves, can differ each time. Automatic ones all have one shape.",
-  "Unwanted variation in the lowest part is a fault: a sub that answers differently on every hit makes bars louder and softer without anyone having decided it. Keep chance for the higher parts, see kick-and-bass-over-a-track.",
-  "A stiff hat: keep the rhythm, give every sixteenth a new small value for how loose or short it is, and a little random pan. A rare reversed hit turns a tick into a sweep.",
-  "Longer and shorter notes on the same rhythm are a variation if the sound bears length: let a falling pitch end lower, or the long note fades into a thin whistle. See density-and-note-length.",
-  "Turn a few straight steps of a pitch pattern into slopes, some steep, some gentle, and leave the others fixed: same rhythm and notes, clearly another version.",
-  "A drum loop that stands still: mix a moving frequency shift very low under it and let that layer dip at each kick and snare. It adds a liquid movement and the attacks stay whole."
+  "Over a whole main part: split 32 bars into pieces that answer each other, for example 8, 4, 8, 4 and 8 bars (lengths ours): theme, answer, theme with a new end, second answer, theme at its fullest.",
+  "Order counts. Two or three versions in a new order each time go further than a fourth version. If the pattern is catchy and uneven, play it four times first, then a twist from its own notes, such as a small group of three played twice.",
+  "Place the change where you grow tired in listening through, not where the grid says. If an event comes too often, use it every second time and put a variation of the same sound in the other place.",
+  "If a part stays flat, cut the sound in pieces and leave gaps before you add a layer. If the edits keep getting worse, stop. The first version often wins.",
+  "Kick and bass: lock them before you try random versions. Over one steady rhythm changes read as development, not as another track. A sub (the deepest bass layer) that answers differently on every hit makes bars louder and softer without anyone having decided it, so keep chance for the higher parts. See kick-and-bass-over-a-track.",
+  "Bass: small swaps inside a two-beat cell come first, such as octaves on notes two and three of one beat and another choice in the next. Add scale notes only after that. Keep flat root bars in the majority. Glides drawn by hand, over one or two octaves, can differ each time, automatic ones all have one shape. See bass-line-development.",
+  "Drums: ghost notes (very soft hits between the main ones) work only when each has its own level and length. Take one away directly after a main snare, so the snare can ring. Let the four sixteenths of a beat differ in length, lateness and effect. Swing single notes, not the whole pattern. Repair in a played take only what disturbs. Swapping only the click of a kick changes its style and keeps its weight.",
+  "Hats: if they are stiff, keep the rhythm and give every sixteenth a slightly different length and a little random side to side movement. A rare reversed hit turns a tick into a sweep.",
+  "Arpeggios stop sounding like a machine when you shift one note after every fourth cycle, change the grid for a moment or add one note. Or change one note on every round and leave the sound alone.",
+  "A plain sound needs notes that change. A sound that moves inside may keep its notes. A start point that shifts a little with each note keeps a repeated sample alive.",
+  "Random strength of the notes should repeat the same way on the main lead, because the listener is meant to learn it. On side parts it may be new every time.",
+  "Side to side as an accent: hold the part in the centre, throw a few hits left and right within half a bar, then come back. Put the amount on one control per section. Constant movement is not heard as variation. A little random change in how much goes to the echo does the same for the space.",
+  "A sung phrase cut into words can play a new word on every note, in order, backward or shuffled. See voices-and-samples. One clip of chosen glitch edits (hard cuts and stutters), copied and with a few pieces moved, serves every return."
  ],
  "related": [
   "two-versions-of-a-part",

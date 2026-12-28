@@ -3,7 +3,7 @@
  "title": "Triplets and other metres",
  "section": "motion",
  "summary": "Three equal parts in a beat, or three beats in a bar, as a change of feel inside or between sections. How to get in and out without breaking the flow.",
- "choose": "For one contrasting part, a short accent in a sixteenth-note groove, a tribal break, or a second stage that keeps its sounds but feels new. Not as the usual breakdown, build, triplet drop and back, which is worn out. If only the accents should wander over a straight beat, odd-lengths is simpler and safer.",
+ "choose": "For one contrasting part, a short accent in a groove of sixteenths (four to a beat), a tribal break, or a second stage that keeps its sounds but feels new. Not as the usual breakdown, build, triplet drop and back, which is worn out. If only the accents should wander over a straight beat, odd-lengths is simpler and safer.",
  "why": "The kick stays, so dancers keep their step, but the space between the kicks is divided in another way. Three notes in a beat are slower and rounder than four. The ear needs a moment to count again, and that moment is either a thrill or a stumble.",
  "layouts": [
   {
@@ -181,7 +181,7 @@
   "Decide which of the two you want. Triplet feel: still four kicks in a bar and 4/4 in the project, only the note grid is set to 1/8 triplets, 12 in a bar. 3/4: three kicks in a bar, so every loop comes round sooner. Triplet feel is the usual choice in psytrance.",
   "Write the triplet bass: kick on the beat, then two equal notes (at 145 a beat is 0.41 s, each part 0.14 s). Shorten the notes until the kick is clean.",
   "Move the melody to the new grid with the same notes in the same order.",
-  "Set every gate, stepped filter and echo in this part to threes: 6 or 12 steps, echo of an eighth or an eighth triplet.",
+  "Set every gate (a volume chop in rhythm), stepped filter and echo in this part to threes: 6 or 12 steps, echo of an eighth or an eighth triplet.",
   "Make the bridge. For 2 to 4 bars thin the bass and let percussion or a gated held note bring the new count in quietly.",
   "Hold the triplet part for 8 or 16 bars, no more on the first try.",
   "Go back on beat 1 without a build or a warning, so that the straight bass lands as a blow, and let the melody run through on the straight steps. Check the four bars around each edge in a loop."
@@ -211,7 +211,7 @@
    "range": "1 or 2",
    "below": "no triplet heard",
    "above": "3 is the straight rolling bass again",
-   "moves": "",
+   "moves": "1, halfway, serves for the bridge",
    "basis": "once"
   },
   {
@@ -220,7 +220,7 @@
    "range": "3 to 24, multiples of three",
    "below": "slow pulse",
    "above": "a buzz. 8 or 16 fight the bass",
-   "moves": "",
+   "moves": "6 for a calm part, 12 for a driving one",
    "basis": "several"
   },
   {
@@ -251,7 +251,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Heavy kick with sub in 3/4",
+   "name": "Heavy kick with sub (the deepest bass) in 3/4",
    "sweet": "the first beat of every 2nd or 4th bar",
    "range": "every bar to every 8th",
    "below": "a waltz",
@@ -337,7 +337,7 @@
   },
   {
    "name": "Pattern with bent time",
-   "change": "If the number of rows per beat changes inside a pattern the rhythm speeds up and slows down. A steady beat on top hardly works. Silence the drums, print the loop, lengthen or shorten it until it lands on the beat, and use it as the theme of a track."
+   "change": "If the number of rows per beat changes inside a pattern the rhythm speeds up and slows down. A steady beat on top hardly works. Silence the drums, print the loop (record it as audio), lengthen or shorten it until it lands on the beat, and use it as the theme of a track."
   }
  ],
  "notes": [

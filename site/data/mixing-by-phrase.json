@@ -298,13 +298,13 @@
   "Loop the last 8 bars of kick and bass of A at once. Now you have as much time as you need.",
   "Raise B's fader over 8 bars, then exchange the mids over 16 bars, one up while the other goes down.",
   "On beat 1 of a drop or break swap the lows with one short move, out here and in there.",
-  "Take A away within 8 to 16 bars, before B's next big moment. Reset all controls.",
+  "Take what is left of A away within 8 to 16 bars, before B's next big moment. Reset all controls.",
   "If it doesn't work, stay in the loop, take B out and try at the next phrase. Practise fixed pairs at home."
  ],
  "settings": [
   {
    "name": "Whole blend",
-   "sweet": "48 bars (81 s at 142)",
+   "sweet": "32 to 48 bars (54 to 81 s at 142)",
    "range": "a cut on beat 1 to 128 bars",
    "below": "reads as a cut, fine between contrasting tracks",
    "above": "two tracks blur, neither is heard",
@@ -351,8 +351,8 @@
    "name": "Mids of the incoming track at its start",
    "sweet": "12 dB down",
    "range": "6 to 24 dB down",
-   "below": "more than 24 dB down it is only hats, and its entry later is sudden",
-   "above": "it takes over too early",
+   "below": "it takes over too early",
+   "above": "only its hats are heard, and its later entry is sudden",
    "moves": "",
    "basis": "estimate"
   },
@@ -389,7 +389,7 @@
    "range": "4 to 16 bars",
    "below": "its remains cover the build",
    "above": "plain beat goes on too long",
-   "moves": "",
+   "moves": "for a build that must be heard whole, as in the second layout. Bare kick and bass of the old track may run on up to the drop, as in the first",
    "basis": "estimate"
   },
   {

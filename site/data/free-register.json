@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 120. Lows go, bed returns. By bar 113 thin the low middle, since the lead comes next."
+     "does": "Bars 97 to 120. Kick and bass go, one low held note and the bed return. By bar 113 thin the low middle, since the lead comes next."
     },
     {
      "name": "First drop, bare",
@@ -207,7 +207,7 @@
      "name": "Last touch",
      "bars": 8,
      "energy": 8,
-     "does": "Two high notes on the last sixteenth (a quarter of a beat) of every bar."
+     "does": "Two high notes together on the last sixteenth (a quarter of a beat) of every bar."
     }
    ],
    "parts": [
@@ -261,8 +261,8 @@
   "If a part adds nothing, for example a deep line under a full bass, try it one octave higher before you throw it away.",
   "Listen to the 8 or 16 bars where something is missing. Say in words what they lack, such as a rhythmic, high, thin lead. Only then look for the sound.",
   "Before the new part comes in, ask whether a running part must stop or can simply be faded by 3 to 6 dB. Thin its low middle over the 4 bars before the entry.",
-  "Fill in this order: middle, high, low above the bass, very high. Give each new part another tone as well, and start it on sixteenths that are free. Another good order: one middle synth, a voice or gated texture, wide pads, percussion on top. Try sounds until one lands in the free place by itself.",
-  "Make the last part of a full loop the simplest: two notes on the last sixteenth of beat 4, leaning into the next bar.",
+  "Over the whole track fill from the bottom upward, kick and bass first. For the parts above the bass take this order: middle, high, low just above the bass, very high. Give each new part another tone as well, and start it on sixteenths that are free. Another good order: one middle synth, a voice or gated texture, wide pads, percussion on top. Try sounds until one lands in the free place by itself.",
+  "Make the last part of a full loop the simplest: two notes struck together on the last sixteenth of beat 4, leaning into the next bar.",
   "Check the first 8 bars of every drop. A lead that starts low there takes force from kick and bass. Start it an octave higher or cut its lows.",
   "Mute every part once alone. Each must be missed when it goes and make sense when it plays alone."
  ],
@@ -332,7 +332,7 @@
   },
   {
    "name": "Last part in a dense loop",
-   "sweet": "2 notes a bar, on the last sixteenth",
+   "sweet": "2 notes together once a bar, on the last sixteenth",
    "range": "1 to 4 notes a bar",
    "below": "nothing marks the end of the bar",
    "above": "it becomes one more riff",

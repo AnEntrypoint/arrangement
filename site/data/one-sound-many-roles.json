@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 120. The tail of one chord, printed alone, is the bed. Reversed, it rises in bars 117 to 120."
+     "does": "Bars 97 to 120. The tail of one chord, printed alone, is the bed. Reversed, it rises in bars 117 to 119 and stops for the gap in bar 120."
     },
     {
      "name": "First drop, bare",
@@ -64,7 +64,7 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. Role 4, sweep: the tail with a rising filter."
+     "does": "Bars 193 to 208. Role 4, sweep: the tail with a rising filter, cut at bar 208."
     },
     {
      "name": "Second drop, bare",
@@ -244,7 +244,7 @@
   "Make the answer: copy the patch, remove the extra oscillators, shorten the notes, thin to 2 or 3 hits a bar.",
   "Make the background: the same riff with only three hits in a longer bar and much more echo feedback.",
   "Make the joins from it before you arrange: reversed tail or note that swells into the drop, one sliced fill, one long echo, one low hit.",
-  "Fill the plan with these only. Two neighbouring sections never use the same role.",
+  "Fill the plan with these only. Two neighbouring sections with a full beat never use the same role.",
   "Show the plain form in the intro or the first 32 bars, and again in the main break. The strange forms come between and after.",
   "Only when the plan is full, listen for a place that needs a new sound, and add one."
  ],
@@ -399,7 +399,7 @@
   },
   {
    "name": "Rhythm turns into harmony",
-   "change": "Send a percussive part through a resonator tuned to notes of the key plus a large reverb. Draw effect and reverb amount up over the bars into the break: the drop pattern becomes its chords. Print it, keep the dry one for the other parts."
+   "change": "Send a percussive part through a resonator (a very short echo that rings on a note) tuned to notes of the key plus a large reverb. Draw effect and reverb amount up over the bars into the break: the drop pattern becomes its chords. Print it, keep the dry one for the other parts."
   },
   {
    "name": "Atmosphere, rise, rhythm",

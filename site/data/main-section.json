@@ -321,12 +321,12 @@
   },
   {
    "name": "Entry of the lead after the drop",
-   "sweet": "8 bars later (13.5 s at 142)",
+   "sweet": "2 to 8 bars later (3.4 to 13.5 s at 142), 8 in the shared plan",
    "range": "0 to 16 bars",
    "below": "the groove has no moment of its own",
    "above": "people wonder what it was for",
-   "moves": "see after-the-drop",
-   "basis": "estimate"
+   "moves": "2 when the track should push on, a full pass of the groove at major drops. See after-the-drop",
+   "basis": "several"
   },
   {
    "name": "Share of all main parts in the track",
@@ -379,12 +379,17 @@
    "hear": "Long leads stand like a wall",
    "cause": "no movement inside a bar",
    "fix": "slow filter drift or panning over one bar"
+  },
+  {
+   "hear": "It sounds like every other track of its kind",
+   "cause": "kick, bass and usual sounds are shared by the whole style, and the one thing of its own is not in yet",
+   "fix": "plan one standout per track: a tune, one odd sound or a solo. Do not judge identity on the bare arrangement, and leave the rest plain, since likeness brings on the trance"
   }
  ],
  "variants": [
   {
    "name": "New bass, same rest",
-   "change": "Copy an earlier section and rewrite only the bass notes into a more melodic, driving line. The track moves on without a new sound. Wins when the first groove is already strong."
+   "change": "Copy an earlier section and rewrite only the bass notes into a more melodic, driving line. The track moves on without a new sound, and since all else is known, the bass alone tells that the main part has begun. Edit the copy, never the original. Wins when the first groove is already strong."
   },
   {
    "name": "Plain bass first, lively bass later",
@@ -405,6 +410,14 @@
   {
    "name": "Quick stop before the next section",
    "change": "After a slow way down and a short climb, stop everything for 2 beats where the drop is due, then go on. Makes a second main part follow without a long break."
+  },
+  {
+   "name": "Plain drums and a loop with character",
+   "change": "Snare and open hat stay simple as a frame. A second group of short, digital sounds, up to eight, is drawn over the running kick and bass. Shorten the loop until it gallops and shift it until it fits. Double it, change the second half, and bring it in from coarse to clean. It comes, goes and varies while the frame stays."
+  },
+  {
+   "name": "Theme in two stages",
+   "change": "Before the break the theme with few notes, its root held back to the last one. After it the same theme with the gaps filled. See second-half."
   }
  ],
  "notes": [

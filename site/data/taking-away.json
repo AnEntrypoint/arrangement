@@ -319,7 +319,7 @@
   "Pads: slice the atmosphere every 8 bars and mute slices. Fade it out over 4 to 8 bars after a drop, bring it back in the last 8 bars before the next.",
   "Before a drop take the bass out for the last 2 bars, longer before the main one. Before a break take bass out first, percussion 2 to 4 bars later.",
   "When a section comes back, mute 1 to 3 of its parts first, listen to what is left, then fill the hole with one effect.",
-  "At the end of each section leave the busiest part out for the last 2 bars, so that tension can fall before it rises again."
+  "Ask at the end of each section whether a lift or a rest comes next. Before a rest leave the busiest part out for the last 2 bars, so that tension falls. Not every end wants a fill."
  ],
  "settings": [
   {
@@ -479,6 +479,22 @@
   {
    "name": "Bare late groove",
    "change": "After a dense part, rolling bass and one small sound at the phrase end is enough to go on for 8 to 16 bars."
+  },
+  {
+   "name": "Loop that turns into an echo",
+   "change": "Shorten the loop of a lead from a full bar to 6 sixteenths while a filter closes. If the echoes of the track run in dotted quarters, the played notes pass for an echo that dies. With dotted eighths take 3 sixteenths. The return of the full bar then feels like the real thing."
+  },
+  {
+   "name": "Cut up before you add",
+   "change": "A dull part near the end: slice the sound that is there and leave gaps before you lay another on top. It gains rhythm and the section gets no fuller."
+  },
+  {
+   "name": "Tiny holes in the bar",
+   "change": "Take out the first closed hat of every bar: beat 1 then belongs to kick and bass and feels heavier. Or cut the last bit of the bar, so that the loop takes a breath and the next beat 1 is felt again."
+  },
+  {
+   "name": "Down to three inside the track",
+   "change": "Bass, percussion and one soft synth stay, all else leaves for 8 to 16 bars. Groove and harmony go on, density falls. It is also the place to judge the bass."
   }
  ],
  "notes": [

@@ -397,6 +397,129 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Short song out of one pattern",
+   "tempo": 126,
+   "basis": "estimate",
+   "text": "Taught: the order, the muting, three plain passes and a fill, and the middle and end made from the intro. A pattern of 2 bars and the tempo are ours. 26 bars last 50 seconds. Double every block for a longer piece.",
+   "sections": [
+    {
+     "name": "Intro, tone",
+     "bars": 2,
+     "energy": 2,
+     "does": "Copy of the full pattern with drums, break and bass muted. Stab and extras are left."
+    },
+    {
+     "name": "Intro, weight",
+     "bars": 2,
+     "energy": 4,
+     "does": "The same with the bass back."
+    },
+    {
+     "name": "Main",
+     "bars": 6,
+     "energy": 8,
+     "does": "The full pattern three times, unchanged."
+    },
+    {
+     "name": "Fill",
+     "bars": 2,
+     "energy": 7,
+     "does": "The first 6 steps repeated to the end, some parts out."
+    },
+    {
+     "name": "Rest",
+     "bars": 4,
+     "energy": 3,
+     "does": "Both intro patterns again."
+    },
+    {
+     "name": "Main again",
+     "bars": 6,
+     "energy": 8,
+     "does": "Three plain passes."
+    },
+    {
+     "name": "Fill",
+     "bars": 2,
+     "energy": 7,
+     "does": "As before."
+    },
+    {
+     "name": "Ending",
+     "bars": 2,
+     "energy": 2,
+     "does": "The first intro pattern once more."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and snare",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      0,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Break and hats",
+     "on": [
+      0,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sub bass",
+     "on": [
+      0,
+      2,
+      3,
+      1,
+      1,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Stab",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Extra sample",
+     "on": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
   }
  ],
  "steps": [
@@ -563,6 +686,14 @@
   {
    "name": "A slice as effect",
    "change": "Hold one slice and repeat it at 1/32, or stretch it in tiny synced pieces, for half a beat to 1 beat."
+  },
+  {
+   "name": "Ghost notes and quick repeats",
+   "change": "Copy the main snare to weak steps, softer and shorter, each with its own level. The levels decide, so spend the time there. On break and hats replace a few hits by repeats: slow ones sound like glitches, very fast ones like a tone. The plain hits must stay the majority."
+  },
+  {
+   "name": "Growth without more parts",
+   "change": "For a played kit, kick and snare stay simple. Hats in even eighths, then an accent on every third hat, then sixteenths with every second one softer. Double the loop, shift the snare and bring it back. Move the soft hits from hat to snare, delete those right after the main snare, and give single hits to toms. The richest form suits a break."
   }
  ],
  "notes": [
@@ -570,7 +701,8 @@
   "A free value on each slice (length, echo, distortion) gives variation without new notes.",
   "The melody can be written and printed once, then played a second time by another sound. That is enough for two halves of a main part.",
   "Playing slices an octave higher on the map plays other slices, not a higher pitch. Useful for quick variations.",
-  "The strong points of drum fills stand on fills and drum-rolls."
+  "The strong points of drum fills stand on fills and drum-rolls.",
+  "Order that fills the loop: kick, snare, soft extra snares, fast hats with cuts, sliced break, stab in the empty steps with its lows cut, sub under the notes of the stab, one or two odd samples. Then main pattern, fill, group of four, intro by muting, and the form by reordering."
  ],
  "related": [
   "percussion-over-a-track",

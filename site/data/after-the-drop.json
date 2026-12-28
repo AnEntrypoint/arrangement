@@ -295,19 +295,19 @@
   "In the first 8 bars mute everything but kick, bass, one hat and one dark atmosphere.",
   "Let the lead of the break die: cut it on the first kick, put a piece of about 1 beat on a copy with an echo, turn the feedback up until it nearly runs away, then pull it back within 2 bars.",
   "Write the order of return, one part a time, most important first: lead or hook from bar 9, percussion loop from bar 17, second idea from bar 25. Keep one prepared layer for the second half of the section or the second drop.",
-  "Break the raster: move one of these entries to beat 3, one a bar later, and let one passage of 8 bars pass with only a change in what plays (a filter, an answer) and nothing new.",
+  "Break the raster, because a new thing on beat 1 of every loop is what makes a track dull. Move one of these entries to beat 3, one a bar later, and let one passage of 8 bars pass with only a change in what plays (a filter, an answer) and nothing new.",
   "After the fullest 8 bars go down for 4 to 8: open hat and one synth out. Only then the next part or the next build.",
   "Listen from the drop to the end of the section. Mark the place where you stop waiting for something. There the next thing has to come, or a part has to go."
  ],
  "settings": [
   {
    "name": "Kick and bass alone",
-   "sweet": "8 bars (13.5 s at 142)",
-   "range": "4 to 16 bars, 32 in minimal styles",
+   "sweet": "2 to 8 bars (3.4 to 13.5 s at 142), 8 in the shared plan",
+   "range": "2 to 16 bars, 32 in minimal styles",
    "below": "the hit is covered at once",
    "above": "the drop feels unfinished",
-   "moves": "shorter when the section is short",
-   "basis": "estimate"
+   "moves": "shorter when the section is short or the track should push on",
+   "basis": "several"
   },
   {
    "name": "Time until the section is full",
@@ -397,7 +397,7 @@
   },
   {
    "hear": "The groove never settles",
-   "cause": "the lead enters after 1 or 2 bars",
+   "cause": "the lead enters after a bar or less",
    "fix": "let kick and bass go round once first"
   },
   {

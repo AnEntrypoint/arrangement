@@ -302,7 +302,7 @@
   "Mark where the loop tires, usually the end of the second or fourth 8 bar phrase. Put the stop in the last beat or last bar before the new phrase, not at its start.",
   "Choose the size by the weight of the place. Inside a section: 1 or 2 beats. Between sections: 1 to 2 bars. Before a main drop or as a late reset: 2 to 8 bars.",
   "Cut kick and bass out, for more effect the percussion too. Cut in the printed file with a fade of a few milliseconds, so that nothing clicks and no layer is forgotten.",
-  "Fill the hole with one thing: a bass slide in one beat, a stutter in two, two snippets in a bar (one swept up, one down). Put a splash where a stop of a bar or more begins.",
+  "Fill the hole with one thing: a bass slide in one beat, a stutter in two, two snippets in a bar (one swept up, one down). Make the slide from a copy of the bass already playing, simplified: one steady tone, no filter pluck, no noise, no ducking, because no kick is there. Put a splash where a stop of a bar or more begins.",
   "Make the next stop another length and another filling. One beat, then two, then a bar.",
   "Keep the big gestures away. A single large cinematic drum hit is right in the main break and too much in a reset.",
   "Bring the groove back on beat 1 with one small change: a varied bass note, a new hat, a new answer.",
@@ -427,6 +427,11 @@
    "hear": "Events in the mini break kill each other",
    "cause": "lead hit and phrase overlap",
    "fix": "let the first die out before the second starts"
+  },
+  {
+   "hear": "The echo runs away and covers the return",
+   "cause": "feedback was turned up for the stop and never came down",
+   "fix": "draw it back to its old value inside the stop, before the groove returns"
   }
  ],
  "variants": [
@@ -465,6 +470,10 @@
   {
    "name": "The bass waits for it",
    "change": "Hold the bass on one note until a stop with a drum roll and give it its movement only afterwards. The reset turns a small change into an event."
+  },
+  {
+   "name": "Melody notes across a drum break",
+   "change": "A break of drums and effects loses the key. Play a few notes of the melody just before it and let an echo in dotted quarters (0.63 s at 142) carry them across. The repeats fall off the beat and make a rhythm of their own against the drums. Good as long as they still say something before the drop."
   }
  ],
  "notes": [
@@ -473,7 +482,8 @@
   "Strong effects need not be saved for the main build. As short accents in small breaks they keep repeats from sounding like repeats.",
   "A small break can also stand a little before the large one, with one kick in reverb or an echoed word, as first sign of it.",
   "Count the rests before you add one. An intro of a minute and a break of a minute are already two.",
-  "Material of the intro in a mini break ties the end of the track to its start."
+  "Material of the intro in a mini break ties the end of the track to its start.",
+  "More of these stops towards the climax make the track feel faster at the same tempo, see energy-curve. A slide longer than a beat tends to drag. Past two beats the stop is a break of its own."
  ],
  "related": [
   "breakdowns",

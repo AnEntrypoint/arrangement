@@ -251,10 +251,10 @@
   "Have ready: a section that loops, with every part on its own track.",
   "Name the job of each part: beat, low end, rhythm above it, held harmony, main line, small effects. Two parts with the same job at the same time: one goes.",
   "Mark the one main element of the block. Mute everything else, then bring parts back one at a time. Keep a part only if you miss it when it is muted again.",
-  "Look for an empty job before you add. Ask: is low end there, middle, height, width, rhythm, harmony, a line that tells something? Add only for the job that is missing.",
+  "Look for an empty job before you add. Ask: is low end there, middle, height, width, rhythm, harmony, a line that tells something? Add only for the job that is missing. Say it in plain words first, such as an arpeggio, pure tone, high register, and look for the sound after that.",
   "If all are there, do not add. Change what plays: gate rhythm, filter, send to echo or reverb, a rest, a cut.",
   "Make room first. Fade, mute or thin one running part before a new one comes in.",
-  "If the last addition must go into a full loop, find the hole first. Write one or two notes for that hole, in a register (height) where nothing plays, for example on the last sixteenth (a quarter of a beat) of the bar.",
+  "If the last addition must go into a full loop, find the hole first. Write one or two notes for that hole, in a register (height) where nothing plays (a deep line can vanish where the same notes an octave up are heard at once), for example on the last sixteenth (a quarter of a beat) of the bar.",
   "If a good new part does not fit, put it after: 16 bars with the melody, then 16 bars with the new sequence in its place.",
   "Keep muted versions in their group as a store. More muted than sounding tracks is normal while you work, see versions-and-deleting.",
   "When the section tells its story and nothing is missing, close it with a short effect. The next idea, for example a new lead, opens the next section."
@@ -417,6 +417,14 @@
   {
    "name": "Four jobs under two hands",
    "change": "Percussion, low pulse on the root, held pad, one moving lead. Only the pad plays chords, the low pulse one note at a time, drums ignore the key. One player can then carry the whole arrangement."
+  },
+  {
+   "name": "One bass as the whole point",
+   "change": "In very minimal styles the bass sound is the front of the track. Put the work into it and let kick and percussion only support it. If it cannot hold a listener alone, more layers are the wrong cure. See psytech-and-minimal."
+  },
+  {
+   "name": "One stab instead of a phrase",
+   "change": "For the last melodic layer take one stab out of a phrase or loop and repeat only that. A whole loop competes with bass and pad, a stab is an accent. One or two such parts are enough."
   }
  ],
  "notes": [

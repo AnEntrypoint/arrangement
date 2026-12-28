@@ -373,6 +373,14 @@
   {
    "name": "Leave it alone",
    "change": "When a loop with delay has become a texture you love, let it run for minutes and only listen. In slow music this can be the section."
+  },
+  {
+   "name": "Shown, taken, returned",
+   "change": "Play the full figure before the drop, drop into a plain one, build back to the full one. If listeners ask for more notes after the drop, it works. Never shown, the plain drop is only plain. Never returned, the wish stays open. Layout on taking-away."
+  },
+  {
+   "name": "Off and back",
+   "change": "Double the loop, move the snare off its place for part of it and let it snap back into the straight beat. The pair is what works: always off, and the reference is lost. Good for snares and other sounds, seldom for the kick in dance music."
   }
  ],
  "notes": [

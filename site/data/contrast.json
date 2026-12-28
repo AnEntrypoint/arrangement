@@ -265,7 +265,7 @@
  ],
  "steps": [
   "Have ready: at least two sections that work alone, and a marker at every border.",
-  "Write one line per section with six words for it: tune or rhythm, bass moving or still, thick or thin, wide or narrow, clean or rough, sound natural or electronic.",
+  "Write one line per section with six words for it: tune or rhythm, bass moving or still, thick or thin, wide or narrow, clean or rough, sound natural or electronic. If all lines say the same, for example rhythm everywhere, the missing kind is your next job. Name it before you add any sound.",
   "Look at each border. If fewer than two of the six words change, choose two to change. If all six change, bring one back so that the parts still belong together.",
   "After a dense or chaotic section place something large, plain and tuneful. After a tune of 16 bars or more place 8 bars of groove alone.",
   "Before a calm break that follows a melodic part put 4 to 8 bars of pure rhythm, so that calm does not follow calm.",
@@ -457,12 +457,24 @@
   {
    "name": "Rare plain guest",
    "change": "When all parts are complex, tuned and saturated, add a plain sine blip at a random pitch, only now and then. Rare and simple beats one more rich layer."
+  },
+  {
+   "name": "Sweet in small doses",
+   "change": "For a floor that finds tunes cheesy: a dry groove with hardly any tune, a very melodic build, at once the dry groove again, later once more. Because the rest is dry, the build may go further than a whole track could."
+  },
+  {
+   "name": "Denser after the rest",
+   "change": "Put the step from the plain to the running form of a theme across a break or build, not into the middle of a section. The ear is cleared, the known theme returns with more notes, and no new sound or chord is needed."
+  },
+  {
+   "name": "Straight here, broken there",
+   "change": "The same kick and snare serve two sections: straight in the main part, strongly shifted with soft extra hits in the break. The return to the steady kick is then felt more."
   }
  ],
  "notes": [
   "A still section is the place for experiments: nothing laid over it can clash with a chord change. A moving section carries tune, a still one carries sounds.",
   "If most lines are arpeggios (chords played note by note), make one section of free sweeps only.",
-  "A new element that comes too early goes to a later section, not into the bin.",
+  "A new element that comes too early goes to a later section, not into the bin. Try each new idea over the main groove and in the break before you judge it: a part of another style that disturbs the groove may be right for the breaks alone.",
   "One slightly wrong or loose part in an exact mix gets attention without more level.",
   "Something from outside the style can refresh it, such as a straight techno loop in psytrance.",
   "Sounds of one family, such as wooden flutes and reeds, give a theme at once. What counts is what a sound makes people think of. See one-palette.",

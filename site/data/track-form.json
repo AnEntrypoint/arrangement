@@ -473,6 +473,11 @@
    "hear": "The intro does not fit in front",
    "cause": "main part placed too early",
    "fix": "move everything right by whole blocks of 8 bars"
+  },
+  {
+   "hear": "Too quick from one full section into the next",
+   "cause": "no rest between the first groove and the main part",
+   "fix": "after the first section a small tension and release, then a real break with a build, and only then the main part. Play it again a week later: what feels hurried then is hurried"
   }
  ],
  "variants": [
@@ -507,6 +512,18 @@
   {
    "name": "Very short piece",
    "change": "One printed loop with bass, pads and texture plus a beat up to the drop. At the drop it splits: bass, pads and tune become separate parts and the beat changes."
+  },
+  {
+   "name": "Equal blocks",
+   "change": "32 bars, break, 32 bars, break and so on. The safest default for dance music, and bass and drums can come back as linked copies. Shrink the late blocks if it feels even, see section-lengths."
+  },
+  {
+   "name": "Nine minutes with two ways in",
+   "change": "Intro, first kick and bass, a first drop of its own, a short release, first section, a few echoed hits of the later lead. Break: kick in reverb, plain arpeggio, then its melodic form as a wide build. Groove without the melody, a break of rhythm only with one echoed fragment across it, a second break with a long echo lead, then the big drop. The kick and bass pattern changes only after that last build. A DJ can enter at bar 1 or at the first section. Wins for long club versions. The order is taught, lengths are not."
+  },
+  {
+   "name": "Song from one pattern",
+   "change": "For short pieces: a full pattern three times plus a fill, an intro made by muting it, the intro again as rest in the middle, the full four again, the first intro pattern as ending. Worked layout on breakbeat-and-jungle."
   }
  ],
  "notes": [
@@ -515,7 +532,8 @@
   "One sound of the intro should return several times, for example a deep slow hit. A theme may come back in small pieces first and whole later, and not on the first beat of the drop.",
   "A lead can wait until the second pass after a drop. A version that lost as main lead can be the way into it, or a visitor now and then.",
   "A pulse in the intro that speeds up and slows down can lock to the beat between the kicks and so become the groove.",
-  "The 3 minute mark is a habit that helps a first track sound intended. It is no law. For other tempos see section-lengths."
+  "The 3 minute mark is a habit that helps a first track sound intended. It is no law. For other tempos see section-lengths.",
+  "Sort finished loops by what they lead to (driving, melodic, strange, empty), not by the order in which you made them. A spacey, odd sound is no hook, but at the end of a half it prepares the break, because the ear is already in open space."
  ],
  "related": [
   "breakdowns",

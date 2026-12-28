@@ -263,9 +263,9 @@
   "Lay one bed in the key under the whole intro. If it is full by itself, add only events. If you need growth after 8 to 16 bars, copy the clip and add higher notes before you add another sound.",
   "Add one low held root note, about C2, until kick and bass start. Pieces of the main part have had their lows removed, so without it the intro has a hole at the bottom. Let it bend down in the last 1 or 2 bars.",
   "Choose one playable theme sound from one family (all wind, all plucked, all metal). Slow, low, in the reverb of the first hit.",
-  "Cut 1 to 3 hits out of the main lead, filter them and wash them in reverb. Whole phrases spend the interest: see hinting-at-the-hook.",
+  "Cut 1 to 3 hits out of the main lead, filter them and wash them in reverb. Whole phrases spend the interest: see hinting-at-the-hook. Turn the low-pass by hand, record several takes and join the best into one clip that fits every later copy of the lead. Keep this filter apart from any drive, so that it opens cleanly.",
   "Let one noise source run through the intro at level zero. Draw brightness and volume: up and down on the first hit for a splash, a slow rise of 4 to 8 bars for a riser. Set it lower than seems right.",
-  "Bring a printed bar or two of the beat in at a splash, lows cut, low-pass opening over 8 to 16 bars. Check all of it together with nothing soloed, because alone everything seems to fit."
+  "Bring a printed bar or two of the beat in at a splash, lows cut, low-pass opening over 8 to 16 bars. The same print cut in slices gives the chops for fills. Check all of it together with nothing soloed, because alone everything seems to fit."
  ],
  "settings": [
   {
@@ -425,6 +425,14 @@
   {
    "name": "Figure into fog",
    "change": "A plucked cycle of 6 notes against 4/4 whose reverb grows until it is only air, or the reverse: fog that turns into the theme."
+  },
+  {
+   "name": "Break material to the front",
+   "change": "A track that begins out of nowhere: copy the melodic material of the break to the start. The tune is heard, goes, and comes back in the break, with the rhythmic parts between. One piece of writing gives two sections."
+  },
+  {
+   "name": "Main loop muted",
+   "change": "Copy the main loop to the front and mute drums, break and bass. Copy that and let the bass in, so that it plays only in the last part of the intro. Tone first, weight second, drums kept for the main part. The same block serves as rest in the middle and as ending. Quickest way for short pieces."
   }
  ],
  "notes": [
@@ -432,11 +440,12 @@
   "Percussion or noise through resonators set to the chord of the track is always in key.",
   "A little hiss or motor noise makes clean electronic beds pleasant. With reverb it can be an intro texture by itself.",
   "Use the same atmosphere in the breaks. It ties the calm places together. One that grows can serve as riser.",
-  "Sounds too soft or odd for the drop often suit the intro or the break.",
+  "Sounds too soft or odd for the drop often suit the intro or the break. So does a patch that moves by itself: it holds a thin section alone and would crowd a full one.",
   "An intro may have few highs. Do not let a balancing tool correct that.",
   "Keep fast movement inside the sound fixed and do the slow opening and closing with an extra filter on the channel.",
   "If a lead idea comes now, build a quick main part at an empty place first, then return and quote from it.",
-  "Or copy the main part and remove: percussion and bass first, then lead notes. See taking-away."
+  "Or copy the main part and remove: percussion and bass first, then lead notes. See taking-away.",
+  "One tone rendered out of a synth session can open the track. Make it low and an octave up, and try each alone and both together."
  ],
  "related": [
   "intro-for-the-listener",

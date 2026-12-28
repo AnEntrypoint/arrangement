@@ -250,7 +250,7 @@
    "range": "none",
    "below": "nothing, the known groove carries it",
    "above": "no time to come back from it",
-   "moves": "put it in the middle of the track",
+   "moves": "put a foreign one in the middle of the track. A fuller form of the known line is no new groove",
    "basis": "once"
   },
   {
@@ -344,6 +344,10 @@
   {
    "name": "Rhythm-only end",
    "change": "If the last peak has no tune, gate the pads (chop their level) so that all parts share the rhythm."
+  },
+  {
+   "name": "Bass groove saved for the end",
+   "change": "One repeated bass note early. Before the last build the finished groove with most of its changed beats made flat. In the final part the full groove, in blocks of 2 bars, still with many flat beats between the changed ones. Write the last form first and take from it. Wins when nothing else is left to add."
   }
  ],
  "notes": [

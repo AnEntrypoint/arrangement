@@ -378,7 +378,7 @@
   },
   {
    "name": "A tune as thread",
-   "change": "In a track of rhythmic noises write one running melody for intro and breaks and let it lead back into the rhythm. The whole melody belongs to the break, its first half is looped in the groove."
+   "change": "In a track of rhythmic noises write one running melody for intro and breaks and let it lead back into the rhythm. The whole melody belongs to the break, its first half is looped in the groove. Let the line run on over the border into the rhythmic part, then no riser has to do that work alone."
   },
   {
    "name": "Lead across a rhythmic break",
@@ -402,7 +402,7 @@
   },
   {
    "name": "Busy broken beat",
-   "change": "Accents, very soft hits and odd loops together are too much for a groove but good in a break. Play the frame loud, fill softly, leave out an expected hit now and then. If it gets full, move half of the additions to the second pass."
+   "change": "Accents, very soft hits and odd loops together are too much for a groove but good in a break, and the straight kick after it feels stronger. Play the frame loud, fill softly, leave out an expected hit now and then. If it gets full, move half of the additions to the second pass."
   },
   {
    "name": "Stuttering mix",
@@ -411,6 +411,14 @@
   {
    "name": "Played by hand",
    "change": "Filter cutoff, echo send and reverb send are enough. Record several passes, keep the best. Have one control that stops all random movement and gives you the cutoff."
+  },
+  {
+   "name": "Plain figure first, melodic figure second",
+   "change": "A kick in reverb, the plain arpeggio, then its melodic form for the wide build, then the groove. The break rises in itself and does not show its best at once. Turn the feedback of the large echo down in this stretch, else its tail covers the return."
+  },
+  {
+   "name": "Almost empty, one small mark",
+   "change": "Leave the break nearly bare and put one tiny sound in it, such as a drop of water, that is heard nowhere else. Judge it only with the whole break looped, with and without. If you cannot decide, take a rest or ask someone: a fresh ear knows at once."
   }
  ],
  "notes": [
@@ -420,10 +428,12 @@
   "A section full of melody wants a short, purely rhythmic part before the atmospheric break. A groove can end by fading in extra stabs, with the pattern changed at once at the break.",
   "Record two takes of a wild patch: the calm one for the tune of the break, the wild one cut up for its effects.",
   "Harmonic loops printed outside the project are raw material for breaks. A sample that holds a melody drags it through every chord: use one note, or root and fifth, unless you want it sour. An atmosphere one semitone off the key hardly hurts if it is quiet.",
-  "One sound with movement of its own can hold a thin section alone, where it would crowd a full one.",
+  "One sound with movement of its own can hold a thin section alone, where it would crowd a full one. Start from the sound that already carries the break, imagine what should answer it, and only then look for that. A few placed events beat another running pattern.",
   "Chord stabs work as an answer to the main phrase, with one squelch after them.",
-  "A short release before the real break gives a DJ two places to mix.",
-  "If a voice speaks over the climb, shift it so that its last word ends with the riser."
+  "After the first section give a short release, then the real break with its build. That cures a track that runs from one full section into the next, and gives a DJ two places to mix.",
+  "If a voice speaks over the climb, shift it so that its last word ends with the riser.",
+  "Large single hits belong here, where kick and percussion leave them room. A drum loop cut in 16 gives both: the running loop for the groove, its big hits for the break.",
+  "A chord part that is good but disturbs the main groove, for example with an older or softer colour, may live only in the breaks. There the difference is contrast."
  ],
  "related": [
   "build-ups",

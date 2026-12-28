@@ -385,7 +385,7 @@
   }
  ],
  "steps": [
-  "Have ready, at 134 to 140 in one key: kick, long offbeat bass, one percussion group, one lead with gaps, a second sound that answers, one atmosphere, one flute or voice phrase.",
+  "Have ready, at 128 to 140 in one key: kick, long offbeat bass, one percussion group, one lead with gaps, a second sound that answers, one atmosphere, one flute or voice phrase.",
   "Ask what your loop is. If it is only the first beat stretch, put it at 0:40 to 1:00. If it is the main drop, put it at 2:30 to 4:00. Then fill backwards.",
   "Intro: leave bar 1 spare as a fade-in. One atmosphere runs through. After 16 bars double it with higher notes in place of a new instrument. Then flute, then the beat loop with its lows cut under an opening filter.",
   "Bring the beat in as kick and bass alone for 8 bars. Add stabs, then percussion through one filter over 16 bars.",
@@ -398,12 +398,12 @@
  "settings": [
   {
    "name": "Tempo",
-   "sweet": "134 to 140",
-   "range": "128 to 142",
+   "sweet": "128 to 140",
+   "range": "124 to 142",
    "below": "turns into house or techno",
    "above": "long notes turn short, it drifts to full-on",
-   "moves": "140 is the tempo taught",
-   "basis": "estimate"
+   "moves": "140 suits the brighter, faster kind, 128 the slow one",
+   "basis": "several"
   },
   {
    "name": "Beat enters",
@@ -541,7 +541,9 @@
   "Taught layouts name order and rough clock times, seldom bars. The style values for tempo and block length come from general knowledge and are marked as estimate.",
   "A finished percussion or drum loop from the main part, with lows cut, makes a good hint in the intro.",
   "Use a second channel for the same sample when two sections need other settings.",
-  "Traditional instruments belong here more than in full-on or night styles. One or two are enough."
+  "Traditional instruments belong here more than in full-on or night styles. One or two are enough.",
+  "Choose the root by mood before you print parts. Below F the bass turns swampy, towards dark progressive. For a cleaner bass in a low key use many octave jumps.",
+  "To practise lines for this style: loop 16 bars of a finished track, find its root by ear, lay a short rhythm on that one note, lift some notes an octave, add a quick filter move per note and a slow one over the loop. Shifted to its key, the same clip works over another track."
  ],
  "related": [
   "track-form",

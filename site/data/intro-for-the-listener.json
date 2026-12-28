@@ -285,7 +285,7 @@
   "Have ready: the finished or rough main part, its key, and a loop of kick and bass that will be the first beat. If that loop is only the first beat, it goes to 0:40 to 1:00. If it is already the main drop, the place where the full groove lands, it goes to 2:00 to 3:00.",
   "Move everything right. Leave 32 bars free (54 s at 142) plus 1 spare bar in front, on a clear grid line. The spare bar holds a fade-in or a reversed splash, so that the track begins with a swell and nothing has to be moved later.",
   "Decide the last seconds first. Three ways: climb straight into the beat; climb, silence, voice, beat; or climb and a short tune whose echo runs out into the beat. The last two make the beat land harder.",
-  "Set the opening mark on bar 1: one deep hit with a tail of 2 to 4 bars. One is enough. Let something short rise into it.",
+  "Set the opening mark on bar 1: one deep hit with a tail of 2 to 4 bars. One is enough. It may also be a long, soft, tuned sound that moves slowly, for example a stretched flute, or one tone made for this track alone. Let something short rise into it.",
   "Put the bed under the whole beatless stretch, and one low held note where kick and bass are silent. Then add one playable theme sound, slow and low, mostly in minor. Everything after it follows its key.",
   "Place one large sign that belongs to this track only, at about bar 9 (14 s in): a phrase, a chant, a short figure. It also tells a dance floor that a new track has begun.",
   "Hint, do not show. Let one piece of the main lead fade in for 2 to 4 bars and leave again. See hinting-at-the-hook for amounts and filters.",
@@ -435,6 +435,10 @@
   {
    "name": "Silent bridge filled",
    "change": "If a deep hit leaves a hole of 1 or 2 bars before the beat, let a high click, made from a kick tuned far up, carry the count through it."
+  },
+  {
+   "name": "Echo first, entry off the line",
+   "change": "Start with a sound whose echo rings on alone for 2 to 4 bars. Then let the next part enter 1 to 3 beats after the bar line and not on it. The listener has time to settle, and nobody foresees the entry. The idea is taught, the numbers are ours."
   }
  ],
  "notes": [

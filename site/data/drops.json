@@ -298,26 +298,26 @@
   "Check its first note. If it starts low, begin higher or cut the lows below about 250 Hz. It may go down later.",
   "Put the next entries off the obvious place: beat 3, or a few beats into the phrase.",
   "At the second large drop repeat the opening with one new detail and add the second idea sooner, see final-section.",
-  "Compare the first 4 bars with the last 4 of the build at the same volume. The drop has fewer sounds and seems larger. If not, take away on both sides before you add."
+  "Once the order of sections stands, make a pass only for the edges of the drops: cut tails, loops and automation that hang over the line. Compare the first 4 bars with the last 4 of the build at the same volume. The drop has fewer sounds and seems larger. If not, take away on both sides before you add."
  ],
  "settings": [
   {
    "name": "Kick and bass nearly alone",
-   "sweet": "8 bars (13.5 s at 142)",
+   "sweet": "2 to 8 bars (3.4 to 13.5 s at 142)",
    "range": "2 beats to 32 bars",
    "below": "the lead takes the impact",
    "above": "the floor waits for the point",
    "moves": "shorter in songs, longer in hypnotic styles",
-   "basis": "estimate"
+   "basis": "several"
   },
   {
    "name": "Entry of the main lead",
-   "sweet": "on the second pass of the groove (bar 9)",
+   "sweet": "2 to 8 bars after the drop (bar 3 to 9), at the latest on the second pass of the groove",
    "range": "after 2 beats to 16 bars",
    "below": "kick and bass are no longer the centre",
    "above": "the drop feels unfinished",
-   "moves": "",
-   "basis": "once"
+   "moves": "late at major drops, early when the track should push on. 8 in the shared plan",
+   "basis": "several"
   },
   {
    "name": "Other sounds on beat 1",
@@ -456,7 +456,9 @@
   "A special effect that shines in the short break should be used sparingly at the drop, or the other way round. Give the free place another sound.",
   "A melody in the build and a dry groove after it make each other stronger. The same holds between two tracks of a set.",
   "Scrambled speech keeps its rhythm: good for a fill or a drop, while the clear voice stays in the break.",
-  "A drop that seems to come early or late is a job of its own, see false-drops."
+  "A drop that seems to come early or late is a job of its own, see false-drops.",
+  "A lead that waits gives three things: the hit is clean, the track seems to go on building after the drop, and it grooves more because the lead does not start on beat 1.",
+  "If people ask for more notes after a plain drop, it works. Give them back later, see repetition-and-expectation."
  ],
  "related": [
   "after-the-drop",

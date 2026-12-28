@@ -318,7 +318,7 @@
    "range": "2 to 16 bars",
    "below": "a fill",
    "above": "the climb loses its slope",
-   "moves": "",
+   "moves": "4 bars for a smaller join. Start the riser exactly on the grid, or its curve is late",
    "basis": "several"
   },
   {
@@ -467,7 +467,7 @@
   },
   {
    "name": "Tune as build",
-   "change": "A melodic part serves as the climb itself, with a rhythmic sound in its gaps, and the drop is the rhythm. Wins in styles where the drop has little melody."
+   "change": "A melodic part serves as the climb itself, with a rhythmic sound in its gaps, and the drop is the rhythm. Within the climb play the plain form of the figure first, the melodic one second. Wins in styles where the drop has little melody."
   },
   {
    "name": "One block for break and build",
@@ -476,6 +476,14 @@
   {
    "name": "Climb twice",
    "change": "Let the first climb end in nothing and build again. See false-drops."
+  },
+  {
+   "name": "Echo that becomes an instrument",
+   "change": "Write the repeats of a dotted echo as notes, one every 3 sixteenths, loop them on a new synth and let it grow out of the real echo. The echo seems to turn into a synth and builds. For an echo that jumps from side to side write two figures, one left, one right."
+  },
+  {
+   "name": "Row of small stops",
+   "change": "Kick and bass out for one beat, later for two, each hole filled with a bass slide. Copy the pair along and set the stops closer as energy should climb. Wins inside a running groove. Layout on short-breaks."
   }
  ],
  "notes": [
@@ -486,7 +494,9 @@
   "Put the closing filter in front of the reverb: the sound thins while its tail rings on.",
   "Echo can climb too: taps that get louder up to the bar line, or feedback and time turned by hand, then returned to the synced value and zero.",
   "The rise may flatten in its last bar, followed by a gap with one small signature sound.",
-  "Reversed hats add some sizzle to a sweep. Risers only support, the music has to say that this is the peak."
+  "Reversed hats add some sizzle to a sweep. Risers only support, the music has to say that this is the peak.",
+  "Let a second movement grow with the rise, such as a phaser or flanger whose speed and feedback follow the same curve. Speeding up towards the landing works better than slowing down. Keep feedback below 100%, and do not use both at once.",
+  "A loop that speeds up into a tone breaks into digital dirt near the top. Over 8 bars its rise takes 12 to 14 s. Make the rise longer than the bars you have so that it never gets there, lower its range, or keep the dirt as the last moment of madness."
  ],
  "related": [
   "risers",

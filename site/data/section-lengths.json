@@ -359,8 +359,8 @@
    "range": "8 to 64 bars",
    "below": "the hook is not learned",
    "above": "loop is noticed",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "32 is the plain default, 24 if three passes say it all. Spare time goes here and not into breaks",
+   "basis": "several"
   },
   {
    "name": "Blocks around the last peak",
@@ -453,6 +453,10 @@
   {
    "name": "Loops for a live set",
    "change": "Print loops of 4, 8, 16 or 32 bars in the usual keys and at each tempo you play (140, 141, 142) in place of stretching them on stage. See live-set-from-loops."
+  },
+  {
+   "name": "Mixed block sizes",
+   "change": "Plan with blocks of 1, 2, 4 and 8 phrases of 4 bars: 8 for the intro and a full lead pattern, 2 for a break or a lead-in, 1 or 4 for a short sound at the start. Everything still falls on the grid, but nobody can wait for the sixteenth bar. Breaks and builds in psytrance need not keep to 16."
   }
  ],
  "notes": [

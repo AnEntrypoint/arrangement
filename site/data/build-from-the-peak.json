@@ -447,7 +447,7 @@
   },
   {
    "name": "Print, then simplify",
-   "change": "Copy bass and drums as notes for the groove before the drop, but print the drums to audio for the build and filter that clip as one."
+   "change": "Copy bass and drums as notes for the groove before the drop, but print the drums to audio for the build and filter that clip as one. For glitch hop, from right to left: main drop; 1 or 2 bars of tension with a piece of the bass; build on the filtered drum print; break with the same chords as a washed-out pad in other octaves; the groove with simpler drums."
   },
   {
    "name": "Clips before the timeline",
@@ -456,6 +456,10 @@
   {
    "name": "Small use",
    "change": "Copy the 8 bars before any drop or break backwards and take away more the earlier it is, or put an effect on more and more single hits."
+  },
+  {
+   "name": "Lead-up out of the full groove",
+   "change": "Finish the full bass groove as part B, copy it to the place before and take groove out there. Each changed beat that is left is already a piece of the later line, so the lead-up points to it. Working forward you have to invent more each time."
   }
  ],
  "notes": [
@@ -464,7 +468,8 @@
   "For a 1990s sound take a few synths and work only with patterns and automation, no audio cutting.",
   "Mute the stabs (short chords) on the beat where two leads answer each other.",
   "An effect, a fill or a gap can only be fitted to a drop that exists. That is why bass and percussion come first even if they don't sound in the intro.",
-  "Repeat one early pattern near the end, it closes the circle."
+  "Repeat one early pattern near the end, it closes the circle.",
+  "If you fill an intro and feel that the drop lacks a lead, stop. Copy the parts you have to an empty place further right, in the shape of a main part, and write the lead there. A hint of it can be written only when it exists."
  ],
  "related": [
   "loop-to-track",

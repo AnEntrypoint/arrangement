@@ -476,12 +476,16 @@
   {
    "name": "Fixed on the kick, free between",
    "change": "Split the sub into two tracks. The one under the kick stays on the root for about two sixteenths. All development happens in the other, between the kicks. See kick-and-bass-over-a-track."
+  },
+  {
+   "name": "Bass from the lead",
+   "change": "Copy the pattern of a climbing lead or arpeggio down to the bass as it is. Both gather pace together, which suits goa-trance. Cut the lows of the lead quite high, or the two clash."
   }
  ],
  "notes": [
   "A plain bass line can breathe without new notes: alternate long and short decays (long, short, short, long), open the filter a little slower for bounce, or let one rounded filter curve rise and fall over the whole bar instead of over each note.",
   "A weak line cannot be saved by its sound: notes first, then slides, ducking, tone last.",
-  "Make higher notes slightly brighter.",
+  "Make higher notes slightly brighter, as on a played bass, and move the same tone control a little from section to section.",
   "Record over half-time drums, then return them to normal speed: the phrases come out longer and lazier.",
   "Write a sub line one octave up, where small speakers show the pitch, then move it down.",
   "In dub and psydub the groove is in what the bass leaves out. Give the gaps to the lows of another part (below about 325 Hz), and overlap notes for slides (legato on, or each slide has a second attack). Bends drawn per note give every slide its own shape and enliven a one-note line, best at a phrase end and not in every bar. In garage accent the second beat, with few notes, and end the phrase in alternating octaves, see garage-and-house.",

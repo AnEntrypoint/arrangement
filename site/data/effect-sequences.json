@@ -463,6 +463,10 @@
   {
    "name": "Effects on keys",
    "change": "Put a different effect for the whole mix on each key, let the track run and press. Record a longer pass and keep the combinations that surprise. It finds joins that nobody would draw, see playing-an-arrangement."
+  },
+  {
+   "name": "Beat in double and half speed",
+   "change": "Let chance move the pitch of a loop, but only in whole octaves. The beat snaps to double or half speed and back in place of sliding, which sounds more exact than free random. Render a long pass and cut out the best bits, see fills."
   }
  ],
  "notes": [

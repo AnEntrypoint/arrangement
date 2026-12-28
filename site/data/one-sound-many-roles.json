@@ -472,6 +472,14 @@
   {
    "name": "A window on one long pattern",
    "change": "A drawn pattern on a held note has two controls: where its loop begins and where it ends. Three or four steps give a tight cell, all of it the whole phrase. Move the points in sixteenths between sections."
+  },
+  {
+   "name": "Hit, calm run, busy run",
+   "change": "Save three versions of one squelch: a single pluck that runs through once per note, a run with stepped pitches on eight steps a bar, and a busier one with double hits on sixteen. One tone, three weights for three sections. Leave the echo off while you judge the rhythm."
+  },
+  {
+   "name": "Lead or arpeggio as its own bed",
+   "change": "Copy the lead, keep the patch, change a few notes, switch its movement off, and raise echo, feedback and reverb a lot. The lead stays nearly dry, the copy is mostly space. Or split one arpeggio: one path to the echo, the other through a low-pass into a reverb as a low drone. The drone follows the tune even when chance picks the notes."
   }
  ],
  "notes": [

@@ -329,7 +329,7 @@
  "variants": [
   {
    "name": "Length instead of level",
-   "change": "On constant sixteenths move only the decay, for hats and bass alike. Decays in the order open, closed, closed, open make a bass breathe while its level stays equal. Random velocity can switch notes between short pluck and full sixteenth. Wins where the stream must not stop."
+   "change": "On constant sixteenths move only the decay, for hats and bass alike. Decays in the order open, closed, closed, open make a bass breathe while its level stays equal. Random velocity can switch notes between short pluck and full sixteenth. On a line of one root note let chance choose, at each sixteenth, between the closed and a slightly longer decay, with a moving filter. It needs no tune. Wins where the stream must not stop."
   },
   {
    "name": "Draw gate lengths",
@@ -426,7 +426,8 @@
   "For a synthetic voice one note bent slowly by a semitone at most may be enough. Shorten its notes by hand where the exact end of the voice matters, a gate gives less control.",
   "A rich lead that moves by itself wants a simple figure. Keep the busy line for a pluck.",
   "Quickest way to more energy in a gated line: same notes, all gates twice as fast, sixteenths to thirty-seconds. Extra hits in the running pattern are the smaller step of the same kind, see tension-tools.",
-  "Ghost notes between the main hits of a squelch: one or two at a time, shorter and softer. Judge them as rhythm first, and only then let their strength move filter or level."
+  "Ghost notes between the main hits of a squelch: one or two at a time, shorter and softer. Judge them as rhythm first, and only then let their strength move filter or level.",
+  "A lead that lives by its rhythm needs clear gaps. Echo and reverb fill them: lower what lies between the hits with an expander, which is softer than a gate."
  ],
  "related": [
   "variation-over-bars",

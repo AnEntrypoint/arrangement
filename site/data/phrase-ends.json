@@ -361,7 +361,7 @@
   },
   {
    "name": "Grit only at the end",
-   "change": "A melodic line gets rougher (more distortion or more feedback inside its tone) only in the last stretch before the change. The rest of the phrase stays clean. Or let each round of a pattern open its filter just at its end, so that every repeat has a small lift of its own."
+   "change": "A melodic line gets rougher (more distortion or more feedback inside its tone) only in the last stretch before the change. The rest of the phrase stays clean. A lead with a control for wild pitch works the same way: steady inside the bar, turned up at its end, and back down. Or let each round of a pattern open its filter just at its end, so that every repeat has a small lift of its own."
   },
   {
    "name": "Gate with a rare stutter",

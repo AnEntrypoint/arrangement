@@ -394,6 +394,11 @@
    "hear": "A high pad is shrill",
    "cause": "heard alone, or an octave too high",
    "fix": "judge it with the low pad running, then try 12 semitones down. A lead sits well one octave above the pad, two is often too far"
+  },
+  {
+   "hear": "A soft lead sounds good alone and drowns in the track",
+   "cause": "short sounds with hard attacks play at the same time and pull the ear away",
+   "fix": "thin or move the plucks, or give the lead a short attack layer of its own, only in the busy section, see layering-parts"
   }
  ],
  "variants": [

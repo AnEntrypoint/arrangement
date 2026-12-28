@@ -424,7 +424,8 @@
   "One noise layer with drawn brightness and level can do splashes, falls and rises, see risers.",
   "Shape by stretching all points of the curve at once in time, faster at the front and longer at the back, not point by point.",
   "One control that slows the movement inside a sound turns the same patch from a riser into a fall.",
-  "An accident that falls lower and lower until it is a rhythm is a gift for a drop. Mark it with that role at once, go on with the groove and build it later."
+  "An accident that falls lower and lower until it is a rhythm is a gift for a drop. Mark it with that role at once, go on with the groove and build it later.",
+  "The last long note of a lead can fall so deep that it becomes the rhythm of the drop. Then a fall stands where the usual climb would be and no other join is needed, see crossing-the-edge."
  ],
  "related": [
   "risers",

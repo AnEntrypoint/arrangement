@@ -539,6 +539,14 @@
   {
    "name": "Dub chord with a still echo",
    "change": "One chord pattern, echo fed from before the filter by chosen steps. The filter opens and closes over the block while the echoed plucks stay clear. A fixed and a moving element from one part, enough for 32 bars."
+  },
+  {
+   "name": "Stab lead under two filters",
+   "change": "Single short stabs on the root, a note change and a high note now and then. A high-pass in front of the effects rises only a little, a low-pass behind them moves slowly over the whole section, and the detune drifts slowly under the held tone. Few notes then carry one long section."
+  },
+  {
+   "name": "Growl as a rise",
+   "change": "Cut the lows of a growling bass so that only the rough part is left, send it into a large reverb and slow its inner movement down until it is one long rise. Fast it is a stab, slow a riser. See risers."
   }
  ],
  "notes": [

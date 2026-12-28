@@ -536,6 +536,11 @@
    "hear": "Machine-like pattern in deep forest",
    "cause": "chance locked to scale and to one octave",
    "fix": "let pitch run free, keep only the rhythm on the grid"
+  },
+  {
+   "hear": "The random texture sounds like a loop",
+   "cause": "one random source moves everything alike",
+   "fix": "give tone, filter and octave each its own response to that source, see random-to-phrases"
   }
  ],
  "variants": [
@@ -562,13 +567,22 @@
   {
    "name": "Chance and sweep on two controls",
    "change": "One control sets how likely each step of the line is to sound: low for a sparse line, high for a dense one, so the same part grows over a block. The other is the filter. At rest it jumps by chance on every hit, turned up it follows one long sweep by hand. This mix is typical of dark and very fast styles."
+  },
+  {
+   "name": "A family from one patch",
+   "change": "Go back into the patch, move only the octave or the bend a little, and print again, two or three times. Each print gets its own colour, the way it moves stays, so pieces of all of them can stand one after another. Lower and calmer for the deep side, random octave jumps for the hectic one. Lay the pieces on a track that carries the echo, never print the echo with them."
+  },
+  {
+   "name": "Twitter from two clocks",
+   "change": "One long note, two random sources that renew at two different rates: no pass repeats the last. Record about a minute and a half while you switch and re-time them by hand. The one take, chopped, gives birdlike details, textures and pads for the whole track. Mix in a little random repeat, not fully wet, so that the odd sound gets a pulse."
   }
  ],
  "notes": [
   "Octave jumps in the bass sound dark and not melodic, a flat root is pure drive. The busier the top, the flatter the bass.",
   "One scale in one hand position, moved to the key of the track, is enough here.",
   "Harmony hardly helps this style. Change comes from line, rhythm and timbre.",
-  "Acoustic sounds work as nature and noise, not as instruments with a tune."
+  "Acoustic sounds work as nature and noise, not as instruments with a tune.",
+  "Where the sweep sits tells the style. A filter moved in front of the distortion gives the night and acid colour, behind it the cleaner full-on one. Choose before you draw it over a block."
  ],
  "related": [
   "full-on-psytrance",

@@ -285,7 +285,7 @@
   },
   {
    "name": "Step grid instead of note editor",
-   "change": "A plain row of equal steps, in an octave where you don't know the notes by sight, breaks habits. Save the good loop before you change it."
+   "change": "A plain row of equal steps, in an octave where you don't know the notes by sight, breaks habits. With only pitch and on or off to decide, a line comes sooner. Save the good loop before you change it."
   },
   {
    "name": "Whole track from one loop",

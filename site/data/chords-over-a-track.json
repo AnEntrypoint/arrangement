@@ -515,7 +515,7 @@
   {
    "hear": "Chords from a sampled phrase clash",
    "cause": "the melody inside the sample is shifted with every key",
-   "fix": "only root and fifth, or a sample of one note. Or send the phrase through a tuned resonator whose notes follow the chords. For dark, atonal parts leave it"
+   "fix": "only root and fifth, or a sample of one note. Decide before you print: a printed minor chord stays minor wherever you move it, while the root in octaves with a rare fifth can go to any chord. Or send the phrase through a tuned resonator whose notes follow the chords. For dark, atonal parts leave it"
   }
  ],
  "variants": [

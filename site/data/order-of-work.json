@@ -307,7 +307,8 @@
   "If one sound eats half an hour, name the next missing kind of part. If you lose your place, play the whole loop and add something plain.",
   "If all parts must stand before you arrange, set a point where adding stops, or the day ends on the loop.",
   "Finish the tone before phrasing that depends on it. Where the strength of a note opens a filter into distortion: notes, filter range, all stages of dirt, filter range again, strengths last.",
-  "Keep echo and reverb out of the sound itself and set them when its place in the track is known: little in the drop, much in the background."
+  "Keep echo and reverb out of the sound itself and set them when its place in the track is known: little in the drop, much in the background.",
+  "Judge a new sound with a few written notes in the running track, not on one held note. Mute the other synths to hear a detail such as too much reverb, then bring them back: both views are needed."
  ],
  "related": [
   "loop-to-track",

@@ -403,7 +403,7 @@
   },
   {
    "name": "Two time scales",
-   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser that takes 8 bars, or a curve of 1 or 2 bars on the dirt. The hits differ along the way though the pattern is the same."
+   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser that takes 8 bars, or a curve of 1 or 2 bars on the dirt. The hits differ along the way though the pattern is the same. For a held sound use three: jumps of tone on quarters or sixteenths, a slower movement that sets how deep they go, and a very slow one, about 4 bars, that changes the speed of the second."
   },
   {
    "name": "Heard twice before it renews",
@@ -431,7 +431,8 @@
   "Bass glides drawn by hand, range one or two octaves, can differ each time. Automatic ones all have one shape.",
   "Unwanted variation in the lowest part is a fault: a sub that answers differently on every hit makes bars louder and softer without anyone having decided it. Keep chance for the higher parts, see kick-and-bass-over-a-track.",
   "A stiff hat: keep the rhythm, give every sixteenth a new small value for how loose or short it is, and a little random pan.",
-  "Longer and shorter notes on the same rhythm are a variation if the sound bears length: let a falling pitch end lower, or the long note fades into a thin whistle. See density-and-note-length."
+  "Longer and shorter notes on the same rhythm are a variation if the sound bears length: let a falling pitch end lower, or the long note fades into a thin whistle. See density-and-note-length.",
+  "Turn a few straight steps of a pitch pattern into slopes, some steep, some gentle, and leave the others fixed: same rhythm and notes, clearly another version."
  ],
  "related": [
   "two-versions-of-a-part",

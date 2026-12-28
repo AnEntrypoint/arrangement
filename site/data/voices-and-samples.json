@@ -528,7 +528,7 @@
   },
   {
    "name": "New word on each note",
-   "change": "Load cut words as a set and let every note play the next: forward, back or at random. One phrase gives a changing riff."
+   "change": "Load cut words as a set and let every note play the next: forward, back or at random. One phrase gives a changing riff. Leave a small gap between the notes, since overlapped ones may not call a new word."
   },
   {
    "name": "Frozen vowel as a lead",
@@ -620,7 +620,8 @@
   "A sound whose movement is turned to zero can sit behind a vocal, turned up it stands alone in a break.",
   "Moving a few notes of a phrase gives a second ending. In a cut flute or reed line single notes can also be stretched to hold: ending on the fifth leaves the phrase open. Sing or play chants in long lines, they can still be chopped later: a held call in the break, a rhythmic one in the groove. Print the voice when it serves as pad or texture, leave it as notes while the tune may still change. Voice as a drone is on pads-and-atmospheres.",
   "A synthetic voice may need one note only, bent slowly by at most a semitone. Shorten its notes by hand where the exact end matters.",
-  "One phrase with all slices pulled to the root gives calls, fills and a held choir for several sections, wherever they fall."
+  "One phrase with all slices pulled to the root gives calls, fills and a held choir for several sections, wherever they fall.",
+  "A small word such as \"of\" cuts to a drum hit. Stretch it if you want a longer, softer sound between the others. Echo before reverb is the usual order on a voice."
  ],
  "related": [
   "call-and-response",

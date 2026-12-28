@@ -584,6 +584,10 @@
   {
    "name": "Torn top, whole floor",
    "change": "Put a repeat effect on the whole mix but let it catch only the mids or the highs, while the lows run through. The music is torn up and the floor keeps its weight, with no part edited. Repeating the full band also catches the kick: keep that for a real stop."
+  },
+  {
+   "name": "Crushed break between two lines",
+   "change": "Close a low-pass and lower the sample rate on the first synth line with one control, over about 4 beats (1.7 s at 142). The second line carries the same chain and comes out of it. See filter-transitions."
   }
  ],
  "notes": [

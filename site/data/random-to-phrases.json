@@ -172,7 +172,7 @@
   "Choose one thing for chance: order of notes, gaps, slices, length, tone. Fix the rest. Fixed rhythm with free notes already gives a hook.",
   "Set limits before you start. Allow only 2 to 4 notes, best those of the minor chord, within about an octave. Set the fewest and most steps that may play.",
   "Tie every random source to the clock, new values on sixteenths or quarters. For a loose feel keep a little lateness, not a free clock.",
-  "Turn echo and reverb off so that no tails get cut later. Record for a few minutes with kick and bass running and turn the controls while it records. Colour can change by itself (a new value each eighth on the timbre) while the hand switches gate patterns: two layers of change in one take.",
+  "Turn echo and reverb off so that no tails get cut later. Record 1 to 5 minutes with kick and bass running and turn the controls while it records. Colour can change by itself (a new value each eighth on the timbre) while the hand switches gate patterns: two layers of change in one take.",
   "Move the take out of the way, to the end of the project or to a muted track. Loop bar after bar and mark the 1, 2 or 4 bars that groove. Choose with a reverb switched on, so you hear what the slices will be.",
   "Be strict: half of a take or more may go. Repeat the best piece. Mute weak hits and what covers the main snare or kick, correct single notes, add short fades at every cut.",
   "Sort the pieces into a calm and a busy phrase, each in its colour: busy for the energetic parts, calm for the break. Bigger pieces are far easier to arrange than single random hits. Place them in gaps of the other parts, while the track runs, with as much rest as sound.",
@@ -181,11 +181,11 @@
  "settings": [
   {
    "name": "Length of the raw take",
-   "sweet": "a few minutes, say 3 to 5",
-   "range": "1 to 15 minutes",
+   "sweet": "1 to 5 minutes",
+   "range": "45 seconds to 15 minutes",
    "below": "no choice",
    "above": "nobody listens through it",
-   "moves": "",
+   "moves": "1 to 2 minutes when you play the controls by hand, longer when it runs alone. A self-playing patch without a beat may run for an hour or two",
    "basis": "several"
   },
   {
@@ -306,6 +306,11 @@
    "hear": "Nothing left after a few tries",
    "cause": "random mutes were added up",
    "fix": "restore all notes before each new try"
+  },
+  {
+   "hear": "It is random, and yet it sounds like a loop",
+   "cause": "one random source moves tone, filter and octave alike",
+   "fix": "give each target its own response curve to that source, for example mostly high octaves with a few low ones. The parts stay related but no longer march in step"
   }
  ],
  "variants": [
@@ -407,7 +412,7 @@
   "One clock tied to the tempo and one free give surprise that still belongs to the beat. For more groove set them to two and four times one rate.",
   "Pair chance with something that repeats every bar, such as a decay pattern or a sweep of tone. The ear holds the repeating half and accepts the rest.",
   "Reduce the pitch range first, to 30 to 50 percent, then snap to the scale. A second chance of an octave up, none or down spreads the register without wrong notes.",
-  "Unsnapped pitch sounds eerie, a choice for dark styles and beatless parts. Several overlapping random voices want plain minor, since the lowered second rubs with the root. A minor pentatonic is the fastest way to a tune. Wild bends need only notes that surely fit: in Phrygian root, flat second, flat third, flat sixth and flat seventh.",
+  "Unsnapped pitch sounds eerie, a choice for dark styles and beatless parts. Switch the scale filter in and out, and one source passes from tune to noise and back. Several overlapping random voices want plain minor, since the lowered second rubs with the root. A minor pentatonic is the fastest way to a tune. Wild bends need only notes that surely fit: in Phrygian root, flat second, flat third, flat sixth and flat seventh.",
   "Open the allowed notes over the track: first octaves, later the fifth and third. A new set moves the harmony, and one held key can shift the whole pattern.",
   "One random melody in several layers with other tone and length, its rhythm also driving noise hits, ties a part together.",
   "If a device renews each row on its own, let kick and snare stay and renew the groove rows least often. Bring in a chance layer by raising its chance from zero.",
@@ -415,14 +420,14 @@
   "Chance works better between two drums than between a drum and nothing.",
   "Loops read from random spots, without slicing, give offbeat grooves nobody would plan. A firm kick and snare must run under them.",
   "Gate a pad after its reverb: steps at 100 percent make the rhythm, others at 20 to 50 add hits. Use fixed steps where a fill or the drop must fall exactly.",
-  "Repeaters: give musical lengths a high chance and very fast ones a low one.",
+  "Repeaters: give musical lengths a high chance and very fast ones a low one. A little random repeat mixed in under a formless sound, not fully wet, gives it a pulse that seats it in the groove, and the free sound stays audible.",
   "As chance thins a line, raise its echo.",
   "Use the simple take as the main version, the complicated one for flourishes later. Two or three good loops, each printed once stepped and once gliding, are enough to alternate through a section, and one can serve as a looped effect.",
   "Acid and psychedelic lines need only a small repeating random loop. Pieces that live on chord changes need a plan, see chords-over-a-track.",
   "Random pitch gives drum fills in bass music and creeping lines in forest styles.",
   "To plan with wild audio cut it to an exact bar, slice it at eighths and lay the slices out as notes. Then single hits can be muted, moved or looped. If it is already busy, add no more effects.",
   "Start from a guide rhythm, then leave it: double hits, add some, reverse some. The departures make the row your own.",
-  "Record the whole session while you roll and play, cut afterwards. Glitched and resampled loops are raw material, not finished parts. A drone with a moving filter and long echo gives a background from one note.",
+  "Record the whole session while you roll and play, cut afterwards. Glitched and resampled loops are raw material, not finished parts. If one longer moment is good as it stands, leave it whole between the chops. A drone with a moving filter and long echo gives a background from one note.",
   "For odd scraping percussion roll the steps once and keep the result fixed. For one free drum voice over the groove set the chance in percent by section.",
   "A random stepped figure tuned to the key can pass into an arpeggio within one part. A rare row of notes on tuned stabs, very wet, gives details behind the groove. For braked voice answers see one-shots-and-ear-candy.",
   "One line for several voices, the bass on every trigger, others late or rare, makes a whole texture, see ambient and interlocking-parts.",

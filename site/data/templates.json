@@ -267,6 +267,10 @@
   {
    "name": "Printed basses",
    "change": "A few good basses, printed note by note over two or three octaves from the lowest D, serve many tracks. The time goes into notes and phrases. Only the fit with the kick, phase and timing are checked anew."
+  },
+  {
+   "name": "Backbone in one instrument",
+   "change": "Save chords and main arpeggio as layers of one instrument with their sequences inside. In a new project call it up and change the key and a few settings. It gives a start, and tracks that sound like yours."
   }
  ],
  "notes": [

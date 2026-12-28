@@ -423,7 +423,8 @@
   "Inserts made from notes the listener knows are heard as riffs on what is there, so every gap may take one. The same number with unknown notes is too much.",
   "A striking gesture needs waiting time. If it comes too often, delete two of its places and shift one, do not change the sound.",
   "Little chance keeps a tune alive over many rounds: a start point that moves slightly per note, a slower drift over all. The tune itself does not change.",
-  "One loop in normal, double and half time with breaks between changes speed and develops nothing. Let the parts tell the story."
+  "One loop in normal, double and half time with breaks between changes speed and develops nothing. Let the parts tell the story.",
+  "A loop that must stay can change its tone: make several tone versions of the same pattern and let them take turns through the track. See bank-of-variations."
  ],
  "related": [
   "variation-over-bars",

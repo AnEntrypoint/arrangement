@@ -403,7 +403,7 @@
   },
   {
    "name": "Dirt with the filter",
-   "change": "Sample-rate or bit reduction and filter on one lane, mix from 0 to 100 percent. Rougher than a plain filter. Going from crushed to clean also brings a loop in. Keep it light if it stays. A percussion loop with strong resonance treated this way is a fresher hint in an intro than the usual filtered kick and bass, and it can bring percussion in after the first drop as well."
+   "change": "Sample-rate or bit reduction and filter on one lane, mix from 0 to 100 percent. Rougher than a plain filter. Between two synth lines about 4 beats are enough: the same chain on both, the first goes down, the second comes out. Filter first, crusher after it, echo last. Start with some resonance and let it fall as the filter closes. Going from crushed to clean also brings a loop in. Keep it light if it stays. A percussion loop with strong resonance treated this way is a fresher hint in an intro than the usual filtered kick and bass, and it can bring percussion in after the first drop as well."
   },
   {
    "name": "EQ for quiet exits",
@@ -464,7 +464,7 @@
  ],
  "notes": [
   "If the next section has a very different low end, put a few bars of filtered kick and bass before it. It leads the change in. Used a second time in the track it is a known signal. The same high-pass on kick and bass fits three places: just before a part starts, at the very beginning and in the breakdown. The returning low end marks each entry.",
-  "High-pass before a distortion makes it bite, low-pass after it hides or shows the harmonics. Both moved slowly over a section are a build by themselves. A filter that sweeps over a section belongs behind the distortion, or the sweep itself turns dirty, and in front of echo and reverb, so that the repeats keep the movement.",
+  "High-pass before a distortion makes it bite, low-pass after it hides or shows the harmonics. Both moved slowly over a section are a build by themselves. The high-pass needs only a small rise, too far is the common slip. The low-pass may take the whole section. A filter that sweeps over a section belongs behind the distortion, or the sweep itself turns dirty (wanted in night styles and acid), and in front of echo and reverb, so that the repeats keep the movement.",
   "Leave the fast filter movement inside a patch alone. It is the sound. Bring the lead in and out with a second filter on the channel.",
   "One high cut on a pad, drawn over the entire track, is its arrangement: open where it leads, down as others join.",
   "Width effects after the filter add level. Check it. Limit the range of the control so that it cannot overshoot.",

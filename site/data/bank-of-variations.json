@@ -217,7 +217,7 @@
   "Have ready: one part that works over kick and bass, for example an 8 bar lead. Save the editable original, mute it, and never change it.",
   "Pick what stays and what may change. Keep two of notes, rhythm and tone. Lock what is right (rate, loop length, trigger) and change only one thing per version.",
   "Copy the part over 16 to 32 bars with kick, bass and percussion running. Ride one control by hand (filter, decay, bend) and record audio.",
-  "Change one thing and record again: an octave, a rest, another scale note, another gate pattern, a different source sound in the same movement, chorus before the distortion. Four or five rounds.",
+  "Change one thing and record again: an octave, a rest, another scale note, another gate pattern, another filter type, a different source sound in the same movement, chorus before the distortion. Four or five rounds.",
   "Print a dry one and one with echo or reverb of the best, some seconds past the end of the clip so that the tail is whole. The choppy piece stays dry, the sliding one gets the tail, and they answer each other in space. Put all copies in one group with one EQ, colour and name them: thin, normal, busy, echo only, broken. Keep the muted original in the same group, in case you want to go back. Shots and squelches: print them dry and at equal level, then give each channel its own echo and tone, so that they differ in space as well.",
   "Come back the next day. Cut out the best bars, glue each to a clip of 1, 2, 4 or 8 bars. Keep about one in five on top, move the rest to a store at the right end of the timeline.",
   "Do the same for joins: three bass slides, a few snare, tom and kick rolls, risers of 4 and 8 bars with and without rising pitch, made from the lead or the kick of the track. Two versions per break are enough to have a choice.",
@@ -363,7 +363,7 @@
  "variants": [
   {
    "name": "Same movement, other source",
-   "change": "Keep gate or filter pattern and feed it another held sound, a choir for instance. New loops in one style within minutes. The same goes for other drum loops through one cut pattern: a second version of a section with the same rhythm."
+   "change": "Keep gate or filter pattern and feed it another held sound, a choir for instance. New loops in one style within minutes. Recordings of natural sounds give more here than a plain saw. Let the versions take turns, so that no tone loops on and on. The same goes for other drum loops through one cut pattern: a second version of a section with the same rhythm."
   },
   {
    "name": "Same sound, other rhythm",
@@ -440,6 +440,10 @@
   {
    "name": "Three roles from one live take",
    "change": "Go through a free take and look for a link (a short rising bit), a tune and a bed (one long held note). Keep each as its own instrument, so it can be moved to the key of the track."
+  },
+  {
+   "name": "Full line in reserve",
+   "change": "Beside the thinned and shifted versions record one pass with every step on, as notes in the project and not only as a pattern inside the instrument. Notes can always be taken out later, not put back."
   }
  ],
  "notes": [

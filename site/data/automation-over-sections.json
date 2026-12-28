@@ -304,7 +304,7 @@
   {
    "hear": "Part empties out in the middle of a sweep",
    "cause": "Full travel on a high-pass filter (one that removes lows)",
-   "fix": "Give each layer a copy of the curve with a smaller range of its own."
+   "fix": "Give each layer a copy of the curve with a smaller range of its own, about half, and shift its centre until the layer is heard all the way."
   },
   {
    "hear": "Jumps and steps in the sweep",
@@ -371,7 +371,7 @@
   },
   {
    "name": "Brightness and width together",
-   "change": "One slow move per part opens the filter and detunes the voices a little: from dark mono to bright and wide, with little gain in level."
+   "change": "One slow move per part opens the filter and detunes the voices a little: from dark mono to bright and wide, with little gain in level. On a plain held tone a slow move of the detune alone keeps it alive."
   },
   {
    "name": "Fades that cross",

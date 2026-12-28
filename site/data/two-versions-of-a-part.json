@@ -328,7 +328,7 @@
   {
    "hear": "The two versions are hardly different",
    "cause": "Made apart from each other, or only the tone knob moved",
-   "fix": "Play one while you edit the other. Change rhythm or density as well as colour."
+   "fix": "Play one while you edit the other. Change rhythm or density as well as colour, or turn the line round so that it falls where it rose: direction is heard at once."
   },
   {
    "hear": "Echoes are cut off in the thin version",
@@ -482,7 +482,11 @@
   },
   {
    "name": "Tune and rhythm from two sources",
-   "change": "Let one chance source choose pitches and another only decide on or off. If the tune is good, keep it and work on the rhythm, or the other way round."
+   "change": "Let one chance source choose pitches and another only decide on or off. If the tune is good, keep it and work on the rhythm, or the other way round. Or record the take again with the chance on another target, filter in place of pitch: same rhythm, other movement, good to cut between."
+  },
+  {
+   "name": "Flowing and stepped",
+   "change": "Save the sound twice. In the first two filter points drift slowly and smoothly by chance, and overlapped notes glide. In the second the same two jump in time, one on every sixteenth, the other on dotted eighths. One drifts, one drives, and both are clearly one lead."
   }
  ],
  "notes": [

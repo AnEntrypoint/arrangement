@@ -381,7 +381,7 @@
  ],
  "steps": [
   "Have ready, at 138 to 146 in a minor key: kick, a bass that plays the root in straight sixteenths and rings on, hats, and 3 or 4 melodic synths. No more. Mute all single effect hits.",
-  "Write the full melody first, 2 to 4 bars of sixteenths. A sound pattern: root twice, a higher pair, root pair, the next higher pair, up to the octave, then a short run down at the end.",
+  "Write the full melody first, 2 to 4 bars of sixteenths. A sound pattern: root twice, a higher pair, root pair, the next higher pair, up to the octave, then a short run down at the end. Climb by scale steps, not straight to the octave: in C minor for example G, G sharp, A sharp and only then C, once, as the top. Each step makes the ear wait for it.",
   "Make 4 copies, each with fewer notes than the last. The thinnest holds only root pairs. Number them.",
   "Lay the copies along the timeline in reverse, thinnest first, 32 to 40 bars each, the full one from about 5 minutes.",
   "Between the stages take the bass out for 8 bars, once for 16. Leave the kick on. Build the bass and percussion in again.",
@@ -480,6 +480,15 @@
    "above": "needs a second theme",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Echo on the acid line",
+   "sweet": "1 or 2 repeats, side to side",
+   "range": "none to 4 repeats",
+   "below": "the line stands bare in the middle",
+   "above": "a cloud that hides the notes",
+   "moves": "it gives width and room, not atmosphere. Washes belong to breaks",
+   "basis": "once"
   }
  ],
  "right": [
@@ -538,11 +547,15 @@
   },
   {
    "name": "Limited room",
-   "change": "A template with the few synths one could have owned then, sequencer only, no audio cutting. Good training for tracks full of events and poor in growth, see templates."
+   "change": "A template with the few synths one could have owned then, sequencer only, no audio cutting. A step row leaves only pitch and on or off to decide, and a strong line comes sooner. Good training for tracks full of events and poor in growth, see templates."
   },
   {
    "name": "Old harmony, modern weight",
    "change": "Much of what people miss from the older tracks is musical: changes of chord and root. Bring those back and keep a full, tight modern bass and sound. Wins when a clean, strong track still feels flat. See chords-over-a-track."
+  },
+  {
+   "name": "Acid stock from one full line",
+   "change": "Put a note on all sixteen steps, on about five notes of the scale, a new one roughly every third step. Set accents, slides and octaves. With kick and bass running switch steps off, and one melody gives many rhythms. Then shorten the pattern so that it drifts, and record the notes for about 45 seconds while you change the length by hand. Record one pass with every step on as a reserve. Chop, order, and play the pieces against the track. Their notes can go to other synths as well, so all parts share one line."
   }
  ],
  "notes": [
@@ -551,7 +564,8 @@
   "A step count that does not divide into 16 plus small changes of decay keeps a pattern moving without new notes, see odd-lengths.",
   "Speed up the filter's wobble by hand into a join, keep a second filter only for long sweeps. For the life between the joins let a slow random glide move the cutoff. A rising high-pass makes the lead quieter, so put a limiter behind it and the riff keeps its place.",
   "Pattern clips that you switch on and off help against thinking in one line, see live-set-from-loops.",
-  "Extra kicks and gaps belong to the style too. The order of force is groove, a little less, groove."
+  "Extra kicks and gaps belong to the style too. The order of force is groove, a little less, groove.",
+  "The squelchy acid line and scales with an eastern colour mark the style. Plain minor works too, and the finished line can be moved to the key of the track later."
  ],
  "related": [
   "melody-development",

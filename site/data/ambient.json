@@ -653,6 +653,10 @@
   {
    "name": "Backdrop out of what is there",
    "change": "Send a plain loop, or a single pluck, into an echo with eight repeats, each at its own time, pitch and place from left to right, with feedback round the whole. Each round is changed again, so the bed develops and does not loop. A grain effect inside the same feedback lets one event go on for minutes. Fills a sparse passage with no new layer."
+  },
+  {
+   "name": "Swells without a grid",
+   "change": "One pure tone swells and fades. At the end of each swell a new random value sets rise, fall and pitch of the next, so neither length nor spacing repeats and no bar is heard. Then add in this order: a scale filter, a second, lower and brassier voice on the same notes, high blips with a trigger of their own into an echo whose time moves, a grain layer made of the whole, low in the mix. Take the scale filter out for a while and the piece turns to space noise. It has no sections: let it run an hour or two, record, keep the good moments."
   }
  ],
  "notes": [

@@ -484,6 +484,10 @@
   {
    "name": "Tail on a handle",
    "change": "A pad with a very long tail is hard to place. Print it, play it in a grain player and draw or hold the place that is read. The tail then ends where the arrangement wants it."
+  },
+  {
+   "name": "Walk through the room",
+   "change": "One control moves a sound left and right, a second raises a very large reverb while the sound goes back and takes it out as it comes forward. Slow random movement on both lets a pad travel. Put the amount on a third control, from still to wide."
   }
  ],
  "notes": [

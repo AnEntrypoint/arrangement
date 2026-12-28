@@ -317,7 +317,7 @@
    "range": "half or double that",
    "below": "too slow for a groove",
    "above": "still a rattle",
-   "moves": "",
+   "moves": "draw hits on 16 steps inside this one wave, evenly spread or in a rhythm the track already has. The drawn shape colours the tone before the fall too",
    "basis": "once"
   },
   {

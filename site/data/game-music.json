@@ -447,6 +447,15 @@
    "above": "holds up the game",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Time per note when the pace follows the game",
+   "sweet": "0.05 s at the fastest to 0.38 s at the slowest",
+   "range": "0.03 to 1 s",
+   "below": "notes smear into a buzz",
+   "above": "single drops, no line",
+   "moves": "find both ends by ear first and map the game only between them",
+   "basis": "once"
   }
  ],
  "right": [
@@ -494,7 +503,7 @@
  "variants": [
   {
    "name": "Generator instead of loops",
-   "change": "A few notes picked from a list. Change the list at the border of a zone and the mood turns without a crossfade. The same notes rising or falling already sound like another part. Wins for long stays."
+   "change": "A few notes picked from a list. Change the list at the border of a zone and the mood turns without a crossfade. The same notes rising or falling already sound like another part, where two similar lists are hardly told apart. In order they are a phrase, shuffled they are endless variation in one harmony. A start: root, fifth and minor sixth on a plain pluck, and a copy that stays on the root and sounds a hair late, well under 0.1 s. Wins for long stays."
   },
   {
    "name": "Speed as intensity",
@@ -530,7 +539,9 @@
   "Update the value by a clock a few times a second, not with every picture, if the machine is short of power.",
   "The price of an open order: no part may count on what came just before it.",
   "Backgrounds such as fire or birds can be made live by a patch from slow random values. They run without an end and without a seam, and a few values from the game can change them.",
-  "Stuttering, strongly modulated samples suit interface and science fiction sounds. In a track they are short events, not lines."
+  "Stuttering, strongly modulated samples suit interface and science fiction sounds. In a track they are short events, not lines.",
+  "Two kinds of control: a continuous one (pace, pitch, decay, level) for speed, nearness or danger, and a switch (another list of notes) for entering and leaving a place. Play the music flat in stereo. A sound placed in the world is for a signal that quickens as the player comes near.",
+  "Build it from small patches whose notes, decay and level the game can reach. A second voice is a copy with another list or another octave."
  ],
  "related": [
   "trailer-and-score",

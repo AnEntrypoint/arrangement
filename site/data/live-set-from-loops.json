@@ -420,11 +420,15 @@
   {
    "name": "Open set with one self-running box",
    "change": "A sequencer that needs no help plays kick, bass, percussion and two simple parts. Two main voices stay for the hands, and one slot stays empty, so that the next layer can answer what is sounding. Get the sounds right first, then write several patterns for each and launch those: new sections from the same sounds. Add a new voice only where there is room."
+  },
+  {
+   "name": "Fixed notes, new sounds",
+   "change": "Store the notes of a track as patterns on four sequencer channels, up to 16 each, chained to a whole track. Patch other sounds to them at every show: the piece stays, the result is new each time."
   }
  ],
  "notes": [
   "Kick and bass still, percussion and leads free: that is where live gear is worth its place.",
-  "One clock and one transpose control for all hardware. Then a full stop and restart lands together, which is among the strongest moves by hand. Note each new root. A drop from G to F with a slower 136 beats a minute can turn the mood to a deeper groove in one move.",
+  "One clock and one transpose control for all hardware. A new tempo on that clock turns the same patterns into another style, with small corrections. Then a full stop and restart lands together, which is among the strongest moves by hand. Note each new root. A drop from G to F with a slower 136 beats a minute can turn the mood to a deeper groove in one move.",
   "Bass needs its own sequencer, as does any part that you change most. Thinking about its pattern on a shared one while playing confuses.",
   "Put a limiter just below 0 dB behind live synths. Try it before the show, since some sound harsh.",
   "Keep a sequencer reset in reach. If parts drift, reset, do not nudge.",

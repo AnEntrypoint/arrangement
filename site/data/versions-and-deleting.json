@@ -257,6 +257,10 @@
   {
    "name": "Seed for another track",
    "change": "A sketch that never gets to full length should not be forced. Take its printed loop into an empty project and forget its old limits."
+  },
+  {
+   "name": "Record, then risk",
+   "change": "As soon as a loop works, record its notes to a track and move the clip out of the way. Then change the pattern freely, for example with notes an octave up. Do not look up the old notes to vary them exactly, that is slow. A bad attempt costs nothing."
   }
  ],
  "notes": [

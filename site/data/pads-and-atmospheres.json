@@ -501,7 +501,7 @@
   },
   {
    "name": "Cloud of your own recording",
-   "change": "Freeze a printed passage in a grain player and lay it under or after the original: a background that fits by nature. If the passage changes chords, keep to a stretch without the change. Check which key plays it at its own pitch."
+   "change": "Freeze a printed passage in a grain player and lay it under or after the original: a background that fits by nature. If the passage changes chords, keep to a stretch without the change. Check which key plays it at its own pitch. Printed with all its chords and chopped, it is a glitchy atmosphere: play only the root and its octaves, the harmony is already inside."
   },
   {
    "name": "One pad, two jobs",
@@ -518,6 +518,10 @@
   {
    "name": "Swell behind the drop",
    "change": "A large rough sound may lie over a running drop if its filter takes 0.5 to 1 s to open and closes again, and if it is turned down and deep in reverb. With an instant start it is a second lead and fights the first."
+  },
+  {
+   "name": "Four sources in one field",
+   "change": "Take two tonal prints of the track, such as a dry and a wet piano, and two struck or plucked ones. Play the tonal ones in large grains as a wash, the others in small grains as texture. Put them at the corners of one field and let two slow, smooth random movements wander through it, with the amount on one control. A long held note then changes by itself."
   }
  ],
  "notes": [

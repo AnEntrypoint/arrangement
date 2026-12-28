@@ -1,0 +1,498 @@
+{
+ "slug": "short-breaks",
+ "title": "Short breaks and resets",
+ "section": "sections",
+ "summary": "A stop of one beat up to about eight bars inside or between sections. It breaks the run of a loop, clears the ear for the next idea and marks a border, without spending the big breakdown.",
+ "choose": "When a loop has run for 16 to 32 bars and starts to sound endless, when two sections follow too quickly, before the main drop (kick and bass back in full) as a last held breath, or late in a track where a second long rest would cost the floor its pulse. For rest, harmony and a whole tune take the long form: see breakdowns. If only a phrase end needs a mark, use fills.",
+ "why": "A small fall in energy is needed for the next rise to be felt. When the stop is short the listener keeps counting through it, so the beat that returns lands on a place the body already expects.",
+ "layouts": [
+  {
+   "name": "Drop-outs that grow, bars 73 to 104",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Fits the second groove of the plan on track-form. Taught: kick, bass and perhaps percussion leave for one beat, the next time for two, filled by a bass slide, and more of them towards a border feel like speeding up although the tempo stays. The whole bar at the end and the places are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 73 to 79."
+    },
+    {
+     "name": "One beat out",
+     "bars": 1,
+     "energy": 5,
+     "does": "Bar 80. Beats 1 to 3 as before, beat 4 without kick and bass, a bass slide fills it."
+    },
+    {
+     "name": "Groove",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 81 to 87, with the loop."
+    },
+    {
+     "name": "Two beats out",
+     "bars": 1,
+     "energy": 5,
+     "does": "Bar 88. Beats 3 and 4 empty but for another slide or a stutter."
+    },
+    {
+     "name": "Groove",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 89 to 95."
+    },
+    {
+     "name": "Whole bar out",
+     "bars": 1,
+     "energy": 4,
+     "does": "Bar 96. A splash on beat 1, two snippets of glitch, nothing on beat 4."
+    },
+    {
+     "name": "Break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 97 to 104, the long break begins."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Slide, stutter or glitch",
+     "on": [
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Pads",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bass steps out, the kick stays",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught for goa: a fill with uneven accents stops the push, bass and percussion leave, the kick goes on with four hits a bar, then both are built in again. Bars and tempo are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 7,
+     "does": "Everything rolls."
+    },
+    {
+     "name": "Uneven fill",
+     "bars": 1,
+     "energy": 6,
+     "does": "Accents in long and short pairs, like a gallop."
+    },
+    {
+     "name": "Kick alone",
+     "bars": 7,
+     "energy": 4,
+     "does": "Kick and one line on top. No bass, no percussion."
+    },
+    {
+     "name": "Percussion back",
+     "bars": 4,
+     "energy": 5,
+     "does": "Hats first, then the loop."
+    },
+    {
+     "name": "Bass back",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bass through an opening filter."
+    },
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 8,
+     "does": "All in, one thing more than before."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      2,
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      3,
+      3,
+      0,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Lead or line",
+     "on": [
+      2,
+      0,
+      2,
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mini break in front of the main drop, bars 193 to 212",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: build, break, build, break, and in the last small break only sounds of the intro plus one hit of the coming lead, one after the other. Bars are ours. It takes the place of the last bars of the main build.",
+   "sections": [
+    {
+     "name": "Build",
+     "bars": 12,
+     "energy": 6,
+     "does": "Bars 193 to 204, ends early."
+    },
+    {
+     "name": "Low impact",
+     "bars": 1,
+     "energy": 2,
+     "does": "Bar 205. The sub hit of the intro and its atmosphere."
+    },
+    {
+     "name": "One lead hit",
+     "bars": 1,
+     "energy": 2,
+     "does": "Bar 206. A single hit of the coming lead, a promise."
+    },
+    {
+     "name": "Lone instrument",
+     "bars": 2,
+     "energy": 2,
+     "does": "Bars 207 and 208. A short phrase after the hit has died away, its echo runs to the bar line."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 8,
+     "does": "Bars 209 to 212. Kick and bass."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Riser and roll",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Low impact",
+     "on": [
+      0,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Coming lead",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lone instrument",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the running section, a print of kick, bass and percussion as one file with clean cuts, and four or five short leftovers: a bass slide, a stutter, a stab with echo, two glitch snippets.",
+  "Mark where the loop tires, usually the end of the second or fourth 8 bar phrase. Put the stop in the last beat or last bar before the new phrase, not at its start.",
+  "Choose the size by the weight of the place. Inside a section: 1 or 2 beats. Between sections: 1 to 2 bars. Before a main drop or as a late reset: 2 to 8 bars.",
+  "Cut kick and bass out, for more effect the percussion too. Cut in the printed file with a fade of a few milliseconds, so that nothing clicks and no layer is forgotten.",
+  "Fill the hole with one thing: a bass slide in one beat, a stutter in two, two snippets in a bar (one swept up, one down). Put a splash where a stop of a bar or more begins.",
+  "Make the next stop another length and another filling. One beat, then two, then a bar.",
+  "Keep the big gestures away. A single large cinematic drum hit is right in the main break and too much in a reset.",
+  "Bring the groove back on beat 1 with one small change: a varied bass note, a new hat, a new answer.",
+  "Play the 32 bars around it. If you lose count in the stop, shorten it or leave a tick or an echo running in time."
+ ],
+ "settings": [
+  {
+   "name": "Stop inside a section",
+   "sweet": "1 beat, next time 2 beats (0.42 and 0.85 s at 142)",
+   "range": "half a beat to 1 bar",
+   "below": "heard as a mistake",
+   "above": "the section seems to have ended",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Break between two sections",
+   "sweet": "2 bars (3.4 s at 142)",
+   "range": "1 to 4 bars",
+   "below": "a fill, no break",
+   "above": "a small breakdown that promises more than it gives",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Kick alone, bass out",
+   "sweet": "8 bars (13 s at 145)",
+   "range": "4 to 16 bars",
+   "below": "nobody notices the fall",
+   "above": "the floor waits for the bass",
+   "moves": "longer in hypnotic styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mini break before a main drop",
+   "sweet": "4 bars",
+   "range": "1 to 8 bars",
+   "below": "no time for more than one event",
+   "above": "the build is forgotten",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Late reset before the last main part",
+   "sweet": "4 to 8 bars (7 to 14 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "the ear is not cleared",
+   "above": "one long rest too many",
+   "moves": "shorter the later it comes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between short stops",
+   "sweet": "16 bars",
+   "range": "8 to 48 bars",
+   "below": "the groove stutters",
+   "above": "a straight line",
+   "moves": "closer towards the end of a section",
+   "basis": "estimate"
+  },
+  {
+   "name": "Things in the hole",
+   "sweet": "1 in a beat, 2 in a bar",
+   "range": "0 to 3",
+   "below": "fine if the stop is under two beats",
+   "above": "a crowd where there should be air",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rhythm thrown into an echo",
+   "sweet": "2 beats of the printed groove, echo at a dotted quarter, feedback up to about half",
+   "range": "1 beat to 1 bar, feedback 20 to 70 percent",
+   "below": "no pulse left",
+   "above": "repeats turn to dirt",
+   "moves": "dotted eighth for a quicker feel",
+   "basis": "once"
+  },
+  {
+   "name": "Take to cut a random break from",
+   "sweet": "30 s or more for 2 good bars",
+   "range": "10 s to 5 minutes",
+   "below": "no choice",
+   "above": "hours of listening",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You nod through the stop without losing the count.",
+  "The bar after it seems fresh although it is the same loop.",
+  "No two neighbouring stops have the same length and filling.",
+  "The long break still feels like the long one."
+ ],
+ "faults": [
+  {
+   "hear": "The energy leaks away",
+   "cause": "too many stops, or each too long",
+   "fix": "keep one in 16 bars and halve the longest"
+  },
+  {
+   "hear": "It sounds like a dropout of the player",
+   "cause": "an empty beat with nothing before or after to mark it",
+   "fix": "add a slide, a splash or an echo, or cut the hole to one beat"
+  },
+  {
+   "hear": "Predictable",
+   "cause": "every 8 bars the same beat is missing",
+   "fix": "alternate 1 beat, 2 beats, 1 bar, and skip one place"
+  },
+  {
+   "hear": "Too epic for the place",
+   "cause": "a gesture taken from the main break",
+   "fix": "smaller drums, less reverb, or only an echo"
+  },
+  {
+   "hear": "Clicks and tails in the hole",
+   "cause": "cuts through ringing notes",
+   "fix": "print, cut, fade the end, mute what still sounds"
+  },
+  {
+   "hear": "Events in the mini break kill each other",
+   "cause": "lead hit and phrase overlap",
+   "fix": "let the first die out before the second starts"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Scrambled loops",
+   "change": "Feed a kick and bass loop, a percussion loop and the main synth into a tool that jumps between slices at random, three voices at once. Record while turning its controls, keep the best 1 or 2 bars, take the percussion out below. Full bars of stutter over a kick roll give more versions. It stays related because it is cut from the track itself."
+  },
+  {
+   "name": "Tom and hand drum fill",
+   "change": "Copy the rhythm of the lead that is about to enter onto toms, bongos and a chopped loop, spread left and right at random. Wins before a new lead."
+  },
+  {
+   "name": "Inward echo",
+   "change": "A lead stab whose echoes grow towards it, laid over the hole, joined to the same stab echoing out. It leads out and in with one sound. How to make it: reverse-lead-ins."
+  },
+  {
+   "name": "Played echo",
+   "change": "Play the full bar of the lead, then loop only its first 6 sixteenths while a filter closes. It seems to echo away. Put another sound, for example a squelch, in the space at the end, then let the full lead return."
+  },
+  {
+   "name": "Wash out and back",
+   "change": "Low-pass with distortion or reverb takes the loop away and gives the same loop back. A bridge without new material."
+  },
+  {
+   "name": "Groove down, echo, groove up",
+   "change": "Low-pass over the printed groove closes, two beats of it go into the echo, a short hole, a second throw, then the filter opens slowly to the next part. See filter-transitions."
+  },
+  {
+   "name": "One extra bar",
+   "change": "Add a bar behind the loop and thin it out there: enough of a break for a lo-fi beat. The phrase gets nine bars, so keep it out of tracks for mixing."
+  },
+  {
+   "name": "Stutter on standby",
+   "change": "Keep a repeat effect with its mix at zero on kick and bass, percussion and synths, and turn it up for a few beats when a stop is wanted. Not on the effects group, it is busy already. Wins on stage."
+  },
+  {
+   "name": "The bass waits for it",
+   "change": "Hold the bass on one note until a stop with a drum roll and give it its movement only afterwards. The reset turns a small change into an event."
+  }
+ ],
+ "notes": [
+  "Print the whole stack to one file if its layers act as one instrument: a stop is then one cut. Keep the source tracks, because single parts are wanted later, for example the bass alone at the drop. The print can also seed another track.",
+  "Many random versions, most of them nonsense, and two good bars kept: that is a normal way to make breaks.",
+  "Strong effects need not be saved for the main build. As short accents in small breaks they keep repeats from sounding like repeats.",
+  "A small break can also stand a little before the large one, with one kick in reverb or an echoed word, as first sign of it.",
+  "Count the rests before you add one. An intro of a minute and a break of a minute are already two.",
+  "Material of the intro in a mini break ties the end of the track to its start."
+ ],
+ "related": [
+  "breakdowns",
+  "fills",
+  "gap-before-the-drop",
+  "phrase-ends",
+  "false-drops",
+  "repetition-and-expectation",
+  "print-and-cut",
+  "reverse-lead-ins"
+ ],
+ "terms": [
+  "short break",
+  "mini break",
+  "micro break",
+  "reset",
+  "stop",
+  "drop-out",
+  "bridge",
+  "bass out"
+ ]
+}

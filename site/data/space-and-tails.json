@@ -1,0 +1,490 @@
+{
+ "slug": "space-and-tails",
+ "title": "Space and tails as part of the line",
+ "section": "parts",
+ "summary": "Echo and reverb used as material: they fill the gaps of a sparse part, answer it and tie sections together. The gap is written first, the tail second.",
+ "choose": "For leads, voices, shots and pads with holes in them, in breaks and in thin grooves. Not on kick, bass and running sixteenth lines, which turn to mush: there use a short dotted echo or none. For tails that lead across a section change see echo-and-reverb-tails.",
+ "why": "A rest with a tail in it is still part of the phrase, so few notes hold the attention for bars. Each repeat is softer than the one before, which leaves the front free and makes the next dry note stand out.",
+ "layouts": [
+  {
+   "name": "Near and far through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: large spaces only while little plays, sends opened at the end of a phrase, some ambience left over at every change. Bars and amounts are ours. Same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Far. Single hits in long reverb, one echoing note."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "The bed gets drier as the kick comes in."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Near. Only a short room on hats and clap."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. The plain line takes a quiet dotted eighth echo. Bar 96: send open."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. The far space returns, tail of bar 96 first. Dry again in bar 120."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Dry. Only the last echo, gone by bar 125."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Main lead dry in front, echoes in its rests. Throws in bars 144, 160 and 168."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. Largest space of the track. Lead alone, a phrase of 2 bars and 2 bars of echo."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Wet share climbs until bar 207, cut on the last beat."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Dry, tail gone by bar 213."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. As the main part, a little wider, throws in bars 232, 248 and 256."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Wet share rises again as parts leave."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Long reverb",
+     "on": [
+      3,
+      1,
+      0,
+      0,
+      3,
+      0,
+      1,
+      3,
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Echo on leads",
+     "on": [
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      2,
+      3,
+      2,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Short room on drums",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Throws at phrase ends",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From a running line to one hit with echo",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: send closed during the line and open at its end, one hit and about three free bars. The order as a passage is ours.",
+   "sections": [
+    {
+     "name": "Running line",
+     "bars": 7,
+     "energy": 7,
+     "does": "Sixteenth line, echo send closed."
+    },
+    {
+     "name": "Throw",
+     "bars": 1,
+     "energy": 6,
+     "does": "Send open for the last bar only."
+    },
+    {
+     "name": "Tail",
+     "bars": 4,
+     "energy": 5,
+     "does": "The line has stopped. Its echo fades over kick and bass."
+    },
+    {
+     "name": "Hit one",
+     "bars": 1,
+     "energy": 5,
+     "does": "One short voice cut or gliding stab, off beat 1."
+    },
+    {
+     "name": "Echo of it",
+     "bars": 3,
+     "energy": 4,
+     "does": "Nothing else in the middle."
+    },
+    {
+     "name": "Hit two",
+     "bars": 1,
+     "energy": 5,
+     "does": "Same sound, another place in the bar or another octave."
+    },
+    {
+     "name": "Echo of it",
+     "bars": 3,
+     "energy": 4,
+     "does": "Raise the feedback in the first 2 bars, lower it in the third."
+    },
+    {
+     "name": "Line returns",
+     "bars": 4,
+     "energy": 8,
+     "does": "Echo of the hit cut on the bar line. Dry line."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Running line",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Single hits",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      0,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the dry part, one echo and one long reverb, each on its own return track at 100% wet, and the tempo.",
+  "Write the gap. Play one phrase of 1 or 2 bars, leave as much or up to three times as much free, then nearly the same phrase with one or two notes changed.",
+  "Too dense? Keep the main notes and give the short ones a chance of about 50%. Or halve how often a chord change comes.",
+  "Keep a quick way to kill the feedback. Pick the echo time by density: dotted eighth for running lines, dotted quarter for lines with gaps, a plain quarter if the bass sits off the beat.",
+  "Raise the feedback (how much of each echo repeats) until the last repeats just reach the next phrase, and no further.",
+  "Set the level. Part in front: the note is louder than its echoes. Part in the back: the echoes are louder than the note.",
+  "Let the dry signal pull the return down while it plays (sidechain ducking), so that the tail fills only the rests.",
+  "Now draw the send, not the return. Keep it closed through the phrase and open it for the last notes, or for one slice of a long note. The return stays open, so the tail rings on.",
+  "When a section is added to, take the wet share down. When parts leave, bring it up.",
+  "Listen into the next section. A little of the old space should still be there, and the first beat of a drop should be clear."
+ ],
+ "settings": [
+  {
+   "name": "Free time after one short hit",
+   "sweet": "about 3 bars (5.1 s at 142)",
+   "range": "1 to 7 bars",
+   "below": "the hit is no event",
+   "above": "the thread is lost",
+   "moves": "shorter in full sections",
+   "basis": "several"
+  },
+  {
+   "name": "Echo for running lines",
+   "sweet": "dotted eighth (317 ms at 142)",
+   "range": "one sixteenth to a quarter",
+   "below": "only thickens",
+   "above": "repeats blur the pattern",
+   "moves": "a plain eighth merely doubles the grid",
+   "basis": "once"
+  },
+  {
+   "name": "Echo for lines with gaps",
+   "sweet": "dotted quarter (634 ms at 142)",
+   "range": "a quarter to a half note",
+   "below": "gap not filled",
+   "above": "repeats seem unconnected",
+   "moves": "more feedback than on running lines",
+   "basis": "several"
+  },
+  {
+   "name": "Feedback",
+   "sweet": "55 to 65%: with dotted quarters it fades over 3 bars",
+   "range": "20 to 80%",
+   "below": "tail ends before the gap does",
+   "above": "runs into the next phrase",
+   "moves": "lower for longer times",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wet share, background line",
+   "sweet": "over 50%, echoes louder than the note",
+   "range": "40 to 100%",
+   "below": "it steps to the front",
+   "above": "position in the bar is lost",
+   "moves": "often less level at 2 to 3 kHz",
+   "basis": "several"
+  },
+  {
+   "name": "Wet share, front line",
+   "sweet": "15 to 30%",
+   "range": "0 to 40%",
+   "below": "pasted on",
+   "above": "start of the notes smears",
+   "moves": "higher in the main break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance of the short notes",
+   "sweet": "about 50%, main notes always",
+   "range": "30 to 80%",
+   "below": "bare",
+   "above": "no gaps for the tail",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Send open",
+   "sweet": "the last bar or the last few notes",
+   "range": "one hit to 2 bars",
+   "below": "no tail to hear",
+   "above": "echo doubles the playing part",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Long reverb time",
+   "sweet": "4 to 8 s with one hit per 2 to 4 bars",
+   "range": "2 to 20 s",
+   "below": "a room, not a space",
+   "above": "a grey wall",
+   "moves": "under 1.5 s when all parts play",
+   "basis": "estimate"
+  },
+  {
+   "name": "Ducking of the return",
+   "sweet": "6 to 10 dB, back within about one eighth",
+   "range": "3 to 20 dB",
+   "below": "mud",
+   "above": "it pumps",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mute the return: the part sounds unfinished. Mute the dry part: the rhythm is still there.",
+  "Every gap ends just as its tail does.",
+  "The first beat of each drop is clean.",
+  "You can say for each part whether it stands near or far."
+ ],
+ "faults": [
+  {
+   "hear": "The lead disappears",
+   "cause": "reverb or echo smears its start",
+   "fix": "duck the return, lower the wet share, or move other plucks away from it"
+  },
+  {
+   "hear": "Hollow, doubled sound",
+   "cause": "send left open while the line plays on",
+   "fix": "close it and open it for the last bar only"
+  },
+  {
+   "hear": "Sour chords in the tail",
+   "cause": "notes outside the scale overlap in the echo",
+   "fix": "only scale notes into long echoes, or a shorter time"
+  },
+  {
+   "hear": "Every track of yours sounds alike",
+   "cause": "dotted echo on everything",
+   "fix": "one or two parts get it. For the others write repeats as softer notes, or use reverb"
+  },
+  {
+   "hear": "The wash starts with old sound",
+   "cause": "reverb mix is raised while its memory is already full",
+   "fix": "keep it 100% wet on its own path and move the level in front of it"
+  },
+  {
+   "hear": "Tails are chopped at each cut",
+   "cause": "reverb was printed into the clip",
+   "fix": "print dry and keep the reverb on the group"
+  },
+  {
+   "hear": "The groove limps in a drum section",
+   "cause": "bent or free echo times",
+   "fix": "even times with drums, bent or speeding ones only in breaks"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Big but short",
+   "change": "Large reverb behind a stab, then a gate (cuts what falls under a level), then the filter. In a full section the tail is cut, in a bare one let more through. If the gate only lowers the tail, it is less artificial."
+  },
+  {
+   "name": "Gate first, reverb after",
+   "change": "Chop the sound before the reverb and the tails fill the gaps in place of being cut."
+  },
+  {
+   "name": "Printed tails",
+   "change": "Print the line with echo, cut it in unequal pieces and spread them. Each piece ends in its own tail. Or keep a dry and a wet print with the same cuts and switch between them."
+  },
+  {
+   "name": "Echo as chords",
+   "change": "Single notes of the scale into a dotted quarter echo overlap to chords and hint at notes still to come. Reverb behind it melts them to a pad. Wins in breaks and dreamy parts."
+  },
+  {
+   "name": "Echo as rhythm",
+   "change": "One eighth left and a dotted quarter right, little feedback, makes a moving pattern from plain notes. Or single repeats at 3, 5, 7, 10 and 11 sixteenths, each with its own side and tone, and one shared echo of a beat."
+  },
+  {
+   "name": "Swell on the echo",
+   "change": "Let the echo level rise and fall once in 2 bars, so that a dense line is not always wet."
+  },
+  {
+   "name": "Tail that moves",
+   "change": "After the hit sweep only the tail with a high-pass, or let the falling level move filter and pitch. For separate hits, not for running lines. Print the best one."
+  },
+  {
+   "name": "A thin main groove",
+   "change": "Kick, bass, percussion and one pluck in a large space is enough. With each part you add, take some of that space away."
+  },
+  {
+   "name": "Limiter behind the echo",
+   "change": "It holds the notes down and brings the repeats up. For a short tune spread over 16 bars with quarter echoes."
+  }
+ ],
+ "notes": [
+  "After the thinning of two leads, one longer echo (about 6 sixteenths) over both closes the holes and they read as one line. With a dense line the same echo is mush.",
+  "One mono lead with a well chosen echo and one reverb can fill a track. A filter sweep over it starts a different phrase on the beat than off it.",
+  "In place of a running acid line, one or two gliding stabs in several bars, on odd places, with much space. Save the running line for a transition.",
+  "From thickening to a hall is one path if the diffusion (spread of the repeats) is raised slowly. Move along it over 8 bars rather than switch effects.",
+  "Width is space too: about 10% to each side is heard, 50% is plenty. Keep it on one control and open it in the bare parts.",
+  "One reverb in three sizes, each with a level in front, serves near, middle and far. Hats into the long one for one splash now and then.",
+  "The same long echo for each synth that leaves gives a track one way to change scenes and a bed nobody had to write.",
+  "When a loop with echoes is already lovely, let it run for a minute or more and add nothing.",
+  "Notes with a softer start leave more room for the repeats. Few long squelches, each with slightly other speed, tone or octave, never sound copied."
+ ],
+ "related": [
+  "echo-and-reverb-tails",
+  "leads-over-a-track",
+  "one-shots-and-ear-candy",
+  "density-and-note-length",
+  "effect-sequences",
+  "pads-and-atmospheres",
+  "call-and-response",
+  "gap-before-the-drop"
+ ],
+ "terms": [
+  "space",
+  "delay",
+  "echo",
+  "reverb",
+  "tail",
+  "send",
+  "throw",
+  "wet",
+  "dry",
+  "gap",
+  "dotted eighth",
+  "ducking"
+ ]
+}

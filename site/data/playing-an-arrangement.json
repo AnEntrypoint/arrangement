@@ -1,0 +1,424 @@
+{
+ "slug": "playing-an-arrangement",
+ "title": "Playing an arrangement by hand",
+ "section": "live",
+ "summary": "Mutes, faders and a few knobs moved while the music runs, on stage or into a recording. One loop becomes a form, and entries come out uneven and human.",
+ "choose": "For dub, psybient, acid and techno, for breakdowns, and to find a form fast. Where every section must turn on an exact bar, record the moves and then correct them, or draw them, see automation-over-sections. For cutting tracks into stems see live-set-from-loops.",
+ "why": "A hand reacts to what it just heard. It is a little early or late and never makes the same move twice. Two hands can do two to four things, and that limit keeps one movement in front.",
+ "layouts": [
+  {
+   "name": "One loop, four mutes",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: mutes on kick, dry synth, hats and reverb turn one loop into a performance. Order and bars are ours.",
+   "sections": [
+    {
+     "name": "Synth and space",
+     "bars": 8,
+     "energy": 3,
+     "does": "Dry synth and reverb only."
+    },
+    {
+     "name": "Hats join",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 9 to 16."
+    },
+    {
+     "name": "Kick",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bars 17 to 32. Reverb off when the kick lands."
+    },
+    {
+     "name": "Kick out",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 33 to 40. Reverb back, filter closes."
+    },
+    {
+     "name": "All",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 41 to 56. Filter opens slowly."
+    },
+    {
+     "name": "Hats alone",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bars 57 to 60. Synth trigger muted, so its tail rings out."
+    },
+    {
+     "name": "All, open",
+     "bars": 16,
+     "energy": 9,
+     "does": "Bars 61 to 76. Two gestures on the synth, one every 4 bars."
+    },
+    {
+     "name": "Strip",
+     "bars": 12,
+     "energy": 4,
+     "does": "Bars 77 to 88. Kick out at 81, hats at 85, tail to the end."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Dry synth",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Hats",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Reverb",
+     "on": [
+      3,
+      2,
+      0,
+      3,
+      1,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A breakdown on three knobs",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: cutoff, echo send and reverb send are enough to play a whole breakdown, and a master filter sweep may end in stutters. Bars are ours. Record several and keep the best.",
+   "sections": [
+    {
+     "name": "Let go",
+     "bars": 4,
+     "energy": 4,
+     "does": "Drums out. Echo send up on the last lead note."
+    },
+    {
+     "name": "Space",
+     "bars": 8,
+     "energy": 3,
+     "does": "Reverb send half up, cutoff slowly down."
+    },
+    {
+     "name": "Low point",
+     "bars": 4,
+     "energy": 2,
+     "does": "Cutoff nearly closed. Hands still."
+    },
+    {
+     "name": "Opening",
+     "bars": 14,
+     "energy": 5,
+     "does": "Cutoff rises to three quarters, both sends slowly down."
+    },
+    {
+     "name": "Stutter",
+     "bars": 1,
+     "energy": 7,
+     "does": "Fast repeats of a tiny piece, in eighths, then sixteenths, all sends at zero."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 2,
+     "does": "Dry stop. The drop follows."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Cutoff",
+     "on": [
+      2,
+      2,
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Echo send",
+     "on": [
+      3,
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Reverb send",
+     "on": [
+      1,
+      3,
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Stutter",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a loop of 4 to 8 bars with kick, bass, percussion and one or two synths, all on one clock, plus a plain groove you can always return to.",
+  "Give each voice one role: bass ground, squelchy tune, rhythm, short hits, voice-like sounds.",
+  "Put mutes on kick, dry synth, hats and reverb. Mute the trigger of a voice, not its audio: the tail rings out and the voice comes back in time.",
+  "Map 2 to 4 knobs, the same for every sound: brightness, movement, echo, and one that drives two or three effect settings at once.",
+  "Limit each knob to the usable part of its travel. Put a limiter behind.",
+  "Learn each control alone. Choose two or three gestures and practise them like a tune.",
+  "Record. Start with little, change one thing every 8 bars, and leave the hands off between changes.",
+  "Play 3 passes, each with another group of faders. Go back to the plain groove when you are lost.",
+  "Listen back another time. Keep the best pass, or cut the best parts, see print-and-cut.",
+  "Redraw only what does not fit, fade the edges, print."
+ ],
+ "settings": [
+  {
+   "name": "Knobs in play",
+   "sweet": "2 to 4, the same for each sound",
+   "range": "1 to 8",
+   "below": "loop stays a loop",
+   "above": "hands and ears lose track",
+   "moves": "6 to 8 when you record to choose later",
+   "basis": "several"
+  },
+  {
+   "name": "Gestures for one lead",
+   "sweet": "2 or 3, rehearsed",
+   "range": "1 to 5",
+   "below": "static",
+   "above": "aimless",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Mutes",
+   "sweet": "4: kick, dry synth, hats, reverb",
+   "range": "2 to 8",
+   "below": "few forms possible",
+   "above": "you look at buttons, not at the form",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Live voices",
+   "sweet": "4",
+   "range": "2 to 6",
+   "below": "thin",
+   "above": "can't be steered alone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time between changes",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "2 to 32 bars",
+   "below": "nervous",
+   "above": "nothing seems played",
+   "moves": "16 or more in dub and ambient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Recorded passes of a section",
+   "sweet": "3",
+   "range": "1 to 6",
+   "below": "chance decides",
+   "above": "the last ones are routine",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Launch grid for clips",
+   "sweet": "1 or 2 bars on stage, a quarter bar for loose jams",
+   "range": "none to 8 bars",
+   "below": "entries off the beat",
+   "above": "reacts too late",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Travel used on a wild fader",
+   "sweet": "about 40%",
+   "range": "20 to 100%",
+   "below": "little change",
+   "above": "small moves jump",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loops caught from other players",
+   "sweet": "8 or 16 bars",
+   "range": "4 to 32 bars",
+   "below": "heard as a loop",
+   "above": "mistakes are in it",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "End-of-bar roll by repeated trigger",
+   "sweet": "sixteenths for 1 beat, 1/32 for the last half beat",
+   "range": "1/8 to 1/64 grid",
+   "below": "no lift",
+   "above": "a buzz",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A listener can say when a new part began.",
+  "Entries do not all fall on bar lines, yet kick and bass never slip.",
+  "You can get back to the plain groove within 1 bar."
+ ],
+ "faults": [
+  {
+   "hear": "Sound of fiddling",
+   "cause": "no plan and too many controls",
+   "fix": "two or three gestures, one at a time, rest between them"
+  },
+  {
+   "hear": "Tail is cut when a part is muted",
+   "cause": "audio was muted",
+   "fix": "mute the trigger or the send"
+  },
+  {
+   "hear": "A strange passage has no way back",
+   "cause": "no safe loop",
+   "fix": "keep a plain groove or finished loop running under it"
+  },
+  {
+   "hear": "Live synth clashes when faded in",
+   "cause": "it was not tuned",
+   "fix": "know the key, tune on headphones against the bass, then raise the fader"
+  },
+  {
+   "hear": "Wild fader kills the groove",
+   "cause": "full range on random depth",
+   "fix": "limit its travel, give the random steps a slow falling sweep of 1 bar"
+  },
+  {
+   "hear": "Parts are out of step after a stutter",
+   "cause": "loops stayed on",
+   "fix": "turn them on only for the gesture, reset the sequencer if parts have drifted"
+  },
+  {
+   "hear": "Break can't be calmed",
+   "cause": "sequenced filter goes on",
+   "fix": "a switch that stops automatic movement and gives cutoff to the hand"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dub mix",
+   "change": "Put in as many parts as you can. Write automation in a few passes with the faders, in and out. Then cut the best and make fine fades. The number of layers is decided last, by taking away. Wins in psydub-and-psybient."
+  },
+  {
+   "name": "Pattern slots",
+   "change": "Copy a gate or note pattern to several slots, raise or drop a few steps in each, switch by hand at the bar line and record many bars. Store each good chance result in the next free slot, the original untouched."
+  },
+  {
+   "name": "Twelve effects on twelve keys",
+   "change": "Each key one effect on the running mix. Play, record, keep the best take. Good for transitions."
+  },
+  {
+   "name": "Start point as an instrument",
+   "change": "Keys choose where a sequence starts, pitch stays. Phrases are always in key. Several start points in a drum recording re-order it on the spot."
+  },
+  {
+   "name": "Split keyboard",
+   "change": "Low half a drone or pad, high half the lead, drums run by themselves. One player records an intro in one pass."
+  },
+  {
+   "name": "One knob for stutter",
+   "change": "At rest nothing, then a loop that gets shorter with the turn. For ends of phrases. Each slice must restart at its own beginning."
+  },
+  {
+   "name": "Same patch, open random",
+   "change": "Keep the patch the same for every set and connect the chance sources on stage. No set is the same and it still works."
+  },
+  {
+   "name": "Prepared pairs",
+   "change": "For DJs: practise fixed pairs, the drop of one with a part of another, a favourite effect, a filter move. Match all tempos before the start so that hands are free."
+  }
+ ],
+ "notes": [
+  "If a lead bores you, ride it before adding layers. The patch may be simple.",
+  "Repeat the note trigger for a roll, not a slice of audio. Filter and decay can still be turned while it rolls. See drum-rolls.",
+  "Move everything to a new key with one control chosen by note name. A scale lock with fixed notes keeps wild lines in key. Change its notes when the key moves, see key-and-root-over-a-track.",
+  "Keep one source without pitch and one with pitch ready, to bring in under a synth for quick depth.",
+  "An octave switch and an arpeggiator (plays held notes one after the other, normally off) before each voice turn a flat note into a pattern at once.",
+  "One density control for hats is easier to vary and to bring back than a step grid.",
+  "Echo and reverb on knobs are events, not settings.",
+  "Lights that move with a roll reach an audience that does not know what they mean.",
+  "Loops of other players, kept on their own channels, make the bed for the next passage. An hour and a half without a plan can work that way.",
+  "If the floor likes a groove, loop it, see live-set-from-loops."
+ ],
+ "related": [
+  "live-set-from-loops",
+  "automation-over-sections",
+  "print-and-cut",
+  "taking-away",
+  "echo-and-reverb-tails",
+  "filter-transitions",
+  "energy-of-a-set",
+  "psydub-and-psybient"
+ ],
+ "terms": [
+  "jam",
+  "improvise",
+  "performance",
+  "mutes",
+  "macro",
+  "dub mix",
+  "fader",
+  "live",
+  "knob",
+  "hand played"
+ ]
+}

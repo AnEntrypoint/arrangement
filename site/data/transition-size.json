@@ -1,0 +1,371 @@
+{
+ "slug": "transition-size",
+ "title": "How big a transition should be",
+ "section": "joins",
+ "summary": "How much happens at the join between two sections, measured against how much changes there. Small joins get one short gesture, the join into a new idea gets a visible one, and going down needs a transition as much as going up.",
+ "choose": "Decide this for every section change before you make any riser (a sound that climbs into the change) or fill (a short break in the pattern). Between two passes of the same groove take nothing or a phrase end, see phrase-ends. For the long rise into the main drop (the moment the full groove lands) see build-ups. For which sound to use see announcing-a-change.",
+ "why": "A transition is a promise. A big one before a small change disappoints, a small one before a big change sounds like an editing mistake. When the sizes rank in the same order as the changes, the listener learns to read the track.",
+ "layouts": [
+  {
+   "name": "Three sizes of join in 24 bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: short sweep between phrases, long one before the larger change, a bigger event before a new idea. Bar counts are ours. Read it as three examples in a row, not as a groove to copy.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 7,
+     "energy": 6,
+     "does": "Kick, bass, light percussion."
+    },
+    {
+     "name": "Small join",
+     "bars": 1,
+     "energy": 6,
+     "does": "Nothing leaves. One steep sweep on the last beat only."
+    },
+    {
+     "name": "Groove, one part more",
+     "bars": 6,
+     "energy": 7,
+     "does": "Same groove with a second percussion line."
+    },
+    {
+     "name": "Medium join",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bars 15 and 16. Percussion keeps running, a snare roll of one bar in bar 16."
+    },
+    {
+     "name": "New layer",
+     "bars": 4,
+     "energy": 8,
+     "does": "The lead or a full percussion set enters on beat 1."
+    },
+    {
+     "name": "Large join",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bars 21 to 24. Percussion out, filter closes over the bass, one long riser, last beat empty. A new idea follows."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sweep or riser",
+     "on": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Snare roll",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From a busy section down to bare kick and bass",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the order (percussion out, band-pass upward over kick and bass while the lead goes on, full range on the downbeat, lead left as echo). Lengths are ours.",
+   "sections": [
+    {
+     "name": "End of the busy section",
+     "bars": 4,
+     "energy": 8,
+     "does": "Several leads, percussion, atmospheres."
+    },
+    {
+     "name": "Percussion out",
+     "bars": 2,
+     "energy": 7,
+     "does": "Bars 5 and 6. The ear takes this at once as a sign. The lead goes on unchanged and holds the drive."
+    },
+    {
+     "name": "Narrow band",
+     "bars": 2,
+     "energy": 5,
+     "does": "Bars 7 and 8. Kick and bass stay but run through a band-pass (only a slice of the range is heard) that travels from low to high."
+    },
+    {
+     "name": "Bare downbeat",
+     "bars": 1,
+     "energy": 7,
+     "does": "Bar 9. Filter off, kick and bass at full range. The lead is cut on beat 1, one short piece of it goes into a delay."
+    },
+    {
+     "name": "Kick and bass alone",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 10 to 16. The echo is raised nearly to runaway by hand, then falls back and is gone by about bar 13."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      3,
+      3,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Lead echo",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Atmospheres",
+     "on": [
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the sections as blocks on the timeline and a marker at every change. Transitions come after that, not before.",
+  "At each marker write down three things: what enters, what leaves, and whether the next section is stronger or weaker. Give the change a size from 1 (same groove, one part swapped) to 4 (main drop, main break).",
+  "Size 1: one gesture on the last beat. Size 2: one gesture over the last bar. Size 3: 2 to 4 bars in which something leaves. Size 4: 8 bars or more, a section of its own, see build-ups and breakdowns.",
+  "Set the direction. Going up: even, thickening rhythm and percussion left on. Going down: uneven accents, percussion out first, bass out next. See fills.",
+  "Listen to the last bar as it is. If it already holds a stop, a stutter (fast repeats) or a cut, add nothing long on top.",
+  "Try three or four gestures quickly, then keep the one that goes with the groove and delete the others, also when they cost work.",
+  "Place the solving note of a tense pad on beat 1 when the next part is stronger, and 1 or 2 beats before the bar line when it is weaker, see phrase-ends.",
+  "Play the whole track from 4 bars before each marker to 4 bars after it, one after another. The largest transition should stand at the largest change. If two neighbours are the same size, shrink the less important one."
+ ],
+ "settings": [
+  {
+   "name": "Between two phrases of one section",
+   "sweet": "1 beat with a steep curve (0.42 s at 142)",
+   "range": "nothing to 2 beats",
+   "below": "the phrase end is not marked",
+   "above": "sounds like a new section that does not come",
+   "moves": "longer in slow music",
+   "basis": "once"
+  },
+  {
+   "name": "New layer enters, groove goes on",
+   "sweet": "1 bar (1.7 s at 142), kick and bass still running",
+   "range": "1 beat to 2 bars",
+   "below": "the layer drops in from nowhere",
+   "above": "felt as a break",
+   "moves": "2 bars when several layers enter together",
+   "basis": "once"
+  },
+  {
+   "name": "New idea or new low end",
+   "sweet": "4 bars (6.8 s at 142)",
+   "range": "2 to 8 bars",
+   "below": "the change sounds like a wrong cut",
+   "above": "a second breakdown",
+   "moves": "longer before the first full groove",
+   "basis": "estimate"
+  },
+  {
+   "name": "Busy section to bare groove",
+   "sweet": "4 bars, percussion out 2 bars before the low end thins",
+   "range": "1 to 8 bars",
+   "below": "energy seems to fall out",
+   "above": "the bare part comes as an afterthought",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main build",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 32 bars",
+   "below": "the drop has no weight",
+   "above": "tension turns to waiting",
+   "moves": "see build-ups",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strong gestures at one join",
+   "sweet": "1",
+   "range": "0 to 2, the second one quieter",
+   "below": "the join is bare, fine for size 1",
+   "above": "they compete or smear each other",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Layers in a riser",
+   "sweet": "1 at small joins, 2 or 3 at the largest",
+   "range": "1 to 4",
+   "below": "large join sounds thin",
+   "above": "noise wall, drop seems small",
+   "moves": "take new combinations so that no join sounds the same",
+   "basis": "once"
+  },
+  {
+   "name": "Joins of the largest size",
+   "sweet": "2 in a track of 7 minutes",
+   "range": "1 to 3",
+   "below": "no summit",
+   "above": "none of them counts",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drop in energy during a join",
+   "sweet": "2 to 3 steps of 10",
+   "range": "0 to 6",
+   "below": "next section does not feel new",
+   "above": "the floor empties",
+   "moves": "0 at small joins, more before the main drop",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the sound down to the drums and bass you can still tell which change is the most important one.",
+  "No join makes you look at the screen to see what went wrong.",
+  "A stranger can say after the last bar whether it is about to go up or down."
+ ],
+ "faults": [
+  {
+   "hear": "The energy just falls out when a busy part ends",
+   "cause": "cut from full to bare without a step between",
+   "fix": "2 to 4 bars of small breakdown first, percussion leaving before all else"
+  },
+  {
+   "hear": "A long sweep promises much and a similar phrase follows",
+   "cause": "sweep is larger than the change",
+   "fix": "cut it to the last beat with a steeper curve, keep the long one for the break"
+  },
+  {
+   "hear": "The percussion comes in like a door slam",
+   "cause": "it enters straight over bare kick and bass",
+   "fix": "1 bar of snare roll with rising velocity (how hard the notes are played) or an opening filter, see drum-rolls"
+  },
+  {
+   "hear": "Start and stop feeling in a track that should roll",
+   "cause": "percussion is muted for the bar of the fill and returns after it",
+   "fix": "leave it on whenever both sides have percussion; mute only to slow things down on purpose"
+  },
+  {
+   "hear": "Join is a blur",
+   "cause": "long swell over a spot that already has a stutter or a gap",
+   "fix": "choose one, or shorten the tail"
+  },
+  {
+   "hear": "A driving roll leads into a breakdown and it feels like a missed drop",
+   "cause": "even, rising roll promises a peak",
+   "fix": "break the pulse with uneven accents, let level fall"
+  },
+  {
+   "hear": "Too sudden even with a sweep",
+   "cause": "the two parts share nothing",
+   "fix": "write a small event between, for example a chopped voice, or carry a sound over, see crossing-the-edge"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Up with a high-pass, down with a band-pass",
+   "change": "A rising high-pass (lows removed) belongs to builds that end in a full drop. To land in kick and bass alone let a band-pass climb with the bass still in, so the return of the full low end is the event. See filter-transitions."
+  },
+  {
+   "name": "Move the main fill",
+   "change": "A tom fill made for the main breakdown can lead from one running section to the next. Used in changing combinations it becomes part of the track's language."
+  },
+  {
+   "name": "Delete instead",
+   "change": "If a planned bend or sweep is dull, mute it and listen again. Often the neighbour did the job alone."
+  },
+  {
+   "name": "There and back",
+   "change": "A section with another bass groove, for example a gliding bass near the end, needs a second join back to the normal bass. If there is no room for both, leave the section out, because it breaks the momentum."
+  },
+  {
+   "name": "Different jobs for different risers",
+   "change": "Give one small riser the entry of the filtered kick and save the stack of riser and atmospheres for the end of the intro."
+  }
+ ],
+ "notes": [
+  "Taking percussion out for a bar and bringing it back is a habit of full-on. In goa the wish is a build that never seems to end, so percussion runs through.",
+  "A ready-made trick sounds like one. The same trick done with sounds of your own track takes a few steps more and has its own character.",
+  "Test filler loops by muting them. If you hardly miss them they may stay very low or go."
+ ],
+ "related": [
+  "announcing-a-change",
+  "crossing-the-edge",
+  "fills",
+  "phrase-ends",
+  "build-ups",
+  "contrast",
+  "filter-transitions",
+  "risers"
+ ],
+ "terms": [
+  "transition",
+  "size of a transition",
+  "join",
+  "seam",
+  "section change",
+  "busy to bare",
+  "going down"
+ ]
+}

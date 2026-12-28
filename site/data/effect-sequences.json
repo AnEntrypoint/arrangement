@@ -1,0 +1,440 @@
+{
+ "slug": "effect-sequences",
+ "title": "Effect sequences",
+ "section": "motion",
+ "summary": "Effects switched on and off in rhythm, step by step, so that one plain sound or loop turns into a phrase, a fill or a glitch break.",
+ "choose": "Use it on a held or static sound, on a percussion loop that has run too long, and for one or two bars of glitch at a phrase end. Keep it off the kick, the bass and the snare that hold the beat. Where the melody is the point, use slow moves instead, see automation-over-sections. If the plain loop has no groove, effects will not give it one.",
+ "why": "The source stays the same, so the ear keeps hold of it. The change of effect comes on the grid, so it is heard as rhythm and not as a fault.",
+ "layouts": [
+  {
+   "name": "A static lead brought to life over 16 bars",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: begin with one effect block for each kick, then cut finer, with echo and stutter on chosen steps only. The bars are ours.",
+   "sections": [
+    {
+     "name": "Plain",
+     "bars": 4,
+     "energy": 4,
+     "does": "The lead almost dry. A very slow phaser runs under all 16 bars."
+    },
+    {
+     "name": "One block per beat",
+     "bars": 4,
+     "energy": 6,
+     "does": "Four filter movements take turns, each a different type and speed."
+    },
+    {
+     "name": "Finer cuts",
+     "bars": 4,
+     "energy": 7,
+     "does": "Blocks of an eighth in beats 3 and 4. Echo on one step in each bar."
+    },
+    {
+     "name": "Stutter turn",
+     "bars": 1,
+     "energy": 8,
+     "does": "Repeats on two steps, their rate sliding from fast to slow."
+    },
+    {
+     "name": "Plain again",
+     "bars": 3,
+     "energy": 5,
+     "does": "Back to one block per beat, dry signal mixed in."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead, dry share",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Filter blocks",
+     "on": [
+      0,
+      2,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Echo on steps",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Stutter",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Two-bar glitch break",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "The 2-bar length and what goes into it are taught: loops of the track itself, cut and shuffled, with the normal percussion out. The bars around it are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 14,
+     "energy": 7,
+     "does": "The full groove runs. The last bar loses a hat, so the break has room."
+    },
+    {
+     "name": "Glitch break",
+     "bars": 2,
+     "energy": 6,
+     "does": "Slices of kick and bass, percussion and lead jump about, three at a time. Bar 2 may be a full bar of stutter."
+    },
+    {
+     "name": "Groove back",
+     "bars": 16,
+     "energy": 8,
+     "does": "All parts return on the first beat, with one new layer."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass loop",
+     "on": [
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Shuffled slices",
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "New layer",
+     "on": [
+      0,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One bar of open effects as a join",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "Taught: set the effect sequence fully wet, open its mix for one bar as a join, then close it. The lengths around that bar are ours.",
+   "sections": [
+    {
+     "name": "Phrase",
+     "bars": 7,
+     "energy": 6,
+     "does": "Mix at 0. The part plays clean."
+    },
+    {
+     "name": "Open bar",
+     "bars": 1,
+     "energy": 8,
+     "does": "Mix up to full. The same notes are torn apart by the sequence."
+    },
+    {
+     "name": "Next phrase",
+     "bars": 8,
+     "energy": 7,
+     "does": "Mix back at 0 on the first beat."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Part, clean",
+     "on": [
+      2,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Effect sequence",
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Take a sound that already works: a held lead, an arpeggio, a percussion loop of 1 or 2 bars. Print it to audio and keep an untouched copy on another track.",
+  "Leave kick, bass and main snare out of the chain.",
+  "Choose 3 or 4 effects that differ clearly, for example distorted filter, short repeats, and echo with reverb. Set each fully wet, so you hear what it does.",
+  "Divide the bar into beats and switch on one effect for each beat. Leave at least one beat plain.",
+  "Loop it with kick and bass. Then split one or two beats into eighths or sixteenths and give those the fast effects.",
+  "Put slow phaser or filter movement before echo and stutter, so that the echoes carry the movement on.",
+  "Mix the dry sound back in until you recognise the part again.",
+  "Try several orders, print them, and cut out the best bars. For chance-driven glitches record 30 seconds or more while you turn the controls.",
+  "Place the result: one block per beat for a phrase, fast cuts for the last bar of 4 or 8, the 2-bar glitch where bars 15 and 16 were. On the beat after it the plain groove returns."
+ ],
+ "settings": [
+  {
+   "name": "First step length",
+   "sweet": "1 beat (0.41 s at 145)",
+   "range": "1/32 to 2 bars",
+   "below": "a buzz with no phrase",
+   "above": "heard as a scene change",
+   "moves": "fast steps only after the slow ones stand",
+   "basis": "once"
+  },
+  {
+   "name": "Effects taking turns",
+   "sweet": "3 or 4",
+   "range": "2 to 8, up to 16 when one value per note picks a full setting",
+   "below": "an on and off switch",
+   "above": "no effect is recognised again",
+   "moves": "more only if the notes stay very simple",
+   "basis": "several"
+  },
+  {
+   "name": "Steps with fast cuts",
+   "sweet": "2 or 3 in a bar",
+   "range": "1 in 4 bars to half the bar",
+   "below": "the part stays polite",
+   "above": "the groove goes",
+   "moves": "more in a break without kick",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share left plain",
+   "sweet": "a quarter to a half of the steps",
+   "range": "1 step in 8 to 7 in 8",
+   "below": "nothing to compare with",
+   "above": "the effects seem like accidents",
+   "moves": "a dry mix under the effect does the same job",
+   "basis": "estimate"
+  },
+  {
+   "name": "Effects opened as a join",
+   "sweet": "1 bar (1.7 s at 145)",
+   "range": "1 beat to 2 bars",
+   "below": "missed",
+   "above": "it becomes a section",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a frozen repeat",
+   "sweet": "1 to 4 steps of a sixteenth",
+   "range": "1/64 to 1 beat",
+   "below": "a pitched buzz",
+   "above": "a loop",
+   "moves": "slide from long to short to lift",
+   "basis": "once"
+  },
+  {
+   "name": "Glitch break",
+   "sweet": "2 bars (3.3 s at 145)",
+   "range": "1 to 4 bars",
+   "below": "a fill",
+   "above": "dancers lose the beat",
+   "moves": "at 90 beats a minute 1 bar may do",
+   "basis": "once"
+  },
+  {
+   "name": "Bent repeats out of a print",
+   "sweet": "about 16, starting on a strong hit",
+   "range": "8 to 32",
+   "below": "a stumble",
+   "above": "a drum roll in its own right",
+   "moves": "pitch slide and volume ramp go on top",
+   "basis": "several"
+  },
+  {
+   "name": "Patches in a one-shot grid",
+   "sweet": "5 to 10, all on the root",
+   "range": "3 to 16",
+   "below": "the order is learned at once",
+   "above": "no family sound",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Depth of a gate on a lead or pad",
+   "sweet": "50 to 80 percent",
+   "range": "20 to 100 percent",
+   "below": "not heard",
+   "above": "holes, the atmosphere is gone",
+   "moves": "deeper in driving parts",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can still name the original part while the effects run.",
+  "Tap the beat through the busiest bar. Your foot never stops.",
+  "The bar after the glitch feels solid and larger than before it.",
+  "Mute the effects and the part is right but plain."
+ ],
+ "faults": [
+  {
+   "hear": "The groove is lost",
+   "cause": "Too many effects at once, or effects on the backbone",
+   "fix": "Free kick, bass and snare. Go back to one effect per beat, then add two fast cuts."
+  },
+  {
+   "hear": "Slices pile up on one another",
+   "cause": "The repeats feed back or the dry sound still runs",
+   "fix": "For a clean freeze set feedback to 0 and the repeat fully wet."
+  },
+  {
+   "hear": "Tails are chopped",
+   "cause": "The stutter sits after echo and reverb",
+   "fix": "Put it before them. Leave it after them when you want the room cut too."
+  },
+  {
+   "hear": "Some steps jump out",
+   "cause": "Loops and resonant steps are louder than plain ones",
+   "fix": "Turn those steps down one by one."
+  },
+  {
+   "hear": "Processed hits smear the rhythm",
+   "cause": "Printed effects lengthen and shift them",
+   "fix": "Shorten each hit again with a curved fade, then check its place on the grid."
+  },
+  {
+   "hear": "Long ringing hats turn to mush",
+   "cause": "Sustained sounds were fed into the glitch",
+   "fix": "Feed short hits. Give open hats little or nothing."
+  },
+  {
+   "hear": "The project is full of copies of one sound",
+   "cause": "Each effect got its own track",
+   "fix": "Put about eight effects in one selector and automate which is on."
+  }
+ ],
+ "variants": [
+  {
+   "name": "Print an effect on each hit",
+   "change": "Cut a loop into hits, give each its own printed effect, leave some dry. It seems to run through a rack of effects in turn. Vary the room as well: a tail on one hit, another room on the next, a heavy stack on a third. Transpose or stretch some, mute the last. Wins for percussion and costs no computing afterwards."
+  },
+  {
+   "name": "One value per slice",
+   "change": "Treat every slice of a loop as a step with its own loop length, filter, pan or pitch. One control for the depth goes from the clean loop to full stutter, where only some slices buzz."
+  },
+  {
+   "name": "Repeat one band only",
+   "change": "On a whole mix let the mids or highs stutter now and then and leave the lows running. The breakdown glitches without losing its floor."
+  },
+  {
+   "name": "A second rhythm in the dirt",
+   "change": "Gate the mix of a crusher, phaser or echo with a pattern of another length than the part. The dry part keeps its rhythm. Rows of 3, 4 and 5 steps for different switches take 60 steps to meet again."
+  },
+  {
+   "name": "A new sound on every note",
+   "change": "Place one-shots (single short printed sounds) of several patches on the root one after another in a fixed rhythm. Reverse some, double some, leave the grid in places. Or switch 4 sources and 2 filters by chance, which gives 8 states."
+  },
+  {
+   "name": "Tape-stop drums",
+   "change": "Echoes with moving time, opened on different steps over a 2-bar pattern. Jumps in time make pitch jumps, curves make slides. A start value of 100 ms moved by up to half is a working point."
+  },
+  {
+   "name": "Two copies, two treatments",
+   "change": "Duplicate a take, delete alternate parts in each copy and process them differently. Let the reverb of one flow into the other. Short stabs of the second between phrases of the first make a dialogue, see call-and-response."
+  },
+  {
+   "name": "Warp for a moment",
+   "change": "Switch a moving echo in for a short stretch: clean, suddenly bent, clean. Or run it over the whole line, record it and keep the best cuts."
+  },
+  {
+   "name": "Repeater under a sweep",
+   "change": "One long note cut by a note repeater while filter or pan sweeps across it. Make the repeater faster towards the end and vary the velocities."
+  }
+ ],
+ "notes": [
+  "Unpredictable sounds sit in a dance track once part of them is chopped in rhythm. Mix the chop in, do not replace the sound with it.",
+  "A held pad that sticks out of a driving part may be right in tone and wrong in rhythm. A gate in the groove of the part, not at full depth, fixes it. Let the depth rise from 0 so the chop grows out of the note.",
+  "A texture turns into rhythm when its tiny slices have note lengths. Give one layer quicker notes and one a free length, so it does not sound mechanical.",
+  "For the glitch break a full bar of stutter over a kick roll gives more versions. Filter some of them and leave others.",
+  "A printed effect run can be cut at 1/8 and played as a new instrument.",
+  "A percussion bus with a crushed effect on all sixteenths and short repeats only here and there gives new rhythms out of the same loop.",
+  "Make a small stock of effects from sounds already in the track before you arrange. Five to ten is a fair number (our estimate), so each change has something to announce it. See announcing-a-change and one-palette.",
+  "In a live set, echo and reverb under the hands are events to play. See playing-an-arrangement.",
+  "Random pan and a reversed hit now and then keep a 2-bar loop from repeating exactly."
+ ],
+ "related": [
+  "automation-over-sections",
+  "variation-over-bars",
+  "fills",
+  "short-breaks",
+  "call-and-response",
+  "one-shots-and-ear-candy",
+  "print-and-cut",
+  "odd-lengths"
+ ],
+ "terms": [
+  "glitch",
+  "stutter",
+  "beat repeat",
+  "effect per step",
+  "multi effect",
+  "gate",
+  "trance gate",
+  "tape stop",
+  "glitch break",
+  "sliced loop",
+  "one-shot grid",
+  "retrigger",
+  "chopped"
+ ]
+}

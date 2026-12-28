@@ -1,0 +1,395 @@
+{
+ "slug": "getting-unstuck",
+ "title": "Getting unstuck",
+ "section": "work",
+ "summary": "What to do when a loop is good but leads nowhere, when every idea sounds alike, or when nothing comes at all. Break the loop, shrink the choice, or walk away for a while.",
+ "choose": "When a session brings no decision for half an hour, or one loop has run for days. If the parts exist and only the order is missing, go to loop-to-track. If everything is there and the track is only not done, go to finishing.",
+ "why": "A loop heard for hours becomes the only right version, and the ear stops hearing it. Too many sounds and settings mean no decision. A limit, a clock, a foreign sound or a break changes the question, and a changed question has an answer.",
+ "layouts": [
+  {
+   "name": "A second loop from nothing, joined to the first",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: write a second loop in the same key and tempo without copying, join both with a breakdown and a build, then let each borrow from the other. Bars are ours.",
+   "sections": [
+    {
+     "name": "Loop one",
+     "bars": 32,
+     "energy": 6,
+     "does": "The loop you are stuck in, finished as well as you can."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 33 to 48. Bed and one motif from loop one, thinning out. Last 4 bars hint at a sound of loop two."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 49 to 56. Rhythm of loop two, filtered."
+    },
+    {
+     "name": "Loop two",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 57 to 88. Written new, nothing copied. From bar 73 one percussion part of loop one."
+    },
+    {
+     "name": "Both",
+     "bars": 16,
+     "energy": 9,
+     "does": "Bars 89 to 104. Groove of loop two, motif of loop one."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass one",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Motif one",
+     "on": [
+      2,
+      2,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion one",
+     "on": [
+      2,
+      0,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Kick and bass two",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Lead two",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A switch in the middle and a turn before the end",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "For a track whose sections are all alike. Taught: such a track lacks a contrasting middle and one more turn near the end, and they are best written after a break from it. Bars are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "As it is."
+    },
+    {
+     "name": "Main part",
+     "bars": 48,
+     "energy": 7,
+     "does": "The idea you have."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 65 to 80."
+    },
+    {
+     "name": "Switch",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 81 to 112. Same drums, another bass line, other lead sound."
+    },
+    {
+     "name": "Main part again",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 113 to 144."
+    },
+    {
+     "name": "Turn",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 145 to 160. The motif on another note or with half the drums."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 161 to 176."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      1,
+      3,
+      0,
+      3,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Bass one",
+     "on": [
+      0,
+      3,
+      0,
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Bass two",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Motif",
+     "on": [
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Save the project under a new number. Say what kind of stuck it is: no idea, too full, too long in one loop, or tired.",
+  "No start: promise yourself 5 minutes. Most times it becomes 30 to 60.",
+  "Loop leads nowhere: build the way out first. Put a transition effect (long filter move, echo, stutter) on its last 2 bars and listen where it wants to go. Write that next bar.",
+  "Go through the roles: percussion, low end, harmony, tune, effects. Add the role that is empty, not the next nice sound.",
+  "Lay one strange lead with any old note pattern over 16 bars. If it fits at once, the section has room to grow. If not, thin the section first.",
+  "Change the bass line and keep the drums. This alone can feel like another track.",
+  "No line comes: write a rhythm on one pitch, move a few notes by one or two steps, play it three times the same and change the fourth. Or turn the order round: notes first gives tunes, rhythm first gives driving acid-like lines.",
+  "Too full: copy only the strongest tracks, often kick, bass and percussion, into an empty project and write on them. Bring the new parts back as section two, or go on there and drop the old one.",
+  "Still nothing: mute all but the drums, print the rest, throw it through stutter and reverse effects, keep what you like as new material, see print-and-cut.",
+  "Then stop. Render what you have, listen away from the program, and come back another day to write the contrasting part."
+ ],
+ "settings": [
+  {
+   "name": "Smallest promise",
+   "sweet": "5 minutes",
+   "range": "2 to 20 minutes",
+   "below": "no time to open anything",
+   "above": "it is put off again",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clock for a sketch",
+   "sweet": "30 or 60 minutes",
+   "range": "15 minutes to 3 hours",
+   "below": "only a beat",
+   "above": "indecision returns",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Channels allowed",
+   "sweet": "5 or 10",
+   "range": "2 to 16",
+   "below": "hard to get a full drop",
+   "above": "choice returns",
+   "moves": "4 tracks also work if you print as you go",
+   "basis": "once"
+  },
+  {
+   "name": "Limits set at once",
+   "sweet": "1 rule and 1 clock",
+   "range": "1 to 3 rules",
+   "below": "any tangent is open",
+   "above": "the exercise replaces the track",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Side track without result",
+   "sweet": "drop it after 45 minutes",
+   "range": "20 minutes to 2 hours",
+   "below": "good parts are given up early",
+   "above": "the session is gone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Tracks carried to an empty project",
+   "sweet": "3: kick, bass, percussion",
+   "range": "1 to 5",
+   "below": "starts from zero",
+   "above": "the clutter comes along",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loop left running without a change",
+   "sweet": "4 passes, then change something or stop",
+   "range": "1 to 16 passes",
+   "below": "you never heard it as a listener",
+   "above": "your interest is used up",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break in a dry spell",
+   "sweet": "1 week with no studio",
+   "range": "1 night to 4 weeks",
+   "below": "same ideas come back",
+   "above": "thread is lost",
+   "moves": "one night is enough for a single section",
+   "basis": "once"
+  },
+  {
+   "name": "Random rolls before you refine",
+   "sweet": "10 to 20",
+   "range": "5 to 50",
+   "below": "no choice",
+   "above": "you listen, you don't choose",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You made a decision in this session that can be heard.",
+  "The new section is in the same key and tempo but can't be mistaken for the first.",
+  "You want to hear the next bar."
+ ],
+ "faults": [
+  {
+   "hear": "The loop is good, nothing follows",
+   "cause": "you polish it when you should write its exit",
+   "fix": "transition effect on the last 2 bars, then a second loop"
+  },
+  {
+   "hear": "Everything you add sounds alike",
+   "cause": "hours in one sound world",
+   "fix": "leave, come back later, write the contrast then"
+  },
+  {
+   "hear": "A loop has played for hours",
+   "cause": "making and judging are mixed",
+   "fix": "in one session only make, in another only judge. No new parts in the mix stage"
+  },
+  {
+   "hear": "Browsing sounds for an hour",
+   "cause": "too much choice",
+   "fix": "start from a plain saw or square wave, decide filter and distortion first, then ask if more is needed"
+  },
+  {
+   "hear": "Track turns into another style",
+   "cause": "free play grew inside the project",
+   "fix": "move that part into its own project"
+  },
+  {
+   "hear": "Forced ideas are fine but always the same",
+   "cause": "old habits",
+   "fix": "another way to write: pattern shapes, moving curves in place of the note grid, much recorded, little kept"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Limits as practice",
+   "change": "Only piano and drums, or a style you never make, or only sounds recorded in one day outdoors: one of them must become the kick, another the snare. You then have to invent riser and fill, for example from a run up the keys or a reversed note. Most results are practice. If one is good, drop the limit."
+  },
+  {
+   "name": "One rule before the start",
+   "change": "For example: ambient, no kick, no beat. The hours that a kick would take go into the music."
+  },
+  {
+   "name": "Watch and listen only",
+   "change": "A self-playing patch takes decisions away. Record when something catches you. That piece is the seed. Good as a rest."
+  },
+  {
+   "name": "Re-roll effect steps",
+   "change": "Random steps in an effect sequencer, new roll after new roll. Refine afterwards, not while you search."
+  },
+  {
+   "name": "Leftovers library",
+   "change": "Put the leftovers of a session in one long clip in random order, named with date, key and tempo. Later it gives short accidental arrangements. Save phrases that did not fit with sound, effects and automation."
+  },
+  {
+   "name": "Intro first",
+   "change": "A scene that is only pad, voice and one synth can be the seed of the whole track. Or try a finished scene in several projects, at another tempo or pitch, and see where it fits."
+  },
+  {
+   "name": "Remix yourself",
+   "change": "Take the one good loop out of a weak track, delete the rest, build again, see versions-and-deleting."
+  },
+  {
+   "name": "Three basics",
+   "change": "Pad, piano or main synth, and beat. If these three work, the rest is decoration. No plan of breaks before there is music."
+  }
+ ],
+ "notes": [
+  "Three transition effects worth keeping ready: one that does all by switch, simple ones to combine, one with separate controls for filter in, filter out and the effect.",
+  "An idea may lie around for months. Do not force an arrangement out of loose ideas. When you suddenly see the whole, rebuild fast.",
+  "Free sound design is a good rest for the ears and leaves material for this or another track.",
+  "Playing an instrument trains you to hear fills and lines over anything. Making a riser teaches more than browsing for one.",
+  "No phone in the room, no more tutorials than work.",
+  "Time per track runs from hours to months between people. Compare how you work, not how long."
+ ],
+ "related": [
+  "loop-to-track",
+  "first-sketch",
+  "order-of-work",
+  "versions-and-deleting",
+  "print-and-cut",
+  "finishing",
+  "switch-up",
+  "bass-line-development"
+ ],
+ "terms": [
+  "stuck",
+  "writer's block",
+  "no ideas",
+  "loop goes nowhere",
+  "boring",
+  "limits",
+  "creative block",
+  "break",
+  "second loop"
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "slug": "breakdowns",
+ "title": "Breakdowns",
+ "section": "sections",
+ "summary": "The long rest in a track: kick and bass leave, harmony and atmosphere take over, and the way back into the beat begins. How to enter it, what to put in it, how long it may last and how to make it lead somewhere.",
+ "choose": "When the groove has gained so much momentum that something must change, and always in front of the first large drop (the moment when kick and bass return in full), even if little has happened yet. Only to break the run of a loop: short-breaks. If intro and an earlier break already fill two minutes, take a reset of 4 to 8 bars and no second long rest.",
+ "why": "Energy is heard against what came just before. After a rest the same kick and bass sound larger, and an ear without low end for half a minute wants it back. The break is also the one place with room for full chords, wide sounds and a whole tune.",
+ "layouts": [
+  {
+   "name": "Main break and climb, bars 165 to 212",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "A closer look at the main break of the plan on track-form. Taught: signs before the break, one hit with a long tail on its first beat, pads and atmosphere on known chords, a climb that begins before the rest is over. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Signs",
+     "bars": 4,
+     "energy": 7,
+     "does": "Bars 165 to 168. Open hat out, percussion thinner from bar 167, lows cut slowly, a falling effect in bar 168. The hook ends on a note that comes to rest."
+    },
+    {
+     "name": "Landing",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bars 169 to 172. One kick with a long reverb tail on beat 1. The last lead note rings on. Pad fades in from bar 171."
+    },
+    {
+     "name": "Rest",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 173 to 180. Pad on the chords of the hook, atmosphere from the intro, two or three short echoed phrases in the holes."
+    },
+    {
+     "name": "Theme",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 181 to 188. The whole hook with full chords, wide and far away."
+    },
+    {
+     "name": "Crossing",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bars 189 to 192. Only the first bit of the hook repeats. The filter on the pad starts to open."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208, see build-ups."
+    },
+    {
+     "name": "Second drop",
+     "bars": 4,
+     "energy": 8,
+     "does": "Bars 209 to 212. Kick and bass alone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Hook",
+     "on": [
+      2,
+      1,
+      0,
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Pad on the chords",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere and phrases",
+     "on": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Risers and rolls",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A spoken phrase carries the break",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: a break of about one minute at about minute 3, the whole phrase first, a second about 20 seconds later, the same voice cut to the beat as hook of the drop about 50 seconds after the phrase began. Bars are worked out from those times.",
+   "sections": [
+    {
+     "name": "Beat part ends",
+     "bars": 4,
+     "energy": 7,
+     "does": "Kick, bass and a plucked figure. Short pieces of the voice were heard before."
+    },
+    {
+     "name": "Landing",
+     "bars": 4,
+     "energy": 3,
+     "does": "Tail and atmosphere, nobody speaks yet."
+    },
+    {
+     "name": "First phrase",
+     "bars": 12,
+     "energy": 3,
+     "does": "The full phrase, then room for it to sink in."
+    },
+    {
+     "name": "Second phrase",
+     "bars": 12,
+     "energy": 4,
+     "does": "A second sentence. A roll begins in the last 4 bars."
+    },
+    {
+     "name": "Lead-in",
+     "bars": 4,
+     "energy": 5,
+     "does": "A reversed print of the pluck pulls into the drop."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "The first phrase, stretched and chopped on the beat."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Voice",
+     "on": [
+      1,
+      0,
+      3,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Pad and atmosphere",
+     "on": [
+      1,
+      2,
+      3,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Risers and rolls",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the finished part after the break, the hook and its chords, one atmosphere from the intro.",
+  "Find the place. Play from bar 1 and mark where you feel that something has to change. For the first large break that is shortly before minute 3 (bar 97 in the shared plan), for the second bar 169. If nothing raises expectation there, work on the section before it.",
+  "Decide the job. One climb to the drop: 16 to 24 bars. Calm and then a climb: 32 to 40. Write the last bars first (how does it reach the drop), then fill forward to them.",
+  "Announce it in the last 4 bars of the groove: open hat out, percussion thinner, a falling effect, more echo on the lead, a phrase that comes to rest. A little of several is best. A riser is the wrong sign, it promises a peak. See announcing-a-change.",
+  "Set beat 1: one kick or low impact with a long tail (impacts-and-crashes). Take kick, bass and drums out, and stop every volume curve that ducks to the kick. Nothing else for the first one or two beats.",
+  "Bring in the pad from bar 3. Use the chords the arpeggio or hook already plays, with single notes moved to other octaves: a new voicing, the same harmony. Add chorus and reverb, and keep a filter moving on it.",
+  "Put one event at a time in the holes, a beat or two after the bar line rather than on it: a short flute or string phrase drowned in echo, a slice of a recorded glitch, one word. Tune every sampled phrase to the key.",
+  "Play the hook once as a whole, distant, with full chords. When the bass returns, go back to the root chord only.",
+  "Turn round: the full progression, then only its first bit, then its echo with filter and feedback rising. Begin the climb 2 to 4 bars before the rest is over.",
+  "Go on with build-ups. Then play from 32 bars before the break: can you slide into it, and do you want the beat back when it comes?"
+ ],
+ "settings": [
+  {
+   "name": "Place of the first large break",
+   "sweet": "shortly before 3:00 (bar 97 to 106 at 142)",
+   "range": "1:45 to 4:00",
+   "below": "nothing to rest from",
+   "above": "the groove has worn out",
+   "moves": "put it where a change seems due",
+   "basis": "once"
+  },
+  {
+   "name": "Main break with its build",
+   "sweet": "about 1 minute (35 bars at 140)",
+   "range": "24 to 64 bars",
+   "below": "no time to settle into it",
+   "above": "the floor cools and people leave it",
+   "moves": "longer when it holds the best tune",
+   "basis": "once"
+  },
+  {
+   "name": "Room to plan for",
+   "sweet": "1 block of the grid if it only climbs, 2 for calm and then climb",
+   "range": "1 to 3 blocks",
+   "below": "calm and climb both lack time",
+   "above": "waiting",
+   "moves": "we take 16 bars as a block (27 s at 142)",
+   "basis": "once"
+  },
+  {
+   "name": "Calm before the climb begins",
+   "sweet": "16 to 20 bars (27 to 34 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "a stop, no rest",
+   "above": "sleep",
+   "moves": "shorter later in the track",
+   "basis": "estimate"
+  },
+  {
+   "name": "Overlap of rest and climb",
+   "sweet": "2 to 4 bars",
+   "range": "0 to 8 bars",
+   "below": "a step instead of a slope",
+   "above": "the rest is never calm",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Energy at the lowest point",
+   "sweet": "2 of 10, from 7 or 8 before",
+   "range": "1 to 5",
+   "below": "a hole",
+   "above": "no release",
+   "moves": "4 to 5 when the kick stays",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts at once in the calm",
+   "sweet": "3: pad, atmosphere, one voice in front",
+   "range": "1 to 5",
+   "below": "empty, unless one sound can carry it",
+   "above": "a full section without drums",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "First small event",
+   "sweet": "1 to 2 beats after beat 1",
+   "range": "on the beat to 1 bar late",
+   "below": "masked by the landing hit",
+   "above": "sounds forgotten",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Reverb mix on the lead",
+   "sweet": "50 to 70 percent, back to about 20 percent in the groove",
+   "range": "30 to 90 percent",
+   "below": "too near for a rest",
+   "above": "the tune is lost",
+   "moves": "lower for fast lines",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Played from 32 bars earlier, the break feels like the only thing that could come next.",
+  "You can sing the hook after it.",
+  "No two events cover each other.",
+  "The climb has already begun when you notice it."
+ ],
+ "faults": [
+  {
+   "hear": "The break falls out of the sky",
+   "cause": "full power straight into silence",
+   "fix": "four bars of signs, a hit with a tail on beat 1, the lead rings across the border"
+  },
+  {
+   "hear": "It is over before you have arrived",
+   "cause": "right content, too short",
+   "fix": "add 8 bars after the landing, not before the build"
+  },
+  {
+   "hear": "It rests, moves, rests again, and drags",
+   "cause": "two calm places in one break",
+   "fix": "start the climb where the first rest ends. With another long break still to come, shorten this one"
+  },
+  {
+   "hear": "The pad pumps although no kick plays",
+   "cause": "the ducking curve goes on",
+   "fix": "automate it off, or let a compressor listen to the kick itself"
+  },
+  {
+   "hear": "Pretty, but from another track",
+   "cause": "new chords and new sounds",
+   "fix": "chords of the arpeggio, atmosphere of the intro, one sound of the coming section"
+  },
+  {
+   "hear": "Thin, and another pad only makes it muddy",
+   "cause": "holes filled with beds",
+   "fix": "fill them with quick phrases drowned in echo. Reversed, the same phrase becomes a riser"
+  },
+  {
+   "hear": "The drop after it is no step up",
+   "cause": "the section before was just as full",
+   "fix": "take out open hat, then synths, in the last 16 bars before the break until the step is clear in hats and melody"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick stays",
+   "change": "The four kicks a bar go on, only bass and percussion leave and are built in again. Less rest, no lost momentum. Wins in goa and for mixing over. Worked out on short-breaks."
+  },
+  {
+   "name": "Down to three parts",
+   "change": "Bass, percussion and one soft synth go on for 8 to 16 bars, all else leaves. Groove and harmony stay, only the density goes. Cheap and strong in the middle of a full track, for example in synthwave."
+  },
+  {
+   "name": "Down to reverb, then the melody",
+   "change": "Techno way, no build upon build: 8 bars of closing filter and rising reverb, 4 bars of nothing but the room, then the main melody whole at once. Write the melody first."
+  },
+  {
+   "name": "Fall, climb, fall, climb, drop",
+   "change": "A known lead returns with more momentum, climbs, a second short fall, then the drop. See false-drops."
+  },
+  {
+   "name": "A tune as thread",
+   "change": "In a track of rhythmic noises write one running melody for intro and breaks and let it lead back into the rhythm. The whole melody belongs to the break, its first half is looped in the groove."
+  },
+  {
+   "name": "Lead across a rhythmic break",
+   "change": "If the break is only drums, lay a piece of melody before it and let it ring across. Order: break, long echo lead, short zaps, drop."
+  },
+  {
+   "name": "Rhythm turned into harmony",
+   "change": "Send a percussive loop of the track through resonators tuned to root and fifth, raise effect and reverb over 8 bars and print it. It stands alone for a moment before the beat returns. Tuned off the key it gives unease."
+  },
+  {
+   "name": "Change of key",
+   "change": "Chords that leave the key go only into the break, where no bass plays. The steady bass hits harder afterwards. See key-and-root-over-a-track."
+  },
+  {
+   "name": "The same notes grow wide",
+   "change": "Open one pattern from almost mono to full width over 8 bars while its partner leaves. Even lows may be wide while no kick plays."
+  },
+  {
+   "name": "Hold or dissolve",
+   "change": "Catch the last notes of a lead in an endless echo: they become the pad under the break or the bridge to another key. Or raise the reverb of a six-note pluck until only air is left, backwards to lead from a pad into a theme."
+  },
+  {
+   "name": "Busy broken beat",
+   "change": "Accents, very soft hits and odd loops together are too much for a groove but good in a break. Play the frame loud, fill softly, leave out an expected hit now and then. If it gets full, move half of the additions to the second pass."
+  },
+  {
+   "name": "Stuttering mix",
+   "change": "Repeat random slices of only the mids or highs while the lows run through. The break glitches and keeps its floor."
+  },
+  {
+   "name": "Played by hand",
+   "change": "Filter cutoff, echo send and reverb send are enough. Record several passes, keep the best. Have one control that stops all random movement and gives you the cutoff."
+  }
+ ],
+ "notes": [
+  "The choice of sounds matters less than the flow. Ask of each bar whether it brings the drop nearer.",
+  "A closing low-pass makes the track dark and far, a rising high-pass makes it thin and prepares for the bass. Combine them differently in each break (filter-transitions). An echo throw works twice: the first leads out, the second says that something returns.",
+  "Other ways in: a lead that melts into its echo, a burst into a nearly endless echo, a stab whose reverb opens (echo-and-reverb-tails). One hit of a harsh signature lead at the border says more than a line of it.",
+  "A section full of melody wants a short, purely rhythmic part before the atmospheric break. A groove can end by fading in extra stabs, with the pattern changed at once at the break.",
+  "Record two takes of a wild patch: the calm one for the tune of the break, the wild one cut up for its effects.",
+  "Harmonic loops printed outside the project are raw material for breaks. A sample that holds a melody drags it through every chord: use one note, or root and fifth, unless you want it sour. An atmosphere one semitone off the key hardly hurts if it is quiet.",
+  "One sound with movement of its own can hold a thin section alone, where it would crowd a full one.",
+  "Chord stabs work as an answer to the main phrase, with one squelch after them.",
+  "A short release before the real break gives a DJ two places to mix.",
+  "If a voice speaks over the climb, shift it so that its last word ends with the riser."
+ ],
+ "related": [
+  "build-ups",
+  "short-breaks",
+  "gap-before-the-drop",
+  "announcing-a-change",
+  "echo-and-reverb-tails",
+  "pads-and-atmospheres",
+  "hinting-at-the-hook",
+  "energy-curve"
+ ],
+ "terms": [
+  "break",
+  "breakdown",
+  "rest",
+  "calm part",
+  "first breakdown",
+  "main break",
+  "kick and bass out",
+  "melodic break"
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "slug": "psytech-and-minimal",
+ "title": "Psytech, minimal and sparse house",
+ "section": "styles",
+ "summary": "Tracks from four to seven parts, where one bass sound, one pair of contrasting sounds or one spoken line is the whole attraction. Covers the dry border between psytrance and techno, and house built on bass and voice.",
+ "choose": "When one sound is so good that everything else would cover it, for early or late hours, or when a full project will not come together: take two thirds away. If the bass alone cannot hold a listener for a minute, more layers are the wrong cure. Repair the bass or pick another style. For more air and woodwinds take progressive-psytrance, for a darker constant line techno.",
+ "why": "With few parts each one has room, and echo and reverb make the few sound like many. The ear learns the loop at once, so a missing hit or an opened filter is an event. A line people already quote does the work of a tune.",
+ "layouts": [
+  {
+   "name": "Psytech with two contrasting sounds",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "Taught as an idea: a minimal stretch lives on two opposite sounds, a chord hit that is in key and a run of chance bleeps that is not, the plain one first and the wet one as answer. Even with four elements, breaks and builds are needed, and extra sounds come only there. Form, bars and tempo are ours.",
+   "sections": [
+    {
+     "name": "Kick and hat",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 1 to 16. Dry kick, closed hat, one short noise every 4 bars."
+    },
+    {
+     "name": "Bass",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 17 to 48. Short dry bass on one root, rolling but thin. A small gap at each eighth bar."
+    },
+    {
+     "name": "Chord hit",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 49 to 80. A short chord off the beat, once a bar, then twice in every fourth bar."
+    },
+    {
+     "name": "Answer",
+     "bars": 32,
+     "energy": 7,
+     "does": "Bars 81 to 112. The bleeps answer after the chord. More echo on them every 8 bars."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 113 to 128. Kick out for 12 bars. Chord with long reverb, one voice. Rise in the last 4."
+    },
+    {
+     "name": "Both, open",
+     "bars": 40,
+     "energy": 9,
+     "does": "Bars 129 to 168. Chord, bleeps, bass with an octave at phrase ends, open hat."
+    },
+    {
+     "name": "Bare",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 169 to 176. Kick and one percussion only."
+    },
+    {
+     "name": "Swapped",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 177 to 208. The bleeps ask, the chord answers. Bass pattern starts one step later."
+    },
+    {
+     "name": "Short break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 209 to 216. Bass out, kick stays, the echo of the chord."
+    },
+    {
+     "name": "Last groove",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 217 to 248. All parts, one new detail on top."
+    },
+    {
+     "name": "Way out",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 249 to 264. Kick, hat, bass for 8 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Dry bass",
+     "on": [
+      0,
+      3,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      0,
+      3,
+      1,
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Chord hit",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Chance bleeps",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Voice and extra",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sparse house on bass and a spoken line",
+   "tempo": 120,
+   "basis": "estimate",
+   "text": "Taught as a loop: kick and percussion, one bass pattern on the root and the semitone above, a filter that opens and closes once a bar, and a spoken clip of two short sentences on top. All four bands of the bass play the same notes. Form, bars and tempo are ours. South African and Brazilian house of this kind works this way.",
+   "sections": [
+    {
+     "name": "Drums",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 1 to 16. Kick, shaker, one wood or tom sound."
+    },
+    {
+     "name": "Bass, thin",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 17 to 32. Bass without its lows, or only its upper layer."
+    },
+    {
+     "name": "Bass, whole",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bars 33 to 48. Full bass. First half of the spoken line at the end of bar 48."
+    },
+    {
+     "name": "Line and bass",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 49 to 80. Two short sentences, once every 4 bars, in the holes of the bass."
+    },
+    {
+     "name": "Voice alone",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 81 to 88. Everything out but the line and one long tail."
+    },
+    {
+     "name": "Return",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 89 to 120. Bass and drums at once on beat 1. The line cut to one word on the beat."
+    },
+    {
+     "name": "Drums and tick",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 121 to 136. Bass gives only its short percussive tick."
+    },
+    {
+     "name": "Second turn",
+     "bars": 32,
+     "energy": 10,
+     "does": "Bars 137 to 168. Whole bass with its filter sweep twice as wide, whole line again."
+    },
+    {
+     "name": "Way out",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 169 to 184. Bass thins, drums stay."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      1,
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass, lows",
+     "on": [
+      0,
+      0,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Bass, upper layers",
+     "on": [
+      0,
+      2,
+      3,
+      3,
+      0,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Spoken line",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      3,
+      2,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: kick, one percussion loop, one bass, and either two opposite sounds or one spoken line. Put everything else on mute in a store at the end of the timeline.",
+  "Finish the bass first. Work from the bottom: kick and sub, then low mids, then buzz and a short tick. All layers play the same notes.",
+  "Play the loop for 2 minutes with only kick, percussion and bass. It must hold. If not, change rhythm or sound of the bass.",
+  "Let one slow curve cross the whole bar, opening and closing the filter. It must not restart with every note, or you never hear it as a whole.",
+  "Sketch the two opposite sounds together in the running loop, then refine them in turn. Put them off the beat, so the kick stays free.",
+  "Lay blocks of 16 or 32 bars. One change per block: a part enters, leaves, swaps its role or moves by a step.",
+  "Set 2 breaks of 8 to 16 bars. New sounds come only there and in the climb before the return.",
+  "Return on beat 1 with the bass whole. No long roll.",
+  "Take one more part out of each block and listen. Put it back only if you miss it."
+ ],
+ "settings": [
+  {
+   "name": "Tempo, psytech",
+   "sweet": "134 to 140",
+   "range": "128 to 145",
+   "below": "turns into tech house",
+   "above": "dry gaps vanish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo, sparse house",
+   "sweet": "112 to 124",
+   "range": "105 to 128",
+   "below": "loses its walk",
+   "above": "gets hectic, bass has no room",
+   "moves": "slow with heavy bass, quick with light",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts in the groove",
+   "sweet": "4: kick, bass, one percussion, one pluck or voice",
+   "range": "3 to 7",
+   "below": "needs a very rich sound",
+   "above": "no longer minimal",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Attractions in front",
+   "sweet": "1 sound or 1 opposite pair",
+   "range": "1 to 2",
+   "below": "a drum tool, nothing to remember",
+   "above": "nobody knows where to listen",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Notes of the bass riff",
+   "sweet": "2: root and the semitone above",
+   "range": "1 to 4",
+   "below": "rhythm must do all",
+   "above": "a melody that fights the voice",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Filter curve on the bass",
+   "sweet": "one rise and fall per bar (2 s at 120)",
+   "range": "half a bar to 8 bars",
+   "below": "wobble",
+   "above": "not felt as part of the riff",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Spoken line",
+   "sweet": "2 short sentences, every 4 bars",
+   "range": "1 word to 4 sentences, every 2 to 16 bars",
+   "below": "a mere effect",
+   "above": "a song or a speech",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Block length",
+   "sweet": "32 bars (56 s at 138, 64 s at 120)",
+   "range": "8 to 48 bars",
+   "below": "restless",
+   "above": "loop fatigue",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Breaks",
+   "sweet": "2 of 8 to 16 bars",
+   "range": "1 to 4",
+   "below": "no relief",
+   "above": "too little groove",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "psytech 7 to 8 minutes, sparse house 4:30 to 6:30",
+   "range": "3 to 9 minutes",
+   "below": "loop is not learned",
+   "above": "one idea is stretched too far",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can name each part in one breath.",
+  "Mute any one part and the loop limps.",
+  "After one listen people repeat the bass or the line, not a chord."
+ ],
+ "faults": [
+  {
+   "hear": "Empty rather than sparse",
+   "cause": "the few sounds are thin",
+   "fix": "make lows, middle, width and texture full with the parts you have, before you lay out"
+  },
+  {
+   "hear": "Always the same",
+   "cause": "parts are kept still",
+   "fix": "change gate rhythm, ducking, reverb amount and cuts, not the cast. See automation-over-sections"
+  },
+  {
+   "hear": "Voice and bass cover each other",
+   "cause": "both tell a story at once",
+   "fix": "voice in the holes, bass on one or two notes"
+  },
+  {
+   "hear": "Clumsy beat",
+   "cause": "a huge snare fills the room",
+   "fix": "small snare or a hat as backbeat"
+  },
+  {
+   "hear": "Return without weight",
+   "cause": "sub ran on under the break",
+   "fix": "lows out for the last 2 to 4 bars before it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Thin fill, heavy return",
+   "change": "Switch a high-pass on for the last bar only, change a few bass notes, move the filter slightly, switch it off on beat 1. Switch, don't fade. The thin version can also be the intro."
+  },
+  {
+   "name": "Accent on beat 2",
+   "change": "Move the heaviest bass note from the offbeat to the second beat, few notes, an octave as release. That gives the walk of garage. See breakbeat-and-jungle."
+  },
+  {
+   "name": "Slow opening",
+   "change": "Let the bass filter open a little after each note, so the beat seems to come later than the note. Set the time with drums running. Too long and the notes lose their place."
+  },
+  {
+   "name": "Off-scale note",
+   "change": "In bass-led house one note outside the scale is often right when the rhythm carries it. Judge over 8 bars, keep the sub in tune with the kick."
+  },
+  {
+   "name": "One part of a bigger track",
+   "change": "Use such a stretch of 16 to 32 bars before the break of a full psytrance track. The rest feels larger after it."
+  }
+ ],
+ "notes": [
+  "A project that sounds like hundreds of parts mostly holds 20 to 30, about 10 of them synths. Many lanes hold one hit each. See how-many-layers.",
+  "A known phrase that people already joke about can carry a track. Its pull is local and does not last, so the bass must stand without it. Check that you may use the voice, see voices-and-samples.",
+  "Take the tempo from the feel of the bass: if two notes blur into one, go slower or play fewer."
+ ],
+ "related": [
+  "how-many-layers",
+  "call-and-response",
+  "techno",
+  "progressive-psytrance",
+  "automation-over-sections",
+  "voices-and-samples",
+  "contrast",
+  "taking-away"
+ ],
+ "terms": [
+  "psytech",
+  "minimal",
+  "minimal psytrance",
+  "sparse house",
+  "bass house",
+  "south african house",
+  "brazilian bass",
+  "few elements",
+  "two sounds"
+ ]
+}

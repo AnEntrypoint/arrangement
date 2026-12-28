@@ -1,0 +1,565 @@
+{
+ "slug": "progressive-psytrance",
+ "title": "Progressive psytrance",
+ "section": "styles",
+ "summary": "Psytrance with long bass notes between the kicks, few parts and slow change. Sections are longer, parts come in by filter, and natural sounds such as flutes and voices give it warmth.",
+ "choose": "For warm-up hours, open air by day, or a track that shall travel slowly and leave room for woodwinds and voices. If the bass has to roll in sixteenths and leads come thick, take full-on-psytrance. If there shall be hardly any tune and four parts in all, look at psytech-and-minimal. A track may also begin progressive and end full-on: see track-form.",
+ "why": "One long note between two kicks leaves holes in the low end, so the ear follows movement and air instead of pressure. As little happens at once, a filter opening over 16 bars is already an event.",
+ "layouts": [
+  {
+   "name": "Whole track with woodwind and two leads",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "Taught: intro of 40 to 60 seconds with one atmosphere as bed, beat without percussion first, percussion by filter, a micro break, a breakdown with woodwinds, a lead part that serves as build, a small break before the main drop, and a drop with kick, bass, percussion and two leads. Bar counts and tempo are ours. For a main drop at 3 minutes leave out bars 73 to 104.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 32,
+     "energy": 2,
+     "does": "Bars 1 to 32. Bar 1 is only a fade-in. Sub hit, one atmosphere in key, reversed splash. From bar 17 a second layer with higher notes, flute phrase, kick and bass loop under a filter that opens. Riser and a small gap at the end."
+    },
+    {
+     "name": "Kick and long bass",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 33 to 48. Full kick, one long bass note between kicks, nothing else for 8 bars. Then a few stabs."
+    },
+    {
+     "name": "Percussion opens",
+     "bars": 24,
+     "energy": 5,
+     "does": "Bars 49 to 72. The percussion group enters through one knob that opens the filter over 16 bars. One small break of 1 or 2 bars at bar 64: short cut-up loops, a splash."
+    },
+    {
+     "name": "Second line",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 73 to 88. Melody changes a little and gets more echo, bass thins at the end."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 89 to 104. Atmosphere and woodwind phrases with gaps. Ends in near silence with one echoing ping."
+    },
+    {
+     "name": "Lead as build",
+     "bars": 24,
+     "energy": 6,
+     "does": "Bars 105 to 128. Beat again with a melodic lead and short answers in its gaps. This is a way up, not yet the point."
+    },
+    {
+     "name": "Small break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 129 to 136. Sub hit and atmosphere from the intro, one hit of the coming lead, after it (not over it) the flute."
+    },
+    {
+     "name": "Main drop",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 137 to 176. Kick, bass, percussion, two leads that take turns. One change every 8 or 16 bars."
+    },
+    {
+     "name": "Long break",
+     "bars": 32,
+     "energy": 2,
+     "does": "Bars 177 to 208. The widest place. Whole woodwind theme over held notes."
+    },
+    {
+     "name": "Climb",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 209 to 216. Filtered groove, one riser, last beat empty."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 9,
+     "does": "Bars 217 to 256. Both leads, voice, bass with small moves at every fourth bar."
+    },
+    {
+     "name": "Groove alone",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 257 to 272. Leads echo away, percussion stays."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 273 to 288. Kick, bass, then kick and atmosphere."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      1,
+      3,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Long bass",
+     "on": [
+      1,
+      3,
+      2,
+      2,
+      0,
+      3,
+      0,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      0,
+      2,
+      0,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Stabs and answers",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      3,
+      0,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "First lead",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      3,
+      1,
+      3,
+      1,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Second lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Woodwind or voice",
+     "on": [
+      2,
+      0,
+      0,
+      0,
+      3,
+      0,
+      2,
+      1,
+      3,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      3,
+      1,
+      3,
+      1,
+      3,
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Four elements only",
+   "tempo": 134,
+   "basis": "estimate",
+   "text": "Taught as an idea: even a track of kick, bass, one percussion and one pluck needs breaks and builds, and more sounds come only there. Everything else is ours. Wins for long sets and for a first track, because the choice of parts is made.",
+   "sections": [
+    {
+     "name": "Kick and air",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16. Kick with cut lows, one atmosphere."
+    },
+    {
+     "name": "Kick and bass",
+     "bars": 32,
+     "energy": 4,
+     "does": "Bars 17 to 48. Long bass notes. The bass filter opens a little over the whole block."
+    },
+    {
+     "name": "Percussion",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 49 to 80. One loop, thin for 16 bars, whole for 16."
+    },
+    {
+     "name": "First break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 81 to 96. Kick out for 12 bars, two extra sounds, a riser in the last 4."
+    },
+    {
+     "name": "Pluck",
+     "bars": 48,
+     "energy": 7,
+     "does": "Bars 97 to 144. The one pluck, sparse for 16 bars, full pattern for 16, open filter for 16."
+    },
+    {
+     "name": "Small break",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 145 to 152. Kick stays, bass out, pluck alone in echo."
+    },
+    {
+     "name": "Pluck, moved",
+     "bars": 40,
+     "energy": 7,
+     "does": "Bars 153 to 192. Same notes, start shifted by one or two steps, other echo."
+    },
+    {
+     "name": "Long break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 193 to 216. Extra pad and voice, the only place with them."
+    },
+    {
+     "name": "Last groove",
+     "bars": 48,
+     "energy": 8,
+     "does": "Bars 217 to 264. All four parts at their most open."
+    },
+    {
+     "name": "Outro",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 265 to 296. Pluck, percussion and bass leave every 8 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      1,
+      2,
+      3,
+      0,
+      3,
+      2,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Long bass",
+     "on": [
+      0,
+      2,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      3,
+      1,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Pluck",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      3,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Extra sounds",
+     "on": [
+      1,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0,
+      3,
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready, at 134 to 140 in one key: kick, long offbeat bass, one percussion group, one lead with gaps, a second sound that answers, one atmosphere, one flute or voice phrase.",
+  "Ask what your loop is. If it is only the first beat stretch, put it at 0:40 to 1:00. If it is the main drop, put it at 2:30 to 4:00. Then fill backwards.",
+  "Intro: leave bar 1 spare as a fade-in. One atmosphere runs through. After 16 bars double it with higher notes in place of a new instrument. Then flute, then the beat loop with its lows cut under an opening filter.",
+  "Bring the beat in as kick and bass alone for 8 bars. Add stabs, then percussion through one filter over 16 bars.",
+  "Every 16 bars let one thing happen: a small break, a new answer, a filter that turns back. Move one-shots (single hits) off the beat, into holes.",
+  "Before the breakdown give the melody more echo, thin kick and bass, and let two falling sounds overlap, the second longer. In the breakdown leave 1 to 2 bars between phrases.",
+  "Use a lead part of 24 bars with beat as the way up. Then a break of 4 to 8 bars built from sounds of the intro. Then the main drop with two leads.",
+  "Long break at about 5 to 6 minutes, final part, then take parts out over 32 bars.",
+  "Listen once for density: no more than two leads, and never both busy. If a section bores, change filter and echo first, add last."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "134 to 140",
+   "range": "128 to 142",
+   "below": "turns into house or techno",
+   "above": "long notes turn short, it drifts to full-on",
+   "moves": "140 is the tempo taught",
+   "basis": "estimate"
+  },
+  {
+   "name": "Beat enters",
+   "sweet": "0:40 to 1:00 (bar 24 to 36 at 138)",
+   "range": "0:20 to 2:00",
+   "below": "no scene set",
+   "above": "the floor waits",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Main drop",
+   "sweet": "3:00 to 4:00 (bar 105 to 139 at 138)",
+   "range": "2:00 to 5:00",
+   "below": "too quick for the style",
+   "above": "needs a clear event at minute 2",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass pattern",
+   "sweet": "one long note between kicks, almost an eighth",
+   "range": "a third of a beat to an eighth",
+   "below": "sounds like gallop or techno",
+   "above": "runs into the next kick",
+   "moves": "rolling sixteenths as a late surprise",
+   "basis": "several"
+  },
+  {
+   "name": "Parts in the full groove",
+   "sweet": "kick, bass, percussion, 2 leads, effects",
+   "range": "4 to 8 parts",
+   "below": "needs strong movement in each sound",
+   "above": "loses its air",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bars before something changes",
+   "sweet": "16 (28 s at 138), small changes every 4 or 8",
+   "range": "8 to 48 bars",
+   "below": "restless",
+   "above": "asleep",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter opening for a group",
+   "sweet": "16 bars (28 s at 138)",
+   "range": "4 to 32 bars",
+   "below": "an effect, not a growth",
+   "above": "nobody notices it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Small break before the main drop",
+   "sweet": "4 to 8 bars (7 to 14 s at 138)",
+   "range": "1 to 16 bars",
+   "below": "no breath",
+   "above": "becomes a second breakdown",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo of the leads",
+   "sweet": "quarter note, answers the offbeat bass",
+   "range": "eighth to dotted quarter",
+   "below": "busier, crowds the bass",
+   "above": "blurs the phrase",
+   "moves": "dotted times are busier",
+   "basis": "once"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "7:30 to 9:00 (259 to 310 bars at 138)",
+   "range": "5 to 11 minutes",
+   "below": "no travel",
+   "above": "needs a third section type",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With leads muted it still walks by itself for a minute.",
+  "You can hear air between kick and bass, and between phrases of the lead.",
+  "Something new happens every 16 bars, yet you could not say that anything was cut."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like full-on played slowly",
+   "cause": "sixteenth bass or short blocks",
+   "fix": "long bass notes, blocks of 16 to 48 bars"
+  },
+  {
+   "hear": "Boom in the low end",
+   "cause": "kick tail runs into the long note",
+   "fix": "end the bass before the kick, shorten the tail. The space allows a longer kick than in full-on, not an endless one"
+  },
+  {
+   "hear": "Nothing happens for two minutes",
+   "cause": "only layers were planned, no sections",
+   "fix": "plan breaks and builds also for four parts"
+  },
+  {
+   "hear": "Intro is wild, the drop is small",
+   "cause": "large sweeps used too early",
+   "fix": "plain sweeps in the intro, the strange ones after minute 3"
+  },
+  {
+   "hear": "Flute and lead fight",
+   "cause": "both speak at once",
+   "fix": "one after the other: lead hit, then flute"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice and foley opening",
+   "change": "First bars from later sounds, reversed and stretched, everyday noises, chant and speech. Then a filtered roll and near silence before the first drop."
+  },
+  {
+   "name": "Turning into full-on",
+   "change": "At half time let an acid line dissolve in echo, pass kick, bass and percussion through one filter, and come back with sixteenth bass and brighter sounds. Change bass and sounds together, one alone is half a change. See second-half."
+  },
+  {
+   "name": "No small break",
+   "change": "Let the lead part run straight into the main drop with 1 bar of silence. Wins when the track is already long."
+  },
+  {
+   "name": "Same effect twice",
+   "change": "If a striking effect is used in the small break, use much less of it at the drop, or the other way round."
+  }
+ ],
+ "notes": [
+  "Taught layouts name order and rough clock times, seldom bars. The style values for tempo and block length come from general knowledge and are marked as estimate.",
+  "A finished percussion or drum loop from the main part, with lows cut, makes a good hint in the intro.",
+  "Use a second channel for the same sample when two sections need other settings.",
+  "Traditional instruments belong here more than in full-on or night styles. One or two are enough."
+ ],
+ "related": [
+  "track-form",
+  "full-on-psytrance",
+  "psytech-and-minimal",
+  "intro-for-the-listener",
+  "short-breaks",
+  "filter-transitions",
+  "how-many-layers",
+  "first-groove"
+ ],
+ "terms": [
+  "progressive",
+  "prog psy",
+  "progressive psytrance",
+  "offbeat bass",
+  "long bass notes",
+  "warm-up",
+  "psyprog"
+ ]
+}

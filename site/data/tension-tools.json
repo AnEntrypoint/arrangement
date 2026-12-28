@@ -1,0 +1,391 @@
+{
+ "slug": "tension-tools",
+ "title": "Tools for tension",
+ "section": "motion",
+ "summary": "Ways to make the listener lean forward without a new section: climbing notes, spreading detune, bends, endless rises, cut drums, a thin sound or plain silence. Which tool gives which feeling, how long, and when to let go.",
+ "choose": "At the end of a phrase, in the last bars of a build, and in the long middle of a track where one part should grow without company. Not in every phrase: a release needs calm before it. For the notes that rub see tension-notes, for a rising noise see risers, for the whole section before a drop (where full kick and bass land) see build-ups.",
+ "why": "First the ear is given one stable centre, then something leaves it, and the listener waits for the return. The pull comes from the difference, so a sound that is tense from the start has nothing to lean against. The return can be a note, a rhythm, the bass or simply the grid.",
+ "layouts": [
+  {
+   "name": "Rising line over 24 bars",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: low notes stay fixed while the upper note climbs the scale each bar, and three rounds of a loop instead of four, so that the change comes a little early. How the tools are shared over the bars is ours.",
+   "sections": [
+    {
+     "name": "Round one",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 1 to 8. Strings or a plain synth: low note held, upper note one scale step higher in each bar, from the root to its octave in 8 bars. Quiet."
+    },
+    {
+     "name": "Round two",
+     "bars": 8,
+     "energy": 6,
+     "does": "Same line, louder, with a big stab (one short chord) once in 4 bars, an octave higher the second time."
+    },
+    {
+     "name": "Round three",
+     "bars": 4,
+     "energy": 7,
+     "does": "Line again. Extra hits fill the holes of a gated part (one chopped by volume)."
+    },
+    {
+     "name": "Order breaks",
+     "bars": 3,
+     "energy": 8,
+     "does": "Bars 21 to 23. Detune widens, drums drop out for 1 beat, then for 2."
+    },
+    {
+     "name": "Thin bar",
+     "bars": 1,
+     "energy": 4,
+     "does": "Bar 24. High-pass (lows removed) switched on, top note reached. On the next beat 1 lows and drums return at once."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Fixed low note",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Climbing upper note",
+     "on": [
+      1,
+      2,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Stab",
+     "on": [
+      0,
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Detune and reverb",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Drum cuts that seem to speed up",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: take the drums out for one beat, then for two, more often toward the drop, with a bass slide in the hole. Tempo never changes. Places in the 8 bars are ours.",
+   "sections": [
+    {
+     "name": "Full",
+     "bars": 3,
+     "energy": 6,
+     "does": "Bars 1 to 3. Groove."
+    },
+    {
+     "name": "One beat out",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 4. Last beat without kick and bass, one bass slide."
+    },
+    {
+     "name": "Full",
+     "bars": 1,
+     "energy": 7,
+     "does": "Bar 5."
+    },
+    {
+     "name": "Two beats out",
+     "bars": 1,
+     "energy": 7,
+     "does": "Bar 6. Last 2 beats."
+    },
+    {
+     "name": "One beat out",
+     "bars": 1,
+     "energy": 8,
+     "does": "Bar 7. Now on beat 3, so nobody can guess it."
+    },
+    {
+     "name": "Three beats out",
+     "bars": 1,
+     "energy": 5,
+     "does": "Bar 8. Kick on beat 1 only, then slide, then silence. Drop on the next beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      2,
+      3,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Bass slide",
+     "on": [
+      0,
+      2,
+      0,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Running lead",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a phrase of 8 or 16 bars that is calm and has a clear root, and a decision what comes on the beat after it.",
+  "Choose the feeling. Alarm: a constant slide. Longing: a climbing line. Fear: bends off the scale in full reverb. Suspense without end: an endless rise. Speed: cut drums. Loss of ground: high-pass or silence.",
+  "Leave the first three quarters of the phrase plain.",
+  "Begin with notes: hold the low note and let the upper one climb one scale step a bar, or climb in pairs: two on the root, two a bit higher, back to the root, higher still.",
+  "Add one quiet support, for example a parallel pitch rise far below the main sound, or a gated part whose holes fill up.",
+  "Break order only in the last bar: spread the detune, or bend single chord notes, or scatter random notes.",
+  "In that bar take something away as well, the lows or the drums.",
+  "Release. On beat 1 with everything back for a drop. Half a bar early if the next part is a breakdown, so that energy sinks into it.",
+  "Mute each tool in turn. Whatever is not missed goes out."
+ ],
+ "settings": [
+  {
+   "name": "Tools at one place",
+   "sweet": "1 clear one and 1 quiet support",
+   "range": "1 to 4",
+   "below": "the change is not prepared",
+   "above": "a wall of effects, no direction",
+   "moves": "3 or 4 only at the main drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where order breaks",
+   "sweet": "the last bar of 8 or 16 (1.7 s at 145)",
+   "range": "last beat to last 4 bars",
+   "below": "passes unnoticed",
+   "above": "new order, no pull",
+   "moves": "longer in breaks without drums",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rounds of a waiting loop",
+   "sweet": "3 rounds and then the join, so 24 bars (39.7 s at 145) instead of 32",
+   "range": "2 to 4 rounds",
+   "below": "loop is not known yet",
+   "above": "the part only waits for the drop",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Drum cuts toward a drop",
+   "sweet": "1 beat, later 2 beats",
+   "range": "half a beat to 1 bar",
+   "below": "heard as a mistake",
+   "above": "the flow stops",
+   "moves": "more of them near the drop",
+   "basis": "once"
+  },
+  {
+   "name": "Climbing line",
+   "sweet": "1 scale step a bar, an octave in 8 bars (13.2 s at 145)",
+   "range": "a step each beat to a step each 4 bars",
+   "below": "a run, over at once",
+   "above": "climb is not felt",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Last steps before the top",
+   "sweet": "fifth, sixth, seventh, octave",
+   "range": "2 to 5 steps",
+   "below": "a jump gives nothing to wait for",
+   "above": "the top loses its weight",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Big swelling stab",
+   "sweet": "one note of about 1 bar, once in 4 bars",
+   "range": "once in 2 to 16 bars",
+   "below": "becomes a riff",
+   "above": "forgotten between hits",
+   "moves": "octave change every few bars",
+   "basis": "once"
+  },
+  {
+   "name": "Bend of a low stab or held note",
+   "sweet": "down by less than 2 semitones",
+   "range": "0.2 to 2 semitones",
+   "below": "a tuning fault",
+   "above": "a dive, a gesture of its own",
+   "moves": "the largest bend once, at the end of the section",
+   "basis": "once"
+  },
+  {
+   "name": "Thin bar (high-pass on)",
+   "sweet": "the last 1 bar, switched and not faded",
+   "range": "2 beats to 4 bars",
+   "below": "heard as a filter flick",
+   "above": "the riff turns into an intro",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Endless rise mixed under a part",
+   "sweet": "12 to 18 dB under it",
+   "range": "6 to 24 dB under",
+   "below": "it becomes a riser",
+   "above": "not felt",
+   "moves": "fully wet when it should lead",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the last bar muted the change feels sudden and smaller.",
+  "The release needs no extra volume.",
+  "You can name what returns on beat 1."
+ ],
+ "faults": [
+  {
+   "hear": "All sounds are in, yet nothing says this is the top",
+   "cause": "layers without a direction in the notes",
+   "fix": "let an upper line climb to the root over the last 8 bars"
+  },
+  {
+   "hear": "Tense all the time, then no effect",
+   "cause": "the dissonance is held through the whole phrase",
+   "fix": "plain root for most of it, tension in the last bar"
+  },
+  {
+   "hear": "The drop feels late",
+   "cause": "the loop has been understood long ago",
+   "fix": "cut one round, go early"
+  },
+  {
+   "hear": "Bent chord lands sour",
+   "cause": "bend range of clip and instrument differ, or the bends end too late",
+   "fix": "same range on both, last note settled as the kick enters"
+  },
+  {
+   "hear": "Endless rise bores",
+   "cause": "its level is flat",
+   "fix": "print it and draw the swell with volume"
+  },
+  {
+   "hear": "Slide sounds like a passing car",
+   "cause": "one single long bend",
+   "fix": "bend in two or three moves with a rest on scale notes"
+  },
+  {
+   "hear": "Cut drums sound like dropouts",
+   "cause": "the hole is empty and always in the same place",
+   "fix": "fill with a bass slide, change length and beat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Echo that climbs",
+   "change": "A small pitch or frequency shift inside the feedback of a delay. Each repeat is higher or lower, so one hit grows into a rise or a fall. Longer delay times make a staircase, short ones a swarm. Record it and cut the best."
+  },
+  {
+   "name": "Endless chord",
+   "change": "A chord with the endless-rise trick, moved slowly over a small range with no detune. Holds suspense for as long as you like without arriving. Wins in long breaks."
+  },
+  {
+   "name": "Constant slide as a siren",
+   "change": "One note area with glide always on. It carries alarm and does not fix a chord, so choir, arpeggio and guitar can enter over it later. Start with rhythm and tension, add harmony afterwards."
+  },
+  {
+   "name": "Pulse that loses the grid",
+   "change": "Long chords through a volume pulse whose speed you draw: faster, slower, and for the last bar exactly in tempo. The listener loses the beat and finds it when it counts. For intros."
+  },
+  {
+   "name": "From simple to rich",
+   "change": "Three takes of one part: root and octaves, root and fifths, the full scale. Crossfade from the first to the third over a section. Calm at one end, melodic at the other. Three similar takes would change nothing."
+  },
+  {
+   "name": "Bass phrase with a peak",
+   "change": "A held bass note slightly sharp, slide to the next, then an octave up with the wobble strongest just there. The largest slide down waits for the end of the section."
+  },
+  {
+   "name": "Percussion into chord",
+   "change": "A percussive loop through a tuned resonator with reverb that grows. It fades in and stands alone for a moment before kick and bass return."
+  },
+  {
+   "name": "Chord that solves itself",
+   "change": "All notes start off pitch and reach the chord as the kick enters. See tension-notes for how."
+  }
+ ],
+ "notes": [
+  "Ends that all follow one rule, order lost at the end and restored on beat 1: a tense note, widening detune, random notes that fall back into the pattern, a frequency shifter, a reverb that changes size, silence.",
+  "The same stab is a dark bass low down and brass in the middle register. Changing its octave develops the track with no new sound.",
+  "The thin, high-passed version of a riff also serves as the intro of the track.",
+  "Bends at low pitches are uneasy, in high ones quickly comic. Full reverb without the dry sound turns a warm chord into a threat.",
+  "Bad takes, squeaks and flutters give small tension when they appear for a moment. Keep them in a folder.",
+  "A change to another gate pattern marks a breakdown at once, more hits in the old one lead toward the end of a section.",
+  "If a tense pad and a calm pad differ too little, add a second means: opening filter, slide or silence.",
+  "Do the job in notes first. Noise and risers only support it."
+ ],
+ "related": [
+  "tension-notes",
+  "build-ups",
+  "risers",
+  "gap-before-the-drop",
+  "energy-curve",
+  "repetition-and-expectation",
+  "odd-lengths",
+  "pads-and-atmospheres"
+ ],
+ "terms": [
+  "tension",
+  "release",
+  "endless riser",
+  "rising line",
+  "crescendo",
+  "detune",
+  "pitch bend",
+  "siren",
+  "suspense",
+  "drum cuts",
+  "high-pass"
+ ]
+}

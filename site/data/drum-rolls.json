@@ -1,0 +1,456 @@
+{
+ "slug": "drum-rolls",
+ "title": "Drum rolls",
+ "section": "joins",
+ "summary": "A row of repeated hits that gets denser, louder or higher and leads to a beat 1. From one bar that lets percussion in, to a whole build in which kicks melt into a tone.",
+ "choose": "Use a roll when the next part is stronger. For the way into a weaker part let it fall in level or take an uneven fill, see fills. Leave it out if the build already has a rising lead and noise. The rest of the build stands on build-ups, the hole after it on gap-before-the-drop.",
+ "why": "Faster repeats are heard as more energy even at the same level, and a listener can count where a row that doubles must end. If it ends there, the drop feels due.",
+ "layouts": [
+  {
+   "name": "Sixteen bars of build with snare and kick rolls",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: snare starts with one hit per beat and doubles, the faster hits fade in, percussion sinks under it, a second kick doubles the speed, a high-pass climbs, the last 4 beats have no kick, a quiet 1/32 kick roll leads in. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Start",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bars 1 to 4. Bass out. Kick on every beat, percussion loop at normal level, snare fades in, one hit per beat."
+    },
+    {
+     "name": "Eighths",
+     "bars": 4,
+     "energy": 5,
+     "does": "Bars 5 to 8. The hits between fade in from silent to full. High-pass on the kicks starts to climb. Percussion 3 dB lower."
+    },
+    {
+     "name": "Sixteenths",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bars 9 to 12. Second kick copy between the beats fades in. Snare doubles again. Percussion 9 dB lower."
+    },
+    {
+     "name": "Full roll",
+     "bars": 3,
+     "energy": 7,
+     "does": "Bars 13 to 15. Snare in sixteenths at full level, kicks thin through the high-pass, percussion gone."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 2,
+     "does": "Bar 16. No main kick. Tail for three beats, in the last beat a thin kick roll in 1/32, 2 dB under the main kick."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "Bars 17 to 20. Whole kick and bass, all high-passes off."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Kick copy between",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Snare roll",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Percussion loop",
+     "on": [
+      2,
+      2,
+      1,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One bar of snare lets the percussion in",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: over bare kick and bass a one-bar snare roll with rising velocity, then percussion and synths enter together. The lengths around it are ours.",
+   "sections": [
+    {
+     "name": "Bare groove",
+     "bars": 7,
+     "energy": 5,
+     "does": "Kick and bass."
+    },
+    {
+     "name": "Roll",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 8. Snare in sixteenths, softest to loudest over the bar. Kick and bass run on."
+    },
+    {
+     "name": "Percussion in",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 9 to 16. Hats, percussion and one synth together on beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Snare roll",
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Synth",
+     "on": [
+      0,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kicks melt into a tone",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: copy a section, thin it, over a pad a long row of kicks gets faster and higher until it is a tone, stop early, gap, groove. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Thinned copy",
+     "bars": 4,
+     "energy": 4,
+     "does": "Same section with some parts muted. Pad stays."
+    },
+    {
+     "name": "Row of kicks",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 5 to 11. Speed and pitch climb together, slow at first."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bar 12. Row cut, only the pad's tail."
+    },
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 13 to 20. Kick and bass from beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Row of kicks",
+     "on": [
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      0,
+      0,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the bar where the next part starts, the track's own kick and snare as one-shots, and a separate group for effects. The roll goes there, not into the percussion group, or it sinks with it.",
+  "Choose the size. One bar over the running groove for a new layer, 4 to 16 bars for a build.",
+  "Write sixteenths over the whole bar and draw velocity (how hard each hit is) as a straight rise from about 30 to 100 percent.",
+  "For a longer roll begin with one hit per beat, then eighths, then sixteenths. Give every second note a slow rise from soft to full, so that each doubling creeps in.",
+  "Start the audio with a fade-in, so the roll grows out of the groove. Lower the percussion group at the same time: the loop seems to turn into the roll.",
+  "If kicks roll, mute the bass under them. Leave the first kick of the bar whole, put the others on a second track with less low end and 1 to 3 dB lower.",
+  "Make it uneven: a stronger and a weaker hand, accents on every third hit in one bar and on every second in the next.",
+  "End it. Either on the last sixteenth before beat 1, or a beat to a bar early so that a gap opens. Bring reverb in only on the last beat.",
+  "Check that the first kick after it is louder and lower than any hit of the roll. Print the roll and keep it for other joins."
+ ],
+ "settings": [
+  {
+   "name": "Length over a running groove",
+   "sweet": "1 bar (1.7 s at 142)",
+   "range": "2 beats to 2 bars",
+   "below": "percussion enters abruptly",
+   "above": "turns into a build",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length in a build",
+   "sweet": "8 bars (13.2 s at 145)",
+   "range": "2 to 16 bars",
+   "below": "no pull",
+   "above": "a saw in the ear",
+   "moves": "longer if it starts with one hit per beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hit value",
+   "sweet": "1/16 for a moderate lift, 1/32 for a big one",
+   "range": "1/8 to 1/64",
+   "below": "no roll, only a beat",
+   "above": "a buzz with a pitch",
+   "moves": "slower tempos take shorter values. With accents 1/32 can be too busy",
+   "basis": "several"
+  },
+  {
+   "name": "First hits of a long roll",
+   "sweet": "1 per beat, then doubling",
+   "range": "1 per bar to 1/8",
+   "below": "seems not to have begun",
+   "above": "nowhere left to go",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Velocity",
+   "sweet": "30 to 100 percent, straight rise",
+   "range": "10 to 100 percent",
+   "below": "starts out of nothing",
+   "above": "flat, no direction",
+   "moves": "turned round for the way out",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of roll kicks",
+   "sweet": "2 dB under the main kick",
+   "range": "0 to 6 dB under",
+   "below": "the drop loses its first beat",
+   "above": "roll is only clicks",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Level along an accelerating row",
+   "sweet": "falls by about 3 dB to the end",
+   "range": "0 to 6 dB",
+   "below": "gets louder and louder to the ear",
+   "above": "energy fades",
+   "moves": "a plain roll at constant speed rises instead",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick-free space before the drop",
+   "sweet": "the last 4 beats (1.7 s at 145)",
+   "range": "1 beat to 2 bars",
+   "below": "no contrast",
+   "above": "the push is gone",
+   "moves": "a thin roll or tail may stand in it",
+   "basis": "once"
+  },
+  {
+   "name": "Repeats inside one bent note",
+   "sweet": "16 to 24",
+   "range": "8 to 48",
+   "below": "no acceleration is heard",
+   "above": "buzz",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Climb of a melting kick row",
+   "sweet": "16 semitones per pass, 3 or 4 passes",
+   "range": "7 to 24 semitones, 2 to 5 passes",
+   "below": "1 semitone does nothing",
+   "above": "shrill, very short",
+   "moves": "start with far more than 16 kicks, each pass shortens the row",
+   "basis": "once"
+  },
+  {
+   "name": "Speed where hits fuse into a tone",
+   "sweet": "about 20 to 30 hits a second",
+   "range": "15 to 40",
+   "below": "still rhythm",
+   "above": "already a note",
+   "moves": "1/32 at 145 is 19 a second, 1/64 is 39",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can tell the exact beat where it will end from the middle of the roll.",
+  "The level meter of the drop is higher than that of the roll.",
+  "Muting the roll makes the new part feel sudden."
+ ],
+ "faults": [
+  {
+   "hear": "The drop sounds smaller than the roll",
+   "cause": "roll kicks as loud and low as the kick, or laid over the bass",
+   "fix": "bass out, lows cut, 2 dB down, or a gap after it"
+  },
+  {
+   "hear": "Machine gun",
+   "cause": "all hits equal",
+   "fix": "rise in velocity, slight unevenness, each roll a little different"
+  },
+  {
+   "hear": "Roll starts with a bump",
+   "cause": "no fade-in",
+   "fix": "half a bar to 2 bars of fade"
+  },
+  {
+   "hear": "Too busy at 1/32",
+   "cause": "accent pattern and speed together",
+   "fix": "stretch the clip to double length, so it becomes 1/16"
+  },
+  {
+   "hear": "Accelerating row misses the beat",
+   "cause": "free curve",
+   "fix": "move or stretch it until the last hit is exactly on the grid"
+  },
+  {
+   "hear": "Speed jumps instead of growing",
+   "cause": "each doubling enters at full level",
+   "fix": "fade the added hits in over 2 to 4 bars"
+  },
+  {
+   "hear": "Kick and bass sound different all through the track",
+   "cause": "high-pass of the build left active",
+   "fix": "switch it off outside the build, even an open filter changes them"
+  },
+  {
+   "hear": "Limiter pumps in the roll",
+   "cause": "single peaks add up at 1/16 to 1/64",
+   "fix": "trim the peaks of the roll evenly, set by exaggerating first and then backing off"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick and snare together",
+   "change": "First kick whole. From the second sixteenth a thinner kick with rising velocity, at the end groups of three. Snare in plain sixteenths at even velocity. Other ends: leave out the first sixteenth and finish on double hits, or let velocity fall for a softer handover."
+  },
+  {
+   "name": "Every third step",
+   "change": "Snare on every third sixteenth with one step left out, starting afresh in bar 2. It quickens without a new note value."
+  },
+  {
+   "name": "Bent spacing",
+   "change": "One long note split into many, the gaps shrinking or growing like a bouncing ball, then cut into single notes with varied velocity. It pulls more than an even roll. Growing for the way up, falling with reverb at the end for the way down."
+  },
+  {
+   "name": "Two drums chasing",
+   "change": "Two drums alternate faster and faster while one slow ramp raises the speed."
+  },
+  {
+   "name": "Roll the first sound of the drop",
+   "change": "Copy the first hit or chop of the drop, repeat it closer and closer with pitch and level rising. The build then announces just what arrives. It must end on the dot."
+  },
+  {
+   "name": "Kick and lead as one hit",
+   "change": "Print one kick with one lead chop as a single sample, loop it in sixteenths and speed it up until it is a tone. Use a filtered version in the first build and the plain one in the main break, so the builds are related."
+  },
+  {
+   "name": "Score drums",
+   "change": "Big hits on the beat, accents on their own channel, rolls in 1/32 only at the end of the phrase, growing in level and slightly uneven. Play them for 8 or 16 bars. Record fast ones at half speed (part stretched to double length) and squeeze them back. See orchestral-writing."
+  }
+ ],
+ "notes": [
+  "The order of energy should be groove, roll a little lower, groove again. The low end does not feel empty under a kick roll, because the roll fills it.",
+  "Some older goa tracks let the bass run under double kicks. It works and is muddier.",
+  "Copy the notes of the kick roll to the snare for an instant pair. Switch the grid between 1/16, 1/32 and 1/64 while drawing.",
+  "A small stock of printed rolls, some filtered, some not, gives many different joins by placing and combining alone.",
+  "Pitch and speed rise together only when time correction is off. Put the finished row on the timeline last, because its length changes."
+ ],
+ "related": [
+  "fills",
+  "build-ups",
+  "gap-before-the-drop",
+  "risers",
+  "transition-size",
+  "density-and-note-length",
+  "percussion-over-a-track",
+  "impacts-and-crashes"
+ ],
+ "terms": [
+  "snare roll",
+  "kick roll",
+  "drum roll",
+  "accelerating kick",
+  "ratchet",
+  "retrigger",
+  "velocity ramp"
+ ]
+}

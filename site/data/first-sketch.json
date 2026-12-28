@@ -1,0 +1,314 @@
+{
+ "slug": "first-sketch",
+ "title": "The first sketch",
+ "section": "work",
+ "summary": "How to get from an idea to something you can judge within an hour, with borrowed and stand-in parts, before any sound is polished.",
+ "choose": "At the start of every track, and whenever an idea would fade while you build sounds. Not in the later stages: once the form stands, stand-ins must go (order-of-work). If you already have a good 8 bar loop, go to loop-to-track.",
+ "why": "An idea in your head is overwritten by the next thing you hear. A rough version that exists can be judged, changed and thrown away, a perfect kick without a tune can't.",
+ "layouts": [
+  {
+   "name": "What a sketch should hold after an hour",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: ready drums and bass first, a melody over them, stand-ins for effects, polish later. The 48 bars and their order are ours. It is a test piece, not yet the start of a track.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 4,
+     "does": "Ready kick, bass and percussion loop in the key of the track."
+    },
+    {
+     "name": "Tune",
+     "bars": 8,
+     "energy": 6,
+     "does": "The hook over it, plain sound."
+    },
+    {
+     "name": "Tune, fuller",
+     "bars": 8,
+     "energy": 7,
+     "does": "Hook again, one or two notes changed, pad or stab added."
+    },
+    {
+     "name": "Air",
+     "bars": 8,
+     "energy": 2,
+     "does": "Kick and bass out. Hook with long echo, one pad."
+    },
+    {
+     "name": "Lift",
+     "bars": 4,
+     "energy": 4,
+     "does": "Any riser and snare roll from the stock, whether it fits or not."
+    },
+    {
+     "name": "Everything",
+     "bars": 12,
+     "energy": 9,
+     "does": "All parts together. This is the loop you carry on with."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Ready kick and bass",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Ready percussion",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Hook",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Pad or stab",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Stand-in effects",
+     "on": [
+      0,
+      1,
+      0,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a tempo, a key, a ready drum pattern and bass that match, and the stock of effects or a template (templates). Open the project and play at once. Names and folders come later, saving does not.",
+  "Catch the idea first. Hum it several times or record it on a phone before you open the program, then enter it and compare with the recording.",
+  "No idea yet? Loop kick and bass and play over them. Lock the notes to the scale and hit keys freely, or tap one key (the bass note) with input snapped to sixteenths, double taps included, and clean the result by hand.",
+  "Lay down 8 bars of ready kick, bass and percussion. With a tune in mind load a finished beat, don't build one.",
+  "Write the hook over it with the nearest sound you have. Too fast to play? Drop the tempo to about 60 percent, for example 75 instead of 130, play it in one go, then set the tempo back.",
+  "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory. Snap them to the grid afterwards.",
+  "Put stand-ins for all the rest: one pad, any riser over 16 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on.",
+  "Spread it as in the plan above: groove, tune, air, lift, everything. Listen once through.",
+  "Decide: does it become a track? If yes, take the 12 full bars to loop-to-track. If no, save the hook and the sounds under a name and close it.",
+  "Later, one by one, swap the borrowed parts: mute the ready kick and use yours, then the bass, snare and main hats. Match the level after each swap, since a new kick can be much louder."
+ ],
+ "settings": [
+  {
+   "name": "Time to a sketch you can judge",
+   "sweet": "up to 1 hour",
+   "range": "2 minutes to 1 evening",
+   "below": "only a beat and a tune, which can be enough",
+   "above": "the first excitement is gone before you hear the whole",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Own kick and bass from scratch",
+   "sweet": "leave it for later",
+   "range": "30 to 60 minutes each if you must",
+   "below": "borrowed parts stay in by habit",
+   "above": "the hour is gone before the hook exists",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the sketch",
+   "sweet": "32 to 64 bars (54 to 108 s at 142)",
+   "range": "8 to 100 bars",
+   "below": "says nothing about breaks",
+   "above": "you are arranging without a theme",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts in the sketch",
+   "sweet": "5 to 7",
+   "range": "3 to 10",
+   "below": "may already be enough for a hook",
+   "above": "the idea hides",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo for playing a hard line",
+   "sweet": "about 60% of the real one (75 for 130)",
+   "range": "50 to 85%",
+   "below": "feel is lost, notes drag",
+   "above": "fingers don't keep up",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Snap for tapped rhythms",
+   "sweet": "sixteenths",
+   "range": "eighths to sixteenths",
+   "below": "too plain",
+   "above": "flams (two hits almost together) and mess",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Recordings to start from",
+   "sweet": "2 to 4 and versions of them",
+   "range": "1 to 6",
+   "below": "needs more versions",
+   "above": "they can't be brought together",
+   "moves": "two hours of recorded playing are a stock for a whole track, not a start",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts a partner sends back",
+   "sweet": "about 7, each works alone",
+   "range": "3 to 10",
+   "below": "no choice",
+   "above": "nobody sorts them",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Layers on one note track",
+   "sweet": "3: bass, middle, high pluck",
+   "range": "2 to 4",
+   "below": "thin",
+   "above": "mush, all move alike",
+   "moves": "split them when each needs a line of its own",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "A stranger can hum the hook after one pass.",
+  "The tune is still the one you hummed at the start.",
+  "You know which part you would keep if only one could stay."
+ ],
+ "faults": [
+  {
+   "hear": "Two hours in and only a kick",
+   "cause": "sound design came first",
+   "fix": "load ready parts, set a clock, go on to the hook"
+  },
+  {
+   "hear": "The sketch sounds like the loop pack",
+   "cause": "finished audio loops pushed you into a corner",
+   "fix": "use patterns with separate sounds. From a full loop keep one hat layer or the melody, mute its kick, snare and bass"
+  },
+  {
+   "hear": "You can't let the stand-in sound go",
+   "cause": "you got used to it",
+   "fix": "duplicate the part, start the copy from an empty sound, compare both over the track"
+  },
+  {
+   "hear": "Mistakes as soon as recording runs",
+   "cause": "tension",
+   "fix": "play along without recording and fetch the notes afterwards"
+  },
+  {
+   "hear": "Random notes stay bleeps",
+   "cause": "no key, too wide a range",
+   "fix": "tune to the bass note, widen the range step by step, snap to a scale, print the good lick"
+  },
+  {
+   "hear": "Many ideas, none fits another",
+   "cause": "too many recordings in one project",
+   "fix": "keep 2 to 4, make versions of those"
+  },
+  {
+   "hear": "The bass copies the lead",
+   "cause": "both still read the same notes",
+   "fix": "split them and give the bass a simpler part"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bare groove and a partner",
+   "change": "Send a simple loop, not a full arrangement. It leaves room. Expect several options back, use one, both or none, and change your chords to suit. Unused parts can become another section."
+  },
+  {
+   "name": "Generator first",
+   "change": "Let one random glitch loop run, add kick, snare and hats, then bass, then an answer to the bass. A usable part in minutes."
+  },
+  {
+   "name": "Played pads first",
+   "change": "Record free playing on an expressive sound: pads, then leads, then its struck tones. Take the theme from there. Wins for slow, wide music, since a pad that moves for minutes is easier played than programmed."
+  },
+  {
+   "name": "Listen, then cut",
+   "change": "Let a self-running sound go, listen without aim, record what catches you. That piece is the seed. Judging comes later."
+  },
+  {
+   "name": "Theme as own loop",
+   "change": "Write a small theme with acoustic sounds, group it, put drums and bass under it. The notes stay editable."
+  },
+  {
+   "name": "One sound maker for everything",
+   "change": "Drums, bass and tune from one instrument and basic effects, printed and cut. Good for ideas. In precise styles use a proper kick."
+  },
+  {
+   "name": "One held note plays a whole beat",
+   "change": "Kick, clap, cymbal and acid line inside one sound. An exercise, hard to mix later."
+  },
+  {
+   "name": "Portable intro",
+   "change": "Drums, pulse, pad and lead saved as one multi-layer sound. Load it in several projects, slower or in another key it passes for a new piece. Works only if the drums follow the tempo and ignore the key."
+  },
+  {
+   "name": "Step grid instead of note editor",
+   "change": "A plain row of equal steps, in an octave where you don't know the notes by sight, breaks habits. Save the good loop before you change it."
+  }
+ ],
+ "notes": [
+  "A stand-in stands for a job: here something sweeps, here something runs, here a voice speaks. Naming the job keeps you from adding the same role twice.",
+  "Program drums early, mute them while you write harmony, and try both together an hour later.",
+  "A collection from the stock (loops, hits, recordings, risers in key on the right channels) beats making them now. One riser made while writing costs 5 to 10 minutes of flow.",
+  "The main lead gets its own session later. A side sound does not need one.",
+  "A sketch may lie for months. Don't force the form while there are only loose ideas. When you suddenly see the whole, rebuild fast, even if only the intro sounds survive from the old version.",
+  "Export notes as well as audio from a borrowed loop. A copied melody on another sound with its own filter movement becomes yours. Check that the source allows such use.",
+  "Put the rough version into its real setting early. Once it runs there, swapping a loop takes minutes."
+ ],
+ "related": [
+  "order-of-work",
+  "loop-to-track",
+  "templates",
+  "bank-of-variations",
+  "hooks-and-themes",
+  "random-to-phrases",
+  "reference-tracks"
+ ],
+ "terms": [
+  "sketch",
+  "draft",
+  "idea",
+  "placeholder",
+  "stand-in",
+  "jam",
+  "melody idea",
+  "collaboration"
+ ]
+}

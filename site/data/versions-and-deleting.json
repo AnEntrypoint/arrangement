@@ -1,0 +1,291 @@
+{
+ "slug": "versions-and-deleting",
+ "title": "Versions and deleting",
+ "section": "work",
+ "summary": "Make more than is needed, keep a safe copy, then take away until every part has a reason to be there. Most of the last work on a track is removing.",
+ "choose": "When a section is crowded, when you hold on to a part because it took long, or when you can't decide between two ideas. Do not delete in a track that is still empty: find what is missing first, see getting-unstuck.",
+ "why": "We hear our own effort, the listener hears only the result. A groove lives in the gaps between sounds. A copy that can come back takes the fear out of cutting, and a day of distance takes away the mood in which the sound was made.",
+ "layouts": [
+  {
+   "name": "Muted layers used as variation",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: thin with mutes, bring the muted layer back as a variation, and leave the busiest part out at the end of a section. Bars are ours.",
+   "sections": [
+    {
+     "name": "Thinned groove",
+     "bars": 8,
+     "energy": 6,
+     "does": "The version that is left after cutting. Quiet extra notes are muted."
+    },
+    {
+     "name": "Extra notes back",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 9 to 16. The muted quiet notes return."
+    },
+    {
+     "name": "Full",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 17 to 24. The busiest layer plays, and only here."
+    },
+    {
+     "name": "Simple end",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 25 to 31. Busiest layer out, extra notes out. Tension goes down."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 3,
+     "does": "One strong transition gesture. The second-best one is muted."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Main groove",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Quiet extra notes",
+     "on": [
+      0,
+      2,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Busiest layer",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Transition gesture",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a section of 16 or 32 bars with all its parts. Save the project under a new number.",
+  "Park the full version of what you will cut in an empty stretch behind the end of the track, muted. Now you can cut without checking.",
+  "Loop 2 or 4 bars with the whole track running. Never judge a line alone.",
+  "For a doubtful part make 4 or 5 versions. Duplicate, change one group of things (notes, or filter type, or movement), finish it, go on.",
+  "Cut a crowded lead: take away half of its length, and in the rest leave gaps of 3 or 4 grid steps. Listen, then move the gaps to fit the phrase.",
+  "Mute each part in turn for 8 bars. If the groove still stands and you hardly miss the part, turn it far down or remove it.",
+  "Look for pairs that do the same job, like two transition moves at one seam. Keep the stronger.",
+  "Ask of each part: does it fit, yes or no. Keep what is completely right or nearly so. What merely works goes.",
+  "Render this version. Another day, play old and new against each other: what got better, what got lost. Take the best of both into the next number.",
+  "Hide the switched-off tracks inside their groups. Do not erase them until the track is out."
+ ],
+ "settings": [
+  {
+   "name": "Versions of one part",
+   "sweet": "4 or 5",
+   "range": "2 to 8",
+   "below": "you defend the first idea",
+   "above": "nothing gets chosen",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time before you choose",
+   "sweet": "one night",
+   "range": "1 hour to 1 week",
+   "below": "the mood of making still colours it",
+   "above": "the thread is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "First cut in a crowded lead",
+   "sweet": "half of its length",
+   "range": "25 to 80%",
+   "below": "leads still collide",
+   "above": "only fragments",
+   "moves": "a first cut to adjust, no rule",
+   "basis": "once"
+  },
+  {
+   "name": "Gaps inside what stays",
+   "sweet": "3 or 4 grid steps",
+   "range": "2 to 8 steps",
+   "below": "no air",
+   "above": "phrase falls apart",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes removed from the last big melody",
+   "sweet": "about 80% of a full draft",
+   "range": "50 to 90%",
+   "below": "busy, not big",
+   "above": "no tune left",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Test loop",
+   "sweet": "2 or 4 bars, with the track",
+   "range": "1 to 16 bars",
+   "below": "no context",
+   "above": "slow to compare",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Switched-off tracks",
+   "sweet": "a few more than the active ones",
+   "range": "20 to 75% of all tracks",
+   "below": "probably too little was tried",
+   "above": "the project gets hard to read",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Mute test",
+   "sweet": "8 bars with, 8 bars without (13.5 s each at 142)",
+   "range": "2 to 16 bars",
+   "below": "you hear the click of the mute, not the loss",
+   "above": "you forget how it was",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of a filler that stays",
+   "sweet": "10 to 15 dB under the main groove",
+   "range": "6 to 24 dB under",
+   "below": "it competes",
+   "above": "it only costs headroom",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Moving things in front",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "static",
+   "above": "rhythm, echo and moving tone compete",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Every active part is missed when it is muted.",
+  "You can say what each part does: ground, answer, lead, air.",
+  "The old version is one click away and you do not want it back."
+ ],
+ "faults": [
+  {
+   "hear": "Full, busy, yet no groove",
+   "cause": "all gaps were filled",
+   "fix": "mute half of the small parts, fill only some gaps again"
+  },
+  {
+   "hear": "A good kick, bass and lead that do not gel",
+   "cause": "each was judged alone",
+   "fix": "swap one of them for a version made against the other two"
+  },
+  {
+   "hear": "Yesterday's best sound is dull today",
+   "cause": "chosen in the mood of making it",
+   "fix": "make versions, choose another day, keep the losers"
+  },
+  {
+   "hear": "Leads collide",
+   "cause": "two full lines at once",
+   "fix": "cut half of each, let them take turns, see call-and-response"
+  },
+  {
+   "hear": "The section end feels heavy",
+   "cause": "busiest part runs to the last bar",
+   "fix": "take it out for the last 4 to 8 bars"
+  },
+  {
+   "hear": "Two moves at a seam cancel each other",
+   "cause": "second-best transition was kept",
+   "fix": "mute it, even if it was planned"
+  },
+  {
+   "hear": "Overcooked: movement everywhere",
+   "cause": "another layer of movement was added to rhythm and echo",
+   "fix": "remove the last one you added"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Copy before change",
+   "change": "Duplicate the clip before every variation. The first version is often the best one. Wins for single lines."
+  },
+  {
+   "name": "Mute, do not delete",
+   "change": "For quiet notes between the accents: mute where it is crowded. The muted notes are the variation for later."
+  },
+  {
+   "name": "A new section round a find",
+   "change": "If a chance variation is good, duplicate the track, mute the copy and write a new section round it with kick and bass. The old part stays as it was."
+  },
+  {
+   "name": "Glue and spread",
+   "change": "Make a good bar into one block, copy it over the section, try breaks on the copies, and keep the best few."
+  },
+  {
+   "name": "Only the strong part",
+   "change": "If a track has one good loop and weak rest, keep the loop, delete all filler and build again, more than once if needed."
+  },
+  {
+   "name": "Seed for another track",
+   "change": "A sketch that never gets to full length should not be forced. Take its printed loop into an empty project and forget its old limits."
+  }
+ ],
+ "notes": [
+  "The part found by accident can beat the one that took a day. Hours spent are no reason to keep it.",
+  "A plain melody with much air takes long to write because it is plain. It is what works as the big moment.",
+  "The role of a sound is found late: if it does not stand out it is background, if it does it is a lead.",
+  "A single atmospheric hit that one hardly notices may stay. It adds air. A loop that one hardly notices usually may not.",
+  "Several written hooks in a track are fine. When you copy a pattern from another track, change it and keep both to compare.",
+  "Before printing a part save its preset or channel, see print-and-cut."
+ ],
+ "related": [
+  "taking-away",
+  "how-many-layers",
+  "print-and-cut",
+  "bank-of-variations",
+  "finishing",
+  "two-versions-of-a-part",
+  "free-register",
+  "getting-unstuck"
+ ],
+ "terms": [
+  "version",
+  "delete",
+  "mute",
+  "backup",
+  "trash folder",
+  "thin out",
+  "ghost notes",
+  "filler",
+  "compare"
+ ]
+}

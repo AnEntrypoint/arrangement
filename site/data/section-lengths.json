@@ -1,0 +1,495 @@
+{
+ "slug": "section-lengths",
+ "title": "How long sections should be",
+ "section": "form",
+ "summary": "Lengths in bars and in seconds for each kind of section, how to turn one into the other, and where to cut when a track drags. Shrinking blocks make a track feel faster while the tempo stays the same.",
+ "choose": "Use it when you draw the first plan, when the tempo changes, and again when the whole track plays and somewhere feels slow. If a section is dull at any length, cutting won't help: change what happens in it, see variation-over-bars. For the order and job of the sections see track-form.",
+ "why": "Dance music moves in groups of 4, 8, 16 and 32 bars, and the ear counts along without trying. If something new comes only at every sixteenth bar the listener knows it in advance. A section that ends one pass earlier than expected still feels right, and the surprise adds tension. Longer blocks give a sense of slow time, shorter ones of hurry.",
+ "layouts": [
+  {
+   "name": "Blocks that shrink towards the last peak",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: long blocks early, short ones late, with a break about every 8 bars near the peak in full-on. Bar counts are ours. Not every style wants this. Hypnotic music keeps its blocks long.",
+   "sections": [
+    {
+     "name": "Kick and bass",
+     "bars": 32,
+     "energy": 4,
+     "does": "One long plain block."
+    },
+    {
+     "name": "Percussion enters",
+     "bars": 32,
+     "energy": 5,
+     "does": "One new element every 8 bars."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "16 of rest, 8 of climb."
+    },
+    {
+     "name": "Main part",
+     "bars": 32,
+     "energy": 8,
+     "does": "Two passes of 16 bars."
+    },
+    {
+     "name": "Short break",
+     "bars": 4,
+     "energy": 4,
+     "does": "Kick out, one effect."
+    },
+    {
+     "name": "Main part, changed",
+     "bars": 16,
+     "energy": 8,
+     "does": "One pass."
+    },
+    {
+     "name": "Long break",
+     "bars": 24,
+     "energy": 3,
+     "does": "The last long block of the track."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 6,
+     "does": "Half as long as you expect after such a break."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "A block of 8, then a stop."
+    },
+    {
+     "name": "Stop",
+     "bars": 2,
+     "energy": 5,
+     "does": "Gap with one hit and its echo."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 10,
+     "does": "The next idea."
+    },
+    {
+     "name": "Stop",
+     "bars": 2,
+     "energy": 5,
+     "does": "Another kind of gap."
+    },
+    {
+     "name": "Drop, all parts",
+     "bars": 16,
+     "energy": 10,
+     "does": "The final peak."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Long and plain again."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      0,
+      3,
+      0,
+      3,
+      0,
+      1,
+      3,
+      0,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      2,
+      1,
+      2,
+      1,
+      3,
+      0,
+      2,
+      3,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Leads",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      3,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Effects",
+     "on": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      2,
+      3,
+      1,
+      3,
+      1,
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "An opening after the cutting pass",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a loop heard three times instead of four and then the bar that leads on, a new section after 24 bars instead of 32, a filter closing earlier with one bar dropped. The other counts are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Atmosphere, one sign of identity such as a voice."
+    },
+    {
+     "name": "Tick",
+     "bars": 4,
+     "energy": 3,
+     "does": "One deep hit on beat 1, then a very high clicking kick carries the pulse. Bar 4 is a fill."
+    },
+    {
+     "name": "Kick and bass alone",
+     "bars": 16,
+     "energy": 5,
+     "does": "A few effects. The lead is held back."
+    },
+    {
+     "name": "Loop, three passes",
+     "bars": 24,
+     "energy": 6,
+     "does": "The fourth pass only waited for the drop, so it is gone."
+    },
+    {
+     "name": "Leading bar",
+     "bars": 1,
+     "energy": 5,
+     "does": "Fill and gap."
+    },
+    {
+     "name": "Next part",
+     "bars": 24,
+     "energy": 7,
+     "does": "Complete at 24 bars."
+    },
+    {
+     "name": "Filter and small break",
+     "bars": 3,
+     "energy": 4,
+     "does": "The filter began to close 4 bars before. A break of 4 bars lost one."
+    },
+    {
+     "name": "New section",
+     "bars": 24,
+     "energy": 8,
+     "does": "Lands sooner than expected."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      1,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Atmosphere and effects",
+     "on": [
+      3,
+      2,
+      1,
+      1,
+      2,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the order of the sections, even as empty blocks, and the tempo. Seconds = bars x 240 / tempo. Bars = seconds x tempo / 240. The common values are under Further notes.",
+  "Put a ruler in minutes beside the bar ruler and keep it in view. Bars alone hide how long something lasts.",
+  "Give early sections 24 or 32 bars, sections after the first main part 16 to 24, and the ones around the last peak 8 to 16. The outro may be long again.",
+  "Count the room for a break that climbs into the main part: one block of 16 bars if it is one movement, two blocks if you want calm first and then a climb.",
+  "Move the borders away from an even grid at two or three places: 24 instead of 32, or 3 passes of 8 plus 1 leading bar. Keep whole passes of the loop so that its pattern closes. A dummy time signature marker at the odd place makes the count start at a neat bar again.",
+  "For a fixed time turn it round: take the time asked, set a tempo, count the 8 bar blocks that fit, keep 2 to 4 seconds free at each end for sweeps. 1:15 at 75 is three blocks of 25.6 s: scene, intense, wind-down.",
+  "Cutting pass, first half: listen from bar 1 to the end and change nothing. Drop an empty marker with one word at each place: drags, loops, needs a fill.",
+  "Cutting pass, second half: at every drags or loops marker find the moment when a change is wanted and cut there. Take the surplus out of the middle of the section, slide everything after it to the left, and leave the prepared ending with its riser whole.",
+  "Play over each cut from 4 bars before it. With audio, look for clips that now overlap and mute what sounds twice. Then read the new total and decide whether to spend the time on a later section."
+ ],
+ "settings": [
+  {
+   "name": "Unit of the grid",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "restless, hard to mix",
+   "above": "changes are guessed long before",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "First full beat",
+   "sweet": "40 to 60 s (24 to 36 bars at 142)",
+   "range": "0:00 to 2:00",
+   "below": "no scene set",
+   "above": "listener skips, although older styles took longer",
+   "moves": "this is the beat, the main drop comes at 2 to 3 minutes",
+   "basis": "once"
+  },
+  {
+   "name": "Early groove sections",
+   "sweet": "24 to 32 bars (41 to 54 s at 142)",
+   "range": "16 to 64 bars",
+   "below": "no slow time, the later parts can't speed up",
+   "above": "waiting",
+   "moves": "64 in techno and minimal",
+   "basis": "several"
+  },
+  {
+   "name": "Start of the first large break",
+   "sweet": "shortly before 3:00 (bar 97 to 105 at 142)",
+   "range": "1:30 to 4:00",
+   "below": "no momentum to release",
+   "above": "the stretch before runs dry",
+   "moves": "go by the feeling that something must change",
+   "basis": "once"
+  },
+  {
+   "name": "Room for break plus build",
+   "sweet": "1 block of 16 bars, 2 for calm and then climb (27 or 54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "neither rest nor climb has time",
+   "above": "the floor cools down",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Long breakdown",
+   "sweet": "about 1 minute (36 bars at 142)",
+   "range": "30 s to 2:00",
+   "below": "nothing resets",
+   "above": "energy is gone for good",
+   "moves": "longer near the end if the first was short",
+   "basis": "once"
+  },
+  {
+   "name": "Main part before something new",
+   "sweet": "16 to 32 bars (27 to 54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "the hook is not learned",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Blocks around the last peak",
+   "sweet": "8 bars between short breaks",
+   "range": "4 to 16 bars",
+   "below": "chopped to pieces",
+   "above": "momentum stops growing",
+   "moves": "a full-on habit, 16 in progressive",
+   "basis": "once"
+  },
+  {
+   "name": "Passes of a loop",
+   "sweet": "3, then a leading bar (25 bars, 42 s at 142)",
+   "range": "2 to 8",
+   "below": "the pattern isn't known yet",
+   "above": "only waits for the next part",
+   "moves": "4 if effects change with each pass",
+   "basis": "once"
+  },
+  {
+   "name": "Time won in one cutting pass",
+   "sweet": "about 1 minute in a whole track",
+   "range": "15 s to 2:00",
+   "below": "drags stay",
+   "above": "the track has no calm left",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Late blocks are shorter than early ones, except the outro.",
+  "Nobody could set a clock by your changes, yet every change falls on a bar line.",
+  "Total length and the time of the main part have been read from the minute ruler, not guessed.",
+  "Before each border you want the change, and it comes at that moment or a little sooner."
+ ],
+ "faults": [
+  {
+   "hear": "The last third feels slower than the first",
+   "cause": "late blocks as long as the early ones",
+   "fix": "halve them, put 2 to 4 bar breaks between"
+  },
+  {
+   "hear": "The fourth pass only waits for the drop",
+   "cause": "length taken from the grid",
+   "fix": "cut that pass, go to the leading bar after the third"
+  },
+  {
+   "hear": "Break rests, then rests again",
+   "cause": "build starts too late",
+   "fix": "begin the build where the first rest ends"
+  },
+  {
+   "hear": "Riser or fill is cut off",
+   "cause": "section shortened at its end",
+   "fix": "undo, cut from the middle"
+  },
+  {
+   "hear": "Two hits or tails at a seam",
+   "cause": "audio clips overlap after the move",
+   "fix": "mute one of them, fade the other over 1 beat"
+  },
+  {
+   "hear": "Track is twice as long as thought",
+   "cause": "tempo halved, bars kept",
+   "fix": "halve the bars: 32 or 64 bar blocks of a 7 minute track last 14 minutes at half tempo"
+  },
+  {
+   "hear": "Changes sound planned",
+   "cause": "something happens at every sixteenth bar and nowhere else",
+   "fix": "move some to bar 12, 20 or 24, or one bar early, see taking-away"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Where to cut time",
+   "change": "Look in this order: the last pass of any loop before a drop, the second rest inside a breakdown, the start of a build, an intro longer than 1 minute, the second half of the first groove. Leave alone: the first 8 bars after a drop, the bar before it, the DJ stretch at both ends."
+  },
+  {
+   "name": "Time as a budget",
+   "change": "Fix the total, for example 7 minutes. A longer second break of 1 minute has to be paid for by about four small cuts of 8 bars earlier. Do this before you add a late section."
+  },
+  {
+   "name": "Everything in 24s",
+   "change": "If 24 bars is the natural length of the material, use it all through (3 x 8). The joins then need new ideas, because the usual 16 bar riser doesn't fit."
+  },
+  {
+   "name": "Prepared lengths",
+   "change": "Make empty blocks of 4, 8, 16 and 32 bars and build the plan from them. Intro in blocks of 32, breakdown and lead-in in blocks of 8. See blank-blocks-and-markers."
+  },
+  {
+   "name": "Loops for a live set",
+   "change": "Print loops of 4, 8, 16 or 32 bars in the usual keys and at each tempo you play (140, 141, 142) in place of stretching them on stage. See live-set-from-loops."
+  }
+ ],
+ "notes": [
+  "At 75: 1 bar 3.20 s, 4 bars 12.8 s, 8 bars 26 s, 16 bars 51 s, 32 bars 1:42, 64 bars 3:25. 7 minutes = 131 bars.",
+  "At 90: 1 bar 2.67 s, 4 bars 10.7 s, 8 bars 21 s, 16 bars 43 s, 32 bars 1:25, 64 bars 2:51. 7 minutes = 158 bars.",
+  "At 100: 1 bar 2.40 s, 4 bars 9.6 s, 8 bars 19.2 s, 16 bars 38 s, 32 bars 1:17, 64 bars 2:34. 7 minutes = 175 bars.",
+  "At 110: 1 bar 2.18 s, 4 bars 8.7 s, 8 bars 17.5 s, 16 bars 35 s, 32 bars 1:10, 64 bars 2:20. 7 minutes = 192 bars.",
+  "At 120: 1 bar 2.00 s, 4 bars 8.0 s, 8 bars 16.0 s, 16 bars 32 s, 32 bars 1:04, 64 bars 2:08. 7 minutes = 210 bars.",
+  "At 128: 1 bar 1.88 s, 4 bars 7.5 s, 8 bars 15.0 s, 16 bars 30 s, 32 bars 1:00, 64 bars 2:00. 7 minutes = 224 bars.",
+  "At 138: 1 bar 1.74 s, 4 bars 7.0 s, 8 bars 13.9 s, 16 bars 28 s, 32 bars 56 s, 64 bars 1:51. 7 minutes = 242 bars.",
+  "At 142: 1 bar 1.69 s, 4 bars 6.8 s, 8 bars 13.5 s, 16 bars 27 s, 32 bars 54 s, 64 bars 1:48. 7 minutes = 248 bars.",
+  "At 145: 1 bar 1.66 s, 4 bars 6.6 s, 8 bars 13.2 s, 16 bars 26 s, 32 bars 53 s, 64 bars 1:46. 7 minutes = 254 bars.",
+  "At 150: 1 bar 1.60 s, 4 bars 6.4 s, 8 bars 12.8 s, 16 bars 26 s, 32 bars 51 s, 64 bars 1:42. 7 minutes = 262 bars.",
+  "At 174: 1 bar 1.38 s, 4 bars 5.5 s, 8 bars 11.0 s, 16 bars 22 s, 32 bars 44 s, 64 bars 1:28. 7 minutes = 304 bars.",
+  "Quick check in the head: at 120 a bar is 2 seconds. At 142 to 145, 32 bars are a little under a minute, and 36 bars a full one.",
+  "A clock time is a guide. The feeling that a change is due is the other half, and where the two differ the feeling wins.",
+  "A section of 24 bars can seem wrong on paper. Count the lengths in two or three finished tracks of your style, see reference-tracks."
+ ],
+ "related": [
+  "track-form",
+  "taking-away",
+  "blank-blocks-and-markers",
+  "breakdowns",
+  "phrase-ends",
+  "listening-pass",
+  "odd-lengths",
+  "trailer-and-score"
+ ],
+ "terms": [
+  "length",
+  "bars to seconds",
+  "bars to minutes",
+  "duration",
+  "how many bars",
+  "cutting time",
+  "shorten a track",
+  "timing",
+  "tempo table"
+ ]
+}

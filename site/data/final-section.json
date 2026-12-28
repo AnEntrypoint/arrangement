@@ -1,0 +1,373 @@
+{
+ "slug": "final-section",
+ "title": "The final section",
+ "section": "sections",
+ "summary": "The last full part before the outro. It answers everything before it: the largest and plainest tune, or all known parts in new roles, over the groove the listener already trusts.",
+ "choose": "For every track with more than one drop. In slow and ambient music let the last part be the clearest instead of the fullest. If the track still lacks a turn, put it earlier, see switch-up. Do not start a new groove or a new idea here.",
+ "why": "People remember the peak and the end. Known material in a new role feels both safe and new. A peak counts only against what came just before it, so the way down first is half of the effect.",
+ "layouts": [
+  {
+   "name": "Last 80 bars of a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a dense stretch followed by something large and tuneful, a line that first runs down and then answers upward, a peak melody with much air, a last part made from known material. Bar counts are ours and match bars 193 to 272 on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Tension and chaos rise, last 2 beats empty."
+    },
+    {
+     "name": "Bare drop",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Known kick and bass alone."
+    },
+    {
+     "name": "Run down",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 217 to 224. Peak melody, few notes, moves downward."
+    },
+    {
+     "name": "Run up",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 225 to 232. Same sound and rhythm, moves up and ends on its highest notes."
+    },
+    {
+     "name": "Everything in new roles",
+     "bars": 24,
+     "energy": 10,
+     "does": "Bars 233 to 256. Melody and rhythm swap sounds, other known parts fill the holes."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 272."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Peak melody",
+     "on": [
+      1,
+      0,
+      3,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Known rhythmic part",
+     "on": [
+      2,
+      0,
+      1,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      3,
+      3,
+      3,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A, B, A, B, then both",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the row A, B, A, B, C, where C is A plus B, with the same bass and percussion. Without a build C came too suddenly, so the step down and build are part of the plan. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "A",
+     "bars": 16,
+     "energy": 7,
+     "does": "Tune on the melodic sound."
+    },
+    {
+     "name": "B",
+     "bars": 16,
+     "energy": 7,
+     "does": "Rhythmic sound leads."
+    },
+    {
+     "name": "A",
+     "bars": 16,
+     "energy": 8,
+     "does": "One small change."
+    },
+    {
+     "name": "B",
+     "bars": 8,
+     "energy": 7,
+     "does": "Shorter."
+    },
+    {
+     "name": "Step down",
+     "bars": 8,
+     "energy": 5,
+     "does": "Beat goes on. Open hat out, main synth runs over the line and is filtered away."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 6,
+     "does": "Both sounds hint at each other's part."
+    },
+    {
+     "name": "C",
+     "bars": 24,
+     "energy": 10,
+     "does": "The rhythmic sound plays the tune, the melodic one plays the rhythm."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Melodic sound",
+     "on": [
+      3,
+      0,
+      3,
+      0,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Rhythmic sound",
+     "on": [
+      1,
+      3,
+      1,
+      3,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Open hat",
+     "on": [
+      2,
+      2,
+      3,
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: A and B parts used at least once, the main groove, and a version list (see two-versions-of-a-part).",
+  "Look at the 16 bars before the last drop. If they are chaotic, the final part starts with a tune. If they are tuneful, start with bare groove and rhythm.",
+  "Go down first: keep the beat for 8 bars, take out the open hat, break down one or two synths, filter the main one away. Then build for 8 to 16 bars.",
+  "Let the drop land on the plain groove for 8 bars so that the full part has something to exceed.",
+  "Peak melody: write a full one, then delete until about one note in five is left. Use a plain sound for it, for example a saw with filter and some distortion.",
+  "Write it as two runs: 8 bars that go down, 8 bars that go up and stop on the highest notes. Check the entry in time: a good line a little off its place does not convince.",
+  "Role swap: give the tune to the rhythmic sound and the rhythm to the melodic one. Correct velocity (how hard notes are played) and filter, mute some of the sixteenths (four per beat), fill the holes with hits of the other sound.",
+  "Leave kick and bass as they were. End the part on a full 8-bar line and hand over to outros."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "40 bars (68 s at 142)",
+   "range": "16 to 64 bars",
+   "below": "over before it is enjoyed",
+   "above": "peak wears off",
+   "moves": "shorter if the last break was long",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes left in the peak melody",
+   "sweet": "about 20% of the first draft",
+   "range": "10 to 40%",
+   "below": "no tune",
+   "above": "gaps are filled, size is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Runs of the last line",
+   "sweet": "2: down, then up",
+   "range": "1 to 4",
+   "below": "no feeling of an end",
+   "above": "just a loop",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "New sounds",
+   "sweet": "0",
+   "range": "0 to 2 small ones",
+   "below": "nothing, 0 is fine",
+   "above": "a new track begins",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "New bass groove",
+   "sweet": "none",
+   "range": "none",
+   "below": "nothing, the known groove carries it",
+   "above": "no time to come back from it",
+   "moves": "put it in the middle of the track",
+   "basis": "once"
+  },
+  {
+   "name": "Step down before the last build",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 24 bars",
+   "below": "peak not felt as a peak",
+   "above": "energy has to start again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Build before it",
+   "sweet": "8 to 16 bars (13.5 to 27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "comes too suddenly",
+   "above": "waiting, the peak is overdue",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sixteenths that still play after the swap",
+   "sweet": "10 to 12 of 16",
+   "range": "6 to 14",
+   "below": "too thin for the peak",
+   "above": "no holes for the other sound",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lift of the last run above the first",
+   "sweet": "3 to 7 semitones at its top",
+   "range": "2 to 12 semitones",
+   "below": "no lift",
+   "above": "shrill",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Everything in it is known, and yet it was not heard like this before.",
+  "Its first tune notes are easy to sing.",
+  "It feels like the end is near without any sign of a stop.",
+  "Four bars of it against four bars of the first drop: the final part is clearly fuller."
+ ],
+ "faults": [
+  {
+   "hear": "Big finale feels flat",
+   "cause": "parts were only added since the first peak",
+   "fix": "go down before it: 8 bars without open hat and main synth"
+  },
+  {
+   "hear": "It enters too suddenly",
+   "cause": "no build before it",
+   "fix": "add 8 to 16 bars of build with hints of both parts"
+  },
+  {
+   "hear": "Peak melody sounds small",
+   "cause": "too many notes",
+   "fix": "delete, keep the long ones and the turning points"
+  },
+  {
+   "hear": "Momentum breaks near the end",
+   "cause": "new gliding or different bass groove",
+   "fix": "keep the normal bass, move the new groove to the middle"
+  },
+  {
+   "hear": "Swapped parts fight",
+   "cause": "every sixteenth is filled by both",
+   "fix": "mute some in one, place hits of the other there"
+  },
+  {
+   "hear": "It just stops",
+   "cause": "the line has one direction",
+   "fix": "add the answering run that ends high"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tune last",
+   "change": "Track goes round between chaos and melody. The largest melody is kept for the end. Wins in long, wild tracks."
+  },
+  {
+   "name": "A plus B",
+   "change": "No new writing, only new roles. Wins when two strong parts exist and time is short."
+  },
+  {
+   "name": "Extra from a known loop",
+   "change": "A half-speed drum track doubled in tempo, with one hit of it looped, gives a fresh layer that still belongs."
+  },
+  {
+   "name": "Rhythm-only end",
+   "change": "If the last peak has no tune, gate the pads (chop their level) so that all parts share the rhythm."
+  }
+ ],
+ "notes": [
+  "Complex metallic synth sounds are in tune only at certain notes. Let them carry rhythm and chaos, and a plain sound the last tune.",
+  "A plain melody with much air takes long to write. Plan time for it.",
+  "How much earlier parts must keep back is on second-half."
+ ],
+ "related": [
+  "second-half",
+  "outros",
+  "two-versions-of-a-part",
+  "drops",
+  "energy-curve",
+  "melody-development",
+  "switch-up"
+ ],
+ "terms": [
+  "final part",
+  "finale",
+  "last drop",
+  "climax",
+  "peak melody",
+  "ending",
+  "role swap",
+  "C section"
+ ]
+}

@@ -1,0 +1,610 @@
+{
+ "slug": "psydub-and-psybient",
+ "title": "Psydub and psybient",
+ "section": "styles",
+ "summary": "Slow psychedelic music between dub, ambient and world instruments. A bass full of holes, long echoes, and two states of one key, one that stands still and one that moves.",
+ "choose": "Take this for tracks of roughly 70 to 110 beats a minute with a beat, much space and real or real-sounding instruments. If there is no beat at all, go to ambient. If the bass runs in steady sixteenths (four short steps a beat) and the floor must not stop, go to progressive-psytrance.",
+ "why": "At a slow tempo every silence is long enough to be heard as a part. The ear fills it with the echo of the last hit and waits for the next one. Standing still for a minute makes a single chord change feel like a journey, so two states are enough for a whole form.",
+ "layouts": [
+  {
+   "name": "Two states, flat and moving",
+   "tempo": 90,
+   "basis": "estimate",
+   "text": "Taught: only two states over one key, flat (the bass stays on the root, the key note) and moving (bass and chords change), a small seam between them, a gong on the first beat of the flat part, a chord that slides across the join, and a lead that comes back at every join. The bar counts, the tempo and the return of both states are ours. At 90, 8 bars last 21 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Place and key: wind or room noise, one drone on the root, single plucked chords with long echoes, a few words. No beat."
+    },
+    {
+     "name": "Flat groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bass with holes, kick, soft offbeat stab (a short chord). A short plucked figure is doubled by a bubbling synth: this is the running theme. One new sound every 8 bars."
+    },
+    {
+     "name": "Sliding bridge",
+     "bars": 4,
+     "energy": 4,
+     "does": "Drums thin out. A chord of four single voices slides into the new harmony. The filter wobble of the theme speeds up, slows down, closes and opens."
+    },
+    {
+     "name": "Moving part",
+     "bars": 32,
+     "energy": 7,
+     "does": "Bass and chords change every 1 or 2 bars. The melody lives here. The theme plays a new figure that follows the chords."
+    },
+    {
+     "name": "Small break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Beat out. One instrument into long echo. The last snare runs away in its own echo and is cut on the bar line."
+    },
+    {
+     "name": "Flat part, stranger",
+     "bars": 32,
+     "energy": 6,
+     "does": "Gong on beat 1. Bass back on the root. Odd synths, voices and hand percussion come one by one, a string chord builds slowly."
+    },
+    {
+     "name": "Sliding bridge",
+     "bars": 4,
+     "energy": 5,
+     "does": "The same bridge, now with a drum fill in the last bar."
+    },
+    {
+     "name": "Moving part, full",
+     "bars": 32,
+     "energy": 8,
+     "does": "The melody again with a second instrument in unison or as an answer. All percussion. The peak."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 3,
+     "does": "Faders down unevenly: melody, stabs, drums, then the bass. Echoes and the noise of the intro stay."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and snare",
+     "on": [
+      0,
+      2,
+      1,
+      3,
+      0,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Dub bass",
+     "on": [
+      0,
+      3,
+      1,
+      3,
+      0,
+      3,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Theme lead",
+     "on": [
+      0,
+      2,
+      3,
+      2,
+      1,
+      2,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Plucked melody",
+     "on": [
+      1,
+      0,
+      0,
+      3,
+      2,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Stabs and echoes",
+     "on": [
+      2,
+      2,
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Drone, pad, noise",
+     "on": [
+      3,
+      1,
+      2,
+      1,
+      3,
+      1,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Odd synths and voices",
+     "on": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      3,
+      1,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dub pass, one loop played on the faders",
+   "tempo": 80,
+   "basis": "estimate",
+   "text": "Taught: fill one loop with as many parts as possible, record several passes of hand moves on faders and filters, then keep and trim the best. Also taught: a voice loop that starts with a reversed breath and is let in slowly by a filter. The sections are what such a pass may look like, bars ours. A bar lasts 3 seconds.",
+   "sections": [
+    {
+     "name": "Echo alone",
+     "bars": 8,
+     "energy": 2,
+     "does": "One stab into a long echo, noise under it."
+    },
+    {
+     "name": "Drum and bass",
+     "bars": 16,
+     "energy": 5,
+     "does": "Kick, snare and bass alone. The holes are the hook."
+    },
+    {
+     "name": "Plucks",
+     "bars": 16,
+     "energy": 6,
+     "does": "Chord figure and rhythm figure come up on the fader at uneven moments."
+    },
+    {
+     "name": "Drop out",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bass and drums off for 4 bars, back for 4 without the plucks."
+    },
+    {
+     "name": "Voice loop",
+     "bars": 16,
+     "energy": 7,
+     "does": "A reversed mouth sound leads in, then the chopped voice opens over 8 bars."
+    },
+    {
+     "name": "Snare storm",
+     "bars": 4,
+     "energy": 5,
+     "does": "One snare hit in an echo that feeds itself until it distorts. Cut dead on the next beat 1."
+    },
+    {
+     "name": "All parts",
+     "bars": 24,
+     "energy": 8,
+     "does": "Everything available, but never more than 6 or 7 faders up."
+    },
+    {
+     "name": "Bare again",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bass and echo only."
+    },
+    {
+     "name": "Exit",
+     "bars": 12,
+     "energy": 2,
+     "does": "Echo sends up, dry sounds down."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      3,
+      3,
+      1,
+      2,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      3,
+      3,
+      1,
+      2,
+      0,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Plucked figures",
+     "on": [
+      1,
+      0,
+      3,
+      1,
+      0,
+      1,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Voice loop",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Snare echo",
+     "on": [
+      2,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Long psybient journey",
+   "tempo": 70,
+   "basis": "estimate",
+   "text": "Wholly our own judgement, for a listener at home. The beat is a guest that comes late and leaves for a while. A bar lasts 3.4 seconds.",
+   "sections": [
+    {
+     "name": "Drift in",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bed of noise and drone, one motif of 3 or 4 notes far away."
+    },
+    {
+     "name": "Pulse",
+     "bars": 16,
+     "energy": 3,
+     "does": "A soft low pulse and a slow arpeggio (a chord played note after note)."
+    },
+    {
+     "name": "First beat",
+     "bars": 32,
+     "energy": 5,
+     "does": "Broken slow beat, bass on the root."
+    },
+    {
+     "name": "Swell",
+     "bars": 32,
+     "energy": 7,
+     "does": "Chords begin to move, the motif is played whole."
+    },
+    {
+     "name": "Dissolve",
+     "bars": 16,
+     "energy": 2,
+     "does": "Beat out, long tails, voice."
+    },
+    {
+     "name": "Second beat",
+     "bars": 32,
+     "energy": 8,
+     "does": "Fuller beat, motif an octave higher or on another instrument."
+    },
+    {
+     "name": "Drift out",
+     "bars": 24,
+     "energy": 2,
+     "does": "The first bed again, one thing in it changed."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Beat",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Motif",
+     "on": [
+      1,
+      1,
+      1,
+      3,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Bed and drone",
+     "on": [
+      3,
+      3,
+      2,
+      2,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one key, one drone on its root, a drum kit with a soft kick, a bass that can slide, one plucked or struck instrument, one long echo and one long reverb. Phrygian (a minor scale with a lowered second) suits the style: in G it is G, A flat, B flat, C, D, E flat, F.",
+  "Write a bass phrase of 2 or 4 bars. Leave about half of the sixteenth steps empty, let 2 or 3 notes slide into the next, start the notes softly. Listen to bass, kick and snare for two minutes. If it sways, go on.",
+  "Give the holes away. Put the low half of a struck instrument, a stab with echo, or a drum answer where the bass rests, never on top of it.",
+  "Build the flat state (8 bars): bass on the root, one minor chord, a short looping figure, a rhythm figure, a bed. Two chords are enough: the root chord and the chord a semitone above, in different inversions (the same notes with another one lowest).",
+  "Build the moving state from the same sounds: bass and chords now change every 1 or 2 bars and one instrument has a real melody. Keep drums the same, so that the harmony makes the contrast.",
+  "Join them. Take a chord that fits both sides, split it into 4 single voices with slightly different slide times, let old and new notes overlap for 2 to 4 bars. Put reverb on it. See crossing-the-edge.",
+  "Lay out the blocks as in the first layout. Mark the first beat of each flat part with one gong or other large soft hit instead of a cymbal.",
+  "Put in more parts than you need, then record 3 passes while you ride faders, filters and echo sends. Keep the best moves, print them (render to audio) and trim the ends. See playing-an-arrangement.",
+  "Check each block against the clock: something small every 8 bars (21 s at 90), something large every 32 (1:25)."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "80 to 100",
+   "range": "60 to 115 (or 140 to 150 felt at half speed)",
+   "below": "no sway, single hits fall apart",
+   "above": "the holes in the bass close and it becomes dance music",
+   "moves": "lower for psybient, higher for a slow dance floor",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "6 to 9 minutes (135 to 200 bars at 90)",
+   "range": "4 to 15 minutes",
+   "below": "the echoes have no time",
+   "above": "needs a third state or a beat that leaves",
+   "moves": "longer for home listening",
+   "basis": "estimate"
+  },
+  {
+   "name": "Harmonic states",
+   "sweet": "2: flat and moving",
+   "range": "1 to 3",
+   "below": "one trance-like loop, needs strong hand mixing",
+   "above": "sounds like a song medley",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Length of one state",
+   "sweet": "32 bars (1:25 at 90)",
+   "range": "16 to 64 bars",
+   "below": "the standing still is not felt",
+   "above": "the ear leaves",
+   "moves": "shorter for the moving state",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bridge between states",
+   "sweet": "4 bars (10.7 s at 90)",
+   "range": "1 to 8 bars",
+   "below": "sounds like a wrong note",
+   "above": "the goal gets lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voices in the sliding bridge chord",
+   "sweet": "4 single voices, each with its own slide time",
+   "range": "3 to 6",
+   "below": "a plain slide",
+   "above": "mud",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Empty steps in the bass",
+   "sweet": "about half of 16",
+   "range": "a quarter to three quarters",
+   "below": "a rolling line, no dub",
+   "above": "no ground",
+   "moves": "more empty at higher tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "First beat",
+   "sweet": "0:40 to 1:00 (bar 17 to 23 at 90)",
+   "range": "0:00 to 3:00",
+   "below": "no place is shown",
+   "above": "listeners expect a beatless piece",
+   "moves": "late in psybient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts sounding at once",
+   "sweet": "5 to 7, of 12 to 20 in the project",
+   "range": "2 to 9",
+   "below": "fine for 8 to 16 bars, thin for longer",
+   "above": "echoes smear into each other",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gong instead of a crash",
+   "sweet": "beat 1 of a new part, several gongs layered to one hit, wetter than all else",
+   "range": "1 a section to 1 every 8 bars",
+   "below": "the border passes unnoticed",
+   "above": "the tail never clears",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Bass, kick and snare alone hold for a minute.",
+  "You can name the holes in the bass and say who answers in each.",
+  "With eyes closed you notice the moment when the harmony starts to move, and it feels like walking on after a rest.",
+  "No entry of a melodic part falls exactly on a block line for the whole track, some come up early and some late."
+ ],
+ "faults": [
+  {
+   "hear": "It sounds like slowed psytrance",
+   "cause": "the bass plays steady short notes",
+   "fix": "take out half of them, tie others with slides, soften the starts"
+  },
+  {
+   "hear": "Muddy and tired, although little plays",
+   "cause": "echo and low drone lie on the bass",
+   "fix": "cut lows from echoes, let low parts duck (get quieter) while the bass plays, or place them only in its rests"
+  },
+  {
+   "hear": "The two states sound wrong side by side",
+   "cause": "cut straight together",
+   "fix": "4 bar bridge with shared notes, or a small break of 4 to 8 bars"
+  },
+  {
+   "hear": "Nice loop, no track",
+   "cause": "same fader levels from start to end",
+   "fix": "record hand passes and take whole groups away for 4 to 8 bars"
+  },
+  {
+   "hear": "The entry of a new part is stiff",
+   "cause": "cymbal and all parts on the same beat 1",
+   "fix": "gong or reversed sound, and let one part come in 1 or 2 beats late"
+  },
+  {
+   "hear": "Instruments from many places sound like a sample disc",
+   "cause": "each has its own room and key",
+   "fix": "one shared reverb, samples chosen or tuned to the bass root, one instrument as lead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Flat part as a sound garden",
+   "change": "The part with the still bass can take any odd sound, because nothing can clash with a chord change. Put experiments there and the melody in the moving part. Several instruments may play one riff in unison near its end, with large low drums under it."
+  },
+  {
+   "name": "Melt instead of break",
+   "change": "No break at all: flat into moving by the sliding chord only. Wins when the track is meant to flow for a set or for sleep."
+  },
+  {
+   "name": "Drone with rhythm inside",
+   "change": "A long blown instrument on one note, tuned to the bass root, whose overtones carry a rhythm, can replace pad and percussion for 16 to 32 bars."
+  },
+  {
+   "name": "Old instrument, new space",
+   "change": "One short chord of an acoustic instrument into a dub echo every 2 or 4 bars, with a bend on the last note to close the phrase. Wins as signature of a very sparse track."
+  },
+  {
+   "name": "Borrowed player",
+   "change": "Give a player the bare loop, collect four or five short figures (arpeggio high, weaving part low, muted fourths, one high stab a bar), use two of them and copy the best one to a synth as running lead."
+  }
+ ],
+ "notes": [
+  "Flat back to moving is the harder direction. If the bridge does not work backwards, use a small break or a change of key.",
+  "One snare hit in an echo set just past the point where it feeds itself grows into distortion. Print it, let it run 2 to 4 bars (5 to 11 s at 90) and cut it where the section ends.",
+  "A solo recorded over the loop is material, not a section. Cut 2 or 3 phrases from it for the moving part.",
+  "Unfiltered print of single chords through a very long reverb gives an ambient bed that already has the right notes. Cut it where the chord changes.",
+  "For a slow live set, put loops of about five tracks into one project, play pieces of about 3 minutes each, record the run, and next time repeat only the good moves. See live-set-from-loops."
+ ],
+ "related": [
+  "ambient",
+  "crossing-the-edge",
+  "key-and-root-over-a-track",
+  "echo-and-reverb-tails",
+  "playing-an-arrangement",
+  "call-and-response",
+  "chords-over-a-track",
+  "progressive-psytrance"
+ ],
+ "terms": [
+  "psydub",
+  "psybient",
+  "psychill",
+  "dub",
+  "chillout",
+  "downtempo",
+  "slow track",
+  "flat and moving",
+  "world music",
+  "organic"
+ ]
+}

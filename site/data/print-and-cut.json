@@ -1,0 +1,416 @@
+{
+ "slug": "print-and-cut",
+ "title": "Print and cut",
+ "section": "work",
+ "summary": "Print means to render a part to audio. Play or let run a long take, keep a few good moments, cut them and place them by hand. Choosing is the composing.",
+ "choose": "For parts with movement, chance or wild effects, for fills and breaks, and for any part that already works and only gets fiddled with. Stay in notes while the tune, key or tempo may still change, or when layers must enter one by one. For a stock of written variants see bank-of-variations.",
+ "why": "A machine or a hand on a knob makes things that nobody would draw. Left running, it is noise. A chosen half bar, placed on purpose and repeated later, is heard as an idea. Audio also fixes the sound, so attention moves from the synth to the track.",
+ "layouts": [
+  {
+   "name": "One long take spread over a track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: one recording supplies bed, fills, break effects and the busy part. Bars and places are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "A long, smeared piece as bed. It needs no bar line."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 17 to 48. Two single hits only, on the last beat of bars 32 and 48."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 49 to 80. The calm phrase, made of 4 to 6 slices. A spare variation every eighth bar."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 81 to 96. The longest found moments, uncut, with echo. The echo is printed too and cut at the end of bar 95, so that bar 96 is empty."
+    },
+    {
+     "name": "Drop",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 97 to 128. The busy phrase, more slices and shorter ones. Bars 104, 112 and 120 end with a rising piece."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 129 to 144. Calm phrase, one slice less every 4 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      2,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bed from the take",
+     "on": [
+      2,
+      1,
+      1,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Single hits",
+     "on": [
+      0,
+      1,
+      1,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Calm phrase",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Busy phrase",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The whole groove as one clip before a drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: print kick, bass and percussion together and do all break tricks on that one clip. Lengths are ours.",
+   "sections": [
+    {
+     "name": "Untouched",
+     "bars": 4,
+     "energy": 7,
+     "does": "The clip plays as it is."
+    },
+    {
+     "name": "Thinned",
+     "bars": 2,
+     "energy": 6,
+     "does": "One high-pass filter (takes lows away) rises over the clip."
+    },
+    {
+     "name": "Cut up",
+     "bars": 1,
+     "energy": 6,
+     "does": "Four quarter slices, two of them swapped."
+    },
+    {
+     "name": "Repeat and stop",
+     "bars": 1,
+     "energy": 4,
+     "does": "One slice in eighths for 2 beats, in sixteenths (a quarter of a beat) for 1 beat, then 1 beat empty."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "The clip is off. The real parts are back, their channels never touched."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Printed groove",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Real kick, bass, percussion",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Lead echo, printed",
+     "on": [
+      1,
+      1,
+      2,
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick, bass and percussion loop, and one sound or effect with a few controls. Name the job: fill, bed, lead or break effect.",
+  "Take echo and reverb off the sound. Put them, and the ducking from the kick, on the group or audio track that will hold the cuts. Put a limiter (a ceiling for level) after wild feedback.",
+  "Choose up to 4 controls. Move each alone first. Hold one key or repeat a riff of 1 bar.",
+  "Let the loop run and record 2 to 4 minutes, one control at a time. Record a second take with other controls. If chance is used, let it pick a new value per note, not per time, so that every note is stable and can be cut.",
+  "Listen through once. The best part often comes late, so expect to drop the first minutes. Mark 5 to 10 moments.",
+  "Cut at the start of a hit. Mute weak slices while it plays, then delete. Fade every slice end. Make lengths unequal.",
+  "Order by what a slice does: one that rises goes to the end of a bar, a small motif may repeat, gaps make the rhythm. Build one calm and one busy phrase, each with its own colour and name. From then on arrange phrases.",
+  "Put echo back on the audio track, so that tails run over the cuts and fill the gaps.",
+  "Save the preset or the whole channel, mute and hide the source, keep the uncut take off to the side.",
+  "Place: single hits first, calm phrase in the groove, busy phrase in the main part, raw long pieces in the break."
+ ],
+ "settings": [
+  {
+   "name": "Length of a take",
+   "sweet": "2 to 4 minutes (71 to 142 bars at 142)",
+   "range": "8 bars to a whole track",
+   "below": "only the first ideas, few happy accidents",
+   "above": "hours of listening back",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Controls under the hands",
+   "sweet": "4",
+   "range": "1 to 8",
+   "below": "one-sided movement",
+   "above": "you lose track of what does what",
+   "moves": "6 to 8 if echo controls are among them",
+   "basis": "once"
+  },
+  {
+   "name": "What is kept",
+   "sweet": "one bar, or about 2 seconds, per take",
+   "range": "one hit to 16 bars",
+   "below": "no character left",
+   "above": "the raw take is heard, not a part",
+   "moves": "a rare long moment may stay whole in a break",
+   "basis": "several"
+  },
+  {
+   "name": "Slice length",
+   "sweet": "one step of the source, an eighth or a quarter",
+   "range": "a sixteenth to 1 bar",
+   "below": "a buzz",
+   "above": "still the old loop",
+   "moves": "shorter slices make a line seem faster, only long ones calm it",
+   "basis": "several"
+  },
+  {
+   "name": "Repeats of one slice in a fill",
+   "sweet": "about 16, bent in pitch and level",
+   "range": "3 to 32",
+   "below": "sounds like an error",
+   "above": "the fill becomes a section",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fade at slice ends",
+   "sweet": "3 to 10 ms",
+   "range": "1 to 50 ms",
+   "below": "clicks",
+   "above": "hits lose their end or their punch",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Variations printed from one part",
+   "sweet": "5 or 6",
+   "range": "2 to 12",
+   "below": "repeats are noticed",
+   "above": "choosing takes longer than writing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "How often a variation appears",
+   "sweet": "every 8 bars (13.5 s at 142)",
+   "range": "every 2 to 32 bars",
+   "below": "no main version is learned",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts printed in one go",
+   "sweet": "1 part or 1 group, when it feels right",
+   "range": "1 to 3",
+   "below": "decisions stay open",
+   "above": "nothing is left to shape",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Ceiling after runaway echo",
+   "sweet": "-6 dB",
+   "range": "-12 to -1 dB",
+   "below": "echo growth is flattened early",
+   "above": "a peak that hurts ears and speakers",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Muting the source changes nothing.",
+  "Alone, the cut part is in time and has no clicks.",
+  "The part returns later and is recognised.",
+  "The drop starts clean, with no tail of the break over it."
+ ],
+ "faults": [
+  {
+   "hear": "Clicks",
+   "cause": "slices end on a loud point",
+   "fix": "short fade on every cut"
+  },
+  {
+   "hear": "Echo stops dead at each cut",
+   "cause": "effects were printed with the sound",
+   "fix": "print dry, echo after the cuts"
+  },
+  {
+   "hear": "Chopping sounds mechanical",
+   "cause": "all pieces have the same length",
+   "fix": "make some longer, some shorter"
+  },
+  {
+   "hear": "A random mess that tires",
+   "cause": "the effect runs through the whole track",
+   "fix": "print it, keep the best bars, remove hits that mask main kick or snare"
+  },
+  {
+   "hear": "Echo covers the drop or the silence before it",
+   "cause": "high feedback never ends",
+   "fix": "print the echo and cut it on the line, see gap-before-the-drop"
+  },
+  {
+   "hear": "A pad softens the entry",
+   "cause": "its release runs into the next bar",
+   "fix": "print it and end it on or before the bar line. The harder the drop, the cleaner the cut"
+  },
+  {
+   "hear": "The lucky sound is gone when reopened",
+   "cause": "random values are not stored",
+   "fix": "print it at once or write the numbers into fixed controls"
+  },
+  {
+   "hear": "Sound changes after moving a part",
+   "cause": "its automation stayed behind",
+   "fix": "print it, or see linked-copies"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Only the last bar",
+   "change": "Keep the part as notes, print the last bar of the phrase on the same track, and cut, repeat or reverse that. Wins when the part may still change."
+  },
+  {
+   "name": "Speeding slices",
+   "change": "Repeat one slice with gaps that shrink or grow smoothly in place of the grid, and land on the beat. Copy and mirror it to slow down, then speed up."
+  },
+  {
+   "name": "Reversed second version",
+   "change": "Print a finished phrase with all layers and reverse it. Key and density stay, loud places swell in where they struck."
+  },
+  {
+   "name": "One knob per hit",
+   "change": "Hit a note, print, turn one knob, print again. In minutes a folder of related one-shots. Or give each hit of a printed loop its own effect and keep an untouched copy beside it."
+  },
+  {
+   "name": "Drawn effect chain",
+   "change": "Three effect chains in a switch. Draw which is on, piece by piece. Print the best order, then cut it, see effect-sequences."
+  },
+  {
+   "name": "Bed from the track itself",
+   "change": "Print the lead or synth group for 16 bars or more, freeze or stretch it extremely, play it as long grains (tiny overlapping pieces). It fits in key and colour. Print it dry too, so it can become bed, riser or instrument."
+  },
+  {
+   "name": "Loop reduced to a figure",
+   "change": "Keep only the one or two hits that carry a melodic loop, mute the rest and repeat. Lay the same cut pattern over other loops. Or keep only the end of the bar."
+  },
+  {
+   "name": "Runaway echo as a clip",
+   "change": "Push feedback past 100% for a moment, pull it back before it takes over, correct the drawn curve, print. One drum hit with that tail is a fill that ends when you want."
+  },
+  {
+   "name": "Random notes as a store",
+   "change": "Record a random line as notes for a while, drag the take away from the section, and bring back chosen bits, staggered against the other parts. See random-to-phrases."
+  },
+  {
+   "name": "Stack as one file",
+   "change": "Print bass, pads and textures together when they act as one instrument. Breaks are made by cutting one clip. The price: layers can't enter one by one, so keep the source tracks."
+  },
+  {
+   "name": "Split a loop",
+   "change": "Separate an own loop into drums, bass and rest. Drum part for small edits, bass part as texture, dub echo on the rest, new drums under it."
+  }
+ ],
+ "notes": [
+  "Print the whole kick and bass before placing fills: the groove is always there to fall back on and piecing the track together is easier.",
+  "Print kick into a sampler once it is right. Every hit is the same and repeats are easy. Print impacts at once: one hit gives intro hit, break hit, reversed lead-in.",
+  "Send the live part and its cut copy to one group with the same echo, reverb and width. The switch between them is not heard. One rough equaliser on the group is enough, too much cleaning removes the raw charm.",
+  "Small effect sounds: print dry, bring to the same peak level, low cut, own echo for each. Take the lows out of growls so that they can sit anywhere over the bass.",
+  "A slice can stop at its end (tight), play on into the rest of the recording (natural break) or loop (ratchet, a fast repeat).",
+  "For a quick sweep use one single ramp up or down on several filters. A sweep on the root note with the lows cut fits anywhere. Stretching a printed sweep wrongly on purpose gives grain before a change.",
+  "One long note with several sweeps is enough raw material: use the first sweep or the middle, seldom all.",
+  "Pitch jumps in octaves keep a mangled beat rhythmic, since they feel like half and double speed.",
+  "With a scale lock play gestures: circle around a note, let go, keep the good lines.",
+  "Two devices, or even one drum voice, can supply nearly everything but kick, bass and hat, see one-palette.",
+  "To give parts to someone else, hand over dry and wet versions. For call-and-response record two instruments in one pass.",
+  "Record hardware ideas as audio in the session at once. The project then opens later without the cables.",
+  "Gather all parts as audio before arranging in detail if two sections are already clearly different."
+ ],
+ "related": [
+  "bank-of-variations",
+  "random-to-phrases",
+  "effect-sequences",
+  "one-shots-and-ear-candy",
+  "fills",
+  "versions-and-deleting",
+  "listening-pass",
+  "playing-an-arrangement"
+ ],
+ "terms": [
+  "print",
+  "render",
+  "bounce",
+  "resample",
+  "chop",
+  "slice",
+  "audio",
+  "take",
+  "freeze",
+  "random"
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "slug": "linked-copies",
+ "title": "Linked copies and moving sections",
+ "section": "work",
+ "summary": "A linked copy is a repeat that changes with its original. A true copy is free. Link what must stay equal across the track, free what should develop, and move whole sections with everything that belongs to them.",
+ "choose": "From the moment a loop is spread over more than one section. For a sketch of a few minutes plain copies are enough. When a part will not change any more, printing it is safer, see print-and-cut.",
+ "why": "Dance tracks are blocks that return after breaks. The listener needs the ground to be the same block each time and one or two things to be new. Links keep the first promise, true copies the second, and the maker sees at once which is which.",
+ "layouts": [
+  {
+   "name": "Main sections linked across the breaks",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: 32 bars, breakdown, 32 bars, breakdown, with one bass and drum part linked over all of them. Break length and the last block are ours.",
+   "sections": [
+    {
+     "name": "Main one",
+     "bars": 32,
+     "energy": 6,
+     "does": "The originals. Closed hats, plain bass."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 33 to 48. No linked parts. Pads and lead are true copies."
+    },
+    {
+     "name": "Main two",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 49 to 80. Kick, plain bass and percussion are linked to main one. The open hat is a true copy of the closed hat part with the sound swapped."
+    },
+    {
+     "name": "Second breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 81 to 96. The filter move from the first breakdown is used again as an automation block, 4 bars later in the section."
+    },
+    {
+     "name": "Final main",
+     "bars": 32,
+     "energy": 10,
+     "does": "Bars 97 to 128. Kick and percussion still linked. The lively bass, a true copy in another colour, replaces the plain one."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick, linked",
+     "on": [
+      3,
+      0,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Plain bass, linked",
+     "on": [
+      2,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lively bass, true copy",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Closed hats, linked",
+     "on": [
+      2,
+      0,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Open hats, true copy",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Filter block",
+     "on": [
+      0,
+      2,
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eight bars from one short clip",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: clone a phrase and change a few notes, and make the section start from a copied pattern with one hit replaced. The 8-bar plan is ours.",
+   "sections": [
+    {
+     "name": "Start bar",
+     "bars": 1,
+     "energy": 8,
+     "does": "Copy of the drum pattern. One hit is replaced by a big drum with more echo and reverb. It does the work of a crash."
+    },
+    {
+     "name": "Phrase",
+     "bars": 3,
+     "energy": 7,
+     "does": "The original clip, linked."
+    },
+    {
+     "name": "Phrase, changed",
+     "bars": 3,
+     "energy": 7,
+     "does": "True copy with two or three notes changed."
+    },
+    {
+     "name": "End bar",
+     "bars": 1,
+     "energy": 6,
+     "does": "True copy of the last bar, hats thinned."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Original clip",
+     "on": [
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "True copy",
+     "on": [
+      2,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Big echoing hit",
+     "on": [
+      3,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one good loop of 4 or 8 bars, tracks named, and about five groups that move as one. Put kick and main bass in groups of their own and both into one.",
+  "Take the ducking (sidechain, the kick pushing other sounds down) from the kick group, not from one kick track. A roll or a second kick then ducks the rest with no new routing.",
+  "Draw filter and macro moves inside the clip, so that notes and tone travel together. Make the clip as long as its slowest move.",
+  "Lay the first main section. Place linked copies of kick, bass and main percussion in every main section, also on the far side of the breaks.",
+  "Before you write a livelier version, make a true copy, give it a new colour and name, and only then change it. Change one thing: a few notes, one sound or one hit.",
+  "Turn useful filter moves into automation blocks of their own, and reuse them as you would a clip.",
+  "Build a transition 8 bars before its final place, where there is room.",
+  "To move it, select all tracks of that stretch and the group and master automation with them, then drag by whole bars.",
+  "Play from 4 bars before the old place and from 4 bars before the new place to 4 bars after it. Listen for a filter or mix level that acts in the wrong bar.",
+  "Test the links: change one note of the plain bass, look at the last main section, undo."
+ ],
+ "settings": [
+  {
+   "name": "Main block that is linked",
+   "sweet": "32 bars (54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "many small links to manage",
+   "above": "one block hides needed changes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Share of parts linked across main sections",
+   "sweet": "half to two thirds: kick, bass, main percussion",
+   "range": "a quarter to 90%",
+   "below": "a correction reaches one section only",
+   "above": "all main sections sound the same",
+   "moves": "more in hypnotic styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Difference in a true copy",
+   "sweet": "1 thing: a few notes, one sound or one hit",
+   "range": "1 to 3 things",
+   "below": "nobody hears it",
+   "above": "a new part, the link to the first is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Passes before a changed copy",
+   "sweet": "1, so the second pass is the changed one",
+   "range": "1 to 7",
+   "below": "no phrase is learned",
+   "above": "loop is noticed",
+   "moves": "longer for kick and bass",
+   "basis": "once"
+  },
+  {
+   "name": "Clip length",
+   "sweet": "that of its slowest move, 4 to 8 bars",
+   "range": "1 to 32 bars",
+   "below": "the sweep restarts too early",
+   "above": "hard to rearrange",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Groups that move as blocks",
+   "sweet": "5: kick and bass, percussion, leads, atmospheres, effects with voices",
+   "range": "3 to 8",
+   "below": "single parts can't be picked",
+   "above": "something is left behind in a move",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room for building a transition",
+   "sweet": "8 bars before its place",
+   "range": "4 to 16 bars",
+   "below": "it runs into the next section",
+   "above": "you forget to move it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Check around a move",
+   "sweet": "4 bars before and after",
+   "range": "2 to 16 bars",
+   "below": "slipped automation is missed",
+   "above": "slow",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "One corrected bass note is right in every main section.",
+  "Colours show at a glance where the plain and where the lively version plays.",
+  "After a move nothing opens, closes or jumps in a bar where nothing happens.",
+  "No two main sections are the same in all parts."
+ ],
+ "faults": [
+  {
+   "hear": "A corrected note is still wrong after the break",
+   "cause": "the loop fell apart into separate copies",
+   "fix": "delete the later copies and link them again on both sides of the break"
+  },
+  {
+   "hear": "All sections became lively at once",
+   "cause": "the variation was made in a linked copy",
+   "fix": "undo, make a true copy, colour it, change that"
+  },
+  {
+   "hear": "A filter opens in the middle of a groove",
+   "cause": "automation of the group stayed behind in a move",
+   "fix": "move again with group and master automation selected"
+  },
+  {
+   "hear": "Every return sounds the same",
+   "cause": "everything is linked",
+   "fix": "free one part per section, see two-versions-of-a-part"
+  },
+  {
+   "hear": "New kick, but bass and pads don't duck",
+   "cause": "ducking listens to the old kick track",
+   "fix": "take it from the kick group"
+  },
+  {
+   "hear": "Sweep jumps back at each repeat",
+   "cause": "clip is shorter than the move",
+   "fix": "lengthen the clip, or draw the move over the section"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Change inside the patch",
+   "change": "One long held note and a patch with switchable patterns. The new section is one automated control. Quicker than writing notes, wins for gated pads and arpeggios."
+  },
+  {
+   "name": "Shared voice loop",
+   "change": "Record many nonsense syllables, clicks and pops over the drums, keep the best, rebuild a loop from several takes. Make it a shared part so that one fix goes everywhere, then stretch or change single copies where it gets too plain. Leave a hit slightly off if it should swing."
+  },
+  {
+   "name": "Printed block",
+   "change": "Print the group of a section and move one clip. Nothing can slip, but nothing inside can be changed."
+  },
+  {
+   "name": "Drag the pair",
+   "change": "Move or duplicate only the kick and bass group to try a longer or shorter main section in seconds."
+  }
+ ],
+ "notes": [
+  "Linking keeps a fix from being forgotten. It is no reason to repeat: the variation still has to be written, see variation-over-bars.",
+  "Sounds that are already in the track, set differently, can mark a section start. No new crash is needed.",
+  "Holding back the lively version is easier when its colour shows on the timeline that it has not been used yet."
+ ],
+ "related": [
+  "two-versions-of-a-part",
+  "variation-over-bars",
+  "loop-to-track",
+  "print-and-cut",
+  "automation-over-sections",
+  "blank-blocks-and-markers",
+  "kick-and-bass-over-a-track"
+ ],
+ "terms": [
+  "linked copy",
+  "shared clip",
+  "true copy",
+  "duplicate",
+  "move a section",
+  "automation block",
+  "group",
+  "colour",
+  "clone"
+ ]
+}

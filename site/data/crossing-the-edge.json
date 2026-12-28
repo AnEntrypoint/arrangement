@@ -1,0 +1,462 @@
+{
+ "slug": "crossing-the-edge",
+ "title": "Carrying something over the edge",
+ "section": "joins",
+ "summary": "Joining two sections by letting something from one live on in the other: a tail, a few hits, a rhythm, a chord or a sound that turns into the next one.",
+ "choose": "Use it when both parts are good but the change between them does not work, and for breaks that should melt in. It hides a seam in colour, not a clash of key or groove. For a hard drop do the opposite: end every tail exactly at the bar line. Settings for tails are on echo-and-reverb-tails, sweeps on filter-transitions.",
+ "why": "A cut is noticed when all things change at once. If one known thing goes on, the ear holds on to it and accepts the rest as the same piece.",
+ "layouts": [
+  {
+   "name": "The lead becomes the air of the next part",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a fully wet copy of the lead fades in only near the end, gets a second reverb and late a little delay, then goes on over the next part, thinned and ducked by the kick. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Part A",
+     "bars": 8,
+     "energy": 7,
+     "does": "Dry lead with its own filter. No wash."
+    },
+    {
+     "name": "Copy fades in",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bars 9 to 12. Fully wet copy opens through its own filter, dry lead goes down against it."
+    },
+    {
+     "name": "Edge",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 13, beat 1. Part B starts. Dry lead gone. The wash with a little delay in it goes on, so a pulse is still felt."
+    },
+    {
+     "name": "Part B over the wash",
+     "bars": 7,
+     "energy": 7,
+     "does": "Bars 14 to 20. Lows and low middle out of the wash, level down, pushed down at each kick."
+    },
+    {
+     "name": "Part B alone",
+     "bars": 4,
+     "energy": 8,
+     "does": "Bars 21 to 24. Wash gone. On the way back do the same with a sound of part B."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Dry lead",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Wet copy",
+     "on": [
+      0,
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Part B synths",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From one held chord into moving chords",
+   "tempo": 90,
+   "basis": "estimate",
+   "text": "Taught: a bridge chord that belongs to both sides, played by four one-voice synths that slide, while a bubbling lead changes its wobble speed and dips. Bar counts and tempo are ours.",
+   "sections": [
+    {
+     "name": "Static part",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bass on one note, one minor chord, a figure on top."
+    },
+    {
+     "name": "Bridge chord",
+     "bars": 2,
+     "energy": 5,
+     "does": "Bars 9 and 10. Four single voices overlap from the old chord into the bridge and on. Wobble of the lead speeds up, then slows fast."
+    },
+    {
+     "name": "Moving part",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 11 to 18. Bass and chords change. The lead opens again and plays the new chords."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Chord voices",
+     "on": [
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bubbling lead",
+     "on": [
+      2,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A tone falls until it is the new groove",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: long last note slows until one wave lasts one bar, its clicks are left to go round once, then drums enter on the same accents. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Lead",
+     "bars": 4,
+     "energy": 6,
+     "does": "Short melody. Drums end with bar 4."
+    },
+    {
+     "name": "Fall",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bars 5 to 8. Last note held. It bends down, first a growl, then separate clicks."
+    },
+    {
+     "name": "Clicks alone",
+     "bars": 2,
+     "energy": 3,
+     "does": "Bars 9 and 10. The rhythm goes round once without help. It sits on the grid from here."
+    },
+    {
+     "name": "Drums join",
+     "bars": 2,
+     "energy": 5,
+     "does": "Bars 11 and 12. When it is recognised, drums play on the same accents."
+    },
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 13 to 20. Kick and bass, the clicks stay as percussion."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead tone",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Clicks",
+     "on": [
+      0,
+      1,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      2,
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: both sections finished, side by side, and played in both orders. If one order flows and the other does not, consider changing the form. Going from little harmony to much usually needs more help than the other way.",
+  "Name what grates: colour, harmony, rhythm or density. Colour: carry a tail. Harmony: a bridge chord. Rhythm: borrow or turn a pattern. Density: a few parts run over.",
+  "Colour. Copy the last strong sound of the old part to its own track, reverb fully wet, lows and low middle cut. Fade it in over the last 4 bars and let it run 4 to 8 bars into the new part.",
+  "Harmony. Leave sound design. Put the old and the new chord on a plain piano, list the chords of the scale, try each between them until one leads. Then give its notes to the synths.",
+  "Rhythm. At the end of the old part let a melodic part take up the rhythm already going there and lead with it into the next.",
+  "Density. Let two or three hits and one synth run into the break and start the new sequence there with a long opening of its filter.",
+  "Listen to the first 4 bars of the new part with and without the carried sound. Open part: leave it. Dense part: lower it at each kick, or end it.",
+  "Clean the edge. Everything not carried on purpose ends at the bar line, printed and cut, with a few milliseconds of fade. If an echo does not die, check that no notes are still being played into it.",
+  "Slide loose effects by ear until they fit, also off the grid. Kick and bass stay where they are."
+ ],
+ "settings": [
+  {
+   "name": "Fade-in of the wash before the edge",
+   "sweet": "last 4 bars (6.8 s at 142)",
+   "range": "1 to 8 bars",
+   "below": "a sudden cloud",
+   "above": "nothing changes, so nothing is told",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Wash after the edge",
+   "sweet": "4 to 8 bars (6.8 to 13.5 s at 142)",
+   "range": "1 bar to the whole part as quiet air",
+   "below": "seam shows again",
+   "above": "takes the impact out of a dense part",
+   "moves": "none into a hard drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reverb on the copy",
+   "sweet": "100 percent wet",
+   "range": "80 to 100 percent",
+   "below": "two leads at once",
+   "above": "none",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Swap of two leads hidden in dirt",
+   "sweet": "4 beats",
+   "range": "2 beats to 4 bars",
+   "below": "a cut",
+   "above": "dirt becomes a part",
+   "moves": "see leads-over-a-track",
+   "basis": "once"
+  },
+  {
+   "name": "Parts that run over into a break",
+   "sweet": "2 or 3 for 2 to 4 bars",
+   "range": "1 to 4 parts, 1 to 8 bars",
+   "below": "break starts bare, can be right",
+   "above": "break does not begin",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Big reverb hit before the line",
+   "sweet": "a sixteenth to an eighth early",
+   "range": "0 to 1 beat",
+   "below": "swell is felt late",
+   "above": "enters before the change",
+   "moves": "slower blooming reverbs start earlier",
+   "basis": "estimate"
+  },
+  {
+   "name": "Voices in a sliding chord",
+   "sweet": "4, each with a slightly different glide",
+   "range": "3 to 6",
+   "below": "thin",
+   "above": "mud",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Strange rhythm alone before drums join",
+   "sweet": "1 round, drums enter on the second",
+   "range": "1 to 3 rounds",
+   "below": "drums hide it",
+   "above": "it loses its surprise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Speed of a tone that becomes a one-bar rhythm",
+   "sweet": "tempo divided by 240, in Hz (0.592 at 142)",
+   "range": "half or double that",
+   "below": "too slow for a groove",
+   "above": "still a rattle",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Offbeat to sixteenth bass by velocity",
+   "sweet": "added notes rise from near 0 to full over 8 bars",
+   "range": "2 to 16 bars",
+   "below": "a jump",
+   "above": "nobody notices the change",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steps of a hand-cut echo",
+   "sweet": "every 3 eighths (0.63 s at 142), each darker",
+   "range": "an eighth to a half note",
+   "below": "a stutter",
+   "above": "single events, no echo",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Nobody can point to the bar where the old part ended, but the new one is clearly there.",
+  "The first kick of the new part is as clear as without the tail.",
+  "The way back works too."
+ ],
+ "faults": [
+  {
+   "hear": "Entry of the drop is soft",
+   "cause": "pad release or reverb runs over the line",
+   "fix": "print it and end it at the line or just before"
+  },
+  {
+   "hear": "Time stands still in the tail",
+   "cause": "pure reverb has no pulse",
+   "fix": "fade a little delay in after the reverb"
+  },
+  {
+   "hear": "Kick is buried after the edge",
+   "cause": "carried sound is too low or too loud",
+   "fix": "cut lows and low middle, lower it, duck it at every kick with short fades"
+  },
+  {
+   "hear": "Break begins too suddenly after bare kick and bass",
+   "cause": "nothing on its first beat",
+   "fix": "a hit with a tail there, the same one used elsewhere as a motif, see impacts-and-crashes"
+  },
+  {
+   "hear": "Stab on beat 1 is in the way of the new groove",
+   "cause": "it belongs to the old part",
+   "fix": "move it into the gap before, so that only its tail falls on beat 1"
+  },
+  {
+   "hear": "Slowed tone does not meet the beat",
+   "cause": "free glide arrives anywhere",
+   "fix": "change its curve and start in small steps, or stretch only the end to the grid, then print at once"
+  },
+  {
+   "hear": "Printed copy sounds different from the live part",
+   "cause": "other effects",
+   "fix": "send both to one group with shared delay, reverb and width"
+  },
+  {
+   "hear": "A drop feels sloppy",
+   "cause": "messy edge",
+   "fix": "tidy the cut and filter the kick on the way in, do not add sounds"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hidden swap",
+   "change": "Send both sounds through the same strong effect. The first goes to its extreme over 4 beats, the second starts there and opens. At full crush nearly all sounds are alike. Works with any effect that covers the source. A loop can enter alone this way, from crushed to clean."
+  },
+  {
+   "name": "Turn one sound into another",
+   "change": "Place one hit of the coming lead under every pulse of a slowing pad gate, by hand, up to the drop. Both share the rhythm, which beats a crossfade."
+  },
+  {
+   "name": "Detuned bass falls into a pulse",
+   "change": "Bend a detuned bass as far down as it goes, about 75 semitones. Its beating slows to countable hits. Stretch only the end to the grid, put drums on those hits. If it was tuned to the key by an effect, turn that down in the same bars."
+  },
+  {
+   "name": "Percussive tone pitched down",
+   "change": "Lower it until its repeats nearly match the tempo, cut where it meets the grid, loop it. On the offbeat it locks the groove and percussion can join."
+  },
+  {
+   "name": "Change the bass where time stands still",
+   "change": "While pulses slow down in a break the listener has lost the grid, so another bass line can begin unnoticed after it."
+  },
+  {
+   "name": "Slide into the root",
+   "change": "A copy of the bass, one voice, held, slides to the root exactly on the bar line. No second bass below. For the way from a part without bass to one with it. Drawing the bend is more exact than setting a glide time. Let it stay near the target for a moment, so the root is heard before kick and bass return."
+  },
+  {
+   "name": "Echo that turns into rhythm",
+   "change": "Cut a lead's last piece and repeat it by hand, each copy darker, moved left and right. At the next change open the filter again and add hits."
+  },
+  {
+   "name": "Theme melts into a pad",
+   "change": "Send a theme to an echo whose speed rises smoothly, the echo into a growing reverb. The dry theme stays. Record both returns on their own tracks."
+  },
+  {
+   "name": "Tune thinned to a lead-in",
+   "change": "Keep the high notes of the existing tune where they are, remove the others, put lower rhythmic notes between."
+  },
+  {
+   "name": "Off-key bleeps",
+   "change": "Now and then a pure tone on a random pitch at the end of the last main part. Its strangeness points to the break without being loud."
+  },
+  {
+   "name": "Pull without a click",
+   "change": "Last beat before the drop: reversed bass note or reversed kick with its attack removed, ending on beat 1, see reverse-lead-ins."
+  }
+ ],
+ "notes": [
+  "Chords cut each other's tails when the pad has a single voice. Give each new chord its own voice so releases overlap.",
+  "A tail from part A over part B and one from B over A glue two parts that seem not to belong together. No foreign sound is needed.",
+  "An odd figure should come round at least twice before you build on it.",
+  "Changing a whole section one bar early is on syncopation-and-surprise. Going from busy to bare with a band-pass is on transition-size."
+ ],
+ "related": [
+  "echo-and-reverb-tails",
+  "filter-transitions",
+  "transition-size",
+  "reverse-lead-ins",
+  "chords-over-a-track",
+  "space-and-tails",
+  "automation-over-sections",
+  "breakdowns"
+ ],
+ "terms": [
+  "bridge",
+  "morph",
+  "crossfade",
+  "wash",
+  "carry over",
+  "overlap",
+  "glue between sections",
+  "bridge chord",
+  "hard cut"
+ ]
+}

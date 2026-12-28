@@ -1,0 +1,459 @@
+{
+ "slug": "leads-over-a-track",
+ "title": "Leads over the whole track",
+ "section": "parts",
+ "summary": "When a lead (the line the listener follows) is hinted at, enters, changes, shares the space and leaves. A few leads that take turns carry a track further than many that pile up.",
+ "choose": "For tracks where a synth, voice or instrument has the attention for part of the time. Very hypnotic tracks can live on bass, percussion and one-shots (single sounds played once), see one-shots-and-ear-candy. For how to write the tune itself see hooks-and-themes and melody-development.",
+ "why": "The ear follows one thing at a time. A lead that comes late gets full attention, and a lead that stops makes the listener want it back. Adding a layer every four bars is heard as a staircase, however good each layer is.",
+ "layouts": [
+  {
+   "name": "Three leads through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: no lead on the first beats of the drop (where full kick and bass land), a hint before, a second version later, three leads in all. Bar counts are ours. Same 272 bars as on kick-and-bass-over-a-track, bass-line-development and percussion-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "None. At most one echoing note."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "None."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "None. Kick and simple bass have the attention."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. From bar 73 a plain rhythmic line on the root (the key note), taken from the bass rhythm."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112 the main lead as a dark hint, two or three notes. Bars 113 to 120 it brightens and stops."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Only the echo of the last note, gone by bar 125."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Main lead, first version. From bar 145 an answering lead in its gaps."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. Main lead alone, short phrase, long echoes, second pass slightly changed."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. The lead thins through a rising high-pass (lows removed). Bars 207 and 208 it stands almost alone over the thin kick."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Echo tail only."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Main lead, second version: same notes, other rhythm or fuller tone. Answers from bar 233, rhythmic line in the gaps from bar 241."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 264 the rhythmic line thins out, bars 265 to 272 none."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Rhythmic line",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Main lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Answering lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Taking turns over 16 bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a short phrase, bars of echo, nearly the same phrase again, and another part answering. The 2-bar grid is ours.",
+   "sections": [
+    {
+     "name": "Phrase",
+     "bars": 2,
+     "energy": 6,
+     "does": "Main lead, one short phrase."
+    },
+    {
+     "name": "Answer",
+     "bars": 2,
+     "energy": 6,
+     "does": "Main lead rests, echo runs. A second lead plays two or three notes."
+    },
+    {
+     "name": "Phrase again",
+     "bars": 2,
+     "energy": 7,
+     "does": "One or two notes changed."
+    },
+    {
+     "name": "Echo",
+     "bars": 2,
+     "energy": 5,
+     "does": "Nobody plays. The filter movement and delay are heard."
+    },
+    {
+     "name": "Phrase, answer",
+     "bars": 4,
+     "energy": 7,
+     "does": "As bars 1 to 4 with a slightly different answer."
+    },
+    {
+     "name": "Run",
+     "bars": 3,
+     "energy": 8,
+     "does": "Phrase, then a run upward with one note not heard before."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 5,
+     "does": "All leads out, small effect into the next part."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Main lead",
+     "on": [
+      3,
+      0,
+      3,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Answering lead",
+     "on": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick and bass loop, percussion, and the key. Listen to the section and name what is missing: tune or rhythm, high or middle, front or back. Then choose the sound.",
+  "No idea for a line? Copy the bass notes one or two octaves up, delete those on the kick (or move some onto it, if the bass leaves it free), level the velocities (how hard a note is played), change a few notes. Or use only the root and its octave, with the interest in rhythm and filter.",
+  "Write one phrase of 1 or 2 bars. Play it three times the same and change the fourth: a run, a jump, one or two notes not heard before.",
+  "Give it holes. Leave about as many bars of echo as of phrase, and place the answering lead there.",
+  "Make a second version from a copy: other rhythm, or gated short notes that grow into held ones by raising sustain, or one strong filter. Save it for the final part.",
+  "Lay the leads: a rhythmic line from bar 73, a hint in the break, the main lead 8 bars after the first drop, the answering lead 16 bars later, the second version in the final part.",
+  "Let some entries fall on beat 3 or a few beats late, not all on beat 1 of a block.",
+  "Draw one slow movement for every lead that runs longer than 8 bars: a high-pass that thins and fills it (a low-pass makes it dull), or a slight pan over each bar.",
+  "At each exit cut the lead on the bar line and let a copied piece echo out. Raise its delay feedback (how much of the echo repeats) until it nearly runs away over 4 bars, then pull it back."
+ ],
+ "settings": [
+  {
+   "name": "Wait after the drop",
+   "sweet": "one full pass of the groove (8 bars if the loop is 8, 13.5 s at 142)",
+   "range": "2 beats to 16 bars",
+   "below": "kick and bass lose the focus",
+   "above": "the drop feels unfinished",
+   "moves": "longer at the main drop, short at small ones",
+   "basis": "once"
+  },
+  {
+   "name": "Leads in the whole track",
+   "sweet": "3",
+   "range": "1 to 6",
+   "below": "needs strong variation of the one",
+   "above": "no identity",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Leads in front at once",
+   "sweet": "1, plus one that answers or adds bite without a tune",
+   "range": "0 to 2",
+   "below": "no line to follow",
+   "above": "two tunes fight",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Repeats before a change",
+   "sweet": "3 the same, the fourth different",
+   "range": "1 to 7 the same",
+   "below": "no hook forms",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Rest after a phrase",
+   "sweet": "as long as the phrase, for example 2 and 2 bars",
+   "range": "none to 3 times the phrase",
+   "below": "no air for echo and filter",
+   "above": "thread is lost",
+   "moves": "short in classic acid, which fills every sixteenth",
+   "basis": "estimate"
+  },
+  {
+   "name": "Melodic stretch before a rhythmic one",
+   "sweet": "8 or 16 bars (13.5 or 27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "tune not learned",
+   "above": "ear gets tired",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slow movement of tone",
+   "sweet": "one cycle in 1 or 2 bars, or one sweep per phrase",
+   "range": "half a bar to 32 bars",
+   "below": "heard as wobble",
+   "above": "seems static",
+   "moves": "smaller on headphones",
+   "basis": "several"
+  },
+  {
+   "name": "Chance of short extra notes",
+   "sweet": "about 50%, main notes always",
+   "range": "20 to 80%",
+   "below": "bare",
+   "above": "the main notes are buried",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo under a playing lead",
+   "sweet": "mix up to 40%, feedback up to 70%",
+   "range": "5 to 60%, 0 to 85%",
+   "below": "dry, gaps are empty",
+   "above": "the next phrase is smeared",
+   "moves": "a background lead takes more than 50% mix",
+   "basis": "once"
+  },
+  {
+   "name": "Lead-to-lead swap",
+   "sweet": "about 4 beats (1.7 s at 142)",
+   "range": "1 beat to 8 bars",
+   "below": "a cut",
+   "above": "both tunes are heard at once",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The main lead's first full entry feels known because of the hint.",
+  "After the lead stops, kick and bass still hold for 8 bars.",
+  "No two copies of a 4-bar phrase are quite the same."
+ ],
+ "faults": [
+  {
+   "hear": "Staircase: a new layer every 4 bars",
+   "cause": "leads are stacked",
+   "fix": "take half of the material out and let the rest answer each other"
+  },
+  {
+   "hear": "Lead disappears",
+   "cause": "echo and reverb smear its start, or other plucks hit at the same time",
+   "fix": "less effect, move or thin the plucks, or add a short attack layer that is muted in empty parts"
+  },
+  {
+   "hear": "Drop loses its punch",
+   "cause": "lead starts on its first beat",
+   "fix": "wait one pass of the groove"
+  },
+  {
+   "hear": "Lead sounds like a loop",
+   "cause": "exact copies",
+   "fix": "play once, copy, edit a little, loop the pair, automate filter and echo over it"
+  },
+  {
+   "hear": "Acid line sounds plain",
+   "cause": "no accents and no slides",
+   "fix": "vary velocities and overlap chosen notes before touching the filter"
+  },
+  {
+   "hear": "Wild random lead tires",
+   "cause": "chance in the tune itself",
+   "fix": "fix the notes, let chance change tone only slightly, record long and cut the best"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Swap hidden in dirt",
+   "change": "Send both leads through the same crush and low-pass. The first closes over about 4 beats while the second opens. Fully crushed they sound alike, so the change is not heard."
+  },
+  {
+   "name": "Echo becomes the next synth",
+   "change": "Two or three notes into a dotted quarter echo with very high feedback can ring for two minutes. Write the pattern of the echoes for another synth and fade it in below."
+  },
+  {
+   "name": "One held note",
+   "change": "A single root note with changing gate patterns: 4 bars, a break, another pattern. Wins in hypnotic tracks. Four sounds crossfaded on the note also work."
+  },
+  {
+   "name": "Lead alone in the gap",
+   "change": "End pad, bass and most else 1 or 2 bars before the drop so that one lead with long echoes stands there. Creep a second lead in below it, so the gap does not seem a mistake. See gap-before-the-drop."
+  },
+  {
+   "name": "Echo as chords",
+   "change": "For breaks: single notes with gaps into a dotted quarter echo and reverb pile up to chords and melt into a pad."
+  },
+  {
+   "name": "Melody turns into rhythm",
+   "change": "End on a long note that slows until its wave is one bar long, then set the drums on its clicks."
+  },
+  {
+   "name": "Acoustic instrument",
+   "change": "Flute or reed: short phrases over a static key, one or two notes changed at each return. Add a struck hit every few bars for attack."
+  },
+  {
+   "name": "Same patch as transition",
+   "change": "Short cuts of the lead with a faster filter rhythm just before the lead enters, or its reversed copy as a riser."
+  },
+  {
+   "name": "Voice of the lead",
+   "change": "Let speech shape the lead group: a talking lead that is in key by itself. See voices-and-samples."
+  }
+ ],
+ "notes": [
+  "Sort new sounds into two groups: leads that carry tune or character, and small effects that make the step into the next bar. When a bar feels empty decide which of the two is missing.",
+  "Leave the fast movement inside the sound fixed. Do the long sweeps with a second filter on the channel.",
+  "Keep a lead in the centre and throw only a few hits left and right.",
+  "A quiet attack layer without filter keeps the rhythm while a sweep takes the body away.",
+  "Brightness that rises with pitch makes the highest note the climax. Fast octave jumps lead the ear without new notes.",
+  "A line that is weak on a held sound may work on a pluck. Busy rhythms want a plain sound, rich sounds want few notes. A saw carries tunes, a metallic sound works best on one note or in a gate.",
+  "Acid order: tap the accents on one note, fill between them with softer notes an octave lower, change pitches last. Then let it run and shape it by hand.",
+  "Record a hard line slow (75 instead of 130 beats a minute), then return to tempo. If the tempo is fixed, stretch a rendered backing to double length and halve the recorded notes.",
+  "Overlapped notes let one filter sweep run over the whole phrase, separate notes restart the accent. A gate under a half-second attack is rhythmic inside and soft at the start.",
+  "A lead with small flaws stands out in an exact mix without more level. A third lead should be something different, not another variation."
+ ],
+ "related": [
+  "hooks-and-themes",
+  "hinting-at-the-hook",
+  "call-and-response",
+  "two-versions-of-a-part",
+  "after-the-drop",
+  "echo-and-reverb-tails",
+  "one-shots-and-ear-candy",
+  "kick-and-bass-over-a-track"
+ ],
+ "terms": [
+  "lead",
+  "melody",
+  "main lead",
+  "acid line",
+  "answering lead",
+  "echo",
+  "lead entry",
+  "gate",
+  "flute"
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "slug": "kick-and-bass-over-a-track",
+ "title": "Kick and bass over the whole track",
+ "section": "parts",
+ "summary": "When the kick and the bass enter, stop, thin out and come back from the first bar to the last. No other part moves the energy as much when it leaves or returns.",
+ "choose": "For any track that people dance to. In beatless music, or where a drum break carries the rhythm, start from pads-and-atmospheres or breakbeat-and-jungle instead. How the bass notes themselves develop is on bass-line-development.",
+ "why": "The ear gets used to the amount of low end it hears. Take it away for a while and the same kick and bass come back stronger, with no change of level. Show all of it from the start and the drop (the moment the full kick and bass land) has nothing left to add.",
+ "layouts": [
+  {
+   "name": "Kick and bass through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The taught part is the order: a thinned kick first, a simple bass before the full one, bass out shortly before each drop, both back at full on the drop. The bar counts are ours. The same 272 bars are used on bass-line-development, percussion-over-a-track and leads-over-a-track, so the four charts can be read side by side.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "No kick, no sub (the lowest part of the bass, under about 100 Hz). A bounced bar of the track's own groove may run with its lows cut."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32. Kick alone, softer and high-passed (lows removed). The filter opens a little over the 16 bars, but not fully."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Clean kick, and a bass with one note between the kicks. Bar 64: kick fill, bass silent under it."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Same kick, bass now in a gallop of two short notes."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112 without kick and bass. Bar 113: thinned kick returns, bass high-passed. Bars 119 and 120: bass out, kick goes on."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Full kick, sub and rolling bass, hats, almost nothing else."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Kick and bass unchanged as the base. Kick fill in bar 144."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Kick and bass out."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Thinned kick, high-passed bass. Bars 207 and 208: bass out. The kick stops for the last beat."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Both back at full, bare again."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. The richest bass line. Kick fills in bars 232 and 248."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 264 kick and plain bass, bars 265 to 272 kick and hat only, lows fading by a gentle low cut."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Fill kicks",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Simple bass",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Rolling bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Hats and clap",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      0,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Leads",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One bar of extra kicks into a stronger part",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The fill bar is taught: bass out, a separate kick track plays three eighths, then faster hits, sixteenths at the very end, while the percussion goes on. The 7 and 8 bars around it are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 7,
+     "energy": 6,
+     "does": "Kick on every beat, bass between the kicks, percussion."
+    },
+    {
+     "name": "Fill bar",
+     "bars": 1,
+     "energy": 7,
+     "does": "Main kick and bass cut. Fill kicks on a track of their own, slightly quieter, eighths first and sixteenths last. Percussion plays through."
+    },
+    {
+     "name": "Stronger part",
+     "bars": 8,
+     "energy": 9,
+     "does": "Main kick and bass back on beat 1 together with the new layer."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Main kick",
+     "on": [
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Fill kicks",
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one kick, one bass loop of 1 or 2 bars, one hat, each on its own track, plus an empty second kick track for fills. Loop kick, bass and hat for 8 bars. If that alone does not make you move, repair it before adding anything.",
+  "Fix who plays where. For a rolling bass divide the bar into 16 steps (sixteenths): kick on steps 1, 5, 9 and 13, bass on the other 12. The two then never start together.",
+  "Give the first bass note after each kick no sub, or play it softly. The kick's tail can end and the loudness seems unchanged.",
+  "Make a thinned copy of the kick for the intro and the builds: 3 to 6 dB softer, lows cut below about 120 Hz. Lay it from bar 17 to 32 and open the filter slowly, stopping before it sounds like the real kick.",
+  "Bring the clean kick and a simple bass at bar 33. What you hold back from here on is the full bass pattern, not the kick.",
+  "Take kick and bass out at the break. In the build let the kick return thinned, then silence the bass for the last 2 bars while the kick goes on so that the pulse is not lost.",
+  "On beat 1 of the drop bring the clean kick and the full bass with every filter off. Keep the first 8 bars nearly bare.",
+  "Place kick fills in the last bar before a change, at most one in 16 bars. Mute the bass wherever an extra kick falls, never lay extra kicks over the running loop, and fade each cut by 2 to 5 ms against clicks.",
+  "End with 8 bars of kick and plain bass, then 8 bars of kick and hat. Fade the lows with a gentle low cut. Keep a resonant filter sweep for drastic moves."
+ ],
+ "settings": [
+  {
+   "name": "Bass out before the drop",
+   "sweet": "the last 2 bars (3.4 s at 142)",
+   "range": "last beat to 8 bars",
+   "below": "the return is hardly felt",
+   "above": "the build loses its floor and drags",
+   "moves": "longer before the main drop",
+   "basis": "once"
+  },
+  {
+   "name": "Kick alone near the start",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 32 bars",
+   "below": "a DJ has no room to blend, a listener no time to settle",
+   "above": "sounds unfinished",
+   "moves": "leave it out in a track made only for listening",
+   "basis": "estimate"
+  },
+  {
+   "name": "Intro kick against the real one",
+   "sweet": "3 to 6 dB softer, lows cut below about 120 Hz",
+   "range": "1 to 12 dB, cut from 60 to 300 Hz",
+   "below": "ears adjust to the full kick and the drop adds nothing",
+   "above": "only a click, no pulse",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick fill",
+   "sweet": "last beats of the bar before a change: eighths, then sixteenths",
+   "range": "last 2 beats to 2 bars",
+   "below": "passes unnoticed",
+   "above": "the groove is lost and the drop comes early",
+   "moves": "shorter in the middle of a part, longer before a peak",
+   "basis": "several"
+  },
+  {
+   "name": "Level of the fill kicks",
+   "sweet": "1 to 3 dB under the main kick",
+   "range": "0 to 6 dB under",
+   "below": "the roll outweighs the drop after it",
+   "above": "the fill sounds like a hole",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass steps in a rolling groove",
+   "sweet": "3 of 4 sixteenths, none on the kick",
+   "range": "1 to 3 per beat",
+   "below": "light, more like house or progressive",
+   "above": "a fourth note lands on the kick and smears it",
+   "moves": "fewer in early sections",
+   "basis": "several"
+  },
+  {
+   "name": "Length of a rolling bass note",
+   "sweet": "just under one sixteenth: 15000 / tempo in ms (106 ms at 142, 103 at 145)",
+   "range": "half to all of a sixteenth",
+   "below": "thin, no weight",
+   "above": "notes merge and cover the kick",
+   "moves": "change it when the tempo changes",
+   "basis": "several"
+  },
+  {
+   "name": "End of the kick",
+   "sweet": "well before the second eighth of the beat (211 ms at 142)",
+   "range": "one sixteenth to one eighth",
+   "below": "a click without body",
+   "above": "runs into the bass and booms",
+   "moves": "longer tails fit progressive patterns with more room",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Kick, bass and one hat hold your interest for 8 bars.",
+  "Muting the bass for the 2 bars before the drop makes the drop feel bigger at the same level.",
+  "The meter does not jump on the first bass note after the kick.",
+  "No two long sections share the same kick and bass state without a reason."
+ ],
+ "faults": [
+  {
+   "hear": "The drop brings nothing new",
+   "cause": "the full kick, or a groove with sub, was already heard in the intro",
+   "fix": "swap in the thinned kick and cut the lows of the intro loop"
+  },
+  {
+   "hear": "Low end lurches during a kick fill",
+   "cause": "extra kicks lie over the running kick and bass",
+   "fix": "cut both for the length of the fill and use a separate fill track, or cut the bass anew at each extra kick"
+  },
+  {
+   "hear": "The rolling bass has turned into a gallop",
+   "cause": "sidechain (volume pushed down by the kick) is so deep that the first bass note is gone",
+   "fix": "take the sub out of that first note instead of ducking all of it"
+  },
+  {
+   "hear": "Straight psytrance drive feels soft and pumping",
+   "cause": "a long curved ducking shape",
+   "fix": "shut the bass during the kick, then open it almost at once, corners rounded only against clicks"
+  },
+  {
+   "hear": "Slow track sounds like slow psytrance",
+   "cause": "kick and bass alternate in strict turns",
+   "fix": "give the sub its own rhythm across the four beats, let it overlap the kick and duck it there"
+  },
+  {
+   "hear": "Many layers and still no pull",
+   "cause": "kick and sub do not groove alone",
+   "fix": "mute all else, settle those two, then add layers one by one"
+  },
+  {
+   "hear": "Kick loses its place in 3/4 or another odd metre",
+   "cause": "all kicks weigh the same",
+   "fix": "give sub only to the first kick of every few bars, make the others thin, and put a long bass note on the heavy one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick and bass that trade places",
+   "change": "Drive the kick from hits on 4 of 16 steps and the bass from every step without a hit. Add kicks at the end of a bar and those bass notes vanish by themselves: fills without a clash."
+  },
+  {
+   "name": "Bass on the kick",
+   "change": "Outside rolling styles both may start together if the bass ducks: quiet for the first third of the note, then open. The dip becomes part of the groove."
+  },
+  {
+   "name": "Bass keeps running under the fill",
+   "change": "Heard in some goa. Rougher and less clean, fine when the lows of the fill kicks are cut."
+  },
+  {
+   "name": "Kick and bass both in the DJ stretch",
+   "change": "Kick alone is cleaner. If the bass joins, filter both, so the unfiltered pair stays for the drop. See intro-for-the-dj."
+  },
+  {
+   "name": "Sub and kick only",
+   "change": "Common in techno. With no mid bass, synths may reach down to about 100 Hz. With a full psytrance bass keep them above about 250 Hz."
+  },
+  {
+   "name": "Quarter-note bass",
+   "change": "In slow minimal grooves let the bands of one long note fade in one after another: sub first, low mids slower, buzz last. The offsets make the groove."
+  },
+  {
+   "name": "One bass hit every 2 bars",
+   "change": "In chopped, broken music let one big bass hit land with the kick every 2 bars as the anchor. See glitch-hop-and-bass-music."
+  },
+  {
+   "name": "Same kick, other click",
+   "change": "Change only the attack between sections: small is soft and goa-like, strong is punchy."
+  },
+  {
+   "name": "Melodic drum fills the holes",
+   "change": "If the bass leaves gaps, let a tuned drum keep its lows and duck only its part below about 325 Hz whenever the bass plays."
+  }
+ ],
+ "notes": [
+  "A kick and sub that sound good and groove together are half of the work or more. Settle them before writing on top.",
+  "The bass note that meets the kick stays on the root (the key note) for at least two sixteenths. What moves can sit on a second, quieter track.",
+  "In drum and bass the bass sound is the attraction. In psytrance it is plain on purpose and other parts carry the character. At slow tempos each bass note must carry more.",
+  "Keep the lows mono while kick and bass play. In intros and breaks wide lows do no harm."
+ ],
+ "related": [
+  "bass-line-development",
+  "percussion-over-a-track",
+  "leads-over-a-track",
+  "gap-before-the-drop",
+  "fills",
+  "intro-for-the-dj",
+  "drops",
+  "energy-curve"
+ ],
+ "terms": [
+  "kick",
+  "bass",
+  "sub",
+  "low end",
+  "kick roll",
+  "kick fill",
+  "rolling bass",
+  "sidechain",
+  "bass drop-out"
+ ]
+}

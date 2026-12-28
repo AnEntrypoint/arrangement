@@ -1,8 +1,14 @@
 # arrangement
 
+A working guide to arranging tracks: what comes when, for how many bars, how far each choice can be pushed, and what goes wrong past the ends. With worked layouts by style.
+
 Site: https://anentrypoint.github.io/arrangement/
 
-Static files in `site/`, no build step. Every push to `main` deploys them through `.github/workflows/pages.yml`.
+- `site/data/<slug>.json` holds one page each. `site/data/_SCHEMA.md` says how a page is written, `site/data/_map.json` lists sections and pages.
+- `python3 tools/build.py` checks every page and writes the HTML, `site/index.html`, `site/data/index.json` and `site/llms.txt`. Commit what it writes. `python3 tools/check_links.py` checks the links.
+- Programs start at `site/data/index.json` or `site/llms.txt`.
+
+Static files in `site/`, no build step on the server. Every push to `main` deploys them through `.github/workflows/pages.yml`.
 
 Preview locally:
 

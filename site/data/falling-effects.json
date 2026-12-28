@@ -1,0 +1,429 @@
+{
+ "slug": "falling-effects",
+ "title": "Falling effects",
+ "section": "joins",
+ "summary": "A sound that drops in pitch, brightness or speed. It says that things calm down, marks the start of a break, or slides the bass into the next bar. Also called a downlifter.",
+ "choose": "Where energy goes down or a bar line must be marked: into a break, on the first beat after a change, over a passage where kick and bass are filtered away. Before a peak take risers. If nothing changes after it, leave it out. For a hit without a fall see impacts-and-crashes.",
+ "why": "Falling pitch and closing brightness are heard as release. A rise promises a peak, a fall promises rest. When it lands on the root (the key note) the ear takes the join as intended.",
+ "layouts": [
+  {
+   "name": "A fall into the break and its twin out of it",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a fall just before or at the start of a break, drawn at 2 bars, and the same patch turned round as the riser on the other side. The other bar counts are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 4,
+     "energy": 8,
+     "does": "Full. In bar 4 the percussion thins out so that the fall is not a surprise."
+    },
+    {
+     "name": "Fall",
+     "bars": 2,
+     "energy": 5,
+     "does": "Starts on beat 1. Quick zigzag in the first beat, then a long slide down with echo and reverb."
+    },
+    {
+     "name": "Break",
+     "bars": 6,
+     "energy": 3,
+     "does": "Pad or voice. The tail of the fall dies in the first bar or two."
+    },
+    {
+     "name": "Twin rises",
+     "bars": 4,
+     "energy": 6,
+     "does": "The same sound with its curve reversed: up in pitch, wobble gets faster."
+    },
+    {
+     "name": "Groove",
+     "bars": 4,
+     "energy": 9,
+     "does": "Kick and bass, dry on beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Fall",
+     "on": [
+      0,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Riser from the same patch",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pad or voice",
+     "on": [
+      1,
+      2,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Everything brakes into the drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a low drone held through the intro bends down at its end, and a stretched voice sinks with it, as the opposite of a riser after several risers. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Drone",
+     "bars": 8,
+     "energy": 3,
+     "does": "One low held note, C2 in the taught case. It fills the bottom while kick and bass are silent."
+    },
+    {
+     "name": "Voice over it",
+     "bars": 6,
+     "energy": 4,
+     "does": "A slowed voice. Risers have been used earlier."
+    },
+    {
+     "name": "Brake",
+     "bars": 2,
+     "energy": 4,
+     "does": "Drone and voice slow down and sink together. The low end is cleared by the last beat."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "Kick and bass (the drop is where they land in full)."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drone",
+     "on": [
+      2,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Stretched voice",
+     "on": [
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Fall in pitch",
+     "on": [
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bass slide at the end of a phrase",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a held bass note of about one beat that slides to the root. Four-bar phrases are ours.",
+   "sections": [
+    {
+     "name": "Roll",
+     "bars": 3,
+     "energy": 7,
+     "does": "Bass pattern unchanged."
+    },
+    {
+     "name": "Slide bar",
+     "bars": 1,
+     "energy": 7,
+     "does": "Beats 1 to 3 as before. Beat 4: one held note slides from the octave or the fifth down to the root."
+    },
+    {
+     "name": "Roll",
+     "bars": 3,
+     "energy": 7,
+     "does": "Pattern again from beat 1."
+    },
+    {
+     "name": "Other slide",
+     "bars": 1,
+     "energy": 8,
+     "does": "Beat 4: a run of two or three slides down the minor scale."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Rolling bass",
+     "on": [
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass slide",
+     "on": [
+      0,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the bar line of the change and what plays on both sides. Decide what the fall is for: to end a part, to mark beat 1, or to lead the bass home.",
+  "For a noise fall: take noise through a band-pass with some resonance. Draw one curve of 2 bars for the filter: 3 or 4 zigzags, each smaller than the last, then one long slide down.",
+  "Squeeze the zigzags into the first beat and stretch the slide. The zap comes at once, the descent lasts.",
+  "Cut the lows first, then add a large reverb and echo, in this order.",
+  "Place it: on beat 1 of the break, or 1 or 2 bars before it as an announcement, or over the bars where kick and bass are filtered out.",
+  "For a bass slide: use the bass patch itself with its plucking filter and its ducking (automatic dip under the kick) off. Write two overlapping notes in the last beat and let the first glide to the second. End on the root.",
+  "Bend the curve so that it stays near the target and add a flat end of about a quarter of its length. The root is then heard before kick and bass return.",
+  "Render it. Copy it, reverse it, and use the copy as the riser on the far side of the break.",
+  "Go through the track and delete every fall that has no change behind it."
+ ],
+ "settings": [
+  {
+   "name": "Length of a noise fall",
+   "sweet": "2 bars (3.3 s at 145)",
+   "range": "1 beat to 8 bars",
+   "below": "a zap, marks but does not calm",
+   "above": "listener waits for the end",
+   "moves": "longer into a long break",
+   "basis": "once"
+  },
+  {
+   "name": "Zigzags before the slide",
+   "sweet": "3 or 4",
+   "range": "0 to 8",
+   "below": "plain whoosh",
+   "above": "laser show that pulls attention",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time given to the zigzags",
+   "sweet": "the first beat of 2 bars",
+   "range": "an eighth to 1 bar",
+   "below": "a click",
+   "above": "no room for the descent",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a bass slide",
+   "sweet": "about 1 beat (0.41 s at 145)",
+   "range": "half a beat to 1 bar",
+   "below": "heard as an accent only",
+   "above": "the groove has stopped",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Glide time",
+   "sweet": "175 ms",
+   "range": "60 to 400 ms",
+   "below": "two notes and no slide",
+   "above": "never reaches the root",
+   "moves": "slower when several notes follow each other",
+   "basis": "once"
+  },
+  {
+   "name": "Distance of a bass slide",
+   "sweet": "7 or 12 semitones down to the root",
+   "range": "3 to 24",
+   "below": "too small to notice",
+   "above": "comic",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Flat end on the target",
+   "sweet": "last quarter of the slide",
+   "range": "0 to one half",
+   "below": "lands by chance",
+   "above": "heard as two notes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Brake of a drone or lead",
+   "sweet": "the last bar",
+   "range": "1 beat to 4 bars",
+   "below": "a stumble",
+   "above": "energy is gone before the drop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level",
+   "sweet": "8 dB under the kick",
+   "range": "4 to 18 dB under",
+   "below": "not heard in the full mix",
+   "above": "covers the first sound of the break",
+   "moves": "quieter if used often",
+   "basis": "estimate"
+  },
+  {
+   "name": "Large falls per 32 bars",
+   "sweet": "1",
+   "range": "0 to 3",
+   "below": "calm changes go unmarked",
+   "above": "they stop meaning a change",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "After the fall something is really different.",
+  "The first quiet sound of the break is heard clearly by its second bar.",
+  "The bass slide ends on the note that the bass plays next."
+ ],
+ "faults": [
+  {
+   "hear": "The section after the splash sounds dull",
+   "cause": "too much bright noise too often",
+   "fix": "lower it, use fewer"
+  },
+  {
+   "hear": "Fall sounds like an error",
+   "cause": "only one of several held sounds bends",
+   "fix": "bend all of them at the same moment, or let the others stop first"
+  },
+  {
+   "hear": "Slide seems out of tune",
+   "cause": "it ends before the target, or never rests on it",
+   "fix": "longer flat end, real notes in place of a free bend"
+  },
+  {
+   "hear": "Bass slide disappears in the roll",
+   "cause": "same plucked shape as the other notes",
+   "fix": "hold the note, open the filter a little, ducking off"
+  },
+  {
+   "hear": "Bass slide sounds like a lead",
+   "cause": "second oscillator or open filter gives too much top",
+   "fix": "one plain wave, close the filter until mostly lows pass"
+  },
+  {
+   "hear": "The drive collapses",
+   "cause": "a tape stop (slowing playback) over a running rhythm",
+   "fix": "save it for a break, or put it on the lead alone in its last bar"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two moving curves",
+   "change": "One fast wobble on the filter, and one falling curve that lowers the filter, slows the wobble and may shrink it. The zaps get slower as they fall. Wins when a drawn curve sounds stiff."
+  },
+  {
+   "name": "Shrinking loop played backwards",
+   "change": "A loop that gets longer while its pitch goes down: a buzz slows into single clicks. A tone breaks into clicks at about 20 a second. Works on a held bass note too."
+  },
+  {
+   "name": "Tone that becomes percussion",
+   "change": "Sweep a struck tonal sound lower until its repeats nearly match the tempo. Render it, cut where a hit falls on the grid, loop that piece. If the hit sits on the offbeat, where an open hat would be, bring the percussion in on it. At 145 eighths are 4.8 hits a second."
+  },
+  {
+   "name": "Glide or repeated bend",
+   "change": "Glide between real notes when the slides should differ and form a melody, for example fifth to root. A fixed bend curve when one gesture comes back unchanged."
+  },
+  {
+   "name": "Intro from a single note",
+   "change": "A large hit on the root and then a tail that falls and thins out, with a flute or a soft synth on top. It can be the complete intro."
+  },
+  {
+   "name": "Dark low sweep",
+   "change": "One held root note in the lowest octave, slow filter movement, lows cut afterwards, much reverb. A calm join for slow music. Try other filter types, they give it its character."
+  },
+  {
+   "name": "Tape stop on a lead",
+   "change": "Slow the last bar of a lead down to a halt. Wins into a break without drums."
+  }
+ ],
+ "notes": [
+  "A fall is one of several ways to announce a break. A little of several is better than much of one: a fall, a splash, more echo on the melody, a melody that resolves, thinner kick and bass. See announcing-a-change.",
+  "The bass slide is a small change of the bass line. For larger ones see bass-line-development.",
+  "One noise layer with drawn brightness and level can do splashes, falls and rises, see risers.",
+  "Shape by stretching all points of the curve at once in time, faster at the front and longer at the back, not point by point.",
+  "One control that slows the movement inside a sound turns the same patch from a riser into a fall."
+ ],
+ "related": [
+  "risers",
+  "impacts-and-crashes",
+  "announcing-a-change",
+  "breakdowns",
+  "filter-transitions",
+  "bass-line-development",
+  "tension-tools",
+  "transition-size"
+ ],
+ "terms": [
+  "downlifter",
+  "fall",
+  "laser",
+  "bass drop",
+  "bass slide",
+  "tape stop",
+  "brake",
+  "zap",
+  "glide"
+ ]
+}

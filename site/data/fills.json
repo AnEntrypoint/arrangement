@@ -1,0 +1,474 @@
+{
+ "slug": "fills",
+ "title": "Fills",
+ "section": "joins",
+ "summary": "A short break in the pattern at the end of a phrase, one beat to two bars long, that closes one round and pushes into the next. It can build on, break off or only turn a corner.",
+ "choose": "Use small fills inside a groove and larger ones at section changes. Take none when the next bar changes nothing, when the last bar already holds a stop, or when a groove lives from never stopping. For even or accelerating rows of hits see drum-rolls, for changes of notes instead of drums see phrase-ends, for size see transition-size.",
+ "why": "The pattern is known by the third round. A break in its last beats is heard as a sign, and the first beat after it lands harder because the order comes back.",
+ "layouts": [
+  {
+   "name": "Two sizes of fill in 12 bars",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: one small ornament at the end of every fourth bar, a kick double-up in the bar before a change. The placing in 12 bars is ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 3,
+     "energy": 6,
+     "does": "Kick on every beat, bass between, hats."
+    },
+    {
+     "name": "Small turn",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 4. Three beats as before. On the last beat two bass notes move or one drum changes place."
+    },
+    {
+     "name": "Groove",
+     "bars": 3,
+     "energy": 6,
+     "does": "Bars 5 to 7, as bars 1 to 3."
+    },
+    {
+     "name": "Kick fill",
+     "bars": 1,
+     "energy": 5,
+     "does": "Bar 8. Beats 1 and 2 as before. Beats 3 and 4: three kicks in eighths, two in sixteenths. Bass silent there, percussion runs on."
+    },
+    {
+     "name": "Next part",
+     "bars": 4,
+     "energy": 8,
+     "does": "Bar 9 on. Full kick, bass and one new part on beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Extra kicks",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A fill that breaks off, then a small breakdown",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: the order, in goa style. A stumbling fill ends the push, bass and percussion leave, kick stays on all beats, then both return. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Groove with percussion",
+     "bars": 7,
+     "energy": 7,
+     "does": "Kick, bass, percussion, sequences."
+    },
+    {
+     "name": "Stumble",
+     "bars": 1,
+     "energy": 5,
+     "does": "Bar 8. Extra kicks with accents off the eighth notes, like a gallop. Bass and percussion already out."
+    },
+    {
+     "name": "Kick alone",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bars 9 to 12. Plain kick on all four beats, a sequence or pad above it."
+    },
+    {
+     "name": "Return",
+     "bars": 4,
+     "energy": 5,
+     "does": "Bars 13 to 16. Percussion comes back, bass filtered or in half its notes, one bar of even snare roll in bar 16."
+    },
+    {
+     "name": "Full groove",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 17 to 24."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      0,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Sequence",
+     "on": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fill in the rhythm of the lead to come",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: toms and hand drums play the rhythm of the main lead right before it enters. Lengths are ours.",
+   "sections": [
+    {
+     "name": "End of the break",
+     "bars": 4,
+     "energy": 3,
+     "does": "Pad and effects."
+    },
+    {
+     "name": "Tom fill",
+     "bars": 2,
+     "energy": 5,
+     "does": "Bars 5 and 6. Toms, hand drums and cut loop pieces only on the lead's hits, spread left and right, no low end."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 7 to 14. Kick and bass, the lead enters after one or two bars in the rhythm already heard."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Toms and hand drums",
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      0,
+      0,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a groove that runs, the kick printed as a one-shot (a sound played once per trigger), and a marker at the change. Print kick and bass as audio and put fills on their own track, so that the groove is always there to fall back on.",
+  "Compare the parts before and after. Next one stronger: a fill that builds on, even and denser. Weaker: one that breaks off, uneven accents. Same: a small turn.",
+  "Clear space first. Cut the bass from the first extra kick to the bar line, with a few milliseconds of fade at each cut. Never lay an extra kick over the running kick and bass.",
+  "Write the usual kick fill: in the last 2 beats of the bar three hits in eighths, then two in sixteenths. Leave the first one whole, take the lows out of the others.",
+  "For a drum fill keep the rhythm that is there and change only which drum plays it: ghost snare (a very quiet one) to hat, then to a high and a middle tom. No more than two sounds at once beside the kick.",
+  "Set the end. The last hit falls on the beat, on the offbeat eighth, or on the groove's own accent. Move the whole fill until it does.",
+  "Thin out the last eighth or quarter note before the bar line, so that the peak is the next beat 1.",
+  "Print it, copy it to the other joins and change one thing each time: skip a note, end on double hits, let the level fall.",
+  "Play from 8 bars before to 4 bars after. If the bar after the fill sounds smaller than the fill, lower the fill or shorten it."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "2 beats to 1 bar at a phrase end (0.8 to 1.7 s at 145)",
+   "range": "1 beat to 2 bars",
+   "below": "an ornament, not a fill",
+   "above": "the groove is lost",
+   "moves": "2 bars in a break, 1 beat in hypnotic music",
+   "basis": "several"
+  },
+  {
+   "name": "How often a small one",
+   "sweet": "at the end of every 4th bar",
+   "range": "every 2 to 16 bars",
+   "below": "fidgety, nothing settles",
+   "above": "the loop is noticed",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "How often a large one",
+   "sweet": "at a section change, every 16 or 32 bars",
+   "range": "8 to 64 bars",
+   "below": "loses its meaning",
+   "above": "blocks run into each other",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drum sounds at once beside the kick",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "bare, can be right",
+   "above": "crowded, no longer played by two arms",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Position of the last hit",
+   "sweet": "on the beat or on the offbeat eighth",
+   "range": "any place where the groove has an accent",
+   "below": "none",
+   "above": "pasted on, or heard as a mistake",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Low end of extra kicks and toms",
+   "sweet": "cut below about 120 Hz, first kick whole",
+   "range": "80 to 250 Hz",
+   "below": "low end piles up",
+   "above": "only clicks are left",
+   "moves": "about 250 Hz for a loop cut into slices",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level against the groove",
+   "sweet": "1 to 3 dB under it",
+   "range": "0 to 6 dB under",
+   "below": "fill beats the downbeat",
+   "above": "fill is not heard",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Order and chaos",
+   "sweet": "1 bar as written, 1 bar of eighth-note pieces in random order",
+   "range": "1 beat to 1 bar of chaos in 2 to 8 bars",
+   "below": "chaos is not noticed",
+   "above": "the beat is lost",
+   "moves": "pieces no shorter than an eighth keep the grid clear",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass over the riff for a fill",
+   "sweet": "last bar, switched on and off, not faded",
+   "range": "2 beats to 2 bars",
+   "below": "sounds like a dropout",
+   "above": "weight is missed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Related fills in a track",
+   "sweet": "3 to 5 versions of one idea",
+   "range": "1 to 8",
+   "below": "same fill each time",
+   "above": "no family, the track seems random",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The first beat after the fill is the strongest beat of the two bars.",
+  "You can clap through the fill and still be on the beat after it.",
+  "Fills of the track sound related, no two in a row are the same."
+ ],
+ "faults": [
+  {
+   "hear": "The bar after the fill feels small",
+   "cause": "roll, bass and percussion all pile up before it, or the extra kicks are as loud as the kick",
+   "fix": "thin out the last beat, cut lows of the extra hits, lower them"
+  },
+  {
+   "hear": "Mud during the fill",
+   "cause": "extra kicks over the running bass",
+   "fix": "mute the bass there, or start it anew at every extra kick so that kick and bass keep their usual order"
+  },
+  {
+   "hear": "Fill feels pasted on",
+   "cause": "its last hit has no place in the groove",
+   "fix": "shift it until the last hit falls on the groove's accent"
+  },
+  {
+   "hear": "Slowing or speeding repeats sound like an error",
+   "cause": "they do not land",
+   "fix": "stretch the row until the last repeat is exactly on the beat, cut the slice right at an attack"
+  },
+  {
+   "hear": "Machine-like stutter",
+   "cause": "all repeats equal in length and level",
+   "fix": "vary lengths and velocities a little"
+  },
+  {
+   "hear": "Random fills tire",
+   "cause": "chance left running live",
+   "fix": "record a long pass, keep the best pieces, mute the source"
+  },
+  {
+   "hear": "Track swishes everywhere and the next part seems dull",
+   "cause": "too many or too loud noise splashes",
+   "fix": "fewer, and mixed low enough that the next part has more top"
+  },
+  {
+   "hear": "Listeners recognise the fill",
+   "cause": "a well-known sample",
+   "fix": "make it from a synth patch or from your own drums, each key gives another one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Swap outputs",
+   "change": "At the end of a bar let two drums trade patterns for a moment, or shift hat and snare patterns against each other in steps. No new notes, never crowded."
+  },
+  {
+   "name": "Kick gives, bass yields",
+   "change": "Treat a bar as 16 steps where a step is either kick or bass. Four kicks give the usual roll of one kick and three bass notes. Add kicks at the end of the bar and the bass steps aside by itself."
+  },
+  {
+   "name": "Glide instead of drums",
+   "change": "One held bass note of a beat sliding to the root, from an octave above or from 7 semitones above, glide about 175 ms, no volume ducking on it. See phrase-ends."
+  },
+  {
+   "name": "Slice and reorder",
+   "change": "Cut a one-bar loop or synth fill into 16 or 32 slices and play them in a new order. Moving the whole phrase of slices by some semitones gives other drums in the same rhythm at once: main phrase three times, moved one once. Or three hits, the same three again, then a short variation."
+  },
+  {
+   "name": "One stutter control",
+   "change": "Rest position plays normally, the first turn switches looping on, more turn shortens the loop from slow repeats to a buzz. Each slice must loop from its own start. Use it at phrase ends and return it. A riff whose loop start and end move on 16 steps does the same and stays on the grid."
+  },
+  {
+   "name": "Stutter from a second gate",
+   "change": "A gate at double resolution after the first one, its long pattern held open except for fast cuts at the end. An uneven pattern length puts the stutter in a new place each time."
+  },
+  {
+   "name": "Tiny pieces before a drop",
+   "change": "Keep every second sixteenth of a printed lead tail, cut each to another tiny length, repeat each until its gap is full. Beats are no longer heard, only pitches. Set the last block to 1/64 so that the groove locks before the drop."
+  },
+  {
+   "name": "Bending repeats",
+   "change": "Repeat a slice with gaps that shrink or grow, let it slow, then land on the beat. A mirrored copy after it goes down and up again. Raise the level slightly, fade each slice. See drum-rolls."
+  },
+  {
+   "name": "From sequence to chance on one control",
+   "change": "Same target, one fixed pattern and one random source. Turn from the first to the second only for the fill. Pitch chance at zero keeps the line in key, opened it squelches."
+  },
+  {
+   "name": "Fill from your own bass",
+   "change": "Run only the middle layer of the bass through step effects, record, put the few good pieces into holes of the riff. Leave the sub (the lowest layer) alone."
+  },
+  {
+   "name": "Scrambled groove for a wild break",
+   "change": "Feed kick and bass, percussion and the main synth to a loop scrambler, let three voices sound, record a long take, keep about 2 bars. Another count for the next break."
+  },
+  {
+   "name": "Dub hit",
+   "change": "One snare with a long echo and spring reverb, printed and cut, placed where a gap is and ended when wanted."
+  },
+  {
+   "name": "Tape stop",
+   "change": "A drum loop through several short delays whose time bends by up to half (100 ms as a base), each heard only on chosen steps of a two-bar pattern."
+  },
+  {
+   "name": "Quiet fills inside the loop",
+   "change": "Find steps where no kick, hat, snare or main percussion plays and put one soft sample with a blunt start there. Panned offbeat snares between the kicks may keep their attack."
+  }
+ ],
+ "notes": [
+  "A drawn movement repeats exactly and is heard as a phrase, a random one only as motion. Fills want the drawn one.",
+  "Keep pitch jumps of zaps and squelches to octaves: they are in key everywhere and leave the harmony to the leads. Random notes can be limited by filtering noise at the notes of a five-note scale.",
+  "Repeat the note trigger, not a slice of audio, when filter and decay should move during the fill. Before the effects a stutter keeps smooth tails, after them the tails are cut too.",
+  "When chance picks repeat lengths, weight the musical ones high and the very fast ones low. Keep a dry kick, bass and snare beside it and leave open hats out.",
+  "In organic styles hits of a fill may sit off the grid. Only the last one has to be exact.",
+  "For chopped speech line up word starts with the beat first, or the repeats catch gaps.",
+  "Let small fills use notes of the later main part, see hinting-at-the-hook. A drum loop from a sparse section, used again as a transition, sounds planned.",
+  "An empty gap between two phrases takes a high plain tone on random sixteenth pitches, a phrase with long delay, or one drum from another place. A plucked sound that falls in pitch is a good single mark at the end of a bar.",
+  "A few hits in sixteenth triplets make an accent, not a habit. Effect samples kept without printed sweeps give many fills each.",
+  "Quick relatives of a sound: copy a hit and move its start point, give each note a random pitch, or let one kick repeat very fast inside its step (as a fill, not on the main pulse). A rhythmic one-note line turns with two stepped notes at its end.",
+  "The riff thinned by a high-pass for a fill also serves as an intro.",
+  "Strong effects need not wait for the main break. Short ones also suit small breaks and running sections."
+ ],
+ "related": [
+  "drum-rolls",
+  "phrase-ends",
+  "transition-size",
+  "variation-over-bars",
+  "percussion-over-a-track",
+  "random-to-phrases",
+  "effect-sequences",
+  "crossing-the-edge"
+ ],
+ "terms": [
+  "fill",
+  "drum fill",
+  "kick fill",
+  "tom fill",
+  "stutter",
+  "glitch",
+  "chop",
+  "turnaround",
+  "gallop",
+  "break-off fill"
+ ]
+}

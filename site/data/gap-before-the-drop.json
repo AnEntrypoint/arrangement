@@ -1,0 +1,470 @@
+{
+ "slug": "gap-before-the-drop",
+ "title": "The gap before the drop",
+ "section": "sections",
+ "summary": "The last bar or beats before kick and bass return: silence, near silence, or one short sound alone. What separates the climb from the downbeat, how long it lasts, what may stand in it and what must not.",
+ "choose": "Before each large drop (the moment when kick and bass return in full) that follows a build. Three ways to end a build: straight into the beat (direct, for small joins and running mixes), into silence then one short sound then the beat, or into a little silence and a phrase whose echo runs out into the beat. Decide which before you write the build, since everything is placed back from there. Leave the gap out where the groove never stopped, and between phrases of one section, where a beat is enough: see fills.",
+ "why": "In steady music the ear goes on playing the beat by itself. A short stop leaves it alone with that count, and the return releases it. An emptied moment also resets the sense of loudness, so the first kick seems bigger at the same level.",
+ "layouts": [
+  {
+   "name": "Rise, one empty bar, drop: bars 201 to 212",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The end of the main build in the plan on track-form. Taught: bass out a couple of bars before, the climb breaks off early, the last four beats without kick, at most one small sound. The place in the plan is ours.",
+   "sections": [
+    {
+     "name": "Steep climb",
+     "bars": 6,
+     "energy": 7,
+     "does": "Bars 201 to 206. Roll and risers (climbing sounds)."
+    },
+    {
+     "name": "Bass out, top",
+     "bars": 1,
+     "energy": 7,
+     "does": "Bar 207. No bass. The riser reaches its highest point and breaks off at the end of the bar."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bar 208. Pads cut at the bar line. One quiet atmosphere or one short phrase. The last beat is empty."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 8,
+     "does": "Bars 209 to 212. The cleanest kick and bass of the track."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Roll and risers",
+     "on": [
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Pads",
+     "on": [
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "One short sound",
+     "on": [
+      0,
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Silence, then a pre-drop of two halves",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: silence as long as the pre-drop (the short solo moment right before the drop) that follows it, one bar, two at most, and a pre-drop of a spoken word, then a flute or string. Move the whole build earlier to make the room, do not shorten the pre-drop. Bar 5 on is the pattern to copy, build length and tempo are ours.",
+   "sections": [
+    {
+     "name": "End of the build",
+     "bars": 4,
+     "energy": 7,
+     "does": "All climbs end on the bar line."
+    },
+    {
+     "name": "Silence",
+     "bars": 2,
+     "energy": 1,
+     "does": "Nothing, tails cut."
+    },
+    {
+     "name": "Word",
+     "bars": 1,
+     "energy": 2,
+     "does": "One word on the root note, dry and near."
+    },
+    {
+     "name": "Lone instrument",
+     "bars": 1,
+     "energy": 3,
+     "does": "A short phrase in key, echo in dotted quarters (three eighths) that runs into the beat."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "Kick and bass, the last echo dies in bar 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Build",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Voice",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Flute or string",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A pulse through a longer hole",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught for the place between intro and first beat, where silence let the momentum fall: a low hit, then a very high copy of the kick ticks like a clock, a fill last. Bars are ours.",
+   "sections": [
+    {
+     "name": "Intro ends",
+     "bars": 4,
+     "energy": 4,
+     "does": "Pads and voice, last climb."
+    },
+    {
+     "name": "Hit",
+     "bars": 1,
+     "energy": 2,
+     "does": "Low hit on beat 1. The tick starts, four to the bar."
+    },
+    {
+     "name": "Tick alone",
+     "bars": 2,
+     "energy": 2,
+     "does": "Tick and one atmosphere."
+    },
+    {
+     "name": "Fill",
+     "bars": 1,
+     "energy": 4,
+     "does": "Tick stops for a fill in the last two beats."
+    },
+    {
+     "name": "Beat",
+     "bars": 8,
+     "energy": 7,
+     "does": "Kick and bass."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pads",
+     "on": [
+      3,
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Low hit",
+     "on": [
+      0,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "High tick",
+     "on": [
+      0,
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Fill",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the build, the drop, and a steady rhythm somewhere before them. Without a known pulse the gap is only a hole.",
+  "Take the bass out for the last 2 bars and leave the kick (build-ups).",
+  "Mark the gap: the last 2 beats for a quick stop, the last 4 for a full one. End every riser, roll and sweep at its start, not at the drop.",
+  "Print pads, risers and echoing leads and cut their tails exactly at the start of the gap, with a fade of a few milliseconds. A synth release or a running echo will not stop cleanly.",
+  "Choose what stands in it: nothing, one quiet atmosphere, one word, one flute or string phrase, a gated lead in reverb, or one hit of the coming lead. One of them, two at most and one after the other.",
+  "Empty the low end and the low mids of whatever stays, up to about 300 Hz. The low hit belongs at the start of the gap, never at its end.",
+  "Leave the last beat, or at least the last sixteenth, free. A reversed hit or a fill has to stop just before the bar line.",
+  "Clean the first beat of the drop: first kick and bass note at full level, no clash, no leftover tail. It is the most important moment of the track.",
+  "Play from 16 bars earlier with a limiter pressed hard as a check. If the first kick sounds small, something in the gap is still too loud or too close to it."
+ ],
+ "settings": [
+  {
+   "name": "Length of the gap",
+   "sweet": "2 to 4 beats (0.8 to 1.7 s at 142)",
+   "range": "1 beat to 2 bars",
+   "below": "no edge between build and drop",
+   "above": "the momentum falls, needs a pulse or a voice",
+   "moves": "longer at slow tempos and at the first drop",
+   "basis": "several"
+  },
+  {
+   "name": "Silence before a pre-drop",
+   "sweet": "as long as the pre-drop, 1 bar",
+   "range": "2 beats to 2 bars",
+   "below": "the pre-drop drowns in the build",
+   "above": "a new break",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "End of the riser",
+   "sweet": "1 bar before the drop",
+   "range": "2 bars before to 1 beat before",
+   "below": "the drop seems late",
+   "above": "no contrast",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sounds standing in the gap",
+   "sweet": "1",
+   "range": "0 to 2, one after the other",
+   "below": "total silence is fine for up to a bar",
+   "above": "none of them is heard",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Level of a remaining atmosphere",
+   "sweet": "about 20 dB under the drop",
+   "range": "12 dB under to silence",
+   "below": "not heard, no harm",
+   "above": "the gap is not empty",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo of a phrase in the gap",
+   "sweet": "dotted quarter (0.63 s at 142), left and right in turn",
+   "range": "an eighth to a half note",
+   "below": "crowds the space",
+   "above": "no repeat before the beat",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Free space before the first kick",
+   "sweet": "the last sixteenth (0.1 s at 142)",
+   "range": "a thirty-second to 1 beat",
+   "below": "the first kick is robbed",
+   "above": "none, this is the gap itself",
+   "moves": "more after loud reversed sounds",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick roll in the gap",
+   "sweet": "at 1/32, faded in, about 2 dB under the real kick",
+   "range": "1 to 6 dB under",
+   "below": "the first real kick has no priority",
+   "above": "not heard",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Heavy effect on the drum loop",
+   "sweet": "the last 1 bar",
+   "range": "2 beats to 2 bars",
+   "below": "a glitch",
+   "above": "the way back is no surprise",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The first kick makes you move although the meters show nothing special.",
+  "Nothing rings into the empty beat, and nothing low is left in it.",
+  "You know when the beat comes back without counting aloud.",
+  "Muting the gap (closing it up) makes the drop smaller."
+ ],
+ "faults": [
+  {
+   "hear": "The first kick sounds dull or sloppy",
+   "cause": "a full reversed kick, a loud roll or a reversed crash right in front of it",
+   "fix": "reverse a longer bass note or a saw on the root instead, or cut the attack off, keep it darker and quieter, and stop a sixteenth early"
+  },
+  {
+   "hear": "The gap feels like a mistake",
+   "cause": "it comes without a cause",
+   "fix": "let the build end clearly, or bring the sound that will stand alone in quietly 2 to 4 bars before"
+  },
+  {
+   "hear": "The hole is not empty",
+   "cause": "echo or reverb runs on",
+   "fix": "print and cut the tail"
+  },
+  {
+   "hear": "The energy drops out",
+   "cause": "the gap is longer than a bar and has no pulse",
+   "fix": "let a tick, a dry hat or an echo in time run through it, or shorten it to 2 beats"
+  },
+  {
+   "hear": "The drop has no weight",
+   "cause": "a synth with much low mid plays up to the bar line",
+   "fix": "cut it for the last bar"
+  },
+  {
+   "hear": "A slowing effect ruins the last beats",
+   "cause": "a tape stop over a part that was speeding up",
+   "fix": "use a repeat or a filter that keeps the pulse"
+  },
+  {
+   "hear": "The drum fill is a mess",
+   "cause": "whole beat plus real cymbals",
+   "fix": "only the fill, without its crashes, and your own short crash on beat 1"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two beats of nothing",
+   "change": "A slow fall, then a quick build, then everything stops for two beats exactly where the drop is due. Wins in tracks that add something every 4 bars and never surprise."
+  },
+  {
+   "name": "One big lead",
+   "change": "Pad and all else end, one lead stands alone with long echoes. Bring it in slowly under the bars before."
+  },
+  {
+   "name": "Speaking or chanting",
+   "change": "One held root note that says a word. Or a held vowel after a chant whose gate slowly begins to chop in triplets: it leads into a drop in triplets."
+  },
+  {
+   "name": "Echo cut by hand",
+   "change": "Repeat the first three sixteenths of the lead, change the slice every three hits, open a filter slowly and shut it suddenly at the drop. Sounds like an echo, but you choose every repeat."
+  },
+  {
+   "name": "Glitch that finds the grid",
+   "change": "Keep every second sixteenth of a printed lead tail, cut each to another tiny length, repeat it until its hole is filled. Very short slices need no grid. Only the last one is set to 1/64 so that the groove locks in."
+  },
+  {
+   "name": "Pulse that slows into the beat",
+   "change": "The volume pulse of a pad slows down or speeds up freely over the chords and lands exactly on the bar line. Put one hit of the coming lead on each pulse, and the lead takes over at the drop."
+  },
+  {
+   "name": "Drums through a wild effect",
+   "change": "The drum loop runs through a dense grain and reverb chain for the last bar and is dry again on beat 1. Contrast without writing."
+  },
+  {
+   "name": "Rise over silence",
+   "change": "Everything is cut at the point of the drop and one long sound grows there alone. The drop is then late, see false-drops."
+  },
+  {
+   "name": "Fill in the rhythm of the lead",
+   "change": "Toms and hand drums play the rhythm of the lead that enters on beat 1, with a very short kick roll at the end."
+  },
+  {
+   "name": "One or two bars more",
+   "change": "Insert 1 or 2 bars between the finished build and the drop and fill them with a small piece of the coming bass line. Now and then, not each time. See false-drops."
+  },
+  {
+   "name": "Longer: a mini break",
+   "change": "Low hit, atmosphere, one lead hit, a solo phrase over 4 bars. Layout on short-breaks."
+  }
+ ],
+ "notes": [
+  "Silence also makes room. A roll that was too busy may fit again once a bar of nothing stands before it.",
+  "At the first drop of a track near silence sets the scale for all drops after it.",
+  "A phrase that is played alone has to fit the theme of the track. One organic instrument is enough.",
+  "Try the drop at two places, on the regular bar and a little later, and choose by ear.",
+  "A last braking gesture works in place of a rise: drone and voice bend down together.",
+  "A riser that has peaked a bar early may fall again before the silence. That sounds like a throw."
+ ],
+ "related": [
+  "build-ups",
+  "drops",
+  "false-drops",
+  "short-breaks",
+  "reverse-lead-ins",
+  "echo-and-reverb-tails",
+  "fills",
+  "risers"
+ ],
+ "terms": [
+  "pre-drop",
+  "silence before the drop",
+  "gap",
+  "stop",
+  "cut",
+  "empty bar",
+  "breath",
+  "pause"
+ ]
+}

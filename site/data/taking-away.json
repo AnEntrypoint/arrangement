@@ -1,0 +1,511 @@
+{
+ "slug": "taking-away",
+ "title": "Taking parts away",
+ "section": "form",
+ "summary": "Muting, thinning and cutting as the main tool of arranging. A part that leaves is heard as an event, makes room for the others, and can be given back as a reward.",
+ "choose": "Whenever a section is full but dull, a repeat needs to differ, or a drop needs weight. Before you add a sound, mute one. Don't use it when the loop is thin already: then write one more part first, see how-many-layers. For the order in which a whole track is thinned to the left of its peak see build-from-the-peak.",
+ "why": "The ear gets used to whatever goes on and stops hearing it. When it stops, the loss is noticed and its return is a gain without new material. Removing bass or percussion also tells dancers that something is about to happen.",
+ "layouts": [
+  {
+   "name": "Two running leads made into a conversation",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: from 32 bars delete the last 16, cut the rest at the grid with gaps of 3 or 4 steps, let the leads take turns, and put a thin version in front of the full one. How the bars are split is ours.",
+   "sections": [
+    {
+     "name": "Thin version",
+     "bars": 8,
+     "energy": 5,
+     "does": "Only the first piece of lead 1 and one later piece of lead 2."
+    },
+    {
+     "name": "Conversation",
+     "bars": 8,
+     "energy": 7,
+     "does": "Lead 1 speaks, lead 2 answers in its gaps. No overlap."
+    },
+    {
+     "name": "Leads out",
+     "bars": 12,
+     "energy": 5,
+     "does": "Bass and percussion alone. A small effect every 4 bars."
+    },
+    {
+     "name": "Thinning",
+     "bars": 4,
+     "energy": 4,
+     "does": "Percussion out, bass as one offbeat note. A rising piece of lead 1 in the last bar."
+    },
+    {
+     "name": "Next section",
+     "bars": 8,
+     "energy": 8,
+     "does": "Both leads, lead 1 in its fuller form."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead 1",
+     "on": [
+      1,
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Lead 2",
+     "on": [
+      1,
+      2,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      2,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Effects",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Show it, take it away, give it back",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the full idea is heard for a moment, then a simpler stretch, then the way back to the full form. The wish for more is made by the arrangement. Lengths are ours.",
+   "sections": [
+    {
+     "name": "Full idea",
+     "bars": 8,
+     "energy": 8,
+     "does": "Arpeggio with all its notes."
+    },
+    {
+     "name": "Drop to simple",
+     "bars": 16,
+     "energy": 6,
+     "does": "Same arpeggio with a third of the notes. Pad fades out over the first 8 bars."
+    },
+    {
+     "name": "One more piece",
+     "bars": 8,
+     "energy": 7,
+     "does": "Half of the notes, percussion loop back."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bass and loop gone in the last 2 bars, pad returns."
+    },
+    {
+     "name": "Full again",
+     "bars": 16,
+     "energy": 9,
+     "does": "All notes, all drums. Open hat now for the first time."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      3,
+      1,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      1,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Pad",
+     "on": [
+      2,
+      1,
+      0,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Out in steps, one bar early",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: end-of-section signs always in the same place, then once a bar early, after bass and percussion have thinned out. Counts are ours.",
+   "sections": [
+    {
+     "name": "Section",
+     "bars": 7,
+     "energy": 7,
+     "does": "All parts."
+    },
+    {
+     "name": "Known sign",
+     "bars": 1,
+     "energy": 6,
+     "does": "For example a rain stick and a synth sweep in bar 8."
+    },
+    {
+     "name": "Section again",
+     "bars": 7,
+     "energy": 7,
+     "does": "All parts."
+    },
+    {
+     "name": "Known sign",
+     "bars": 1,
+     "energy": 6,
+     "does": "The same in bar 16."
+    },
+    {
+     "name": "Bass out",
+     "bars": 3,
+     "energy": 5,
+     "does": "Bars 17 to 19. Odd kick accents off the eighths can break the drive here."
+    },
+    {
+     "name": "Percussion out",
+     "bars": 3,
+     "energy": 4,
+     "does": "Bars 20 to 22. What is left plays another rhythm."
+    },
+    {
+     "name": "Sign, early",
+     "bars": 1,
+     "energy": 5,
+     "does": "In bar 23 in place of 24."
+    },
+    {
+     "name": "New section",
+     "bars": 8,
+     "energy": 8,
+     "does": "Accepted at once, although off the 8 bar grid."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Synths",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Sign",
+     "on": [
+      0,
+      3,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a full section of 16 or 32 bars, each part on its own channel with its own mute. Keep kick and snare in one pattern and the small percussion in another, so that either can go alone. Save a version, and make a folder for removed parts.",
+  "Mute one part at a time for 4 bars. If you miss nothing, it goes to the folder, however long you worked on it.",
+  "Write down what each remaining group could be used for: drums plus pad as a break, bass plus one hat as the bare groove, melody plus echo as an ending.",
+  "Leads: from 32 bars delete the last 16. Cut the rest at the grid, leave gaps of 3 or 4 steps, and shift the pieces until two leads never speak at once.",
+  "Choose pieces by what they do: one that rises goes to the end of a bar, a small motif can be repeated.",
+  "Pads: slice the atmosphere every 8 bars and mute slices. Fade it out over 4 to 8 bars after a drop, bring it back in the last 8 bars before the next.",
+  "Before a drop take the bass out for the last 2 bars, longer before the main one. Before a break take bass out first, percussion 2 to 4 bars later.",
+  "When a section comes back, mute 1 to 3 of its parts first, listen to what is left, then fill the hole with one effect.",
+  "At the end of each section leave the busiest part out for the last 2 bars, so that tension can fall before it rises again."
+ ],
+ "settings": [
+  {
+   "name": "Part of a lead's bars that stays",
+   "sweet": "half (16 of 32)",
+   "range": "a quarter to three quarters",
+   "below": "the lead is only an effect",
+   "above": "tires, covers the others",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Gap between cut pieces",
+   "sweet": "3 or 4 grid steps (about 0.4 s with sixteenths at 142)",
+   "range": "2 steps to 2 bars",
+   "below": "sounds uncut",
+   "above": "thread is lost",
+   "moves": "longer gaps with echo",
+   "basis": "once"
+  },
+  {
+   "name": "Grid for slicing atmosphere",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 16 bars",
+   "below": "flutters",
+   "above": "never noticed as gone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass out before a drop",
+   "sweet": "2 bars (3.4 s at 142)",
+   "range": "2 beats to 16 bars",
+   "below": "ear has not missed it",
+   "above": "floor thins out",
+   "moves": "4 to 8 bars at the main drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts muted when a section returns",
+   "sweet": "1 to 3",
+   "range": "1 to half of all",
+   "below": "sounds like a copy",
+   "above": "sounds like a break",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Simple stretch after the full idea",
+   "sweet": "8 to 16 bars (14 to 27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "the wish has no time to grow",
+   "above": "the idea is forgotten",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change ahead of the grid",
+   "sweet": "1 bar",
+   "range": "2 beats to 2 bars",
+   "below": "sounds like a mistake",
+   "above": "sounds like another metre",
+   "moves": "only after the sign was heard two times in its usual place",
+   "basis": "once"
+  },
+  {
+   "name": "Chance that a note plays, to thin a busy part",
+   "sweet": "50 to 60%",
+   "range": "30 to 90%",
+   "below": "random drops",
+   "above": "nothing heard",
+   "moves": "for pings in ambient, so that tails come through",
+   "basis": "once"
+  },
+  {
+   "name": "Time a part is silent over the track",
+   "sweet": "at least a third",
+   "range": "10 to 80%",
+   "below": "it is wallpaper",
+   "above": "seems an accident",
+   "moves": "kick 15 to 25% only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Marks in a bare late groove",
+   "sweet": "one small event at the end of each 8 bar phrase",
+   "range": "every 2 to 16 bars",
+   "below": "busy again",
+   "above": "empty",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "In every 8 bars at least one part rests.",
+  "Each lead can be heard clearly without turning it up.",
+  "When a part returns you notice that you had missed it.",
+  "The version with fewer parts was compared with the fuller one, and the simpler one won unless the fuller was clearly better."
+ ],
+ "faults": [
+  {
+   "hear": "Good loops together, but too much",
+   "cause": "every part plays all the way",
+   "fix": "half the leads out, let the rest take turns"
+  },
+  {
+   "hear": "Drop has no low end",
+   "cause": "the bass never left",
+   "fix": "bass out for 2 to 8 bars before it"
+  },
+  {
+   "hear": "Section falls apart after muting",
+   "cause": "kick, bass and pulse went together",
+   "fix": "leave one constant part, such as the closed hat"
+  },
+  {
+   "hear": "Entries all on block borders",
+   "cause": "whole blocks were muted",
+   "fix": "start the snare half way through a block, or filter percussion in"
+  },
+  {
+   "hear": "Mutes sound cut off",
+   "cause": "tails stopped with the part",
+   "fix": "mute the notes and let echo and reverb ring, see echo-and-reverb-tails"
+  },
+  {
+   "hear": "You can't bring yourself to delete",
+   "cause": "work spent on the sound",
+   "fix": "move it to the folder, save a version, compare both by ear next day"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bass to one note",
+   "change": "For the last 4 to 8 bars replace the bass pattern by one note repeated on the offbeat, cut from the same bass, and remove some stabs. Energy rises although less plays. Wins when you want a build without a riser."
+  },
+  {
+   "name": "Broken kick",
+   "change": "Bass and percussion out, kick accents off the eighth grid for 1 or 2 bars. Stops the drive before a breakdown."
+  },
+  {
+   "name": "Fader passes",
+   "change": "Put in as many layers as possible, then ride the faders in several passes while automation records. Entries come out uneven and human. Keep the best, print, trim with short fades. For psydub and slow music, see playing-an-arrangement."
+  },
+  {
+   "name": "Mutes as performance",
+   "change": "Kick, dry synth, hats and reverb each on one mute button. One loop becomes a piece. On stage start a whole row of loops and stop what you don't want, which is safer than starting one by one."
+  },
+  {
+   "name": "Too much on purpose",
+   "change": "Pile up sounds freely, then find the theme by removing. Accidents often beat the laboured part. Keep notes and muted parts in the folder."
+  },
+  {
+   "name": "One family out, one in",
+   "change": "When the heaviest layer arrives take the earlier large drums out at the same time, see energy-curve."
+  },
+  {
+   "name": "Bare late groove",
+   "change": "After a dense part, rolling bass and one small sound at the phrase end is enough to go on for 8 to 16 bars."
+  }
+ ],
+ "notes": [
+  "The open hat is the first to go in percussion. The snare decides the felt pace, so try both ways.",
+  "Stay with notes while you cut, since they are easy to change. Print to audio when you want to reverse or stretch a single piece.",
+  "Muting at random is a quick way to find the break, the outro and the DJ intro in what you already have.",
+  "Any gap can take one effect, also in small breaks and not only before the main drop. A gap with nothing in it is allowed too."
+ ],
+ "related": [
+  "build-from-the-peak",
+  "energy-curve",
+  "how-many-layers",
+  "call-and-response",
+  "contrast",
+  "short-breaks",
+  "versions-and-deleting",
+  "variation-over-bars"
+ ],
+ "terms": [
+  "mute",
+  "remove",
+  "subtract",
+  "thin out",
+  "strip",
+  "less is more",
+  "drop out",
+  "space",
+  "delete parts"
+ ]
+}

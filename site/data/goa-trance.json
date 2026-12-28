@@ -1,0 +1,571 @@
+{
+ "slug": "goa-trance",
+ "title": "Goa trance",
+ "section": "styles",
+ "summary": "Psychedelic trance in the manner of the 1990s: a few synth voices for the whole track, a droning bass, and melodies that gain notes and layers for minutes on end. It moves by notes, not by cuts and effects.",
+ "choose": "When you have a melody that can grow for several minutes and like long arcs. If your material is single strange hits and a hard low end, take full-on-psytrance. If you want one huge rest with chords and an anthem after it, take uplifting-trance. If you have no tune, take forest-and-night-psytrance.",
+ "why": "The listener learns a bare line first. Each added note answers something already known, so the track seems to climb by itself. The kick almost never stops, so small falls in energy make the next rise audible without breaking the spell.",
+ "layouts": [
+  {
+   "name": "One melody grown over nine minutes",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: write the full melody first, place its thinner copies before it, keep the kick on when energy falls, and let only the bass leave. Number of stages, bars and tempo are ours. Lengths in seconds: 32 bars are 54 s.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 32,
+     "energy": 2,
+     "does": "Bars 1 to 32. Choir pad cut into a rhythm by a volume gate, slow sweeps, two or three notes of the melody in echo."
+    },
+    {
+     "name": "Stage 1",
+     "bars": 32,
+     "energy": 4,
+     "does": "Bars 33 to 64. Kick and droning bass. The line is only its root notes in pairs, short and dark."
+    },
+    {
+     "name": "Stage 2",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 65 to 96. Every second pair becomes a higher note. Offbeat hat."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 97 to 104. Kick on all four beats goes on, percussion thins. The filter of the line opens."
+    },
+    {
+     "name": "Stage 3",
+     "bars": 40,
+     "energy": 6,
+     "does": "Bars 105 to 144. Bass back. Two more notes, a wider climb, clap. An acid line enters low in level at bar 129."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 145 to 152. A fill with uneven accents stops the push, then only kick and line."
+    },
+    {
+     "name": "Stage 4",
+     "bars": 40,
+     "energy": 7,
+     "does": "Bars 153 to 192. Most notes there. Acid line answers in the gaps."
+    },
+    {
+     "name": "Long dip",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 193 to 208. Bass and percussion out, kick on. Choir pad again, line high-passed and thin."
+    },
+    {
+     "name": "Full melody",
+     "bars": 48,
+     "energy": 9,
+     "does": "Bars 209 to 256. The pattern as first written, with the run down at its end. One bar roll before it."
+    },
+    {
+     "name": "Second line on top",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 257 to 296. A thin whining lead over the full pattern, gated in 14 steps so that it never falls the same way."
+    },
+    {
+     "name": "Draining",
+     "bars": 24,
+     "energy": 5,
+     "does": "Bars 297 to 320. Notes leave in reverse order, bass out for the last 8 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Droning bass",
+     "on": [
+      0,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      0,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      0,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Main melody",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Acid line",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Second lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Choir pad",
+     "on": [
+      3,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Three lifts and one true break",
+   "tempo": 144,
+   "basis": "estimate",
+   "text": "Taught as single pieces: bare kick and bass, a snare roll over the running beat into the entry of percussion and synths together, a mild break with the kick on, a roll of one bar into the stronger part. The whole form and the bars are ours. Wins on today's floors, which expect one real rest.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 1 to 24. Pads, voice, a slow filter sweep."
+    },
+    {
+     "name": "Kick and bass",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 25 to 48. Bare. In the last bar a snare roll in sixteenths gets louder while kick and bass run on."
+    },
+    {
+     "name": "Percussion and synths",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 49 to 80. Both enter together on beat 1. First version of the melody."
+    },
+    {
+     "name": "Mild break",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 81 to 88. Bass and percussion out, kick stays."
+    },
+    {
+     "name": "First lift",
+     "bars": 32,
+     "energy": 7,
+     "does": "Bars 89 to 120. Bass and percussion are built in again over 8 bars. Second version of the melody."
+    },
+    {
+     "name": "Second lift",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 121 to 152. Roll of one bar with extra kicks and no bass, then everything back. Second voice joins."
+    },
+    {
+     "name": "True break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 153 to 176. Kick out. Melody slow and high, wide echo."
+    },
+    {
+     "name": "Rise",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 177 to 192. Kick with cut lows, the melody's filter opens over all 16 bars."
+    },
+    {
+     "name": "Third lift",
+     "bars": 48,
+     "energy": 10,
+     "does": "Bars 193 to 240. Full melody and second voice, percussion at its richest."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 241 to 248. Last mild break."
+    },
+    {
+     "name": "Last pass",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 249 to 280. Full melody with other filter and echo movement."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 281 to 296. Kick, bass and the first root notes."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      3,
+      3,
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Droning bass",
+     "on": [
+      0,
+      3,
+      0,
+      2,
+      3,
+      3,
+      0,
+      0,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      3,
+      3,
+      0,
+      0,
+      3,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Main melody",
+     "on": [
+      1,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Second voice",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pad and voice",
+     "on": [
+      3,
+      1,
+      0,
+      1,
+      0,
+      0,
+      3,
+      2,
+      1,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready, at 138 to 146 in a minor key: kick, a bass that plays the root in straight sixteenths and rings on, hats, and 3 or 4 melodic synths. No more. Mute all single effect hits.",
+  "Write the full melody first, 2 to 4 bars of sixteenths. A sound pattern: root twice, a higher pair, root pair, the next higher pair, up to the octave, then a short run down at the end.",
+  "Make 4 copies, each with fewer notes than the last. The thinnest holds only root pairs. Number them.",
+  "Lay the copies along the timeline in reverse, thinnest first, 32 to 40 bars each, the full one from about 5 minutes.",
+  "Between the stages take the bass out for 8 bars, once for 16. Leave the kick on. Build the bass and percussion in again.",
+  "Join stages with one bar: bass out, extra kicks in eighths, then sixteenths, percussion running on. Or a snare roll that gets louder over kick and bass.",
+  "Move each line slowly: filter over 16 to 32 bars, echo amount, decay of the notes. Change the treatment, not the sound.",
+  "Bring the second lead after the full melody has been heard for 32 to 48 bars. Then drain the track by taking notes away.",
+  "Test: mute all one-off effects. The track must still go forward by its patterns."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "140 to 145",
+   "range": "134 to 150",
+   "below": "sounds like slow trance",
+   "above": "melody turns to buzz",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Melodic voices in the whole track",
+   "sweet": "3 or 4, kept from start to end",
+   "range": "2 to 6",
+   "below": "needs very active lines",
+   "above": "a parade of sounds without growth",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stages of the melody",
+   "sweet": "4 or 5",
+   "range": "3 to 8",
+   "below": "jumps are heard",
+   "above": "steps too small to notice",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a stage",
+   "sweet": "32 to 40 bars (54 to 68 s at 142)",
+   "range": "16 to 64 bars",
+   "below": "no trance",
+   "above": "waiting",
+   "moves": "shorter for busy lines",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass out, kick on",
+   "sweet": "8 bars (13.5 s at 142), once 16",
+   "range": "4 to 24 bars",
+   "below": "only a fill",
+   "above": "the push is gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Joining roll",
+   "sweet": "1 bar",
+   "range": "2 beats to 4 bars",
+   "below": "slips by",
+   "above": "sounds like a build of another style",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Gate against the bar",
+   "sweet": "a count that does not divide evenly into 16, such as 14",
+   "range": "5 to 30 steps",
+   "below": "very short loops sound nervous",
+   "above": "shift is not heard",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Chance on filter or decay",
+   "sweet": "about 10% of the range, new every eighth",
+   "range": "2 to 25%",
+   "below": "mechanical",
+   "above": "melody gets lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Places with no kick",
+   "sweet": "0 or 1",
+   "range": "0 to 2",
+   "below": "endless rise, fine here",
+   "above": "turns into a trance anthem form",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "8 to 9 minutes (284 to 320 bars at 142)",
+   "range": "6 to 11 minutes",
+   "below": "melody has no time to grow",
+   "above": "needs a second theme",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Jump from minute 2 to minute 6: it is the same line, but much richer.",
+  "The kick has stopped once at most, yet you can name three places where the track took a breath.",
+  "Without any effects the patterns still go somewhere."
+ ],
+ "faults": [
+  {
+   "hear": "Start and stop at every border",
+   "cause": "percussion is muted for each roll",
+   "fix": "let it run through. Take it out only where you want to slow down"
+  },
+  {
+   "hear": "Many events, no growth",
+   "cause": "a new sound for every idea",
+   "fix": "ask whether one of the voices you have can play it, see one-palette"
+  },
+  {
+   "hear": "The drop after a roll is smaller than the roll",
+   "cause": "extra kicks lie on top of the bass",
+   "fix": "bass out under the roll, roll 1 to 3 dB below the kick"
+  },
+  {
+   "hear": "Static line covered with cuts",
+   "cause": "editing hides a weak idea",
+   "fix": "add notes, move the filter, take the edits out"
+  },
+  {
+   "hear": "Rise that is no longer felt",
+   "cause": "never any fall",
+   "fix": "8 bars without bass"
+  },
+  {
+   "hear": "Low end fights the melody",
+   "cause": "bass written as in modern psytrance, short and in front",
+   "fix": "let bass drone and sit lower, high-pass the lead"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bass follows the lead",
+   "change": "Copy the note pattern of the lead to the bass. Both push together. Quick, and wins for one or two stages. Flat bass elsewhere."
+  },
+  {
+   "name": "Punchier bass",
+   "change": "Short separate notes as in today's psytrance, melody form kept. Wins in a set with modern tracks."
+  },
+  {
+   "name": "Fixed notes, moving colour",
+   "change": "A line such as root, fifth, root, third, root, fifth, second. Notes stay, the filter jumps by chance: chaotic but in tune. Print a version that fades in through a filter, one in echo, and a roll of 16 uneven repeats as a way in."
+  },
+  {
+   "name": "Played by hand",
+   "change": "Lines that twist off the grid: draw or play bends that snap to the scale, record several takes, keep the best."
+  },
+  {
+   "name": "Limited room",
+   "change": "A template with the few synths one could have owned then, sequencer only, no audio cutting. Good training for tracks full of events and poor in growth, see templates."
+  }
+ ],
+ "notes": [
+  "Melody and arrangement carry the style, kick and bass stand further back than today. A soft, round kick with chest is right here.",
+  "Plain sounds are enough: a saw, a little distortion, a filter, echo. The writing makes the lead.",
+  "A step count that does not divide into 16 plus small changes of decay keeps a pattern moving without new notes, see odd-lengths.",
+  "Speed up the filter's wobble by hand into a join, keep a second filter only for long sweeps.",
+  "Pattern clips that you switch on and off help against thinking in one line, see live-set-from-loops.",
+  "Extra kicks and gaps belong to the style too. The order of force is groove, a little less, groove."
+ ],
+ "related": [
+  "melody-development",
+  "build-from-the-peak",
+  "odd-lengths",
+  "one-palette",
+  "short-breaks",
+  "automation-over-sections",
+  "uplifting-trance",
+  "full-on-psytrance"
+ ],
+ "terms": [
+  "goa",
+  "goa trance",
+  "90s psytrance",
+  "acid line",
+  "evolving melody",
+  "never-ending build",
+  "old school psytrance"
+ ]
+}

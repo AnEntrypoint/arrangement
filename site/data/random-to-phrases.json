@@ -1,0 +1,399 @@
+{
+ "slug": "random-to-phrases",
+ "title": "From random to phrases",
+ "section": "motion",
+ "summary": "How to use chance as a source of ideas and turn what it gives into fixed phrases, fills and layers.",
+ "choose": "When you need material fast, when a one-note part is dull, or for fills, glitch breaks, odd percussion and ornaments. Not for the kick, the main snare or the bass, and not for the main hook unless you freeze it. If a written part needs only small changes, see variation-over-bars and two-versions-of-a-part.",
+ "why": "Pure chance gives the ear nothing to hold on to, and an exact loop tells it everything at once. A few fixed points with a little movement around them stay known and alive. A random phrase that is repeated is heard as composed.",
+ "layouts": [
+  {
+   "name": "One random take becomes a 32-bar part",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: record long, keep the best bars, sort them into a calm and a busy phrase, place them sparsely against the other parts and keep the wildest for the end. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Calm phrase",
+     "bars": 8,
+     "energy": 5,
+     "does": "A kept piece of 2 bars in bars 1 and 2, silence in bars 3 and 4, the same piece in bars 5 and 6, silence again."
+    },
+    {
+     "name": "Calm, one change",
+     "bars": 8,
+     "energy": 6,
+     "does": "Same placing. In the second copy two hits are swapped for others from the take."
+    },
+    {
+     "name": "Busy phrase",
+     "bars": 8,
+     "energy": 7,
+     "does": "A denser piece of 2 bars, four times. The fourth has a few slices shifted."
+    },
+    {
+     "name": "Written line only",
+     "bars": 4,
+     "energy": 5,
+     "does": "The random part rests. Another synth answers."
+    },
+    {
+     "name": "Wild end",
+     "bars": 4,
+     "energy": 8,
+     "does": "Two bars of the busy phrase, one bar of the most restless cuts, one bar with only their echo."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kept calm piece",
+     "on": [
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Kept busy piece",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Written line",
+     "on": [
+      2,
+      2,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Kick, snare, bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Echo and room",
+     "on": [
+      1,
+      1,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Root, chance, root",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: some time on the root, then let chance in, then back, with one control for the amount. The bars are ours.",
+   "sections": [
+    {
+     "name": "Root",
+     "bars": 2,
+     "energy": 5,
+     "does": "Fixed rhythm on the root note."
+    },
+    {
+     "name": "Chance opens",
+     "bars": 2,
+     "energy": 6,
+     "does": "The control lets three allowed notes in on the steps between the main ones."
+    },
+    {
+     "name": "Root",
+     "bars": 2,
+     "energy": 5,
+     "does": "Control back to zero."
+    },
+    {
+     "name": "Chance wide open",
+     "bars": 1,
+     "energy": 8,
+     "does": "Allowed notes also jump an octave up or down."
+    },
+    {
+     "name": "Written end",
+     "bars": 1,
+     "energy": 7,
+     "does": "A fixed run that leads into beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Main notes",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Chance notes",
+     "on": [
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: kick, snare and bass that hold alone, and the key. Put them on tracks that no random setting can reach.",
+  "Choose one thing for chance: order of notes, gaps, slices, length, tone. Fix the rest. Fixed rhythm with free notes already gives a hook.",
+  "Set limits before you start. Allow only 2 to 4 notes, best those of the minor chord, within about an octave. Set the fewest and most steps that may play.",
+  "Tie every random source to the clock, new values on sixteenths or quarters. For a loose feel keep a little lateness, not a free clock.",
+  "Turn echo and reverb off so that no tails get cut later. Record for a few minutes with kick and bass running and turn the controls while it records.",
+  "Move the take out of the way, to the end of the project or to a muted track. Loop bar after bar and mark the 1, 2 or 4 bars that groove.",
+  "Repeat the best piece. Mute weak hits and what covers the main snare or kick, correct single notes, add short fades at every cut.",
+  "Sort the pieces into a calm and a busy phrase. Place them in gaps of the other parts, with as much rest as sound.",
+  "Put echo and reverb back on. Keep the leftover take for fills and for a later section."
+ ],
+ "settings": [
+  {
+   "name": "Length of the raw take",
+   "sweet": "a few minutes, say 3 to 5",
+   "range": "1 to 15 minutes",
+   "below": "no choice",
+   "above": "nobody listens through it",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Length of the piece you repeat",
+   "sweet": "1, 2 or 4 bars (1.7 to 6.8 s at 142)",
+   "range": "1 beat to 8 bars",
+   "below": "heard as a stutter",
+   "above": "still sounds random",
+   "moves": "shorter for hats, longer for pads",
+   "basis": "several"
+  },
+  {
+   "name": "Notes that chance may choose from",
+   "sweet": "2 to 4, for example root, third, fifth",
+   "range": "1 to 7",
+   "below": "one pitch, needs movement of tone",
+   "above": "wanders, passing notes everywhere",
+   "moves": "dark forest styles may leave pitch free",
+   "basis": "several"
+  },
+  {
+   "name": "Pitch range",
+   "sweet": "about 1 octave, widened later by ear",
+   "range": "a fifth to 3 octaves",
+   "below": "flat",
+   "above": "leaps out of its register",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rate of new values",
+   "sweet": "1/16 for notes and tone, 1/4 for slow holds",
+   "range": "1/32 to 1 bar",
+   "below": "a buzz",
+   "above": "a slow drift, not a rhythm",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Chance of the notes between",
+   "sweet": "main notes 100 percent, others 20 to 50",
+   "range": "others 5 to 75 percent",
+   "below": "extras seem like mistakes",
+   "above": "main line is buried",
+   "moves": "about 70 for every hit of a repeated chord stack",
+   "basis": "several"
+  },
+  {
+   "name": "New pattern while searching",
+   "sweet": "every 2 to 8 bars",
+   "range": "1 to 16 bars",
+   "below": "no time to hear it",
+   "above": "search takes too long",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest between two voices that share one random source",
+   "sweet": "40 percent: one plays above 70, the other below 30",
+   "range": "20 to 60 percent",
+   "below": "mechanical, no gap",
+   "above": "the talk breaks off",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Looseness after snapping hits to 1/32",
+   "sweet": "about a fifth of the original deviation kept",
+   "range": "0 to half",
+   "below": "stiff",
+   "above": "not heard as rhythm",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can sing or tap the kept piece after its third pass.",
+  "Mute the part and the groove still stands.",
+  "The project plays the same way tomorrow."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like an accident",
+   "cause": "random source runs free of the tempo",
+   "fix": "clock it, or put a sixteenth gate behind it"
+  },
+  {
+   "hear": "Never becomes a groove",
+   "cause": "it never repeats",
+   "fix": "print, find the best 1 to 4 bars and loop them"
+  },
+  {
+   "hear": "Notes wander without a centre",
+   "cause": "all scale notes have an equal chance",
+   "fix": "keep root, third and fifth, or give root and one colour note a high chance and the rest a low one"
+  },
+  {
+   "hear": "Good take is gone after reopening",
+   "cause": "many random devices do not store their state",
+   "fix": "print to audio or notes as soon as you like it"
+  },
+  {
+   "hear": "Tails are cut off at edits",
+   "cause": "echo and reverb were recorded",
+   "fix": "record dry, effects after the edit"
+  },
+  {
+   "hear": "Restless all through the track",
+   "cause": "a generator runs from start to end",
+   "fix": "use placed pieces, and let the wild version appear only at phrase ends"
+  },
+  {
+   "hear": "Dull although it is random",
+   "cause": "narrow range or tiny steps",
+   "fix": "widen the values: groove needs some big jumps"
+  },
+  {
+   "hear": "Nothing left after a few tries",
+   "cause": "random mutes were added up",
+   "fix": "restore all notes before each new try"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Search, then lock",
+   "change": "A generator that repeats a loop and rewrites each step with a set chance. Chance up to search, zero to lock, 5 to 10 percent (ours) for a loop that slowly evolves. Then try the loop shorter, longer or started later. Change pitch, rhythm and accents each on their own, so that a good rhythm can stay."
+  },
+  {
+   "name": "Straight sixteenths, then dice",
+   "change": "Fill the bar with one note. Roll in turn: velocity, mutes, scale notes, octave jumps. Repeat until a phrase works, then edit. How many to mute stands on density-and-note-length."
+  },
+  {
+   "name": "Keep a sparse rhythm, rest to the root",
+   "change": "Random scale notes on all steps. Keep them only on steps such as 1, 4 and 6 (note, two empty, note, one empty, and so on) and set all others to the root. Move whole sections by scale steps for the changes. Downward sounds darker than up."
+  },
+  {
+   "name": "Chance between written cells",
+   "change": "Prepare one-beat or two-beat cells in key, for example one rising and one falling, and let chance pick a new one on each beat. Every four beats is less lively. Record minutes, choose the bars that groove. Wins for bass ideas and arpeggios."
+  },
+  {
+   "name": "Fixed pattern and chaos on one knob",
+   "change": "Feed the same target from a drawn pattern and from a random source and crossfade. Pattern most of the time, chaos at phrase ends. A drawn shape is heard as a phrase, so use it for fills that return."
+  },
+  {
+   "name": "Two voices from one source",
+   "change": "High values play sound A, low values sound B. They can never collide and answer each other. Shift the border and one of them talks more. See call-and-response. Two separate chances of 30 to 40 percent also throw a line back and forth, but sometimes both play or both rest."
+  },
+  {
+   "name": "Built from the track itself",
+   "change": "Feed the kick and bass loop, percussion and main synth into a loop scrambler, record a long take while turning controls, keep about 2 bars for a break and switch the tool off. It fits because it is cut from the track."
+  },
+  {
+   "name": "Build from a tiny random cell",
+   "change": "Randomise the tone of 3 notes and loop them. Lower the middle of the values a little on each repeat, copy the passage lower again, then reverse it to climb back while the spread grows."
+  },
+  {
+   "name": "Same notes, other order",
+   "change": "Two or three instruments read the same 16 notes in another order, speed and chance. Always in key. Change the path for a variation, not the notes."
+  },
+  {
+   "name": "Free time or grid",
+   "change": "Put the randomness of the clock itself on one control. At zero it plays random notes in tempo, at full it floats. The same sound serves groove and beatless break."
+  },
+  {
+   "name": "One held note as a whole bed",
+   "change": "Two voices from one random source, a written two-bar lead and a pad, all fed by one held key. Arrange by removing layers. See one-sound-many-roles."
+  }
+ ],
+ "notes": [
+  "One random value held for each note makes tone or decay follow the rhythm, so even a single pitch stays alive. Short notes suit it best, squelches with their own sweep want longer ones. Keep the depth small enough that all hits stay one family.",
+  "One clock tied to the tempo and one free give surprise that still belongs to the beat. For more groove set them to two and four times one rate.",
+  "Pair chance with something that repeats every bar, such as a decay pattern or a sweep of tone. The ear holds the repeating half and accepts the rest.",
+  "Reduce the pitch range first, then snap to the scale. A second chance of an octave up, none or down spreads the register without wrong notes.",
+  "Unsnapped pitch sounds eerie, a choice for dark styles and beatless parts. A minor pentatonic is the fastest way to a tune. Wild bends need only notes that surely fit: in Phrygian root, flat second, flat third, flat sixth and flat seventh.",
+  "Open the allowed notes over the track: first octaves, later the fifth and third. A new set moves the harmony, and one held key can shift the whole pattern.",
+  "One random melody in several layers with other tone and length, its rhythm also driving noise hits, ties a part together.",
+  "If a device renews each row on its own, let kick and snare stay and renew the groove rows least often. Bring in a chance layer by raising its chance from zero.",
+  "Percussion: trigger about 6 similar closed hats in random order (a fixed cycle of 4 can be heard as a pattern), or play random slices of a drum loop in sixteenths, lows cut near 250 Hz. For more order put one rhythm on one slice, mute some notes, move a few to other slices.",
+  "Chance works better between two drums than between a drum and nothing.",
+  "Loops read from random spots, without slicing, give offbeat grooves nobody would plan. A firm kick and snare must run under them.",
+  "Gate a pad after its reverb: steps at 100 percent make the rhythm, others at lower chance add hits.",
+  "Repeaters: give musical lengths a high chance and very fast ones a low one.",
+  "As chance thins a line, raise its echo. Many notes need less.",
+  "Use the simple take as the main version, the complicated one for flourishes later. Two or three good loops, each printed once stepped and once gliding, are enough to alternate through a section, and one can serve as a looped effect.",
+  "Acid and psychedelic lines need only a small repeating random loop. Pieces that live on chord changes need a plan, see chords-over-a-track.",
+  "Random pitch gives drum fills in bass music and creeping lines in forest styles."
+ ],
+ "related": [
+  "variation-over-bars",
+  "density-and-note-length",
+  "odd-lengths",
+  "print-and-cut",
+  "fills",
+  "call-and-response",
+  "bank-of-variations",
+  "effect-sequences"
+ ],
+ "terms": [
+  "random",
+  "chance",
+  "probability",
+  "generative",
+  "sample and hold",
+  "scale quantiser",
+  "happy accident",
+  "freeze",
+  "record and cut",
+  "glitch percussion",
+  "random arpeggio"
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "slug": "synthwave",
+ "title": "Synthwave",
+ "section": "styles",
+ "summary": "Mid-tempo instrumental or song music with the colours of 1980s machines: steady drums with a big snare, a pulsing bass, wide chords and a singing lead. Its form is close to a pop song.",
+ "choose": "Take this when a tune and chords should lead and the beat only drives. For a floor that needs long mixable stretches take techno or progressive-psytrance, for the same colours without drums take ambient or trailer-and-score.",
+ "why": "The chords are plain and repeat often, so the listener feels at home after 20 seconds. Colour and size then do the work: a very wide pad against a section with three parts. The steady pulse keeps the feeling of driving while the parts above it change.",
+ "layouts": [
+  {
+   "name": "Instrumental night drive",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Taught: a section in the middle where almost all is cut and only bass, percussion and one pad-like synth go on, and one large chord part played by four sounds. The rest of the plan is ordinary for the style and ours. At 100, 8 bars last 19 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 8,
+     "energy": 2,
+     "does": "Pad and slow arpeggio (chord notes one after another), a filtered pulse."
+    },
+    {
+     "name": "Pulse",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bass in even eighths, kick, then the big snare from bar 9 of this block."
+    },
+    {
+     "name": "Theme A",
+     "bars": 16,
+     "energy": 6,
+     "does": "Lead one with a tune of 4 bars, played four times, the last one turned."
+    },
+    {
+     "name": "Theme B",
+     "bars": 16,
+     "energy": 8,
+     "does": "The four-sound pad opens fully, lead two higher and longer."
+    },
+    {
+     "name": "Stripped",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bass, percussion and one soft synth only."
+    },
+    {
+     "name": "Theme A again",
+     "bars": 16,
+     "energy": 7,
+     "does": "Lead one with an answer or a second voice a third above."
+    },
+    {
+     "name": "Rest and build",
+     "bars": 8,
+     "energy": 3,
+     "does": "No drums for 4 bars, then toms and a snare roll."
+    },
+    {
+     "name": "Theme B, largest",
+     "bars": 16,
+     "energy": 10,
+     "does": "All, a counter line, perhaps a solo over the second half."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Lead out, then chords, bass and drums run into a fade or stop."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and snare",
+     "on": [
+      0,
+      2,
+      3,
+      3,
+      2,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Pulse bass",
+     "on": [
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Big pad, four sounds",
+     "on": [
+      2,
+      1,
+      1,
+      3,
+      1,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      2,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Lead one",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Lead two",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Song with a voice",
+   "tempo": 110,
+   "basis": "estimate",
+   "text": "Wholly our own judgement: a pop song form in the clothes of the style. A bar lasts 2.2 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 8,
+     "energy": 3,
+     "does": "The chorus tune on a synth, thin drums."
+    },
+    {
+     "name": "Verse one",
+     "bars": 16,
+     "energy": 5,
+     "does": "Voice, bass, drums, short chord hits."
+    },
+    {
+     "name": "Lift",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bass holds long notes, chords rise, tom fill in the last bar."
+    },
+    {
+     "name": "Chorus one",
+     "bars": 16,
+     "energy": 8,
+     "does": "Big pad, voice doubled, arpeggio."
+    },
+    {
+     "name": "Turn",
+     "bars": 4,
+     "energy": 5,
+     "does": "The intro tune once."
+    },
+    {
+     "name": "Verse two",
+     "bars": 16,
+     "energy": 5,
+     "does": "A new small answer after each line."
+    },
+    {
+     "name": "Lift",
+     "bars": 8,
+     "energy": 6,
+     "does": "As before."
+    },
+    {
+     "name": "Chorus two",
+     "bars": 16,
+     "energy": 9,
+     "does": "Plus a counter line."
+    },
+    {
+     "name": "Solo or stripped part",
+     "bars": 16,
+     "energy": 6,
+     "does": "8 bars with bass, percussion and one pad, then 8 bars of solo."
+    },
+    {
+     "name": "Last chorus",
+     "bars": 16,
+     "energy": 10,
+     "does": "Everything, possibly a whole tone higher."
+    },
+    {
+     "name": "Outro",
+     "bars": 8,
+     "energy": 3,
+     "does": "The intro tune and a long tail."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      1,
+      3,
+      2,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      3,
+      2,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Big pad",
+     "on": [
+      1,
+      0,
+      1,
+      3,
+      1,
+      0,
+      1,
+      3,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      2,
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Voice",
+     "on": [
+      0,
+      3,
+      3,
+      2,
+      0,
+      3,
+      3,
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Synth tune",
+     "on": [
+      3,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      2,
+      3,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: four chords in a minor key, one or two bars each, a drum kit with a long-tailed snare, a pulsing bass, one pad and one lead.",
+  "If the style is new to you, lay a finished piece beside your project and mark its sections in bars. Copy the plan, then change key, tune and many details. For a release move further away from it. See reference-tracks.",
+  "Write the chorus or theme B first. Put one chord part on four sounds: one deep and dark, one high and airy, two for the middle. All other parts can be single sounds.",
+  "Write a theme A that is smaller: shorter notes, about an octave lower, over the thin version of the chords.",
+  "Lay out blocks of 8 and 16 bars after the first layout. Theme B should sound first at 1:15 to 1:45 and once more, larger, near the end.",
+  "In the middle cut to bass, percussion and one soft synth for 8 bars. Listen there whether the bass is good enough, because nothing hides it.",
+  "Mark the end of each 8 bars with a tom or snare fill of 1 or 2 beats, a larger one before theme B.",
+  "Swap sounds while the track runs: take the notes of a part, step through other sounds, print the good one, go on. Compare with the old one at the end."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "90 to 112",
+   "range": "70 to 130",
+   "below": "ballad",
+   "above": "dance music in costume",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "3:45 to 5:00 (95 to 125 bars at 100)",
+   "range": "2:30 to 7:00",
+   "below": "one theme only",
+   "above": "needs a third part",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sounds on the big chord part",
+   "sweet": "4: one deep, one high, two in the middle",
+   "range": "2 to 6",
+   "below": "a single synth",
+   "above": "a carpet over drums and lead",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Parts in the stripped section",
+   "sweet": "3: bass, percussion, one pad",
+   "range": "2 to 4",
+   "below": "a break, not a groove",
+   "above": "no contrast",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the stripped section",
+   "sweet": "8 bars (19 s at 100)",
+   "range": "4 to 16 bars",
+   "below": "a hiccup",
+   "above": "the drive dies",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time per chord",
+   "sweet": "1 or 2 bars",
+   "range": "half a bar to 4 bars",
+   "below": "busy",
+   "above": "a drone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Themes",
+   "sweet": "2: a small and a large one",
+   "range": "1 to 3",
+   "below": "needs changing sounds",
+   "above": "a medley",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Passes of a 4 bar tune in a block",
+   "sweet": "4, the last one turned",
+   "range": "2 to 8",
+   "below": "not learned",
+   "above": "worn out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fill",
+   "sweet": "1 or 2 beats every 8 bars",
+   "range": "1 beat to 1 bar",
+   "below": "blocks glide by",
+   "above": "drum solo",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tune can be whistled after one listening.",
+  "The first full theme B feels twice as wide as what stood before it.",
+  "Bass and drums alone still make you want to drive on."
+ ],
+ "faults": [
+  {
+   "hear": "All sections equally large",
+   "cause": "the four-sound pad plays from the start",
+   "fix": "one of its sounds in verse and theme A, all four in theme B"
+  },
+  {
+   "hear": "It sounds like a copy",
+   "cause": "plan, chords and sounds all come from the model",
+   "fix": "keep only the plan, write a new tune, other key, other sounds"
+  },
+  {
+   "hear": "The middle sags",
+   "cause": "a full break with no pulse at mid-track",
+   "fix": "keep bass and percussion, take the rest"
+  },
+  {
+   "hear": "The stripped part sounds poor",
+   "cause": "the bass sound only worked in company",
+   "fix": "choose the bass in this section"
+  },
+  {
+   "hear": "You are stuck on one sound for hours",
+   "cause": "work in solo",
+   "fix": "change sounds with the track running, print and go on"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dark and fast",
+   "change": "115 to 130, bass in sixteenths, minor riff instead of a tune, stripped parts more often. Wins for action."
+  },
+  {
+   "name": "Slow and wide",
+   "change": "75 to 88, snare on beat 3, pad and lead only, few drums. Wins as closing piece."
+  },
+  {
+   "name": "Pads as chorus",
+   "change": "No lead in theme B, the chords alone become the event. Wins when the pad is the best sound of the track."
+  },
+  {
+   "name": "Stripped part as intro",
+   "change": "Copy the section with bass, percussion and pad to the front and to the end. The track can then be mixed in and out."
+  }
+ ],
+ "notes": [
+  "Only a few values on this page are taught. What is marked as our estimate is common practice in the style, so check it against two or three pieces you like.",
+  "More on the crossing into the stripped part: taking-away and crossing-the-edge."
+ ],
+ "related": [
+  "trailer-and-score",
+  "reference-tracks",
+  "layering-parts",
+  "contrast",
+  "hooks-and-themes",
+  "chords-over-a-track",
+  "taking-away",
+  "melody-development"
+ ],
+ "terms": [
+  "synthwave",
+  "retrowave",
+  "outrun",
+  "80s",
+  "eighties",
+  "retro synth",
+  "darksynth",
+  "synth pop"
+ ]
+}

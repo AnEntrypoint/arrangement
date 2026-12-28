@@ -1,0 +1,388 @@
+{
+ "slug": "echo-and-reverb-tails",
+ "title": "Echo and reverb tails as joins",
+ "section": "joins",
+ "summary": "The last sound of one part rings over the border into the next. It joins two parts that do not fit, gives a lead a graceful exit, and leads out of a break without any foreign sound.",
+ "choose": "When two good parts refuse to connect, when a lead must leave, when a hole of 1 to 4 bars needs a pulse. Over a dense new part keep it thin or end it at the border. It hides a jump in colour, not one in key or groove (see mode-changes). For echo and space inside a section see space-and-tails.",
+ "why": "The tail is made of what was just heard, so nothing new has to be explained, while the dry sound going away says that something ends. An echo in time keeps the pulse alive when the drums are gone.",
+ "layouts": [
+  {
+   "name": "A lead melts into the next part",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a fully wet copy of the lead fades in only near the end of the part, gets a little pulse from an echo, and stays as a thin wash over the new part. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Part A",
+     "bars": 8,
+     "energy": 7,
+     "does": "Lead dry or nearly dry. No wash yet, or there is no change to notice."
+    },
+    {
+     "name": "Melt",
+     "bars": 4,
+     "energy": 6,
+     "does": "Dry lead goes down, wet copy comes up, each with its own filter. In the last bar a little echo gives the wash a pulse."
+    },
+    {
+     "name": "Part B begins",
+     "bars": 4,
+     "energy": 7,
+     "does": "Wash alone from A: lower, lows and low mids out, dips on each kick."
+    },
+    {
+     "name": "Part B",
+     "bars": 8,
+     "energy": 8,
+     "does": "Wash gone within the first bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead, dry",
+     "on": [
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lead, wet copy",
+     "on": [
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Echo on the wash",
+     "on": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Parts of B",
+     "on": [
+      0,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Way out of a break",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: play the full progression, then only its first bit, let that echo with filter and feedback rising, then drop kick and bass. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Full progression",
+     "bars": 8,
+     "energy": 4,
+     "does": "Chords or theme complete."
+    },
+    {
+     "name": "First bit again",
+     "bars": 2,
+     "energy": 4,
+     "does": "Only its opening notes. Then the notes stop."
+    },
+    {
+     "name": "Echo",
+     "bars": 2,
+     "energy": 5,
+     "does": "Feedback (how much of the echo repeats) and filter rise. In the last beat feedback goes down."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "Kick and bass land. The echo has ended or is cut on the line."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Chords or theme",
+     "on": [
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the last bar of the old part, the first bars of the new one, an echo and a reverb on their own channels at 100 percent wet.",
+  "Pick one sound to carry over: the last word, the last note of the lead, one drum hit, or two beats of the whole rhythm.",
+  "Keep the way into the effect closed. Open it only for that last sound. Move this input and not the mix: closing an insert's mix cuts the tail, and opening it lets out old echoes.",
+  "Set the echo to a dotted quarter, feedback 80 to 90 percent for a tail of some bars.",
+  "Stop the notes of the source. If the tail does not die at the drop, check this first.",
+  "In the last bar before the new part lower the feedback, or render the tail and cut it exactly where silence should begin.",
+  "Render, turn down, take out lows and low mids. Over a busy part make it dip on every kick, or cut it at each kick with a short fade-in.",
+  "Listen to the first 4 bars of the new part with and without the tail. Keep it only if the kick stays as strong.",
+  "Close every feedback channel afterwards, or a hum stays under the track and ends up in the export."
+ ],
+ "settings": [
+  {
+   "name": "What goes into the echo",
+   "sweet": "one hit, one word or the last note",
+   "range": "a slice of a note to 1 bar",
+   "below": "nothing to repeat",
+   "above": "dry sound and repeats overlap and turn hollow",
+   "moves": "2 beats when it is the whole rhythm",
+   "basis": "several"
+  },
+  {
+   "name": "Echo time",
+   "sweet": "dotted quarter (0.62 s at 145)",
+   "range": "a sixteenth to half a bar",
+   "below": "a rattle",
+   "above": "single far calls",
+   "moves": "quarter for a straight exit, dotted eighth for busy lines",
+   "basis": "several"
+  },
+  {
+   "name": "Feedback of a long tail",
+   "sweet": "80 to 90 percent",
+   "range": "60 to 95 percent",
+   "below": "gone after 2 or 3 bars",
+   "above": "still there in the next section",
+   "moves": "see the first note",
+   "basis": "once"
+  },
+  {
+   "name": "Feedback to hold a wash for bars",
+   "sweet": "95 percent, a single burst at the end of the bar",
+   "range": "90 to 99 percent",
+   "below": "dies in the break",
+   "above": "at 100 it never ends and grows",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Ridden feedback",
+   "sweet": "a moment slightly over 100 percent, then back",
+   "range": "up to about 1 bar over",
+   "below": "polite tail",
+   "above": "runs away, needs a limiter (here at -6 dB)",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Mix of a voice throw",
+   "sweet": "about 50 percent",
+   "range": "30 to 100 percent",
+   "below": "words stay in front",
+   "above": "words are lost, which may be wanted",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Reverb that opens on a stab",
+   "sweet": "dry to 75 percent over 1 bar",
+   "range": "40 to 100 percent, 2 beats to 4 bars",
+   "below": "stays a stab",
+   "above": "all attack gone",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Where the wet copy enters",
+   "sweet": "the last 4 bars of the part",
+   "range": "last 1 to last 8 bars",
+   "below": "sounds like a switch",
+   "above": "there from the start, so no sign of an end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail over the new part",
+   "sweet": "2 to 4 bars, 12 dB under the lead",
+   "range": "0 to 16 bars",
+   "below": "hard edge",
+   "above": "cloud over the groove",
+   "moves": "long over open parts, none over a dense drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of the tail",
+   "sweet": "400 Hz",
+   "range": "200 Hz to 1 kHz",
+   "below": "mud under the bass",
+   "above": "only fizz",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The tail is air above the new part and never a cloud under the bass.",
+  "The old sound has ended before you ask where it went.",
+  "The last repeat is where you chose, not where the effect stopped."
+ ],
+ "faults": [
+  {
+   "hear": "Echo runs over the drop",
+   "cause": "feedback too high, or notes still playing",
+   "fix": "stop the notes, lower feedback in the last bar, or cut a render"
+  },
+  {
+   "hear": "Tail cut off suddenly",
+   "cause": "the mix or the output was closed",
+   "fix": "move the input, leave the return open"
+  },
+  {
+   "hear": "Old sounds appear when the reverb opens",
+   "cause": "its memory was filled all the time",
+   "fix": "reverb always 100 percent wet with a gain in front, opened only for the throw"
+  },
+  {
+   "hear": "Lead sounds hollow",
+   "cause": "the whole phrase went into the echo",
+   "fix": "only the last bar or note"
+  },
+  {
+   "hear": "Time stands still in the join",
+   "cause": "pure reverb has no pulse",
+   "fix": "add a little echo at the end of the chain"
+  },
+  {
+   "hear": "New part has lost its hit",
+   "cause": "tail too full",
+   "fix": "cut below 400 Hz, dip on the kick, lower it, or end it on the line"
+  },
+  {
+   "hear": "Wrong melody stays in the ear",
+   "cause": "crazy effects on the theme itself",
+   "fix": "use a copy of the channel for the effect and leave the theme clean"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Copy of the channel",
+   "change": "A second, fully wet copy with its own filters lets dry and wet move against each other or in waves. A send is lighter, but every move on the source changes what the reverb gets."
+  },
+  {
+   "name": "Lead dies in the drop",
+   "change": "Cut the lead on beat 1 of a bare drop. One short piece of it echoes for 4 to 8 bars while the feedback goes up near running away and back, two or three times. Frees the downbeat for kick and bass and still gives them air. See the first plan on filter-transitions."
+  },
+  {
+   "name": "One control swallows the lead",
+   "change": "Input down while echo and nearly endless reverb come up. On the one lead that must end, not on the lead group. Works on kick and bass too, or with a tape stop at the end."
+  },
+  {
+   "name": "Rhythm thrown into echo",
+   "change": "Render kick, bass and percussion, cut 2 beats with a small fade, into a ping-pong echo (left and right in turn) at a dotted quarter, repeats a little filtered. The pulse goes on without drums. Twice in one break, see filter-transitions."
+  },
+  {
+   "name": "Echo by cutting",
+   "change": "Copy a piece of audio every dotted eighth or dotted quarter, each copy darker and further left or right. No mush, every repeat is yours. For the last bars before a drop. Open the filter again next time and add hits, and the echo becomes a rhythm."
+  },
+  {
+   "name": "Fake echo by loop",
+   "change": "Full one-bar phrase, then only 6 sixteenths of it in a loop while a filter closes. Another sound answers in the hole, then the full lead returns."
+  },
+  {
+   "name": "Echo that speeds up",
+   "change": "Echo time gets shorter in a smooth curve, sent into more and more reverb until it is a pad. For breaks. Even echoes suit loops with drums."
+  },
+  {
+   "name": "Hold the last phrase",
+   "change": "Catch the end of a lead in a delay with a hold function, add reverb. It is the pad under the break or a change of key."
+  },
+  {
+   "name": "Stab that blooms",
+   "change": "The level of the stab falls while its reverb opens. Render one version that stops dead before a break and one that fades out."
+  },
+  {
+   "name": "Dub snare",
+   "change": "One snare into an echo just past the point where it feeds itself, plus a spring reverb. It grows into distortion. Render, cut, place it as a clip. One short acoustic chord works too, with a bend on the last note."
+  },
+  {
+   "name": "Unsynced voice throw",
+   "change": "Low end removed, first part of a phrase only, echo time free. Ride the feedback, then the time for pitch sweeps, in two passes. It is no longer heard as a voice. Keep the rest of the phrase for another drop."
+  },
+  {
+   "name": "Bridge between tempos",
+   "change": "From 140 to 85: running track into a synced echo with very high feedback, take the track out, let the tempo slide down, and start the new track on the slowed echoes."
+  },
+  {
+   "name": "Pluck to atmosphere",
+   "change": "Raise reverb slowly on a plucked cycle, for instance 6 notes against 4 beats, until only a cloud is left. Lower it for the way from intro to theme."
+  },
+  {
+   "name": "Wash out and back",
+   "change": "A transition may return to the same loop: reverb or low-pass with dirt takes it away and brings it back. A bridge without new material."
+  }
+ ],
+ "notes": [
+  "How long echoes last until they are 40 dB down, worked out for a dotted quarter at 145: feedback 60 percent about 3.5 bars, 85 percent about 10.5, 90 percent about 16.5, 95 percent about 34. Real units differ a little.",
+  "Do it at every join and in both directions, and some air of the last part is always there. Sections then belong to one place without a separate pad.",
+  "Put the amount of reverb on a control: dry and near for lines, washed for joins.",
+  "Repeat the same throw at a later phrase end and it becomes a gesture of the track.",
+  "One long echo channel for every synth that leaves gives a common way of changing scenes.",
+  "Record the hand movement as a guide, redraw what does not fit, render. In the end return echo time to its synced value and feedback to zero.",
+  "Record lines dry, cut out the good phrases, then put the echo back. Cuts are clean and echoes run over the gaps.",
+  "When you mute a synth stop its notes and not its output, so the tail survives and it returns in time.",
+  "Reverb as a row of small, medium and large rooms with a gain in front of each acts like a send and is still part of a render.",
+  "The hats can feed the same reverb now and then for a splash. A drum-only break gains a thread from a melody fragment that echoes across it.",
+  "A long echo can hand over to a second synth that plays its pattern, see leads-over-a-track. A high-passed lead that echoes out is the cleanest exit of all."
+ ],
+ "related": [
+  "space-and-tails",
+  "crossing-the-edge",
+  "filter-transitions",
+  "reverse-lead-ins",
+  "leads-over-a-track",
+  "breakdowns",
+  "after-the-drop",
+  "gap-before-the-drop"
+ ],
+ "terms": [
+  "echo",
+  "delay",
+  "delay throw",
+  "reverb tail",
+  "wash",
+  "echo out",
+  "feedback",
+  "send",
+  "dub delay",
+  "ring out"
+ ]
+}

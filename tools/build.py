@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Checks site/data/*.json and writes the pages into site/. Run: python3 tools/build.py ; the output is committed."""
+import html, json, os, pathlib, re, sys
+ROOT = pathlib.Path(__file__).resolve().parent.parent / 'site'
+DATA = ROOT / 'data'
+MAP = json.loads((DATA / '_map.json').read_text())
+BASIS = {'several': 'taught in several lessons', 'once': 'taught once', 'estimate': 'our estimate'}
+WHERE = {s: sec for sec, slugs in MAP['pages'].items() for s in slugs}
+SECT = {x: y for x, y, _ in MAP['sections']}
+MUST = ['slug', 'title', 'section', 'summary', 'choose', 'why', 'steps', 'settings', 'right', 'faults', 'related', 'terms']
+LEVEL = ['silent', 'hint', 'on', 'full']
+WORDS = os.environ.get('GUIDE_WORDS', '')
+BANNED = re.compile(pathlib.Path(WORDS).read_text().strip(), re.I) if WORDS and pathlib.Path(WORDS).is_file() else re.compile(r'https?://')
+e = lambda s: html.escape(str(s), quote=True)
+TITLES = {}
+SLUG = re.compile(r'(?<![\w-])(' + '|'.join(sorted((s for s in WHERE if '-' in s), key=len, reverse=True)) + r')(?![\w-])')
+
+ONE = re.compile(r'(\b[Ss]ee (?:also )?)(' + '|'.join(s for s in WHERE if '-' not in s) + r')(?= (?:for|page)|[.;:)]|$)')
+
+def t(s):
+    """Prose: a slug named in it becomes a link with the page's title."""
+    def link(m):
+        name = TITLES.get(m.group(1))
+        return f'<a href="../{WHERE[m.group(1)]}/{m.group(1)}.html">{e(name)}</a>' if name else m.group(1).replace('-', ' ')
+    return ONE.sub(lambda m: m.group(1) + link(re.match('(.*)', m.group(2))), SLUG.sub(link, e(s)))
+
+def clock(bars, tempo):
+    s = round(bars * 240 / tempo)
+    return f'{s // 60}:{s % 60:02d}'
+
+def load():
+    pages, bad = {}, []
+    for f in sorted(DATA.glob('[!_]*.json')):
+        if f.name == 'index.json': continue
+        try: p = json.loads(f.read_text())
+        except Exception as x: bad.append(f'{f.name}: {x}'); continue
+        say = lambda t: bad.append(f'{f.name}: {t}')
+        for k in MUST:
+            if not p.get(k): say(f'{k} is missing or empty')
+        if p.get('slug') != f.stem: say('slug is not the file name')
+        if WHERE.get(f.stem) != p.get('section'): say('not in _map.json under its section')
+        for s in p.get('settings', []):
+            for k in ('name', 'sweet', 'range', 'below', 'above', 'basis'):
+                if not s.get(k): say(f'setting {s.get("name")}: {k} is missing')
+            if s.get('basis') not in BASIS: say(f'setting {s.get("name")}: basis {s.get("basis")}')
+        for l in p.get('layouts', []):
+            n = len(l.get('sections', []))
+            if l.get('basis') not in BASIS or not l.get('tempo') or not l.get('name') or not l.get('text'): say(f'layout {l.get("name")}: name, tempo, basis or text is missing')
+            if not 3 <= n <= 14: say(f'layout {l.get("name")}: {n} sections')
+            for s in l.get('sections', []):
+                if not all(s.get(k) for k in ('name', 'bars', 'energy', 'does')) or not 1 <= s['energy'] <= 10: say(f'layout {l.get("name")}: section {s.get("name")} is not complete')
+            for q in l.get('parts', []):
+                if len(q['on']) != n or any(v not in (0, 1, 2, 3) for v in q['on']): say(f'layout {l.get("name")}: part {q["name"]} needs {n} values of 0 to 3')
+        if p.get('section') == 'styles' and not p.get('layouts'): say('a style page needs a layout')
+        for r in p.get('related', []):
+            if r not in WHERE: say(f'related {r} is no page')
+        for m in BANNED.finditer(json.dumps(p, ensure_ascii=False)): say(f'word not wanted: {m.group(0)}')
+        pages[f.stem] = p
+    return pages, bad
+
+def shell(title, body, up, desc='', script=False):
+    nav = ''.join(f'<a href="{up}index.html#{s}">{e(n)}</a>' for s, n, _ in MAP['sections'])
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{up}icon.svg">
+<link rel="stylesheet" href="{up}style.css">
+</head>
+<body>
+<header><a class="home" href="{up}index.html">arrangement</a><nav>{nav}</nav></header>
+<main>
+{body}
+</main>
+<footer>A working guide to arranging tracks. Values are what we expect to hold; each one is marked with what it rests on.</footer>
+{f'<script type="module" src="{up}main.js"></script>' if script else ''}
+</body>
+</html>
+'''
+
+def listed(items, tag='ul'): return f'<{tag}>' + ''.join(f'<li>{t(i)}</li>' for i in items) + f'</{tag}>'
+def basis(b): return f'<span class="b {b}" title="{BASIS[b]}">{b}</span>'
+
+def chart(l):
+    sec, tempo, at, starts = l['sections'], l['tempo'], 0, []
+    for s in sec: starts.append(at); at += s['bars']
+    low = at / 22
+    cols = ' '.join(f'{max(s["bars"], low):.2f}fr' for s in sec)
+    out = [f'<figure class="lay"><figcaption><b>{e(l["name"])}</b> {basis(l["basis"])}<br>{t(l["text"])} <span class="dim">{at:g} bars at {tempo:g} beats a minute, {clock(at, tempo)}.</span></figcaption>']
+    out.append(f'<div class="wide"><table class="time" style="--cols:{cols}"><thead><tr><th scope="col">Part</th>' + ''.join(f'<th scope="col"><b>{e(s["name"])}</b><span>{s["bars"]:g} bars</span><span>{clock(a, tempo)}</span></th>' for s, a in zip(sec, starts)) + '</tr></thead><tbody>')
+    out.append('<tr class="en"><th scope="row">Energy</th>' + ''.join(f'<td><i style="height:{s["energy"] * 10}%"></i><span>{s["energy"]}</span></td>' for s in sec) + '</tr>')
+    for q in l.get('parts', []):
+        out.append(f'<tr><th scope="row">{e(q["name"])}</th>' + ''.join(f'<td class="l{v}"><span>{LEVEL[v] if v else ""}</span></td>' for v in q['on']) + '</tr>')
+    out.append('</tbody></table></div><ol class="does">' + ''.join(f'<li><b>{e(s["name"])}</b>, {s["bars"]:g} bars from {clock(a, tempo)}: {t(s["does"])}</li>' for s, a in zip(sec, starts)) + '</ol></figure>')
+    return ''.join(out)
+
+def page(p, pages):
+    b = [f'<p class="crumb"><a href="../index.html#{p["section"]}">{e(SECT[p["section"]])}</a></p>', f'<h1>{e(p["title"])}</h1>', f'<p class="lead">{e(p["summary"])}</p>', f'<h2 id="choose">When to use it</h2><p>{t(p["choose"])}</p>']
+    lay = f'<h2 id="layout">{"Worked layouts" if len(p.get("layouts", [])) > 1 else "Worked layout"}</h2>' + ''.join(chart(l) for l in p['layouts']) if p.get('layouts') else ''
+    if p['section'] == 'styles': b.append(lay)
+    b.append(f'<h2 id="steps">Do it</h2>{listed(p["steps"], "ol")}')
+    if p['section'] != 'styles': b.append(lay)
+    b.append('<h2 id="settings">Sweet spots and ranges</h2><div class="wide"><table class="set"><thead><tr><th>What</th><th>Sweet spot</th><th>Furthest usable</th><th>Below that</th><th>Past that</th><th>Moves with</th><th>Basis</th></tr></thead><tbody>')
+    for s in p['settings']:
+        b.append(f'<tr><th scope="row">{e(s["name"])}</th><td class="sweet">{t(s["sweet"])}</td><td>{t(s["range"])}</td><td>{t(s["below"])}</td><td>{t(s["above"])}</td><td>{t(s.get("moves") or "")}</td><td>{basis(s["basis"])}</td></tr>')
+    b.append(f'</tbody></table></div><h2 id="why">Why it works</h2><p>{t(p["why"])}</p><h2 id="right">How to tell it is right</h2>{listed(p["right"])}')
+    b.append('<h2 id="faults">Faults and fixes</h2><div class="wide"><table class="set"><thead><tr><th>You hear</th><th>Cause</th><th>Fix</th></tr></thead><tbody>' + ''.join(f'<tr><td>{t(f["hear"])}</td><td>{t(f["cause"])}</td><td>{t(f["fix"])}</td></tr>' for f in p['faults']) + '</tbody></table></div>')
+    if p.get('variants'): b.append('<h2 id="variants">Other ways</h2><dl>' + ''.join(f'<dt>{e(v["name"])}</dt><dd>{t(v["change"])}</dd>' for v in p['variants']) + '</dl>')
+    if p.get('notes'): b.append(f'<h2 id="notes">Further notes</h2>{listed(p["notes"])}')
+    rel = [r for r in p['related'] if r in pages and r != p['slug']]
+    if rel: b.append('<h2 id="related">Related</h2><p class="rel">' + ' '.join(f'<a href="../{WHERE[r]}/{r}.html">{e(pages[r]["title"])}</a>' for r in rel) + '</p>')
+    b.append(f'<p class="raw"><a href="../data/{p["slug"]}.json">This page as JSON</a></p>')
+    return shell(p['title'] + ' | arrangement', '\n'.join(b), '../', p['summary'])
+
+def main():
+    pages, bad = load()
+    TITLES.update({k: p['title'] for k, p in pages.items()})
+    for b in bad: print('FAIL', b)
+    if '--check' in sys.argv: sys.exit(bool(bad))
+    if bad and '--draft' not in sys.argv: sys.exit(1)
+    for sec in MAP['pages']:
+        d = ROOT / sec
+        for old in d.glob('*.html'): old.unlink()
+        if any(x in pages for x in MAP['pages'][sec]): d.mkdir(exist_ok=True)
+    for s, p in pages.items(): (ROOT / p['section'] / f'{s}.html').write_text(page(p, pages))
+    start = [(q, [s for s in l if s in pages]) for q, l in MAP.get('start', [])]
+    body = ['<h1>Arrangement</h1><p class="lead">How to turn sounds and loops into a finished track: what comes when, for how many bars, how far each choice can be pushed, and what goes wrong past the ends.</p>',
+            '<h2 id="start">Start from what you need</h2><dl class="start">' + ''.join(f'<dt>{e(q)}</dt><dd>' + ', '.join(f'<a href="{WHERE[s]}/{s}.html">{e(pages[s]["title"])}</a>' for s in l) + '</dd>' for q, l in start if l) + '</dl>' if any(l for _, l in start) else '',
+            '<p><label for="q">Find a section, technique or fault</label><input id="q" type="search" autocomplete="off" placeholder="breakdown, 16 bars, boring, outro"></p>',
+            '<p class="key">Each value says what it rests on: ' + ' '.join(f'{basis(k)} {v}.' for k, v in BASIS.items()) + ' It counts for the sweet spot. The furthest usable ends are our estimate.</p>']
+    index = []
+    for sec, title, what in MAP['sections']:
+        have = [s for s in MAP['pages'][sec] if s in pages]
+        if not have: continue
+        body.append(f'<section id="{sec}"><h2>{e(title)}</h2><p>{e(what)}</p><ul class="list">')
+        for s in have:
+            p = pages[s]
+            words = ' '.join([p['title'], p['summary'], ' '.join(p['terms']), ' '.join(x['name'] + ' ' + x['sweet'] for x in p['settings']), ' '.join(f['hear'] for f in p['faults'])]).lower()
+            body.append(f'<li data-w="{e(words)}"><a href="{sec}/{s}.html">{e(p["title"])}</a> <span>{e(p["summary"])}</span></li>')
+            index.append({'slug': s, 'title': p['title'], 'section': sec, 'page': f'{sec}/{s}.html', 'data': f'data/{s}.json', 'summary': p['summary'], 'layouts': len(p.get('layouts', [])), 'terms': p['terms']})
+        body.append('</ul></section>')
+    body.append('<p id="none" hidden>Nothing here holds all of these words. Try one word.</p><h2>For programs</h2><p><a href="data/index.json">data/index.json</a> lists every page with its search words, <a href="llms.txt">llms.txt</a> says how to read them, and each page has a JSON file of the same content.</p>')
+    (ROOT / 'index.html').write_text(shell('Arrangement', '\n'.join(body), '', 'How to turn loops into finished tracks: sections in bars, sweet spots, ranges, faults and worked layouts by style.', True))
+    (DATA / 'index.json').write_text(json.dumps({'basis': BASIS, 'pages': index}, ensure_ascii=False, indent=1) + '\n')
+    (ROOT / 'llms.txt').write_text('# arrangement\n\nGuide to arranging tracks. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.\nIn `settings`, `sweet` is the value to start from, `range` the furthest usable ends (our estimate), `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (' + ', '.join(f'{k}: {v}' for k, v in BASIS.items()) + ').\nIn `layouts`, `sections` run in order with their length in bars of 4/4 and energy from 1 to 10; each part has one value per section: 0 silent, 1 hint, 2 on, 3 full.\n\n' + '\n'.join(f'- [{i["title"]}]({i["page"]}): {i["summary"]}' for i in index) + '\n')
+    todo = [s for s in WHERE if s not in pages]
+    n = {k: sum(s['basis'] == k for p in pages.values() for s in p['settings']) for k in BASIS}
+    print(len(pages), 'pages,', sum(len(p.get('layouts', [])) for p in pages.values()), 'layouts, basis', n, '| still to write', len(todo), ' '.join(todo))
+
+main()

@@ -1,0 +1,459 @@
+{
+ "slug": "mode-changes",
+ "title": "Changing the scale over a held root",
+ "section": "harmony",
+ "summary": "Kick, bass and held sounds stay on one root (the key note) and one or two notes of the scale change. The mood turns without a new chord or sound. A mode is a scale seen from its root, with its own pattern of steps.",
+ "choose": "When a long part on one root needs a new colour, and moving chords would break the hypnosis. Best for one main lead after a plain section. If kick and bass themselves should move see key-and-root-over-a-track, for a full progression chords-over-a-track, for a single biting note at a phrase end tension-notes.",
+ "why": "Everything else stands on the root, so the ear measures each note against it. A note one semitone above or below pulls hardest, and stands out of the mix without more level. Notes far from the root can change with little effect.",
+ "layouts": [
+  {
+   "name": "One colour change in a main part, then back",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: works best after a harmonically dull section, one change in a section, then out again, only in the main lead. Bar counts are ours. Example in C.",
+   "sections": [
+    {
+     "name": "Plain groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 1 to 32. Root and fifth only, C and G. No third, no second."
+    },
+    {
+     "name": "Lead in natural minor",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bars 33 to 48. The line in plain minor, as the listener should learn it."
+    },
+    {
+     "name": "Same line, one note changed",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 49 to 64. Every D becomes C#, resolving on C. Nothing else changes, no extra level."
+    },
+    {
+     "name": "Back to plain",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 65 to 72. D again."
+    },
+    {
+     "name": "Break in the new colour",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 73 to 88. Pads show the scale openly: C minor and C# major over a C drone."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 89 to 96. Only C."
+    },
+    {
+     "name": "Final part",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 97 to 112 plain minor, bars 113 to 128 the changed copy with a fuller sound."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass on C",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Lead, plain copy",
+     "on": [
+      0,
+      3,
+      0,
+      3,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Lead, changed copy",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Pads",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      3,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inside sixteen bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Our plan for a small dose. The changed note comes late in the phrase and goes home on beat 1 after it.",
+   "sections": [
+    {
+     "name": "Phrase",
+     "bars": 4,
+     "energy": 6,
+     "does": "Plain minor."
+    },
+    {
+     "name": "Phrase again",
+     "bars": 4,
+     "energy": 6,
+     "does": "Same notes."
+    },
+    {
+     "name": "Turn",
+     "bars": 4,
+     "energy": 7,
+     "does": "Same rhythm, the one note changed."
+    },
+    {
+     "name": "Home",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bars 13 and 14 plain, bars 15 and 16 only the root and its octave."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Lead, plain copy",
+     "on": [
+      2,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Lead, changed copy",
+     "on": [
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Seven chords of one scale over a drone",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a loop that uses three chords of a mode can grow new sections from the other chords of the same mode, with the bed unchanged. Sections and bars are ours, example in G phrygian.",
+   "sections": [
+    {
+     "name": "Drone",
+     "bars": 16,
+     "energy": 3,
+     "does": "G alone, small sounds."
+    },
+    {
+     "name": "Swing",
+     "bars": 32,
+     "energy": 5,
+     "does": "G minor and G# major, 2 bars each. This swing carries the colour."
+    },
+    {
+     "name": "Wider",
+     "bars": 32,
+     "energy": 6,
+     "does": "D# major and C minor join."
+    },
+    {
+     "name": "Bare",
+     "bars": 16,
+     "energy": 4,
+     "does": "Back to G. Percussion leads."
+    },
+    {
+     "name": "New corner",
+     "bars": 32,
+     "energy": 7,
+     "does": "F minor, A# major, then G# major back to G minor."
+    },
+    {
+     "name": "Home",
+     "bars": 16,
+     "energy": 5,
+     "does": "G minor alone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drone on G",
+     "on": [
+      3,
+      2,
+      2,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "G minor and G# major",
+     "on": [
+      0,
+      3,
+      2,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Other chords of the scale",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: 16 bars or more in which kick, bass, stabs and drones stay on the root, and one lead or theme as notes, not audio.",
+  "Write or move the line to C, natural minor (C D D# F G G# A#). Everything is easier to see there. Shift it to the key of the track last.",
+  "Look at how the line reaches the root. From above, or stepping root and second: lower the second, D to C# (phrygian). From below, or using the seventh: raise the seventh, A# to B (harmonic minor).",
+  "Duplicate the clip and change only that note in the copy. Leave rhythm, sound and level.",
+  "Let the changed note resolve on the root, at the latest on the next strong beat.",
+  "Compare the two over kick and bass. If you can't tell them apart, the note is too short, too rare or too far from the root.",
+  "Check pads, arpeggios and echoes for the old note. Remove it from them while the new one plays, or root, C# and D ring together.",
+  "Lay the plain copy first for 16 bars, the changed one for 16, then plain again for 8.",
+  "Use it a second time only near the end, in the final part or its break."
+ ],
+ "settings": [
+  {
+   "name": "Notes changed at once",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "nothing happens",
+   "above": "a new key, the thread is lost",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Which note",
+   "sweet": "the second lowered or the seventh raised, both a semitone from the root",
+   "range": "any note of the scale",
+   "below": "far notes are hardly noticed over a root bass",
+   "above": "changing the root is another job",
+   "moves": "sixth or third for softer turns",
+   "basis": "several"
+  },
+  {
+   "name": "Parts that carry it",
+   "sweet": "the main lead",
+   "range": "1 part to all melodic parts",
+   "below": "no colour at all",
+   "above": "bed sounds restless",
+   "moves": "pads too in a break",
+   "basis": "once"
+  },
+  {
+   "name": "Plain part before it",
+   "sweet": "16 to 32 bars (27 to 54 s at 142)",
+   "range": "8 to 96 bars",
+   "below": "no norm to leave",
+   "above": "no fault, the turn is stronger",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of the new colour",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "taken for a wrong note",
+   "above": "becomes the new normal",
+   "moves": "longer in breaks and psydub-and-psybient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Changes of mode in one section",
+   "sweet": "1, then back",
+   "range": "0 to 2",
+   "below": "no fault, one scale can hold a section",
+   "above": "attention leaves the rhythm",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the changed note",
+   "sweet": "an eighth to 1 beat",
+   "range": "a sixteenth to 1 bar",
+   "below": "only a grace note",
+   "above": "heard as a rub, see tension-notes",
+   "moves": "held notes only in breaks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Starting scale",
+   "sweet": "natural minor",
+   "range": "minor, phrygian, minor pentatonic (0, 3, 5, 7, 10 semitones)",
+   "below": "fewer than 5 notes give no scale to change",
+   "above": "major sounds cheerful over a dark bed",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Pitches in a dark line",
+   "sweet": "the root, its neighbours and the lowered second, about 3",
+   "range": "1 to 5",
+   "below": "rhythm must do all",
+   "above": "moves towards goa-trance",
+   "moves": "more for melodic styles",
+   "basis": "once"
+  },
+  {
+   "name": "Pairs of notes a semitone apart, for an eastern colour",
+   "sweet": "3",
+   "range": "1 to 4",
+   "below": "plain minor has 2",
+   "above": "hard to sing or remember",
+   "moves": "drop some whole-step neighbours of the pairs",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With the lead muted nothing tells that the scale changed.",
+  "The changed note is noticed at the first listen without being louder.",
+  "When plain minor returns it feels like coming home, not like a loss."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a wrong note",
+   "cause": "it comes too early, once, and without resolving",
+   "fix": "plain phrase first, repeat the turn, end on the root"
+  },
+  {
+   "hear": "Nobody notices the change",
+   "cause": "the changed note is far from the root or on a weak step",
+   "fix": "change the second or seventh, put it on a beat"
+  },
+  {
+   "hear": "Sour cloud in the echoes",
+   "cause": "old and new note ring together",
+   "fix": "shorter echo at the seam, or cut the tail on the bar line"
+  },
+  {
+   "hear": "Rhythm loses its pull",
+   "cause": "mode after mode",
+   "fix": "one change per section"
+  },
+  {
+   "hear": "A minor tune sounds bright",
+   "cause": "the lead stacks a fifth on each note",
+   "fix": "check the stacked notes before you rewrite the tune"
+  },
+  {
+   "hear": "Quarter tones collapse",
+   "cause": "chords change under them",
+   "fix": "use such notes only over a drone or one root"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lowered second",
+   "change": "Phrygian, semitones 0 1 3 5 7 8 10. Dark and eastern. Play the 1 only close to the root. First choice for psytrance."
+  },
+  {
+   "name": "Raised seventh",
+   "change": "Harmonic minor, 0 2 3 5 7 8 11. More dramatic, pulls up to the root. For lines that arrive from below."
+  },
+  {
+   "name": "Both sides",
+   "change": "0 1 4 5 7 8 10, phrygian with a raised third. Strongest eastern colour of the common ones, with three semitone pairs. Two notes change, so give it a break or section of its own."
+  },
+  {
+   "name": "Mood first",
+   "change": "For score, game music or a break choose the feeling, then the scale. Harmonic major (0 2 4 5 7 8 11) can sound heroic, mysterious, majestic. Try it on plain strings or piano. See trailer-and-score."
+  },
+  {
+   "name": "Quarter tones",
+   "change": "24 or more steps to the octave sound good over one root. Keep the bass still and leave chords out."
+  },
+  {
+   "name": "Whole track in one mode",
+   "change": "No change at all: a track can stay in one phrygian scale from start to end and draw its sections from different chords of it."
+  },
+  {
+   "name": "Few notes, moved",
+   "change": "Two notes around the root plus the lowered second, the same shape transposed for the next section. Wins in dark, fast styles around 140 and above."
+  }
+ ],
+ "notes": [
+  "Minor is a safe start: most darker electronic music uses it. Minor or major is only the coarse choice, the mode gives the flavour. Pentatonic is the harmless one.",
+  "Chords of the phrygian scale on G: G minor, G# major, A# major, C minor, D diminished, D# major, F minor. From another root count the same steps.",
+  "Count scales as gaps, they stay the same from every root. Major: 2 2 1 2 2 2 1. Phrygian: 1 2 2 2 1 2 2.",
+  "Shifting electronic parts by semitones costs nothing. Only a played acoustic part changes its feel in another key."
+ ],
+ "related": [
+  "tension-notes",
+  "key-and-root-over-a-track",
+  "chords-over-a-track",
+  "melody-development",
+  "two-versions-of-a-part",
+  "leads-over-a-track",
+  "forest-and-night-psytrance",
+  "goa-trance"
+ ],
+ "terms": [
+  "mode",
+  "scale change",
+  "phrygian",
+  "harmonic minor",
+  "natural minor",
+  "eastern scale",
+  "flat second",
+  "raised seventh",
+  "microtones",
+  "drone"
+ ]
+}

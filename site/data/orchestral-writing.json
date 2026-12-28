@@ -1,0 +1,561 @@
+{
+ "slug": "orchestral-writing",
+ "title": "Orchestral writing",
+ "section": "styles",
+ "summary": "How to write for strings, brass, choir and drums, real or sampled, so that size comes from the notes: spread chords, lines that take turns, shared accents, swelling phrases and a top line that climbs.",
+ "choose": "Take this for scores, for a break with real-sounding instruments, or whenever a part must work without filters and effects. If the piece must fit a clock or a picture, plan it on trailer-and-score first. If only a string carpet under a beat is wanted, pads-and-atmospheres is enough.",
+ "why": "A group of players has no filter to open. It grows by more voices, wider chords, stronger bows and higher notes, and the ear has known these signs from childhood. One clear line in each instrument is easier to follow than thick chords, so few notes can sound very large.",
+ "layouts": [
+  {
+   "name": "From one line to full orchestra",
+   "tempo": 80,
+   "basis": "estimate",
+   "text": "Taught: two lines that leave room for each other, a chord built voice by voice, a rising figure with a fixed bottom, a fast scale run into the new part, shared accents. The plan and its bars are ours. A bar lasts 3 seconds.",
+   "sections": [
+    {
+     "name": "One line",
+     "bars": 8,
+     "energy": 2,
+     "does": "Theme in one instrument in its best register. A phrase of 4 bars, twice, the second one ending on the root."
+    },
+    {
+     "name": "Two lines",
+     "bars": 8,
+     "energy": 3,
+     "does": "A lower line joins. It moves while the upper one holds, and holds while the upper one moves."
+    },
+    {
+     "name": "Chord grows",
+     "bars": 8,
+     "energy": 4,
+     "does": "Choir under the theme: root alone for 2 bars, then the third, then the fifth. Same chords as before."
+    },
+    {
+     "name": "Rising figure",
+     "bars": 8,
+     "energy": 6,
+     "does": "Short strings repeat a pattern. Low notes fixed, top note one scale step higher each bar. The last bar is a fast run."
+    },
+    {
+     "name": "Full",
+     "bars": 16,
+     "energy": 9,
+     "does": "Theme in high strings and horns, chords over 4 octaves, bass and drums on the accents. Trumpets only in the second 8 bars."
+    },
+    {
+     "name": "Turn back",
+     "bars": 4,
+     "energy": 5,
+     "does": "Drums out. The strings keep the rhythm of the theme and grow quieter."
+    },
+    {
+     "name": "Close",
+     "bars": 4,
+     "energy": 2,
+     "does": "One line and one held low note."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Theme",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Second line",
+     "on": [
+      0,
+      2,
+      1,
+      1,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Choir or held strings",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Short strings",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Bass and cellos",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Brass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Large drums",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eight bars that rise by notes",
+   "tempo": 75,
+   "basis": "estimate",
+   "text": "Taught in F: low notes stay, the top climbs one step of the scale a bar up to the F, a long note marks each group, and a run of up, up, up, down one fills the last bar. The scale here is F minor, the spread over the bars and the voices of the choir are laid out by us. A bar lasts 3.2 seconds.",
+   "sections": [
+    {
+     "name": "Bars 1 and 2",
+     "bars": 2,
+     "energy": 4,
+     "does": "Top notes F, G. Violas and violins on the pattern, cellos on the low notes. Choir on the root."
+    },
+    {
+     "name": "Bars 3 and 4",
+     "bars": 2,
+     "energy": 5,
+     "does": "Top notes A flat, B flat. Choir adds the third. Bass doubles the cellos."
+    },
+    {
+     "name": "Bars 5 and 6",
+     "bars": 2,
+     "energy": 7,
+     "does": "Top notes C, D flat. Choir adds the fifth. Accents get drums."
+    },
+    {
+     "name": "Bar 7",
+     "bars": 1,
+     "energy": 8,
+     "does": "Top note E flat. Brass swells on a held chord."
+    },
+    {
+     "name": "Bar 8",
+     "bars": 1,
+     "energy": 9,
+     "does": "Top note F, then the run upwards for the last 2 to 4 beats. Drum roll."
+    },
+    {
+     "name": "New part",
+     "bars": 4,
+     "energy": 10,
+     "does": "First beat: full chord, large drum, theme."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pattern, low notes",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Pattern, top line",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Choir",
+     "on": [
+      1,
+      2,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Scale run",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Small form with a contrasting middle",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Wholly our own judgement: the common three-part form, useful for a piece without picture or beat. A bar lasts 2.4 seconds.",
+   "sections": [
+    {
+     "name": "Opening",
+     "bars": 4,
+     "energy": 2,
+     "does": "The accompaniment alone."
+    },
+    {
+     "name": "Theme",
+     "bars": 16,
+     "energy": 4,
+     "does": "Two sentences of 8 bars: first ends open, second ends closed. Strings."
+    },
+    {
+     "name": "Theme again",
+     "bars": 16,
+     "energy": 6,
+     "does": "Other instrument on top, second line under it."
+    },
+    {
+     "name": "Middle",
+     "bars": 16,
+     "energy": 5,
+     "does": "New key colour, brass or low strings, shorter notes, chords twice as fast."
+    },
+    {
+     "name": "Way back",
+     "bars": 8,
+     "energy": 7,
+     "does": "A piece of the theme climbs step by step, low note held on the fifth."
+    },
+    {
+     "name": "Theme, full",
+     "bars": 16,
+     "energy": 9,
+     "does": "All groups, wider chords, drums on accents."
+    },
+    {
+     "name": "Coda",
+     "bars": 8,
+     "energy": 3,
+     "does": "Last two bars of the theme repeated slower and softer."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Theme",
+     "on": [
+      0,
+      3,
+      3,
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Second line",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Accompaniment",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Brass",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a scale, 4 chords, a theme of 2 or 4 bars, and a list of the groups you may use: high strings, low strings, one brass group, choir, drums. Write on a plain piano sound first.",
+  "Fix the chord pace: every half bar, every bar or every two bars, and keep it for the whole section. Lead from chord to chord with short passing notes.",
+  "Open the chords. Instead of three notes within one hand, spread them over 3 or 4 octaves, one note each, wide at the bottom and closer on top. Each voice becomes its own line that moves by small steps.",
+  "Write upper and lower melody together: when one moves the other holds. Play each one alone. Both must make sense, and better together.",
+  "Give lines to instruments. Ask who could play this: most play one note at a time, some two. If the bass line goes below the good notes of the instrument, transpose the whole piece or let the bass play only the accents.",
+  "Share a pattern out by register: lowest notes to cello and bass, middle to viola, top to violin. Copy it and delete the other notes in each copy. Put one long note at the start of each group.",
+  "Draw the loudness of every note. Louder where you imagine a large drum, and let bass, low drums and short strings meet there. Softer and shorter between.",
+  "Shape long notes: choose the most important moment of each bar and let level and brightness swell to it and fall after it.",
+  "Grow by notes: 1 voice, then the third, then the fifth, then the climbing top. Lead into the new part with a one bar run (1-2-3-2, 3-4-5-4 and so on up the scale) or with a phrase that takes up the rhythm already going."
+ ],
+ "settings": [
+  {
+   "name": "Pace of chords",
+   "sweet": "one steady value: half a bar, 1 bar or 2 bars",
+   "range": "half a bar to 4 bars",
+   "below": "restless",
+   "above": "a drone",
+   "moves": "changes only from section to section",
+   "basis": "once"
+  },
+  {
+   "name": "Spread of a full chord",
+   "sweet": "3 to 4 octaves",
+   "range": "1 to 5 octaves",
+   "below": "a keyboard player's hand",
+   "above": "a hole in the middle",
+   "moves": "closer in quiet places",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes per instrument",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "a rest, which players need too",
+   "above": "not playable, sounds like a keyboard",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lines moving at the same time",
+   "sweet": "2, one moves while one holds",
+   "range": "1 to 3",
+   "below": "bare, good for openings",
+   "above": "nobody knows what to follow",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Climb of the top line",
+   "sweet": "1 scale step a bar",
+   "range": "a step every 2 bars to 2 a bar",
+   "below": "not noticed",
+   "above": "the top is reached too soon",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Voices added to a chord as a rise",
+   "sweet": "1 a bar: root, third, fifth",
+   "range": "1 every 4 bars to 1 a beat",
+   "below": "falls asleep",
+   "above": "a normal chord",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Run into a new part",
+   "sweet": "the last bar (3 s at 80)",
+   "range": "2 beats to 2 bars",
+   "below": "an ornament",
+   "above": "an exercise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Phrase",
+   "sweet": "4 bars, then a breath of 1 or 2 beats",
+   "range": "2 to 8 bars",
+   "below": "short of breath",
+   "above": "no player could hold it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Groups in the fullest place",
+   "sweet": "4 or 5: high strings, low strings, brass, choir, drums",
+   "range": "2 to 6",
+   "below": "a chamber piece",
+   "above": "mud",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Brass at full force",
+   "sweet": "10 to 20 percent of the time",
+   "range": "0 to 40 percent",
+   "below": "dark, soft piece",
+   "above": "its brightness stops being special",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Played on piano alone the section still rises and falls in the right places.",
+  "Each part sung alone is a line, not a row of leftover chord notes.",
+  "Someone could play it: there are breaths, and no note is held for a minute."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds small in spite of many tracks",
+   "cause": "close chords in the middle register",
+   "fix": "fewer notes, spread over 3 or 4 octaves"
+  },
+  {
+   "hear": "Sounds like an organ",
+   "cause": "held samples with constant level",
+   "fix": "swell towards the main moment of each bar, uneven loudness, tiny differences in time"
+  },
+  {
+   "hear": "Muddy bottom",
+   "cause": "chord notes close together in the low octaves",
+   "fix": "only root, fifth and octave below about C3"
+  },
+  {
+   "hear": "The climax does not come",
+   "cause": "all instruments are there, but no line rises",
+   "fix": "top line one step a bar to the root, choir voice by voice"
+  },
+  {
+   "hear": "The accents are stiff",
+   "cause": "every accent is on the beat",
+   "fix": "shift one or two, the ear wants the beat back"
+  },
+  {
+   "hear": "The join sounds glued on",
+   "cause": "new rhythm out of nowhere",
+   "fix": "let a string phrase take over the old rhythm and lead with it"
+  },
+  {
+   "hear": "A sampled instrument sounds false although the sample is good",
+   "cause": "the notes are not its notes",
+   "fix": "copy its range, typical riffs and odd notes, for example about one octave for a kalimba"
+  }
+ ],
+ "variants": [
+  {
+   "name": "String choir from plucks",
+   "change": "Four different plucked or bowed samples play related parts, each with other attack and space: one short, one with echo, one far away. Together they sound like several players. Double a few hits as accents. Wins in psychedelic and world music."
+  },
+  {
+   "name": "Rise without new players",
+   "change": "Keep the chord sequence and add chord notes one after another. Wins when the drop must stay the first entry of drums."
+  },
+  {
+   "name": "Dark or bright",
+   "change": "Strings and choir for dark, brass for bright. Take a second colour from instruments already in the piece before you add one."
+  },
+  {
+   "name": "Synth orchestra",
+   "change": "The same rules on synth pads and leads: one line per sound, drawn swells, wide chords. Wins in a trance break."
+  }
+ ],
+ "notes": [
+  "Irregular chord changes sound unnatural here. In a dance track with one root the bar is held by the kick, in an orchestra by the chords.",
+  "Notes outside the scale give tension only when you know which note they lean on, see tension-notes.",
+  "Repeats of a pattern need small random differences in time and level on top of the drawn accents, a different one for each instrument.",
+  "Written in one key and transposed as a whole, a piece can be moved to where the bass instruments sound good."
+ ],
+ "related": [
+  "trailer-and-score",
+  "game-music",
+  "chords-over-a-track",
+  "melody-development",
+  "build-ups",
+  "interlocking-parts",
+  "phrase-ends",
+  "tension-notes"
+ ],
+ "terms": [
+  "orchestra",
+  "strings",
+  "brass",
+  "choir",
+  "cinematic",
+  "orchestration",
+  "voicing",
+  "counterpoint",
+  "string run",
+  "film music"
+ ]
+}

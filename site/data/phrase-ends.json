@@ -1,0 +1,364 @@
+{
+ "slug": "phrase-ends",
+ "title": "Ends of phrases",
+ "section": "joins",
+ "summary": "What the last beats of a 2, 4 or 8 bar round do so that it closes and the next one begins: a moved note, a run, a slide, a tense note that is solved on beat 1, or silence.",
+ "choose": "Use it inside a running section, where nothing enters or leaves. It is the smallest kind of transition. If drums make the ending see fills, if a section changes see transition-size. Leave the end plain when the line is meant to turn without a seam, as in hypnotic parts built on odd lengths, see odd-lengths.",
+ "why": "A bare loop may stay bare as long as something small happens where a round closes. The sameness before it is what makes the end count, and an ending that is solved on beat 1 pushes on.",
+ "layouts": [
+  {
+   "name": "Plain groove with a tense ending, solved two ways",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: groove on the root only, a pad with a rubbing note enters just before the bar line, solved on beat 1 to drive on, or solved a little early when the next part is calmer. Bar counts are ours. Notes for C: tense is C with G sharp, solved is C with G.",
+   "sections": [
+    {
+     "name": "Plain",
+     "bars": 7,
+     "energy": 5,
+     "does": "Bars 1 to 7. Kick and bass on the root, nothing else changes."
+    },
+    {
+     "name": "Tense",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 8. Pad with root and minor sixth (8 semitones above the root), slowly swelling."
+    },
+    {
+     "name": "Solved on beat 1",
+     "bars": 7,
+     "energy": 7,
+     "does": "Bars 9 to 15. On beat 1 of bar 9 the pad sounds root and fifth and dies away. The groove drives on with percussion."
+    },
+    {
+     "name": "Solved early",
+     "bars": 1,
+     "energy": 4,
+     "does": "Bar 16. Tense for 2 beats, then the fifth already on beat 3. The listener expects less."
+    },
+    {
+     "name": "Calmer part",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 17 to 24. Percussion out, synths quieter."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Pad, tense note",
+     "on": [
+      0,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Pad, solved",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      1,
+      2,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Three times the same, then a run",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: a fast pattern four times, the last round ends in a run with one or two notes not heard before. The 2-bar length is ours.",
+   "sections": [
+    {
+     "name": "Pattern",
+     "bars": 2,
+     "energy": 6,
+     "does": "Round 1."
+    },
+    {
+     "name": "Pattern",
+     "bars": 2,
+     "energy": 6,
+     "does": "Round 2, the same."
+    },
+    {
+     "name": "Pattern",
+     "bars": 2,
+     "energy": 6,
+     "does": "Round 3, the same. Filter a little more open."
+    },
+    {
+     "name": "Pattern with run",
+     "bars": 2,
+     "energy": 8,
+     "does": "Bar 7 as before. In bar 8 a run upward, or four notes up and four down, with one or two foreign notes in it."
+    },
+    {
+     "name": "Back",
+     "bars": 2,
+     "energy": 7,
+     "does": "The pattern again from beat 1, on the root."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead pattern",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Run",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass, sub",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a loop of 1 or 2 bars that you like as it is.",
+  "Copy it to 4 bars, then 8. Touch nothing in the first three quarters of each round.",
+  "In the last bar change one thing in the last 1 or 2 beats: move one note 1 semitone up and the next one 2 semitones down, or jump an octave, or insert a gallop (a sixteenth pair before the beat).",
+  "In the bass move the middle or the last note of a group. The first note after the kick stays, except at the end of a phrase, where changing or holding it back clearly says that a new round begins.",
+  "Decide what the last note says. Root: home. Any other note: open, so the next round must come. For a strong homecoming keep the root out of the phrase until then.",
+  "For more pull let a pad or lead stand on a note that rubs in the last bar and solve it on beat 1 of the next.",
+  "Print only that last bar to audio, then cut, repeat or reverse pieces of it. The rest stays as notes.",
+  "Every second or fourth round make the ending larger, or leave it empty: stop everything for the last beat and cut all tails.",
+  "Loop 16 bars. If you notice an ending each time, make it smaller. If you lose count of the rounds, make it clearer."
+ ],
+ "settings": [
+  {
+   "name": "Where the change sits",
+   "sweet": "last 1 or 2 beats of every 4th bar",
+   "range": "last half beat to last bar, every 2 to 8 bars",
+   "below": "not noticed",
+   "above": "the loop itself is gone",
+   "moves": "every 2 bars when the pattern is very bare",
+   "basis": "several"
+  },
+  {
+   "name": "Same rounds before the different one",
+   "sweet": "3",
+   "range": "1 to 7",
+   "below": "no rule, so no exception",
+   "above": "listener drifts off",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Things changed at one end",
+   "sweet": "1",
+   "range": "1 or 2",
+   "below": "round does not close",
+   "above": "sounds like another part",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Move of the last bass notes",
+   "sweet": "one note 1 semitone up, the next 2 down",
+   "range": "1 to 2 semitones, or a whole octave",
+   "below": "none",
+   "above": "sounds out of key",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slide of an octave at the bar end",
+   "sweet": "about 380 ms (0.9 beat at 142)",
+   "range": "100 to 500 ms",
+   "below": "a jump",
+   "above": "arrives late, new bar is unclear",
+   "moves": "rare, not at every end",
+   "basis": "once"
+  },
+  {
+   "name": "Tense note before the bar line",
+   "sweet": "last 1 bar (1.7 s at 142)",
+   "range": "1 beat to 4 bars",
+   "below": "no pull",
+   "above": "the floor takes it for the key",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Early solving when things calm down",
+   "sweet": "1 to 2 beats before the bar line",
+   "range": "1 eighth to 1 bar",
+   "below": "counts as beat 1",
+   "above": "tension is long gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swell that beats faster",
+   "sweet": "over 4 bars, shift from 0 to at most 20 Hz",
+   "range": "1 to 8 bars",
+   "below": "a wobble",
+   "above": "out of tune for too long",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Total stop",
+   "sweet": "the last beat (0.42 s at 142)",
+   "range": "half a beat to 1 bar",
+   "below": "heard as a click",
+   "above": "floor stops",
+   "moves": "longer before a drop, see gap-before-the-drop",
+   "basis": "once"
+  },
+  {
+   "name": "Sub notes in the last bar",
+   "sweet": "0 to 2",
+   "range": "0 to all",
+   "below": "none",
+   "above": "beat 1 has no extra weight",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can count the rounds without looking.",
+  "Muting the ending makes the loop feel longer, although it is not.",
+  "Beat 1 after it feels heavier, though nothing was added there."
+ ],
+ "faults": [
+  {
+   "hear": "Loop tires after a minute",
+   "cause": "busy sound runs through the whole bar",
+   "fix": "let it play only at the bar end, there it becomes a sign"
+  },
+  {
+   "hear": "Bass loses direction",
+   "cause": "the first note after the kick changes too often",
+   "fix": "keep it on the root, change the middle or last note"
+  },
+  {
+   "hear": "The end gets a second attack in the slide",
+   "cause": "overlapping note starts the envelope (the course of the sound) again",
+   "fix": "play it legato (envelope runs on)"
+  },
+  {
+   "hear": "Beat 1 is small",
+   "cause": "roll, bass and percussion pile up before it",
+   "fix": "thin out the last eighth or quarter"
+  },
+  {
+   "hear": "Section closes but tension stays high",
+   "cause": "the busiest part still plays at the end",
+   "fix": "leave it out in the last bars, also if you like it"
+  },
+  {
+   "hear": "The stop does not work",
+   "cause": "reverb fills it",
+   "fix": "cut the tails for that beat"
+  },
+  {
+   "hear": "Drop interrupts the tune",
+   "cause": "build is shorter than the melody",
+   "fix": "let the melody play to its last note and set the drop after it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bend only the end",
+   "change": "Raise glide or pitch bend for the last note of a lead or voice, and let the voice end together with a sweep. Overlapped notes slide, single ones do not. A last note slightly off the grid lands differently."
+  },
+  {
+   "name": "Octave flips",
+   "change": "Fast jumps to the octave and back on held notes, the last phrase ending upward. No new notes needed."
+  },
+  {
+   "name": "Filter flare",
+   "change": "Low-pass opens more in the last beats while a high-pass rises, so a squelch closes the phrase. Or take over the filter by hand there from a drawn pattern."
+  },
+  {
+   "name": "Spreading detune",
+   "change": "The voices of a chord drift apart toward the end until they rub, then snap back on beat 1, see tension-notes."
+  },
+  {
+   "name": "Uneven loop made to land",
+   "change": "A figure of 5 or 6 notes runs for 8 beats, is copied, and the last copy is altered so that it ends on the bar. Or start a held note anew every 4 or 8 bars, which resets an uneven pattern, so the note length sets the phrase length."
+  },
+  {
+   "name": "Mark the beginning instead",
+   "change": "Give the first hit of the phrase its own track and sound, for example a dark chord. It can change without touching the rest."
+  },
+  {
+   "name": "Stranger bass",
+   "change": "Keep a plain main bass and a set of printed odd ones in the same key. They play only the last beats of a bar or in breaks. Three or more slides tried at different ends serve too."
+  },
+  {
+   "name": "Holes fill up",
+   "change": "Toward the end of a section fade in extra stabs in the gaps of a gate pattern (a chopped held sound), and change to another pattern at once at the break."
+  }
+ ],
+ "notes": [
+  "When you cut a recording, the grid tells where to cut, the content where a piece goes. A piece that climbs belongs at the end of a bar, a small figure can be repeated right after itself.",
+  "A plucked hit with a built-in fall in pitch is a good single mark for the last beat.",
+  "In written drums the place for rolls and answers is the end of the pattern, see drum-rolls.",
+  "A plain ending often beats the clever one. If a loved figure does not serve the join, take the simple version."
+ ],
+ "related": [
+  "fills",
+  "variation-over-bars",
+  "tension-notes",
+  "bass-line-development",
+  "odd-lengths",
+  "syncopation-and-surprise",
+  "transition-size",
+  "melody-development"
+ ],
+ "terms": [
+  "phrase end",
+  "turnaround",
+  "last bar",
+  "cadence",
+  "resolution",
+  "bar end",
+  "slide"
+ ]
+}

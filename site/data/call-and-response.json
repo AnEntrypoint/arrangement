@@ -1,0 +1,429 @@
+{
+ "slug": "call-and-response",
+ "title": "Call and response",
+ "section": "parts",
+ "summary": "Two or three sounds that take turns: one asks, one answers, and the echo fills the rest. It gives a section movement without adding layers.",
+ "choose": "Use it whenever a section has several good parts that crowd each other, or one loop that has run too long. Not needed where a single held hypnotic line is the point, and not for the first bars of a drop (the return of the full groove), where kick and bass should stand alone. This page works in beats and bars. For parts that share the steps inside one bar see interlocking-parts.",
+ "why": "An unanswered phrase makes the listener wait, and the answer pays it back. Since only one sound speaks at a time each is heard clearly and can be louder. The gaps give echo and reverb a job.",
+ "layouts": [
+  {
+   "name": "A main part of 40 bars as a dialogue",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: divide a long part into short pieces, let variations and other parts answer, bring more pieces later, percussion may answer too. Bar counts and pairs are ours. It fits bars 129 to 168 of the plan on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Lead and echo",
+     "bars": 8,
+     "energy": 7,
+     "does": "Lead asks for 1 bar, 3 bars of echo. The second time its end is changed."
+    },
+    {
+     "name": "Lead and second voice",
+     "bars": 8,
+     "energy": 7,
+     "does": "Lead 2 bars, second voice 2 bars, twice. The answer starts on beat 2."
+    },
+    {
+     "name": "Percussion answers",
+     "bars": 8,
+     "energy": 8,
+     "does": "Lead plays a simpler phrase. A fill of hand drums takes the second half of every 2 bars."
+    },
+    {
+     "name": "Three voices",
+     "bars": 8,
+     "energy": 8,
+     "does": "Lead 1 bar, second voice 1 bar, lead 1 bar, one-shots 1 bar. Twice."
+    },
+    {
+     "name": "Quick exchange",
+     "bars": 6,
+     "energy": 9,
+     "does": "Turns of half a bar. A short stab of one between phrases of the other."
+    },
+    {
+     "name": "Both rest",
+     "bars": 2,
+     "energy": 6,
+     "does": "The last answer ends in a long echo. Kick and bass carry on."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead",
+     "on": [
+      2,
+      2,
+      1,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Second voice",
+     "on": [
+      0,
+      2,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hand drums",
+     "on": [
+      1,
+      1,
+      3,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "One-shots",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Two running leads made into a dialogue",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: from 32 bars of two running leads keep 16, cut on the grid, take pieces out so that the two alternate, lengthen the echo. The table shows the first cut of those 16 bars. The turns of 2 bars are ours, make them shorter later.",
+   "sections": [
+    {
+     "name": "Lead one",
+     "bars": 2,
+     "energy": 6,
+     "does": "Phrase with small gaps in it. Lead two is cut out."
+    },
+    {
+     "name": "Lead two",
+     "bars": 2,
+     "energy": 6,
+     "does": "Answers in the same rhythm, other sound."
+    },
+    {
+     "name": "Lead one",
+     "bars": 2,
+     "energy": 6,
+     "does": "Same phrase, last notes go down."
+    },
+    {
+     "name": "Lead two",
+     "bars": 2,
+     "energy": 7,
+     "does": "Same answer, last notes go up."
+    },
+    {
+     "name": "Shorter turns",
+     "bars": 4,
+     "energy": 8,
+     "does": "One bar each, twice. Pieces moved so that they do not overlap."
+    },
+    {
+     "name": "Lead one alone",
+     "bars": 2,
+     "energy": 7,
+     "does": "One piece with a new end."
+    },
+    {
+     "name": "Short overlap",
+     "bars": 1,
+     "energy": 8,
+     "does": "Both, for half a bar."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 5,
+     "does": "Both out, echo of 6 sixteenths rings."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead one",
+     "on": [
+      3,
+      0,
+      3,
+      0,
+      2,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Lead two",
+     "on": [
+      0,
+      3,
+      0,
+      3,
+      2,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a loop of 8 to 32 bars with kick, bass and at least one part that plays all the time. Save a full copy aside.",
+  "Delete half of the length of each running part. In what stays, open gaps of 3 to 4 grid steps.",
+  "Slide the pieces so that part A and part B alternate. No two of them speak at once, apart from a short overlap.",
+  "No second part yet? Write the phrase as one line, then split it: slides to one sound, short notes to a copy of it with another filter and more echo.",
+  "Let the call start on beat 1 on the root (the key note) and the answer on beat 2 or later. Swap the two sounds and keep the better order.",
+  "Shape the ends: down the first time, up the second time.",
+  "Lengthen the echo on the group until it fills the gaps, about 6 sixteenths with more feedback (repeats). Then raise both parts a little, since they no longer add up.",
+  "Write version two while version one plays. Keep it only if it answers. If it merely repeats, change its register, length or ending.",
+  "After 8 bars bring in the next pair, or let percussion answer. In the last 2 bars let everyone rest."
+ ],
+ "settings": [
+  {
+   "name": "How much of a running part to take out",
+   "sweet": "half",
+   "range": "a third to three quarters",
+   "below": "parts still collide",
+   "above": "phrases fall apart",
+   "moves": "more with long echo",
+   "basis": "once"
+  },
+  {
+   "name": "Gaps inside what stays",
+   "sweet": "3 to 4 grid steps, then by ear",
+   "range": "2 to 8 steps",
+   "below": "no room for the other",
+   "above": "the line loses its thread",
+   "moves": "the size of a step was not said, start with sixteenths",
+   "basis": "once"
+  },
+  {
+   "name": "Voices in the dialogue",
+   "sweet": "3 plain sounds",
+   "range": "2 to 5",
+   "below": "2 need strong changes of the phrase",
+   "above": "nobody knows who speaks",
+   "moves": "2 in minimal styles",
+   "basis": "once"
+  },
+  {
+   "name": "Length of one turn",
+   "sweet": "1 to 2 bars (1.7 to 3.4 s at 142)",
+   "range": "2 beats to 4 bars",
+   "below": "see interlocking-parts",
+   "above": "sections, no longer a talk",
+   "moves": "shorter late in a part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Start of the answer",
+   "sweet": "beat 2 of the bar when the call is one long hit on beat 1",
+   "range": "right after the call to 1 bar later",
+   "below": "overlap",
+   "above": "link to the call is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Effect that answers a stab",
+   "sweet": "1 or 2 beats after it, where nothing plays",
+   "range": "half a beat to 1 bar",
+   "below": "hidden behind the stab",
+   "above": "a separate event",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Overlap",
+   "sweet": "none",
+   "range": "up to 1 beat",
+   "below": "no harm",
+   "above": "two parts compete",
+   "moves": "longer when one is only a tail",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo on the lead group",
+   "sweet": "6 sixteenths (0.63 s at 142), feedback 40 to 60%",
+   "range": "3 to 12 sixteenths, 20 to 80%",
+   "below": "holes are silent",
+   "above": "mush under a dense line",
+   "moves": "shorter when turns are short",
+   "basis": "estimate"
+  },
+  {
+   "name": "Two sounds on one line by chance",
+   "sweet": "30 to 40% each",
+   "range": "20 to 50%",
+   "below": "long silences",
+   "above": "both fire together often",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass stab as an answer",
+   "sweet": "1 every 2 bars, on beat 1, in place of the bass notes there",
+   "range": "every bar to every 8 bars",
+   "below": "replaces the bass line",
+   "above": "reads as a fill",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute one of the two: the other clearly leaves room for something.",
+  "You can sing question and answer after 4 bars.",
+  "The section is thinner on the page than the first loop, and louder in the ear."
+ ],
+ "faults": [
+  {
+   "hear": "A staircase",
+   "cause": "a layer every 4 bars, all of them running",
+   "fix": "remove half, let the rest take turns"
+  },
+  {
+   "hear": "Two parts fight",
+   "cause": "they play at the same time in the same range",
+   "fix": "slide one, or cut alternate pieces out of each"
+  },
+  {
+   "hear": "The answer sounds like a copy",
+   "cause": "version two was made in solo",
+   "fix": "write it with version one playing, change one large thing"
+  },
+  {
+   "hear": "The answer sounds like a new track",
+   "cause": "unrelated sound or notes",
+   "fix": "use notes known from the call, or a copy of its sound with fewer layers"
+  },
+  {
+   "hear": "Holes in the energy",
+   "cause": "gaps are dry",
+   "fix": "longer echo and more feedback on the lead group"
+  },
+  {
+   "hear": "The effect is not noticed",
+   "cause": "it lands with the stab",
+   "fix": "move it one beat later"
+  },
+  {
+   "hear": "The same answer tires",
+   "cause": "question and answer always fall on the same place",
+   "fix": "swap on-beat and off-beat versions, or put a third sound in the second place"
+  },
+  {
+   "hear": "Too much at once",
+   "cause": "percussion answers a complex synth",
+   "fix": "let it answer only simple patterns"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One line, two hands",
+   "change": "One melody split by gesture over two similar sounds. They stay one voice, and different filter movement and space keep them apart. Wins when a second idea is missing."
+  },
+  {
+   "name": "Chord asks, bleep answers",
+   "change": "One sound with harmony, one without key. Plain chord first, the big wet one second. Wins in minimal parts."
+  },
+  {
+   "name": "Alternate cuts of one take",
+   "change": "Copy a recording, delete every other piece in each copy, treat the copies differently, and let the reverb of one run into the other."
+  },
+  {
+   "name": "Prints that answer",
+   "change": "Record several passes of one lead with only octave or bend changed, cut them and set them as question and answer."
+  },
+  {
+   "name": "Change the movement, not the sound",
+   "change": "The same note with a rising curve, a falling one, then a wobble. Or a new effect every bar on one sound, see effect-sequences."
+  },
+  {
+   "name": "Turns by chance",
+   "change": "One random value per step: high ones play sound A, low ones sound B, the middle 40% nobody. They never collide. A weight shifts who speaks more. Leave the filter open on every third or fourth note as an accent."
+  },
+  {
+   "name": "Copies with an offset",
+   "change": "Copy a voice and change one thing per copy: direction, speed, octave or chance. Two copies are a clear dialogue, 4 or 5 at a slow clock an ambient web."
+  },
+  {
+   "name": "Low and high bass",
+   "change": "Deep patch for the low notes, plucked one for the answers. No extra layer in the lows, because they alternate."
+  },
+  {
+   "name": "Duck in place of cutting",
+   "change": "Let the new bass push down only the band it needs in the loop. The loop steps back each time the bass speaks, no edits needed."
+  },
+  {
+   "name": "Voice against bass",
+   "change": "Chopped syllables where the bass repeats or stops, see voices-and-samples."
+  }
+ ],
+ "notes": [
+  "Record two instruments in one pass, for example a deep blown one and a struck one, and work with the audio. Phrases are then easy to cut, swap and move by a bar.",
+  "One bar can hold it all: a figure on the first three steps, the same on the next three, then a short tune with much echo to the end.",
+  "Give the melodic voice echo and reverb and the rhythmic one only reverb. Slides take more space than short notes.",
+  "A few hits are enough for the answer: a copy of the main lead with 2 or 3 notes, lows cut, long reverb. After other events a slightly different phrase answers.",
+  "Answers in a break: a chord stab after the main phrase, then a squelch.",
+  "When a bass takes over the rhythm and filter of another, fade the borrowed version out towards the join, so that the raw one leads on.",
+  "A noise filtered to the notes of the scale can answer in key. It may take over as a second tune, so keep it short.",
+  "One held note through several sounds that switch each other on and off can give almost a full track to remove from."
+ ],
+ "related": [
+  "interlocking-parts",
+  "leads-over-a-track",
+  "one-shots-and-ear-candy",
+  "voices-and-samples",
+  "two-versions-of-a-part",
+  "echo-and-reverb-tails",
+  "taking-away",
+  "percussion-over-a-track"
+ ],
+ "terms": [
+  "call and response",
+  "question and answer",
+  "dialogue",
+  "taking turns",
+  "juggling",
+  "answer",
+  "counter melody"
+ ]
+}

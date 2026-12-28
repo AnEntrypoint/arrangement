@@ -1,0 +1,481 @@
+{
+ "slug": "drops",
+ "title": "Drops",
+ "section": "sections",
+ "summary": "The moment when kick and bass return in full. What sounds on the first beat, what waits, how large the first drop may be against the second, and what makes the same kick and bass hit harder.",
+ "choose": "One to three large ones in a track of 6 to 8 minutes, each after a break with a build. If a part only gains a layer, that is a join and needs no drop: see transition-size. For what happens in the bars after the first pass read after-the-drop. If the drop does not work, look first at the two bars before it (gap-before-the-drop), then at the first bar, and only last at new sounds.",
+ "why": "Impact is contrast. The ear has gone without low end and without a steady beat, and gets both at once, with nothing in front of them. Everything else that starts on the same beat takes attention from the two parts that carry the body.",
+ "layouts": [
+  {
+   "name": "Around the first drop, bars 113 to 144",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "A closer look at bar 121 of the plan on track-form. Taught: bass out a couple of bars before, a gap, kick and bass nearly alone, the lead only on the second pass, new things not always on beat 1. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Build",
+     "bars": 6,
+     "energy": 6,
+     "does": "Bars 113 to 118. A chopped piece of the lead repeats under an opening filter."
+    },
+    {
+     "name": "Bass out",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 119. Kick or roll without bass."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bar 120. One quiet sound."
+    },
+    {
+     "name": "Bare drop",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Kick, bass, open hat, one dark atmosphere. The old lead dies in its echo during the first 2 bars."
+    },
+    {
+     "name": "Lead enters",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 129 to 136. The whole lead, for the first time complete. A second hat enters on beat 3 of bar 133."
+    },
+    {
+     "name": "Full",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 137 to 144. Percussion loop joins."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      2,
+      0,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      0,
+      0,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      1,
+      0,
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      1,
+      1,
+      0,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Roll and risers",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gallop first, full roll at the main drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a bass with holes (long and short, like a gallop) for about the first 2 minutes, then break and build, then the bass that fills every sixteenth. The change of bass is the drop. Bars and tempo are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Atmosphere, then a filtered kick."
+    },
+    {
+     "name": "Gallop groove",
+     "bars": 56,
+     "energy": 6,
+     "does": "To 2:02. Offbeat or galloping bass, few leads."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "No bass."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Ends with a bar of near silence."
+    },
+    {
+     "name": "Main drop",
+     "bars": 32,
+     "energy": 9,
+     "does": "Rolling bass on every sixteenth between the kicks."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      1,
+      3,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Gallop bass",
+     "on": [
+      0,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Rolling bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Leads",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Pads",
+     "on": [
+      2,
+      1,
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One body splits into parts",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Taught: before the drop bass, pads and texture are printed as one gated loop, one sound to the ear. At the drop bass, pads and melody come apart and the drums change. Bars and tempo are ours. For slower, sound-led music.",
+   "sections": [
+    {
+     "name": "One loop",
+     "bars": 16,
+     "energy": 4,
+     "does": "The printed loop with a simple beat, only its reverb moves."
+    },
+    {
+     "name": "Loop thins",
+     "bars": 4,
+     "energy": 3,
+     "does": "Filter closes, last beat empty."
+    },
+    {
+     "name": "Split",
+     "bars": 8,
+     "energy": 7,
+     "does": "Separate bass, pads and new drums."
+    },
+    {
+     "name": "Melody",
+     "bars": 8,
+     "energy": 8,
+     "does": "A pad sound of before, now played as a melody."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Printed loop",
+     "on": [
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bass alone",
+     "on": [
+      0,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Pads alone",
+     "on": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Melody",
+     "on": [
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      2,
+      1,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick and bass that sound finished without anything else, the lead in a whole and a chopped version, the build and the gap.",
+  "Choose the job of each drop. First: bare, short. Second: larger, with new material. Write the larger one first.",
+  "On beat 1 leave kick, bass, open hat and at most one or two atmospheres. Mute all synths of the build, though they have just climbed.",
+  "Cut the lead on the first kick. A short piece of it may ring on in an echo as air above the beat.",
+  "Clean the edge: no tail with lows, no reversed kick, no crash louder than the kick. An atmosphere that enters here starts dark and opens later.",
+  "Let kick and bass run once through their 8 bars. Then bring the lead in, whole, where only a piece was shown before.",
+  "Check its first note. If it starts low, begin higher or cut the lows below about 250 Hz. It may go down later.",
+  "Put the next entries off the obvious place: beat 3, or a few beats into the phrase.",
+  "At the second large drop repeat the opening with one new detail and add the second idea sooner, see final-section.",
+  "Compare the first 4 bars with the last 4 of the build at the same volume. The drop has fewer sounds and seems larger. If not, take away on both sides before you add."
+ ],
+ "settings": [
+  {
+   "name": "Kick and bass nearly alone",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "2 beats to 32 bars",
+   "below": "the lead takes the impact",
+   "above": "the floor waits for the point",
+   "moves": "shorter in songs, longer in hypnotic styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Entry of the main lead",
+   "sweet": "on the second pass of the groove (bar 9)",
+   "range": "after 2 beats to 16 bars",
+   "below": "kick and bass are no longer the centre",
+   "above": "the drop feels unfinished",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Other sounds on beat 1",
+   "sweet": "1 or 2 atmospheres",
+   "range": "0 to 3",
+   "below": "fine, the strictest form",
+   "above": "crowded, small",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Size of the first drop against the last",
+   "sweet": "energy 7 against 10",
+   "range": "5 to 9 against 10",
+   "below": "the first one disappoints",
+   "above": "nothing left for later",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change in the low end between drops",
+   "sweet": "gallop or offbeat for about the first 2 minutes, full roll from the main drop",
+   "range": "1 to 4 minutes",
+   "below": "the full bass is used up",
+   "above": "the groove feels thin for too long",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut of a lead at the drop",
+   "sweet": "about 250 Hz",
+   "range": "100 to 500 Hz",
+   "below": "takes weight from the bass",
+   "above": "thin",
+   "moves": "release it after 8 bars if the tune goes down",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail of the transition over the drop",
+   "sweet": "12 dB under the kick, no lows or low mids, gone after 2 bars",
+   "range": "0 to 4 bars",
+   "below": "a hard edge, often good",
+   "above": "a cloud over the bass",
+   "moves": "longer over an open section, none over a dense one",
+   "basis": "estimate"
+  },
+  {
+   "name": "Reversed bass note into beat 1",
+   "sweet": "1 to 2 beats long",
+   "range": "2 sixteenths to 1 bar",
+   "below": "a click",
+   "above": "a second riser",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With the lead muted the drop still works.",
+  "You can name what is new in the first bar in one word.",
+  "The first kick sounds as large as the tenth.",
+  "After 8 bars you want something more, and it comes."
+ ],
+ "faults": [
+  {
+   "hear": "The drop is smaller than the build",
+   "cause": "synths, crash and lead all start with the kick",
+   "fix": "empty beat 1, bring things back over the next 8 to 16 bars"
+  },
+  {
+   "hear": "The first kick is weak",
+   "cause": "a reversed kick or a close row of kicks used up the ear and the limiter",
+   "fix": "leave the place empty, or use a reversed, lengthened bass note, see reverse-lead-ins"
+  },
+  {
+   "hear": "Sloppy edge",
+   "cause": "rough sample end, lows on the way in",
+   "fix": "trim the edge, filter the kick on the way in, add nothing"
+  },
+  {
+   "hear": "A cloud lies over the bass",
+   "cause": "long tail over a busy part",
+   "fix": "print the tail, lower it, cut lows and low mids, duck it to the kick"
+  },
+  {
+   "hear": "Attention goes to the wrong sound",
+   "cause": "a bright atmosphere or a low lead starts on beat 1",
+   "fix": "darker, higher or later"
+  },
+  {
+   "hear": "A roll or fill later feels stronger than the groove",
+   "cause": "extra kicks laid over the bass",
+   "fix": "kick and bass stay the strongest event, a fill has a little less, then the groove again"
+  },
+  {
+   "hear": "The second drop does nothing",
+   "cause": "the first one showed everything",
+   "fix": "make the first one bare and hold back lead, loop and second bass"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bare, slow build, then the large one",
+   "change": "A long climb, kick and bass alone for a while, a second slow climb without a full break, then synths and percussion together. Layout on second-half."
+  },
+  {
+   "name": "Everything at once",
+   "change": "All parts on beat 1. Only once, after the last break, when each of them is already known."
+  },
+  {
+   "name": "Drop into less",
+   "change": "After a melodic build a dry rhythm, for example six notes of the lead in a loop. See false-drops."
+  },
+  {
+   "name": "One sound that fills it",
+   "change": "Kick, bass, percussion and one complex lead with nothing behind it. Harder to make than a stack, and stronger. If you have fifty layers, delete forty nine or give each its own rhythm."
+  },
+  {
+   "name": "One lead, many shapes",
+   "change": "Print the lead and lay out copies: plain, filtered to rise, ending in an echo, sliced into a roll. Each phrase has its own beginning or end, and one lead carries the whole drop."
+  },
+  {
+   "name": "The spoken phrase as hook",
+   "change": "The full sentence in the break, at the drop the same voice stretched and cut by hand on its consonants. A regular gate misses them and with them the rhythm. Single words sorted anew on the grid work too."
+  },
+  {
+   "name": "Many basses, one at a time",
+   "change": "For glitch hop and bass music: one bass line printed in 4 or 5 sounds, cut at every half beat, muted so that only one plays, then reordered. A plain bass hit marks the kick about once in 2 bars. See glitch-hop-and-bass-music."
+  },
+  {
+   "name": "Mangled own beat",
+   "change": "Random pitch in octaves on the drum loop feels like half and double speed. Record long, keep the best half bar. Constant mangling is noise, a chosen piece is a drop."
+  }
+ ],
+ "notes": [
+  "Chopped in the build, whole at the drop: the listener knows the sound and still gets something new.",
+  "A special effect that shines in the short break should be used sparingly at the drop, or the other way round. Give the free place another sound.",
+  "A melody in the build and a dry groove after it make each other stronger. The same holds between two tracks of a set.",
+  "Scrambled speech keeps its rhythm: good for a fill or a drop, while the clear voice stays in the break.",
+  "A drop that seems to come early or late is a job of its own, see false-drops."
+ ],
+ "related": [
+  "after-the-drop",
+  "gap-before-the-drop",
+  "build-ups",
+  "false-drops",
+  "second-half",
+  "final-section",
+  "bass-line-development",
+  "kick-and-bass-over-a-track"
+ ],
+ "terms": [
+  "drop",
+  "first drop",
+  "main drop",
+  "bare drop",
+  "impact",
+  "downbeat",
+  "kick and bass return",
+  "second drop"
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "slug": "reverse-lead-ins",
+ "title": "Reversed lead-ins",
+ "section": "joins",
+ "summary": "A sound with a long tail, rendered and turned round, so that it swells into the next hit. The cheapest way to pull the ear over a bar line, and always in key when it is made from the thing it announces.",
+ "choose": "Before the first note of a melody, a voice loop, a new phrase or a break, when a noise riser would be too much or too foreign. Before a drop (where full kick and bass land) use it only without a kick's click, or leave it out. Not where the last bar already has a stop, a stutter or a roll. For a climb of 8 bars take risers.",
+ "why": "A tail played backwards has its peak at the end, so it points to the next moment. Since it holds the tone of its source, the ear hears the coming sound being pulled in.",
+ "layouts": [
+  {
+   "name": "Short links, then one long swell",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a swell of one beat with a steep curve between phrases, a long one before the break. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Phrase one",
+     "bars": 4,
+     "energy": 6,
+     "does": "In the last beat a one-beat swell made from a drum hit of the track."
+    },
+    {
+     "name": "Phrase two",
+     "bars": 4,
+     "energy": 7,
+     "does": "Last beat: another one-beat swell, from another source."
+    },
+    {
+     "name": "Last phrase",
+     "bars": 2,
+     "energy": 7,
+     "does": "Percussion thins out."
+    },
+    {
+     "name": "Long swell",
+     "bars": 2,
+     "energy": 6,
+     "does": "The reversed tail of the lead or voice grows over 2 bars. Nothing else marks the join."
+    },
+    {
+     "name": "Break",
+     "bars": 4,
+     "energy": 3,
+     "does": "Starts with the forward version of the same sound on beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "One-beat swell",
+     "on": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Long swell",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Forward sound",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Echoes that run in and out",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: echoes that grow toward a stab, joined to a normal version that echoes out, across a short break. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Old part",
+     "bars": 3,
+     "energy": 7,
+     "does": "The lead stab (a short chord or note) belongs to it."
+    },
+    {
+     "name": "Echo out",
+     "bars": 1,
+     "energy": 4,
+     "does": "One stab on beat 1, echoes fade. Kick and bass out."
+    },
+    {
+     "name": "Echo in",
+     "bars": 1,
+     "energy": 4,
+     "does": "The turned version: echoes grow and are caught by the stab on the next beat 1."
+    },
+    {
+     "name": "New part",
+     "bars": 3,
+     "energy": 8,
+     "does": "Starts on that stab."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Stab, echo fading",
+     "on": [
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Stab, echo growing",
+     "on": [
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "New lead",
+     "on": [
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reversed bass note into a drop",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a bass note one beat long, reversed, ending exactly on the first beat of the drop. The frame around it is ours.",
+   "sections": [
+    {
+     "name": "Build",
+     "bars": 3,
+     "energy": 6,
+     "does": "Kick and bass out or thinned."
+    },
+    {
+     "name": "Last bar",
+     "bars": 1,
+     "energy": 5,
+     "does": "Beats 1 to 3 nearly empty. Beat 4: the reversed bass note swells."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "The first kick has the only click in this place."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Build sounds",
+     "on": [
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Reversed bass note",
+     "on": [
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the first sound of the next section and the exact bar line. Listen to the last bar before it. If a stop, stutter or roll is there, stop here or keep the swell to one beat.",
+  "Take the source from the track: the first note of the melody, one word, a pad hit, a single drum hit, a clap. Switch its echo off.",
+  "Give it a longer body if it is a pluck: slower envelope, more open filter. A short pluck reversed swells too quickly.",
+  "Put a fully wet reverb on it, with a tail as long as the swell must be: about 2 s for 1 bar, 4 s for 2 bars at 145. Leave room after it, mute the notes that follow.",
+  "Render hit and tail to a file. Reverse it. Trim the silence at its start.",
+  "Move it so that its end falls on beat 1. If the hit itself is a drum, cut that last piece off, fade a few milliseconds and let it end just before the line.",
+  "Draw a level curve over it: steep for one beat, even for bars. Turn it down until it seems as loud as the forward sound.",
+  "Cut the lows below 200 Hz, except for a bass note that is meant to pull.",
+  "Keep the source and the reverb settings with the file, so you can make another length tomorrow."
+ ],
+ "settings": [
+  {
+   "name": "Length between phrases",
+   "sweet": "1 beat (0.41 s at 145)",
+   "range": "half a beat to 1 bar",
+   "below": "a click",
+   "above": "too much weight for a small join",
+   "moves": "steeper curve when shorter",
+   "basis": "once"
+  },
+  {
+   "name": "Length into a break",
+   "sweet": "2 bars (3.3 s at 145)",
+   "range": "1 to 8 bars",
+   "below": "the change comes without notice",
+   "above": "the swell is heard as a part",
+   "moves": "follows the weight of the change",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass note into a drop",
+   "sweet": "1 beat",
+   "range": "half a beat to 1 bar",
+   "below": "no pull",
+   "above": "the drop seems to start early",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Filter fall of that note before it is reversed",
+   "sweet": "a quarter note long instead of a sixteenth, not closing fully",
+   "range": "an eighth to a half note",
+   "below": "only a blip at the end",
+   "above": "a drone, no curve",
+   "moves": "shorter is steeper",
+   "basis": "once"
+  },
+  {
+   "name": "What stands right before the first kick",
+   "sweet": "a reversed bass note, or nothing",
+   "range": "down to silence, up to a reversed kick without its loud end",
+   "below": "no pull, which is often fine",
+   "above": "a whole reversed kick takes the force out of the first real one",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Time past the hit",
+   "sweet": "0 ms",
+   "range": "0 to 20 ms",
+   "below": "a tiny hole, harmless and useful before a kick",
+   "above": "87 ms is already heard as running over the beat",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Gap when a kick follows",
+   "sweet": "20 ms of silence",
+   "range": "5 to 60 ms",
+   "below": "the swell masks the click",
+   "above": "a hole that can be heard as a stop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level",
+   "sweet": "6 dB under the forward copy",
+   "range": "3 to 12 dB under",
+   "below": "not noticed",
+   "above": "louder than the hit it leads to",
+   "moves": "reversed sounds seem louder because they end on their peak",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 Hz",
+   "range": "80 to 500 Hz",
+   "below": "fills the lows before the drop",
+   "above": "only hiss",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Events at one join",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "hard cut",
+   "above": "stutter and long swell smear each other",
+   "moves": "shorten the tail if two must stay",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The swell seems to end inside the next sound, not beside it.",
+  "The first kick is the hardest event around the join. Squash the drums with a compressor for a test: a bad lead-in shows at once.",
+  "With the swell muted the join still works, only less smoothly."
+ ],
+ "faults": [
+  {
+   "hear": "Drop is weak though the kick is unchanged",
+   "cause": "a whole reversed kick stands before it and has used up the level and the ear",
+   "fix": "delete it, or take a reversed bass note"
+  },
+  {
+   "hear": "Swell runs over the beat",
+   "cause": "reverb tail or silence left at the end of the file",
+   "fix": "trim to zero, end exactly on the line"
+  },
+  {
+   "hear": "Join is smeared",
+   "cause": "a long tail over a last bar with cuts",
+   "fix": "one event per join"
+  },
+  {
+   "hear": "Swell comes too suddenly",
+   "cause": "source is a short pluck",
+   "fix": "render a longer note, or a longer reverb"
+  },
+  {
+   "hear": "Every join sounds the same",
+   "cause": "one file used everywhere",
+   "fix": "change source, reverb type and length. Several echo times from one sound give several speeds of swell"
+  },
+  {
+   "hear": "Swell is out of tune",
+   "cause": "source belongs to another chord",
+   "fix": "use the first note of what follows"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Dry note reversed",
+   "change": "No reverb at all: one held piano, flute or string note of the track, turned round to end on the bar. Often better than a stock riser, since key and tone fit."
+  },
+  {
+   "name": "Echo in place of reverb",
+   "change": "Render one sound with 3 or 4 different echo times and reverse each. Each has its own ramp, together a related set."
+  },
+  {
+   "name": "Echo that grows, stab stays forward",
+   "change": "Reverse the dry stab, put a fast echo on it, render, reverse the result. The stab is forward again and its echoes run toward it. Cut the silent start so you know where it lands."
+  },
+  {
+   "name": "Rising echo taps",
+   "change": "Hit at the start of the bar, an echo whose taps get louder, the last and loudest just before beat 1. Rhythmic, so good over drums."
+  },
+  {
+   "name": "Reversed kick without its end",
+   "change": "If it must be a kick: cut the click and the fast pitch sweep off at a zero crossing, fade, keep only the sub (lowest tone) part, set it lower."
+  },
+  {
+   "name": "Same voice as the loop",
+   "change": "One long mouth or voice sound reversed leads into a chopped voice loop. Let the loop itself come in through a slowly opening filter."
+  },
+  {
+   "name": "Atmosphere cut off",
+   "change": "Cut the fade-out of an atmosphere, or take its reversed tail, and put it in front of a hit."
+  },
+  {
+   "name": "Reversed hats",
+   "change": "As the last pass add short reversed hi-hats to sweeps and entries that already work. They add bite."
+  },
+  {
+   "name": "Chord with offbeat pull",
+   "change": "Layer a long breath or scrape on a chord, render, reverse. The sweep leans into the hit."
+  },
+  {
+   "name": "Pieces of one long effect",
+   "change": "Render a long evolving tone, cut it up, reverse the pieces, use them singly or two at once. A restless lead with jumping octaves works too."
+  }
+ ],
+ "notes": [
+  "Practice differs on the reversed kick. One view: cutting off its click and high part is enough. The other: the ear is caught by the pitch sweep and not by the click, so softening does not cure it, and a tight row of kicks does the same harm. Try the bass note first and nothing second.",
+  "Before you render the bass note, shape its fall with its own envelopes: soft or steep decides the pull.",
+  "Render the source at a slower tempo and the echo lasts longer.",
+  "A pair of one hit and its reversed copy serves both sides of a border. Keep both in one group, see impacts-and-crashes.",
+  "Failed effect takes can be right when reversed, short, or in one spot of the bar. Try them there before you delete them.",
+  "A set of files is quick, but it freezes the reverb. Keep a live version of the chain and you will try more. If a reverb nearly fits, take another variation of the same type.",
+  "A rendered pad or choir has its own tail. Cut that and reverse it, no extra reverb needed.",
+  "Muting every second note of a lead gives its echo room for a clean long tail. Keep the full version."
+ ],
+ "related": [
+  "risers",
+  "impacts-and-crashes",
+  "gap-before-the-drop",
+  "crossing-the-edge",
+  "echo-and-reverb-tails",
+  "print-and-cut",
+  "voices-and-samples",
+  "transition-size"
+ ],
+ "terms": [
+  "reverse",
+  "reversed reverb",
+  "reversed cymbal",
+  "reverse kick",
+  "swell",
+  "suck",
+  "pre-hit",
+  "lead-in",
+  "pickup"
+ ]
+}

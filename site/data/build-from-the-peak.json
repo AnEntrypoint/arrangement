@@ -1,0 +1,489 @@
+{
+ "slug": "build-from-the-peak",
+ "title": "Build backwards from the peak",
+ "section": "form",
+ "summary": "Write the fullest section first, put it where the peak belongs, and make everything before it from copies with parts taken out. The question changes from what comes next to what is missing here.",
+ "choose": "The usual way for club tracks, and the cure when you are stuck in an intro: leave it, make bass, percussion and drop, then come back. Not needed for music that drifts without a peak, for a score that follows a scene, or when a tune already has its own form (first-sketch). If you have only one loop, make a second first, else the whole track is one idea with holes: loop-to-track gives the complete path.",
+ "why": "Early sections can't become fuller than the peak, because they are the peak with things missing. Every part that enters belongs to the goal, so the listener meets the peak as something half known. Tracks begun at the intro often sound like a line of additions without aim.",
+ "layouts": [
+  {
+   "name": "From the main theme at bar 97 to the left",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the theme at bar 97, a copy of it before the break, one whole block left empty for break and build, open hat out first and synths second, a free spot for one lead right before the theme. The bar counts are ours. Energy grows because less is missing.",
+   "sections": [
+    {
+     "name": "Printed pieces",
+     "bars": 16,
+     "energy": 2,
+     "does": "Made last. Atmosphere, one echoed note of the theme."
+    },
+    {
+     "name": "Fourth copy",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick with cut lows, a filtered hat."
+    },
+    {
+     "name": "Third copy",
+     "bars": 16,
+     "energy": 5,
+     "does": "Kick, bass with plain beats, closed offbeat hat. Loops and clap out."
+    },
+    {
+     "name": "Second copy",
+     "bars": 16,
+     "energy": 6,
+     "does": "Clap and one loop back, one rhythmic synth."
+    },
+    {
+     "name": "First copy",
+     "bars": 16,
+     "energy": 7,
+     "does": "Theme without open hat, main tune and one or two synths."
+    },
+    {
+     "name": "Empty block, break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Printed drums close through a low-pass. The arpeggio crosses the border and starts its long filter rise. Pad on its chords, two beats of drums thrown into an echo."
+    },
+    {
+     "name": "Empty block, build",
+     "bars": 7,
+     "energy": 6,
+     "does": "Drums filter back in slowly, the fuller tune as a hint."
+    },
+    {
+     "name": "Free spot",
+     "bars": 1,
+     "energy": 4,
+     "does": "One lead with long echoes, all else out."
+    },
+    {
+     "name": "Theme, full",
+     "bars": 32,
+     "energy": 10,
+     "does": "Everything. This was placed first."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Closed hat, clap",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      0,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Open hat",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Loops",
+     "on": [
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Synths",
+     "on": [
+      1,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Main tune",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Pad, atmosphere",
+     "on": [
+      2,
+      1,
+      1,
+      0,
+      1,
+      3,
+      2,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dark techno, two versions of the melody",
+   "tempo": 125,
+   "basis": "estimate",
+   "text": "Taught: a thin early part with a much simpler melody, a build with the fuller one heard out to its end, a gap of a few beats to one bar, then all sounds at once. The counts are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 32,
+     "energy": 3,
+     "does": "Drop without growl synths, clap and second bass. Simple melody, filtered."
+    },
+    {
+     "name": "Early part",
+     "bars": 48,
+     "energy": 5,
+     "does": "Kick, one bass, shaker, simple melody."
+    },
+    {
+     "name": "Build",
+     "bars": 31,
+     "energy": 6,
+     "does": "Fuller melody, bass out for the last 8 bars. Let the phrase finish."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Silence or a sound that winds down."
+    },
+    {
+     "name": "Main drop",
+     "bars": 48,
+     "energy": 10,
+     "does": "Kick, two basses, clap and percussion with reverb, growls, offbeat hat, shaker, lead."
+    },
+    {
+     "name": "After the peak",
+     "bars": 16,
+     "energy": 6,
+     "does": "Drop without lead and hat."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      1,
+      2,
+      2,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Basses",
+     "on": [
+      0,
+      1,
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Hat, clap, shaker",
+     "on": [
+      1,
+      2,
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Melody, simple",
+     "on": [
+      1,
+      2,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Melody, full",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Growls",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a loop of 8 bars with everything the peak needs: kick, bass, percussion, hats, a hook, a second lead or answer, pad, one effect. A rough version is enough, it can be bettered later.",
+  "Make the peak as rich as it will ever get. Write the busiest form of the melody and the liveliest form of the bass here. Save the loop as a new version.",
+  "Move it all to the right so that it starts at bar 97 (2:42 at 142). Use bar 121 (3:23) if you want 32 bars more of groove, up to 4:00 for a slow road. Extend it to 32 bars.",
+  "Leave 16 bars in front of it empty for break and build. Leave two blocks of 16 if you want calm and then a climb.",
+  "Copy the loop to the left of the empty block. Take out the open hat and listen. If it still sounds nearly like the theme, take out the main tune and one or two synths as well. Atmosphere takes their place, or the tune stays as a hint behind a slowly opening filter. The step into the theme must be clear in both hats and melody.",
+  "Copy this copy to the left again and take two more things out, and so on, 3 or 4 times: loops, clap, bass movement, bass, then lows of the kick. Mute and listen before you delete.",
+  "Thin the tune the same way: full, then without its passing notes, then three or four notes, then one. Do it with the bass too: replace a changed beat by the plain note, one more in each copy.",
+  "Fill the empty block: let one synth of the copy run over the border, print kick, bass and percussion as one clip, close a low-pass over it on the way in and open it on the way out. Leave the last beats to 1 bar free for one lead or silence.",
+  "Hold the drop back 1 or 2 bars longer than expected with a small piece of the bass, if the build can bear it. Then move everything from the theme on by the same number of bars.",
+  "Make the intro last, from printed and filtered pieces of the peak, and leave 1 spare bar in front for a fade-in. Outro: copy early sections to the end and take out first percussion and bass, then most lead notes, so that the last pattern fades."
+ ],
+ "settings": [
+  {
+   "name": "Where the peak loop goes",
+   "sweet": "bar 97 to 121 (2:42 to 3:23 at 142)",
+   "range": "bar 49 to 145 (1:21 to 4:03)",
+   "below": "no room for an intro",
+   "above": "road longer than the material",
+   "moves": "2 to 3 minutes if the drop is the main one, 40 to 60 s if the loop is only the first beat",
+   "basis": "several"
+  },
+  {
+   "name": "First thing out",
+   "sweet": "open hat, a closed one on the offbeat stands in",
+   "range": "nothing bright out, to all hats out",
+   "below": "the drop brings no new top end",
+   "above": "the copy has no pulse left",
+   "moves": "leads next, then loops, clap, bass, kick",
+   "basis": "several"
+  },
+  {
+   "name": "Things taken out per copy",
+   "sweet": "2",
+   "range": "1 to 4",
+   "below": "copies sound alike",
+   "above": "jump, early part empty",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Copies to the left",
+   "sweet": "3 or 4 of 16 bars",
+   "range": "2 to 6",
+   "below": "few steps, each large",
+   "above": "staircase",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Versions of the melody",
+   "sweet": "2: simple early, full before and in the drop",
+   "range": "1 to 5",
+   "below": "peak has no news",
+   "above": "none is remembered",
+   "moves": "3 to 5 in melody-led styles",
+   "basis": "once"
+  },
+  {
+   "name": "Notes left per step back",
+   "sweet": "about two thirds",
+   "range": "half to nine tenths",
+   "below": "tune breaks off",
+   "above": "no growth heard",
+   "moves": "keep first and last note of the phrase",
+   "basis": "estimate"
+  },
+  {
+   "name": "Changed beats in the bass per step",
+   "sweet": "1 more per step, plain at the start",
+   "range": "0 to 3",
+   "below": "bass stands still",
+   "above": "full groove too early",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Extra bars of build",
+   "sweet": "1 or 2 (1.7 or 3.4 s at 142)",
+   "range": "0 to 4",
+   "below": "drop comes on time, no surprise",
+   "above": "people stop waiting",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Spare room before bar 1",
+   "sweet": "1 bar",
+   "range": "0 to 8 bars",
+   "below": "fade-in or sweep is cut",
+   "above": "a hole at the start of the file",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute the break and play from the first copy straight into the theme: the step is heard at once.",
+  "No early section holds something that is not in the peak, apart from effects.",
+  "By the time the full melody plays you could already hum part of it.",
+  "Going from any copy to the next adds at least one thing you can name."
+ ],
+ "faults": [
+  {
+   "hear": "Drop feels no larger than what came before",
+   "cause": "copy too full",
+   "fix": "open hat, main tune and one more synth out of the first copy"
+  },
+  {
+   "hear": "Staircase: something added at every block",
+   "cause": "each copy differs by one layer in the same order",
+   "fix": "start one part in the middle of a block, filter another in, and cut one small fall between"
+  },
+  {
+   "hear": "Copies sound like a demo with mutes",
+   "cause": "only whole tracks were muted",
+   "fix": "thin the notes, use filtered or printed versions, see bank-of-variations"
+  },
+  {
+   "hear": "Break and theme don't connect",
+   "cause": "the block was filled with new sounds",
+   "fix": "let the arpeggio or a pad of the theme run across"
+  },
+  {
+   "hear": "Main part moved, now nothing fits",
+   "cause": "peak placed before the intro length was known",
+   "fix": "move by whole blocks of 8 bars, or cut time, see section-lengths"
+  },
+  {
+   "hear": "Second half has nothing left",
+   "cause": "the best version stands at the first drop",
+   "fix": "bare first drop, keep the full loop for the final part, see second-half"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Second loop first",
+   "change": "Polish loop A, go further right and write loop B from nothing in the same key and tempo, join them by a break. Borrow a part when one lacks melody. Makes new material, while copying back spreads what exists. Do this one first when the loop is thin."
+  },
+  {
+   "name": "Mark at 3 to 4 minutes",
+   "change": "Put only a marker there and write the main part directly at it. Wins with an empty project."
+  },
+  {
+   "name": "Template around the middle",
+   "change": "Keep a start file whose main loop already sits at minute 2 to 3, with intro and breaks still empty. See templates."
+  },
+  {
+   "name": "Backwards by melody only",
+   "change": "For long Goa stretches with few sounds: write the best and busiest line, copy and strip it three to five times, place the copies in reverse order. The line seems to grow by itself."
+  },
+  {
+   "name": "Print, then simplify",
+   "change": "Copy bass and drums as notes for the groove before the drop, but print the drums to audio for the build and filter that clip as one."
+  },
+  {
+   "name": "Clips before the timeline",
+   "change": "Test many loops against each other first, then lay out. Switching clips on and off keeps you from thinking in a line. See live-set-from-loops."
+  },
+  {
+   "name": "Small use",
+   "change": "Copy the 8 bars before any drop or break backwards and take away more the earlier it is, or put an effect on more and more single hits."
+  }
+ ],
+ "notes": [
+  "More for the empty block: throw two beats of the printed drums into a dotted quarter echo (one repeat every 3 eighths) at two different spots, and use a clap with a very large reverb as a splash.",
+  "Copying the loop forward and adding to it is the habit to avoid. The start is then as full as the loop and the rest has nowhere to go.",
+  "For a 1990s sound take a few synths and work only with patterns and automation, no audio cutting.",
+  "Mute the stabs (short chords) on the beat where two leads answer each other.",
+  "An effect, a fill or a gap can only be fitted to a drop that exists. That is why bass and percussion come first even if they don't sound in the intro.",
+  "Repeat one early pattern near the end, it closes the circle."
+ ],
+ "related": [
+  "loop-to-track",
+  "taking-away",
+  "track-form",
+  "two-versions-of-a-part",
+  "hinting-at-the-hook",
+  "build-ups",
+  "intro-material",
+  "bass-line-development"
+ ],
+ "terms": [
+  "build backwards",
+  "start with the drop",
+  "main part first",
+  "subtractive arranging",
+  "reverse arranging",
+  "peak first",
+  "copy to the left",
+  "strip back"
+ ]
+}

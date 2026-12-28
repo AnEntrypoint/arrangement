@@ -1,0 +1,418 @@
+{
+ "slug": "live-set-from-loops",
+ "title": "A live set from loops",
+ "section": "live",
+ "summary": "How to cut finished tracks into stems and loops so that they play by themselves and still let you stretch, thin and join them on stage. A stem is one audio file per group of parts.",
+ "choose": "When you want to lengthen a moment, mix parts of two tracks or play instruments over your own music. At a big show, with poor monitoring, a DJ set of your finished tracks is safer and can follow the floor better. For moves by hand see playing-an-arrangement, for the order of tracks energy-of-a-set.",
+ "why": "In the studio nobody can know which bars a crowd will like most. Loops let the floor decide the length. Few groups with safe limits leave attention for the room.",
+ "layouts": [
+  {
+   "name": "One track as a row of blocks",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: blocks of mostly 16 bars that follow each other, some that may play only once, an odd break of 31 bars kept as one block, and a drop copy that loops for ever. The order and energies are ours.",
+   "sections": [
+    {
+     "name": "Intro loop",
+     "bars": 16,
+     "energy": 2,
+     "does": "Light colour. May repeat."
+    },
+    {
+     "name": "Groove, half bare",
+     "bars": 16,
+     "energy": 5,
+     "does": "First 8 bars kick and bass alone, then percussion. Plays once and moves on, since a repeat would drop the energy."
+    },
+    {
+     "name": "Groove, full",
+     "bars": 16,
+     "energy": 7,
+     "does": "May repeat until you go on."
+    },
+    {
+     "name": "Break",
+     "bars": 31,
+     "energy": 3,
+     "does": "White. One block, once. Odd as it was written. The next block starts right on the drop."
+    },
+    {
+     "name": "Drop one",
+     "bars": 16,
+     "energy": 8,
+     "does": "Dark colour."
+    },
+    {
+     "name": "Drop two",
+     "bars": 16,
+     "energy": 9,
+     "does": "Dark colour, lead in."
+    },
+    {
+     "name": "Safe drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Own colour, loops until you leave it. Here you can lengthen, filter and stutter."
+    },
+    {
+     "name": "Way out",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bass gone, one synth loop stays on for the next track. Last row marked."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      3,
+      3,
+      0,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Synths",
+     "on": [
+      1,
+      0,
+      1,
+      3,
+      1,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Effects",
+     "on": [
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From one track to the next",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: never silence, a synth loop runs over the change, the tune of one track may run over the next. Bars are ours. If tempos differ by 1 or 2 beats a minute, change at bar 33.",
+   "sections": [
+    {
+     "name": "Old groove",
+     "bars": 16,
+     "energy": 7,
+     "does": "Row of the old track, all stems."
+    },
+    {
+     "name": "Old one thins",
+     "bars": 8,
+     "energy": 5,
+     "does": "Percussion out, then lows filtered. Only its synth loop is left at the end."
+    },
+    {
+     "name": "Between",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 25 to 32. Old synth loop, new effects stem."
+    },
+    {
+     "name": "New ground",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bars 33 to 48. Start the whole new row, then stop its synths. Old synth loop still on top."
+    },
+    {
+     "name": "New track",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 49 to 64. Old loop out, new synths in."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Old kick and bass",
+     "on": [
+      3,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Old synth loop",
+     "on": [
+      2,
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "New kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "New percussion",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "New synths, effects",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a finished mix, its key and tempo. Take listening-room routing out of the file.",
+  "Render four stems in one pass from the finished mix: kick and bass, percussion, synths, effects. In one pass the ducking from the kick stays in every stem. Do not master them. Leave headroom.",
+  "Cut every stem at the same places, mostly every 16 bars, from the true beat 1. Pickup notes before the beat shift all cuts, so move the first cut to the beat.",
+  "Listen to each loop turn round twice. It is right when you can't hear where it starts. If its energy rises inside, let it play once.",
+  "Set each block to go on to the next after one pass, so the track plays itself. Add a copy of the main drop that loops.",
+  "Store the tempo in every row, not only in the first, so that you can jump in anywhere.",
+  "Colour by energy: light for quiet, dark for full, white for breaks, one colour only for the safe drops. Mark the last row. Keep a few empty clips as mutes.",
+  "Map controls in groups of four in the same order: volume, filter, stutter amount. Set every volume knob so that its top is the planned level.",
+  "Practise: start a whole row, then take away what you do not want. Learn fixed pairs of tracks.",
+  "Record a run, listen back, note what worked and keep only those moves. Correct the blocks after each show."
+ ],
+ "settings": [
+  {
+   "name": "Stems per track",
+   "sweet": "4: kick and bass, percussion, synths, effects",
+   "range": "2 to 8",
+   "below": "no room to play",
+   "above": "too much to watch alone",
+   "moves": "5 to 8 if leads and atmospheres are split",
+   "basis": "several"
+  },
+  {
+   "name": "Loop length",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "heard as a loop",
+   "above": "slow to react",
+   "moves": "odd breaks stay whole",
+   "basis": "several"
+  },
+  {
+   "name": "Blocks that play once",
+   "sweet": "those whose energy rises inside, often 1 or 2 per track",
+   "range": "0 to all",
+   "below": "energy falls back at each repeat",
+   "above": "it is playback",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Tempo step between tracks",
+   "sweet": "1 or 2 beats a minute, such as 140, 142, 143, 144",
+   "range": "0 to 4",
+   "below": "every track must share one tempo",
+   "above": "the jump is heard",
+   "moves": "pitch may follow the tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Top of a volume knob",
+   "sweet": "the planned level, 0 dB added",
+   "range": "-3 to +2 dB",
+   "below": "no way to bring a part forward",
+   "above": "levels creep up until it clips",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Bottom of a volume knob",
+   "sweet": "about -30 dB",
+   "range": "-60 to -20 dB",
+   "below": "the useful part of the travel is short",
+   "above": "part does not leave",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Cut of a live equaliser",
+   "sweet": "about 32 dB, two in a row",
+   "range": "16 to 48 dB",
+   "below": "part still heard",
+   "above": "three or more in a row begin to smear",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Note tracks for live synths",
+   "sweet": "about 4",
+   "range": "1 to 6",
+   "below": "mostly playback",
+   "above": "patching eats the attention",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Extra time on a liked groove",
+   "sweet": "8 or 16 bars at a time",
+   "range": "4 to 64 bars",
+   "below": "moment is lost",
+   "above": "the floor has had it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Material for a rehearsal of an hour",
+   "sweet": "loops and clips of about 5 tracks",
+   "range": "3 to 20 tracks",
+   "below": "long repeats",
+   "above": "not enough known by heart",
+   "moves": "short tracks of 3 minutes",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Left alone, the set plays from first to last row without a hole.",
+  "Every knob at full is not too loud.",
+  "You can read the next 3 minutes from the colours.",
+  "A jump from any row to a safe drop works."
+ ],
+ "faults": [
+  {
+   "hear": "Everything drifts louder over the set",
+   "cause": "faders are pushed one after the other",
+   "fix": "ceiling on each knob. For more bass lower the others"
+  },
+  {
+   "hear": "Loops enter 2 beats off",
+   "cause": "cut started on a pickup note",
+   "fix": "start all cuts on the true beat 1"
+  },
+  {
+   "hear": "Drive falls back every 16 bars",
+   "cause": "a rising block repeats",
+   "fix": "let it play once"
+  },
+  {
+   "hear": "Stems pump differently from the record",
+   "cause": "rendered one by one without the kick",
+   "fix": "render in one pass"
+  },
+  {
+   "hear": "Live synth is out of tune after a tempo change",
+   "cause": "pitch moved with the tempo",
+   "fix": "start tracks at their written tempo, or tune again on headphones"
+  },
+  {
+   "hear": "Thin sound after stretching",
+   "cause": "tempo changed with pitch held",
+   "fix": "render loops in the tempos you use, such as 140, 141 and 142"
+  },
+  {
+   "hear": "A gap between tracks",
+   "cause": "last row ended first",
+   "fix": "leave a synth loop running"
+  },
+  {
+   "hear": "The set sounds duller than at home",
+   "cause": "flat mastered files are limited again by the system",
+   "fix": "unmastered stems at even level, headroom, limiter only as a guard"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Finished tracks, DJ style",
+   "change": "Mastered tracks, and play over them. Full loops of finished tracks can confine you, and a planned order can't be skipped. Wins at big shows and for reacting to the floor."
+  },
+  {
+   "name": "Half ready, half live",
+   "change": "Kick and bass from samples or simple fixed machines, since they hardly change over a whole set. Synthesise only bass line or melody live, let the rest come from a sampler, and let one sequencer run all."
+  },
+  {
+   "name": "Notes beside the stems",
+   "change": "Bring the notes of leads and arpeggios. They drive live synths over the fixed stems, an octave up or varied. This makes it really live."
+  },
+  {
+   "name": "Build, record, fade over",
+   "change": "Loop a good moment, go on experimenting while it plays, crossfade to the new one, record that. A set without prepared tracks."
+  },
+  {
+   "name": "Two outputs",
+   "change": "Two separate stereo channels into a DJ mixer, blended there by hand. More direct than on a screen."
+  },
+  {
+   "name": "Breaks where the track has none",
+   "change": "A stutter (fast repeats of a tiny piece) runs all the time on kick and bass, percussion and synths at 0% mix. Bring it in for a few beats. Not on the effects stem, which is busy already."
+  }
+ ],
+ "notes": [
+  "Kick and bass still, percussion and leads free: that is where live gear is worth its place.",
+  "One clock and one transpose control for all hardware. A drop from G to F with a slower 136 beats a minute can turn the mood to a deeper groove in one move.",
+  "Bass needs its own sequencer. Thinking about its pattern on a shared one while playing confuses.",
+  "Put a limiter just below 0 dB behind live synths. Try it before the show, since some sound harsh.",
+  "Keep a sequencer reset in reach. If parts drift, reset, do not nudge.",
+  "Keep one empty row or track, to prepare the next part silently. Controls for clips in one half, effects in the other, all on one page.",
+  "Preparing is slow but needed once per track. Do not aim for exactness before the first show.",
+  "First lay out all rows with their empty clips in place, delete the empty ones later."
+ ],
+ "related": [
+  "playing-an-arrangement",
+  "energy-of-a-set",
+  "mixing-by-phrase",
+  "dj-friendly-tracks",
+  "print-and-cut",
+  "drops",
+  "section-lengths"
+ ],
+ "terms": [
+  "live set",
+  "stems",
+  "loops",
+  "clips",
+  "scenes",
+  "rows",
+  "stage",
+  "controller",
+  "hybrid set"
+ ]
+}

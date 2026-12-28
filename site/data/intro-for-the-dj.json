@@ -1,0 +1,426 @@
+{
+ "slug": "intro-for-the-dj",
+ "title": "The intro, for the DJ",
+ "section": "sections",
+ "summary": "The stretch of plain, thin kick near the start over which a DJ (someone who blends one track into another) matches the beat and fades the other track out. Done well, it also raises tension for a listener.",
+ "choose": "For any track that will be played between others. Leave it out of listening music, scores, songs and short stream versions. This page covers only the opening. Where plain beat belongs in the rest of the track is on dj-friendly-tracks, the mood of the beatless bars on intro-for-the-listener.",
+ "why": "A build or drop (the place where the full groove lands) can only be heard as made if the other track is gone by then. The DJ needs a steady beat before it, long enough to match, loop and fade. Holding the kick thin serves the listener too: ears get used to the level of the real kick, so a full kick heard early makes the drop feel like nothing new.",
+ "layouts": [
+  {
+   "name": "Three places to come in, bars 1 to 96",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The opening of the plan on track-form as a DJ sees it. Taught: a raw stretch first and one with percussion after it, a kick brought in through a high-pass (a filter that takes away the lows), no open hats early. The bar counts are ours. A DJ cues (sets the start point) at bar 17, 33 or 65.",
+   "sections": [
+    {
+     "name": "Beatless",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16. For listeners. A DJ skips it or lays it over the end of the other track."
+    },
+    {
+     "name": "Thin kick",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 17 to 24. First place to come in. Kick only, softer, lows cut. These 8 bars are all alike and can be looped."
+    },
+    {
+     "name": "Kick opens",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 25 to 32. The filter sinks slowly, closed hat on the offbeat. The filter is fully gone at the end of bar 32."
+    },
+    {
+     "name": "Raw kick and bass",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 33 to 48. Second place. Clean kick and plain bass, one tiny stab (a short single hit) in 8 bars."
+    },
+    {
+     "name": "Raw with colour",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 49 to 64. The same, two or three small effects. The other track should leave here."
+    },
+    {
+     "name": "Percussion grows",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Third place. Clap, rolling hats, later a loop. Still no open hat and no tune."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Closed hats and clap",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Open hat",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere and effects",
+     "on": [
+      3,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Bits of the lead",
+     "on": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Loop the kick, then let it play",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the order from the opening mark to the drop, with the thin kick in the middle, a build that seems to arrive, a second one that really does, one bar of silence and a bar with one word and one note. Only the silence and the bar after it have taught lengths. The rest is ours. For tracks whose first beat is already an event the audience must hear. 16 bars of kick are enough here only because the DJ loops them.",
+   "sections": [
+    {
+     "name": "Opening mark",
+     "bars": 2,
+     "energy": 3,
+     "does": "One kick in a very large room."
+    },
+    {
+     "name": "Theme",
+     "bars": 14,
+     "energy": 2,
+     "does": "Chant, hand drum loop, one or two hits of a later sound."
+    },
+    {
+     "name": "Plain kick",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick only through the filter. The DJ matches, loops, fades the other track out and leaves the loop."
+    },
+    {
+     "name": "First build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Risers, atmosphere at the end. Kick and bass seem due at the last bar line."
+    },
+    {
+     "name": "Real build",
+     "bars": 14,
+     "energy": 6,
+     "does": "No beat came. All risers together, the filtered kick grows."
+    },
+    {
+     "name": "Silence",
+     "bars": 1,
+     "energy": 1,
+     "does": "Nothing at all."
+    },
+    {
+     "name": "One word, one note",
+     "bars": 1,
+     "energy": 2,
+     "does": "2 beats of speech, then 2 beats of one echoed note with a drum roll."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 8,
+     "does": "Clean kick and bass alone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Theme sounds",
+     "on": [
+      0,
+      3,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      1,
+      2,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Risers and roll",
+     "on": [
+      1,
+      1,
+      0,
+      2,
+      3,
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the finished kick and bass, the percussion group of the main part, and a list of what the audience must hear whole (usually the first build and drop, or a drum roll).",
+  "Copy the kick to a channel of its own for the intro. Four plain hits per bar, no fills. Lower it by 3 to 6 dB.",
+  "Put a high-pass on that channel with two controls: cutoff, and dry/wet (how much of the filtered sound is heard against the clean one). Start fully wet at about 200 to 300 Hz.",
+  "Place it at bar 17 for 16 bars (27 s at 142). Keep the first 8 bars exactly alike, so that 4 or 8 of them can be looped without anybody noticing.",
+  "Draw both controls over bars 25 to 32: cutoff down, and wet to 0% at the very end. Fading the mix takes the filter away without a step, so the clean kick starts at bar 33.",
+  "At bar 33 bring the real kick and the plainest bass. Place one dry stab cut from a main synth every 8 bars and one effect. This is enough to tell the tone of the track.",
+  "Copy the whole percussion group of the main part over bars 65 to 96 and switch things off while listening. Open hat first. Clap in for drive, out for calm. Let one part start in the middle of a block or fade in by filter.",
+  "Check the way to the first big moment. At least 32 bars of beat should lie before the first drum roll or build that you want heard.",
+  "Test: lay bar 17 on the first bar of a phrase in the last 64 bars of another track. Loop bars 17 to 24 four times, fade the other track out, let go. The build must stand alone."
+ ],
+ "settings": [
+  {
+   "name": "Plain kick near the start",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "no time to match and fade",
+   "above": "a listener skips it",
+   "moves": "8 is enough where DJs loop, longer in techno",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where the first kick falls",
+   "sweet": "bar 1 or bar 17 (27 s at 142)",
+   "range": "bar 1 to bar 33",
+   "below": "no fault",
+   "above": "the DJ has to search for it",
+   "moves": "always on a line of 8 bars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass in that stretch",
+   "sweet": "none, or filtered like the kick",
+   "range": "none to full plain bass",
+   "below": "no fault, only bare",
+   "above": "two low ends collide",
+   "moves": "full plain bass is usual in the next 16 to 32 bars",
+   "basis": "once"
+  },
+  {
+   "name": "Controls on the intro filter",
+   "sweet": "2: cutoff and dry/wet",
+   "range": "1 to 3",
+   "below": "a step is heard when the filter is switched off",
+   "above": "no gain",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "High-pass on the first kick",
+   "sweet": "starts at 200 to 300 Hz",
+   "range": "80 to 600 Hz",
+   "below": "full weight is spent early",
+   "above": "only a click is left, hard to match",
+   "moves": "lower if the kick is your only sound",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the intro kick",
+   "sweet": "3 to 6 dB under the main one",
+   "range": "1 to 12 dB under",
+   "below": "ears get used to the full level",
+   "above": "it gets lost under the other track",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Open hat in the opening",
+   "sweet": "none, rolling or closed hats first",
+   "range": "none to the last 16 bars before the break",
+   "below": "no fault",
+   "above": "hats of two tracks fight, the main part has nothing bright to add",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Beat before the first roll or build that must be heard",
+   "sweet": "32 bars (54 s at 142)",
+   "range": "16 to 96 bars",
+   "below": "it is buried under the outgoing track",
+   "above": "late reward",
+   "moves": "less if DJs loop the start",
+   "basis": "estimate"
+  },
+  {
+   "name": "Stabs from the main synths",
+   "sweet": "1 in 8 bars, dry",
+   "range": "0 to 1 a bar",
+   "below": "the stretch belongs to no track",
+   "above": "a tune against the tune of the other track",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Played over the end of another track, the opening adds beat and never melody.",
+  "Any 8 bars from bar 17 to 24 can loop for a minute without a tune or fill giving it away.",
+  "When the clean kick starts it is plainly larger, although only level and lows changed.",
+  "A listener at home hears a climb and not a waiting room."
+ ],
+ "faults": [
+  {
+   "hear": "In a mix it sounds like two main parts",
+   "cause": "kick, bass, percussion and tune enter together",
+   "fix": "spread them over 32 to 48 bars"
+  },
+  {
+   "hear": "The drop feels weak after a long intro",
+   "cause": "the real kick was heard at full level before",
+   "fix": "separate intro kick, softer and with fewer lows"
+  },
+  {
+   "hear": "A jump just before the drop",
+   "cause": "the filter was switched off while still audible",
+   "fix": "fade dry/wet to 0% over the last 4 to 8 bars"
+  },
+  {
+   "hear": "The low end pumps or blurs in the mix",
+   "cause": "bass of both tracks sounds",
+   "fix": "leave the bass out until bar 33 or filter it with the kick"
+  },
+  {
+   "hear": "The drum roll is never heard on the floor",
+   "cause": "it lies in the first 32 bars of beat",
+   "fix": "move it behind the raw stretch"
+  },
+  {
+   "hear": "The kick stretch bores a listener",
+   "cause": "nothing develops",
+   "fix": "let the filter move, bring one small sound every 8 bars after the loopable part"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick and bass from the first bar",
+   "change": "Open with a long, nearly raw stretch of kick and bass (32 bars), percussion slowly after it. Wins in full-on club tracks. Less needed since DJs can loop, but the slow start still sounds like dance music."
+  },
+  {
+   "name": "Percussion instead of kick",
+   "change": "Bring a percussion loop through a filter from bar 17 and the kick at bar 25. Gives a beat to match and spares the kick for the listener. Harder to match by ear."
+  },
+  {
+   "name": "Hats that leave room",
+   "change": "Begin with rolling hats and hold the open hats back for 16 bars, so that the DJ can change from the hats of one track to those of the other."
+  },
+  {
+   "name": "Two files",
+   "change": "One version with the beatless bars, one that starts on the first kick. Wins when the beatless opening is longer than 16 bars."
+  },
+  {
+   "name": "For your own set only",
+   "change": "Keep the beat stretch even then. In your own set you also need something to match to before the best drop."
+  }
+ ],
+ "notes": [
+  "Kick alone is cleaner in a mix than kick and bass. Kick and bass is more music. The two layouts use one after the other.",
+  "The order for the DJ is match, loop, fade out the old track, leave the loop. After that every bar plays as you made it. So decide first what must play untouched.",
+  "For the same thinking at the end of the track see outros.",
+  "A silence with only atmosphere before it can hardly be mixed in at all. Put the plain kick before the build, never between build and drop."
+ ],
+ "related": [
+  "dj-friendly-tracks",
+  "intro-for-the-listener",
+  "first-groove",
+  "kick-and-bass-over-a-track",
+  "percussion-over-a-track",
+  "outros",
+  "mixing-by-phrase",
+  "filter-transitions"
+ ],
+ "terms": [
+  "DJ intro",
+  "mix in",
+  "plain kick",
+  "filtered kick",
+  "four to the floor",
+  "loopable intro",
+  "cue point",
+  "beat matching",
+  "high-pass intro"
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "slug": "repetition-and-expectation",
+ "title": "Repetition and expectation",
+ "section": "form",
+ "summary": "How often to repeat before something changes, and how to use what the listener has learned to expect: meet it, delay it, or break it. Repetition builds the guess, and the guess makes the surprise.",
+ "choose": "Needed in every track with a loop in it. Lean to repetition for trance and hypnotic styles, to change for songs and breaks. When a loop only needs small life see variation-over-bars. When expectation should be broken inside the bar see syncopation-and-surprise. Do not break a rule that the track has not yet taught.",
+ "why": "Listeners count in fours and learn a pattern in two or three passes. After that they hear it ahead of time. Meeting the guess feels like release, missing it feels like tension, and never giving one feels like noise.",
+ "layouts": [
+  {
+   "name": "Two false arrivals before the drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: build 4 bars and 4 more, hold on a little past the bar where the drop is due, let it seem due again, hold on once more, then drop. How long each delay is was not said. 2 bars each is ours and brings the drop back on a 4-bar line.",
+   "sections": [
+    {
+     "name": "First four",
+     "bars": 4,
+     "energy": 5,
+     "does": "Build starts. Rise in one or two parts."
+    },
+    {
+     "name": "Second four",
+     "bars": 4,
+     "energy": 7,
+     "does": "Rise goes on. The drop (full groove landing) is due after bar 8."
+    },
+    {
+     "name": "Past the line",
+     "bars": 2,
+     "energy": 7,
+     "does": "No drop. The roll or held note simply goes on, one part leaves."
+    },
+    {
+     "name": "Past it again",
+     "bars": 2,
+     "energy": 8,
+     "does": "Due once more, held once more. Last 2 beats empty."
+    },
+    {
+     "name": "Drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Bar 13. Steady groove from the first beat."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Rising part",
+     "on": [
+      1,
+      2,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Drum roll",
+     "on": [
+      0,
+      2,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      1,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teach a sign, then give it one bar early",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: certain sounds always mark the end of a section, then come one bar early, after the groove has been thinned. The ear accepts the change though it is off the 8-bar grid. Bar counts are ours. If the rest must stay on the grid, make a later section 9 bars.",
+   "sections": [
+    {
+     "name": "Block 1",
+     "bars": 8,
+     "energy": 6,
+     "does": "Sign in bar 8: rain stick, accent in the drone and a short sweep."
+    },
+    {
+     "name": "Block 2",
+     "bars": 8,
+     "energy": 6,
+     "does": "Same sign in bar 16."
+    },
+    {
+     "name": "Block 3",
+     "bars": 8,
+     "energy": 7,
+     "does": "Same sign in bar 24."
+    },
+    {
+     "name": "Thinning block",
+     "bars": 7,
+     "energy": 5,
+     "does": "Bass out at bar 25, percussion out at bar 29, its rhythm changed before. Sign in bar 31, not 32."
+    },
+    {
+     "name": "New section",
+     "bars": 8,
+     "energy": 8,
+     "does": "Starts at bar 32. Nobody was counting on it, nobody minds."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Sign at the end",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "An odd figure is understood the second time",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: let a strange rhythm go round once by itself and bring the drums in when it repeats. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Chaos",
+     "bars": 2,
+     "energy": 3,
+     "does": "The figure for the first time. It seems random."
+    },
+    {
+     "name": "Recognised",
+     "bars": 2,
+     "energy": 5,
+     "does": "The same figure again, exactly. Drums enter with hits on its accents."
+    },
+    {
+     "name": "Supported",
+     "bars": 4,
+     "energy": 6,
+     "does": "Figure and drums, one more layer."
+    },
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 8,
+     "does": "Full groove. The figure is now the hook (the thing one remembers)."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Odd figure",
+     "on": [
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one short idea (1 or 2 bars) that you like after hearing it 20 times. If it came from a random source, print it first and keep the best 1 to 4 bars.",
+  "Repeat it four times. Leave three passes alone and change only the last beats of the fourth: a shifted accent, one other note, a rest.",
+  "Give the ear one thing that never moves while others do: a decay pattern that repeats every bar, a bend always on the same step, a hit at every eighth bar.",
+  "Choose the signs that mark a section end and put them in the same place three times. Now the listener knows them.",
+  "Break one promise per 32 bars: give the sign one bar early, change the last chord where the return home is due, or move a one-shot (a sound played once) that has come twice in one place.",
+  "Before the main drop use the count of four against itself: make the drop due, delay it, then drop. Or stop for 2 beats exactly where it is due.",
+  "After each broken promise keep one. Let the next 8 or 16 bars do exactly what is expected.",
+  "Do not add on a timer. If something new comes every 4 bars, spread the entries: a long stretch alone, then several things together, then a rest.",
+  "Listen from the start without stopping. Mark where you stop waiting for something. There the track needs a change or a promise."
+ ],
+ "settings": [
+  {
+   "name": "Repeats of a one-bar idea before a small change",
+   "sweet": "about 4",
+   "range": "2 to 16",
+   "below": "no pattern is learned",
+   "above": "loop is noticed",
+   "moves": "longer in hypnotic styles",
+   "basis": "once"
+  },
+  {
+   "name": "One-shot in the same place before you move it",
+   "sweet": "2 times",
+   "range": "2 to 8 times",
+   "below": "no guess to break",
+   "above": "it becomes part of the beat",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Section sign in its place before it comes early",
+   "sweet": "3 times",
+   "range": "2 to 6 times",
+   "below": "heard as a mistake",
+   "above": "the trick comes too late in the track",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "How early the change comes",
+   "sweet": "1 bar (1.7 s at 142)",
+   "range": "2 beats to 2 bars",
+   "below": "heard as bad timing",
+   "above": "seems a new section length, no surprise",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Odd figure alone before drums join",
+   "sweet": "1 pass, drums on the second",
+   "range": "1 to 4 passes",
+   "below": "drums cover it before it is known",
+   "above": "patience ends",
+   "moves": "longer for a longer figure",
+   "basis": "once"
+  },
+  {
+   "name": "Stop where the drop is due",
+   "sweet": "2 to 4 beats (0.8 to 1.7 s at 142)",
+   "range": "1 beat to 2 bars",
+   "below": "heard as a gap in the edit",
+   "above": "pulse in the mind is lost",
+   "moves": "needs a steady groove earlier",
+   "basis": "several"
+  },
+  {
+   "name": "Delays past the due drop",
+   "sweet": "2 delays of 2 bars",
+   "range": "1 to 3, each 2 beats to 4 bars",
+   "below": "build just seems long",
+   "above": "audience gives up",
+   "moves": "once per track",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a printed random loop",
+   "sweet": "1 to 4 bars",
+   "range": "half a bar to 8 bars",
+   "below": "mechanical",
+   "above": "never becomes a groove",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Share that is left to chance",
+   "sweet": "10 to 20% of the hits or notes, never kick and bass",
+   "range": "0 to 40%",
+   "below": "stiff after 32 bars",
+   "above": "nothing to hold on to",
+   "moves": "more in ambient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Things people should remember",
+   "sweet": "1 per track",
+   "range": "1 to 2",
+   "below": "no identity",
+   "above": "they cancel each other",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Someone who hears the track for the first time nods at the second pass.",
+  "You can hum what comes next, and once in 32 bars you are wrong.",
+  "After a stop the groove feels like coming home, not like a restart.",
+  "No clock could predict when the next part enters."
+ ],
+ "faults": [
+  {
+   "hear": "Something new every 4 bars, yet no movement",
+   "cause": "fixed interval, everything stays",
+   "fix": "let the first groove run alone, bring several things at once, take turns, give rests"
+  },
+  {
+   "hear": "Random percussion never grooves",
+   "cause": "it never repeats",
+   "fix": "print it, find the best 1 to 4 bars, loop them"
+  },
+  {
+   "hear": "Surprise sounds like an error",
+   "cause": "the rule was not taught first",
+   "fix": "repeat the normal version two or three times before breaking it"
+  },
+  {
+   "hear": "Surprise works once, then bores",
+   "cause": "it comes in the same place each time",
+   "fix": "use another promise next time, and never the same trick at both main drops"
+  },
+  {
+   "hear": "Gap before the drop has a tail in it",
+   "cause": "pad or riser (rising sound) rings on",
+   "fix": "print it and cut the end"
+  },
+  {
+   "hear": "Phrase sounds chaotic even at length",
+   "cause": "two things are random at once",
+   "fix": "fix one of them to the bar, for example the decay pattern, and do not let it restart with each note"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Late change of the chords",
+   "change": "After three rounds of a progression the ear waits for the return to the root chord. Change the last chords of the fourth round there. Pushes into the next part without any effect sound."
+  },
+  {
+   "name": "Tension by a single note",
+   "change": "Over a still bass put a rubbing note, such as the semitone above the fifth, in the last bar, and the fifth itself on the next beat 1. Expectation missed, then met. See tension-notes."
+  },
+  {
+   "name": "Two one-shots in turn",
+   "change": "Two different shots set apart so that they alternate do more than one shot repeated."
+  },
+  {
+   "name": "Repeating form, wandering detail",
+   "change": "A fixed structure with slow, slight chaos on top that stays in a known range. It seems played by hand. Shape it by moving one or two controls a little."
+  },
+  {
+   "name": "Half loop, half new",
+   "change": "A sequence that keeps its pattern but swaps a share of its notes holds longer than a fixed one. Raise the amount of change until something grooves, lock it at zero, then raise it only a little. Good for backgrounds. Print the best stretches so that the arrangement stays fixed."
+  },
+  {
+   "name": "Leave it alone",
+   "change": "When a loop with delay has become a texture you love, let it run for minutes and only listen. In slow music this can be the section."
+  }
+ ],
+ "notes": [
+  "Chance is a way to find a phrase. Repetition makes it music. Stop the machine when something pleases, then shape it by range, length and reversing. See random-to-phrases.",
+  "Steady sameness has a use of its own: it brings on the trance. Many sounds may be alike from track to track if one thing stands out.",
+  "The strict beat goes on in the mind through an empty bar. This works again and again, even on people who know that it is coming, but only if the beat was steady before.",
+  "The moment of recognising a pattern is an event in itself. Place an entry there, not before."
+ ],
+ "related": [
+  "variation-over-bars",
+  "contrast",
+  "gap-before-the-drop",
+  "false-drops",
+  "announcing-a-change",
+  "odd-lengths",
+  "random-to-phrases",
+  "syncopation-and-surprise"
+ ],
+ "terms": [
+  "repetition",
+  "expectation",
+  "surprise",
+  "pattern",
+  "promise",
+  "false arrival",
+  "extended build",
+  "four-bar habit"
+ ]
+}

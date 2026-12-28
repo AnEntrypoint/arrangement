@@ -1,0 +1,438 @@
+{
+ "slug": "main-section",
+ "title": "The main part",
+ "section": "sections",
+ "summary": "The section people dance to and remember: full groove, the hook, one leading voice at a time. How long it runs, how to divide it, what changes from pass to pass and when to stop adding.",
+ "choose": "For every track with a groove and a hook. Make it first and lay the rest around it, see build-from-the-peak. In drifting music there may be no such part, see ambient and psydub-and-psybient. The first bars after the drop (the place where the full groove lands) are on after-the-drop, the last main part of the track on final-section.",
+ "why": "A dance floor spends most of its time here, so spare time on the timeline belongs to this part and not to the breaks. A listener follows one voice at a time. If one element gets all the room, the section sounds full with few parts. If several compete, it sounds busy and small.",
+ "layouts": [
+  {
+   "name": "Bars 121 to 168 of the shared example track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Zooms into first drop and main part on track-form. Taught: kick and bass first with one or two atmospheres, the lead on a later pass, no new layer every 4 bars, leads that take turns and never sound together, the open hat out after the peak. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Kick, full bass, open hat, one atmosphere. No lead."
+    },
+    {
+     "name": "First pass",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 129 to 136. The hook enters, plain version. Clap and closed hats run."
+    },
+    {
+     "name": "Second pass",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 137 to 144. The same hook, the percussion loop joins. Last bar turned."
+    },
+    {
+     "name": "Answer",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 145 to 152. The hook leaves gaps, a second sound speaks in them."
+    },
+    {
+     "name": "Second sound leads",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 153 to 160. The answer has the front, the hook is down to single hits."
+    },
+    {
+     "name": "Hook again",
+     "bars": 6,
+     "energy": 8,
+     "does": "Bars 161 to 166. Hook with a few other notes and a slowly closing filter. Open hat out."
+    },
+    {
+     "name": "Exit",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bars 167 and 168. Bass out, the hook echoes over the line into the break."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hats and clap",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Percussion loop",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Hook",
+     "on": [
+      0,
+      3,
+      3,
+      2,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Second sound",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Two ideas, each played twice",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: each main part runs twice with slight changes in the second pass, a small effect ends the first part, and the new lead is saved for the second part. The classic groove alternates three characters. The bar counts are ours, 64 bars are 1:48.",
+   "sections": [
+    {
+     "name": "A",
+     "bars": 16,
+     "energy": 7,
+     "does": "A grinding, metallic figure as base. Bar 4 of each 8: one acid stab. Bar 8: one stab like a sung vowel."
+    },
+    {
+     "name": "A, changed",
+     "bars": 15,
+     "energy": 8,
+     "does": "Same sounds. The figure has two other notes, the stabs change places."
+    },
+    {
+     "name": "End mark",
+     "bars": 1,
+     "energy": 6,
+     "does": "One short falling zap instead of a new lead."
+    },
+    {
+     "name": "B",
+     "bars": 16,
+     "energy": 8,
+     "does": "The vowel sound, until now only a stab, becomes the lead. The figure steps back."
+    },
+    {
+     "name": "B, changed",
+     "bars": 16,
+     "energy": 9,
+     "does": "One octave jump, one gap, a small answer from the acid sound."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Grinding figure",
+     "on": [
+      3,
+      3,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Acid sound",
+     "on": [
+      1,
+      1,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Vowel sound",
+     "on": [
+      1,
+      1,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Effects",
+     "on": [
+      0,
+      1,
+      3,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a loop of 8 bars with kick, bass, percussion, one hook and one answering sound, all in one key. Build it in an empty place at minute 2 to 3 of the timeline.",
+  "Ask what the loop is. A dense, rhythmic one is the main part. An open, tuneful one may be the way to it. Decide before you copy.",
+  "Copy it to 40 bars from bar 129 and put 8 bare bars in front (bar 121). Let the hook wait until bar 129, so that the groove has landed.",
+  "Cut the 40 bars into 5 pieces of 8. Write over each piece the ONE voice that leads it. No two leads in front at once.",
+  "Fill pieces 1 and 2 with the hook, nearly alike. Change the last bar of the second.",
+  "In piece 3 cut gaps into the hook and put the second sound into them (call and response: one speaks, one answers). In piece 4 let the second sound lead.",
+  "Bring the hook back in piece 5 with other notes in the same sound, or cut from the full pattern with gaps filled by echo.",
+  "Give any lead that runs longer than 4 bars one slow movement over each bar: a small drift of the filter or a slight move from side to side.",
+  "Stop adding when two things are true: the range from low to high is full while few parts play, and the section tells its story. Put the next idea into the next section, and end this one with one small zap or an echo.",
+  "Play it from bar 113, eight bars before the drop. Then copy it backwards and thin the copies for the earlier sections, see taking-away."
+ ],
+ "settings": [
+  {
+   "name": "Length with its bare opening",
+   "sweet": "48 bars (1:21 at 142)",
+   "range": "24 to 80 bars",
+   "below": "over before the floor is in it",
+   "above": "loop fatigue",
+   "moves": "24 to 32 in short tracks, 64 and more in hypnotic ones",
+   "basis": "estimate"
+  },
+  {
+   "name": "Passes of each main idea",
+   "sweet": "2, the second slightly changed",
+   "range": "1 to 4",
+   "below": "gone before it is known",
+   "above": "waiting",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of one piece inside",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 16 bars",
+   "below": "fidgety",
+   "above": "the same loop too long",
+   "moves": "16 in hypnotic styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Leading voices per piece",
+   "sweet": "1",
+   "range": "1 to 2, the second only in the gaps",
+   "below": "groove alone, fine for 8 bars",
+   "above": "busy and small",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Parts that carry it",
+   "sweet": "3 with weight, the rest small",
+   "range": "2 to 5",
+   "below": "every sound must be excellent",
+   "above": "weight is spread out",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Characters in turn",
+   "sweet": "3: a running figure and two different single stabs",
+   "range": "2 to 4",
+   "below": "one colour",
+   "above": "a parade of sounds",
+   "moves": "for classic psytrance",
+   "basis": "once"
+  },
+  {
+   "name": "Distance between new layers",
+   "sweet": "8 to 16 bars, uneven",
+   "range": "8 to 32 bars",
+   "below": "the hamburger: a layer every 4 bars",
+   "above": "stands still",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Entry of the lead after the drop",
+   "sweet": "8 bars later (13.5 s at 142)",
+   "range": "0 to 16 bars",
+   "below": "the groove has no moment of its own",
+   "above": "people wonder what it was for",
+   "moves": "see after-the-drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of all main parts in the track",
+   "sweet": "35 to 45%",
+   "range": "25 to 65%",
+   "below": "a track of breaks",
+   "above": "no road, no rest",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Ask at any bar who is leading. There is one answer.",
+  "It feels full although you can count the parts on two hands.",
+  "You could leave after 32 bars and know the hook.",
+  "Muting the smallest part changes something. Adding one more only blurs."
+ ],
+ "faults": [
+  {
+   "hear": "32 bars feel like one long loop",
+   "cause": "one version for the whole length",
+   "fix": "cut into pieces of 8, same sound with other notes, answers from another part"
+  },
+  {
+   "hear": "Full of sounds, but weak",
+   "cause": "weak section filled with layers",
+   "fix": "find the one main element, mute the rest, return at most two"
+  },
+  {
+   "hear": "It grows and grows without a turn",
+   "cause": "a new layer every 4 bars",
+   "fix": "bring layers in twos at uneven distances and let one leave each time"
+  },
+  {
+   "hear": "Leads fight",
+   "cause": "two in front at the same time",
+   "fix": "mute one where the other speaks, move single notes into the gaps"
+  },
+  {
+   "hear": "The drop has no weight",
+   "cause": "the lead starts on the first beat with everything else",
+   "fix": "8 bars of kick, bass and one atmosphere first"
+  },
+  {
+   "hear": "Good, but the next section has nothing",
+   "cause": "all ideas used here",
+   "fix": "take the last lead out, end with a small effect, make it the lead of the next part"
+  },
+  {
+   "hear": "Long leads stand like a wall",
+   "cause": "no movement inside a bar",
+   "fix": "slow filter drift or panning over one bar"
+  }
+ ],
+ "variants": [
+  {
+   "name": "New bass, same rest",
+   "change": "Copy an earlier section and rewrite only the bass notes into a more melodic, driving line. The track moves on without a new sound. Wins when the first groove is already strong."
+  },
+  {
+   "name": "Plain bass first, lively bass later",
+   "change": "Use the lively bass filtered in the build, drop onto a flat one with hats, then let pieces of the lively line in until it runs in full after 16 to 32 bars."
+  },
+  {
+   "name": "Full pattern and sparse pattern",
+   "change": "Keep the unbroken lead for this section. A copy cut into equal slices, thinned and filled with echo serves before and after it. See two-versions-of-a-part."
+  },
+  {
+   "name": "Fitting random material",
+   "change": "Record a random sequence as notes, cut it, and shift the bits until they fall between the synths. Fills a groove without a new lead. See random-to-phrases."
+  },
+  {
+   "name": "One sound per block",
+   "change": "Each block of 16 bars has one single main element, small transition sounds, some hats, perhaps one sound far back that only pushes. Wins in minimal and progressive styles."
+  },
+  {
+   "name": "Quick stop before the next section",
+   "change": "After a slow way down and a short climb, stop everything for 2 beats where the drop is due, then go on. Makes a second main part follow without a long break."
+  }
+ ],
+ "notes": [
+  "Leading sounds should be handed over, not switched: echo the one that leaves into the next piece.",
+  "After the strongest pass take the open hat out and carry the main synth over the line while a filter closes. The rhythm stays, and the floor does not notice the exit until it is gone.",
+  "Take odd spacious effects out when the drive goes up. They belong to break and build.",
+  "For later main parts keep one thing unused here: a second version of the hook, a loop, the full bass. See second-half.",
+  "If time is left on the timeline, lengthen main parts first, a short build second, breaks last."
+ ],
+ "related": [
+  "after-the-drop",
+  "variation-over-bars",
+  "leads-over-a-track",
+  "call-and-response",
+  "how-many-layers",
+  "final-section",
+  "second-half",
+  "first-groove"
+ ],
+ "terms": [
+  "main part",
+  "main groove",
+  "drop section",
+  "A part",
+  "B part",
+  "peak section",
+  "chorus",
+  "main loop",
+  "full section"
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "slug": "announcing-a-change",
+ "title": "Announcing a change",
+ "section": "joins",
+ "summary": "Telling the listener in the last bars of a section that something else is coming, and roughly what. Mostly by taking a little away, by a sound that only appears at joins, or by an existing part that starts to behave differently.",
+ "choose": "Use it before any change that alters the low end, the groove, the key or the density. Skip it where a hard cut is the point, for example the one bar early trick in syncopation-and-surprise, and between two passes of the same groove. How much to do is on transition-size. Making the noise sweeps, hits and reversed sounds is on risers, falling-effects, impacts-and-crashes and reverse-lead-ins.",
+ "why": "A change is only enjoyed if the listener knew one was due. A sound that always falls on the joins becomes a sign after two or three hearings. From then on it creates expectation by itself.",
+ "layouts": [
+  {
+   "name": "Four small signs before a break",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: do not cut from full power into a break, a little of several signs is best (falling effect, growing echo, a melody that comes to rest, thinner kick and bass). The bar plan is ours.",
+   "sections": [
+    {
+     "name": "Full section",
+     "bars": 8,
+     "energy": 8,
+     "does": "Everything runs. No sign yet."
+    },
+    {
+     "name": "First sign",
+     "bars": 4,
+     "energy": 7,
+     "does": "Bars 9 to 12. One percussion line leaves. Echo on the lead starts to grow."
+    },
+    {
+     "name": "Second sign",
+     "bars": 3,
+     "energy": 6,
+     "does": "Bars 13 to 15. Bass notes thin out, half of them gone. The lead plays its last phrase and ends on the root (the key note)."
+    },
+    {
+     "name": "Falling effect",
+     "bars": 1,
+     "energy": 4,
+     "does": "Bar 16. Kick and bass filtered or out, one falling sweep over the bar."
+    },
+    {
+     "name": "Break",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 17 to 24. A splash with a long tail on beat 1. Pad and echo remain."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      3,
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lead echo",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Falling effect",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pad",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A lead underlines the change of bass groove",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: the bass moves from offbeat to sixteenths (four to the beat) while a printed lead with an opening high-pass is chopped on the beat, repeated, and its last piece plays to the end. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Offbeat bass",
+     "bars": 6,
+     "energy": 5,
+     "does": "Kick and one bass note between the kicks."
+    },
+    {
+     "name": "Lead chopped",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bars 7 and 8. The first beat of a lead recording is repeated on each beat, 7 times. High-pass opens over the two bars, the piece drifts slowly from one side to the other. The eighth piece is not cut."
+    },
+    {
+     "name": "Sixteenth bass",
+     "bars": 1,
+     "energy": 7,
+     "does": "Bar 9. New bass groove. The last lead piece rings out over it."
+    },
+    {
+     "name": "New groove alone",
+     "bars": 7,
+     "energy": 7,
+     "does": "Bars 10 to 16. No lead, so the new bass is noticed."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Chopped lead",
+     "on": [
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      1,
+      2,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: finished sections on both sides of the change, and a decision how large the join is, see transition-size.",
+  "At the start of the work choose 2 or 3 marker sounds from the track, for example a natural noise, an accent of the drone (a held low sound) and a sweep. Use them at every join and nowhere else.",
+  "In the last 4 bars take something away in steps: first a percussion line, then some bass notes, then change the rhythm of what is left.",
+  "In the same bars let one part change its behaviour: its echo grows, its filter speed drifts, or it repeats one slice on the beat.",
+  "Choose the sign by direction. Down into a break: falling effect, splash, melody that ends on the root. Up into a drop: rising effect, thickening rhythm.",
+  "If the low end will change a lot, put 2 to 4 bars of filtered kick and bass before the join, so that the change is led in and is no hole.",
+  "Put the last sign on the last bar and let it end exactly on the bar line. Place falling hits on beat 1 of the new section.",
+  "Mute all signs once, then bring them back one at a time. Keep those whose absence you notice."
+ ],
+ "settings": [
+  {
+   "name": "Start of the thinning",
+   "sweet": "4 bars before the join (6.8 s at 142)",
+   "range": "2 beats to 16 bars",
+   "below": "the change takes the listener by surprise",
+   "above": "the section seems to die early",
+   "moves": "8 bars before the main break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Marker sounds for the whole track",
+   "sweet": "3",
+   "range": "1 to 4",
+   "below": "nothing to learn",
+   "above": "no single one is recognised",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Small signs at one join",
+   "sweet": "3, each quiet",
+   "range": "1 to 5",
+   "below": "one sign must be loud and sounds like a stock trick",
+   "above": "a pile of effects",
+   "moves": "1 at small joins",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a one-shot sign (squelch, run, fully opened effect)",
+   "sweet": "1 bar (1.7 s at 142)",
+   "range": "1 beat to 2 bars",
+   "below": "heard as an ornament",
+   "above": "heard as a part",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Chopped piece of a texture before the bar line",
+   "sweet": "4 beats, once",
+   "range": "1 to 8 beats",
+   "below": "only a click",
+   "above": "texture becomes tiring",
+   "moves": "use it at a few joins only",
+   "basis": "once"
+  },
+  {
+   "name": "Repeats of a lead slice on the beat",
+   "sweet": "3 to 7, last one left to ring",
+   "range": "2 to 15",
+   "below": "no pattern is heard",
+   "above": "a stuck loop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filtered kick and bass before a new low end",
+   "sweet": "4 bars",
+   "range": "1 to 8 bars",
+   "below": "a hole or a jump",
+   "above": "a section of its own",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Same marker at the join before you move it",
+   "sweet": "at least 3 times",
+   "range": "2 to 8",
+   "below": "early change is taken for a mistake",
+   "above": "none, but the track gets predictable",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change moved early",
+   "sweet": "1 bar",
+   "range": "2 beats to 2 bars",
+   "below": "sounds like a late cue",
+   "above": "the phrase is felt as broken off",
+   "moves": "details on syncopation-and-surprise",
+   "basis": "once"
+  },
+  {
+   "name": "Wash (a fully wet reverb copy of a part) fades in",
+   "sweet": "over the last 2 to 4 bars",
+   "range": "1 to 8 bars",
+   "below": "a sudden cloud",
+   "above": "there all along, so it announces nothing",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "On the third join you feel the change coming before it is there.",
+  "If you stop the music on the last beat, you know whether the next part is calmer or stronger.",
+  "No marker sounds in the middle of a block."
+ ],
+ "faults": [
+  {
+   "hear": "The break falls like a power cut",
+   "cause": "full power up to the bar line",
+   "fix": "thin kick and bass and let one falling effect speak in the last bar"
+  },
+  {
+   "hear": "The empty space before the new part feels wrong whatever effect is put there",
+   "cause": "a progression is missing, not a fill",
+   "fix": "bring in a stronger synth that moves and leads into the part"
+  },
+  {
+   "hear": "Effects no longer excite anyone",
+   "cause": "falling hits and sweeps are used where nothing changes",
+   "fix": "delete those, a sign without a change weakens the next one"
+  },
+  {
+   "hear": "Every transition sounds like a sample pack",
+   "cause": "stock tricks",
+   "fix": "print a sound of the track, stretch, chop or high-pass it, a few steps more"
+  },
+  {
+   "hear": "Jump into triplets (three to the beat) trips the floor",
+   "cause": "no bridge",
+   "fix": "a figure that fits both, such as 3 against 4, for 2 to 4 bars before, see triplets-and-other-metres"
+  },
+  {
+   "hear": "Nobody notices that the bass groove changed",
+   "cause": "only one element changed",
+   "fix": "underline it with a second part as in the second layout"
+  },
+  {
+   "hear": "Effect chain is wild but never usable",
+   "cause": "it is left on",
+   "fix": "set it fully wet, then open its mix for one bar and close it again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One element for every join",
+   "change": "A bubbling arpeggio (a chord played one note after another) with a filter wobble that is not locked to the tempo. In the sections the wobble runs nearly in step. Before the join speed it up, slow it down fast, close the filter a bit and open it in the new part. The notes go on, only the feeling of time bends. One control makes every transition and becomes a theme."
+  },
+  {
+   "name": "Lead warns of itself",
+   "change": "Short cuts of the lead with a slower ramped filter, or with the filter speed moved by hand while recording, just before the lead enters."
+  },
+  {
+   "name": "Loop that slows down",
+   "change": "Time a hand drum loop to a hit, let it slow over 1 or 2 bars and fall into the next part. No riser needed. A phrase cut into repeats with growing or shrinking gaps does the same, see fills."
+  },
+  {
+   "name": "Shared gesture",
+   "change": "Before a drop let a spoken line stretch slower while a low drone falls at the same moment. Several parts doing one thing (slow and down) read as one large sign."
+  },
+  {
+   "name": "Run instead of riser",
+   "change": "In the last bar a fast string run in the scale: up, up, up, down one, repeated from each new note (1 2 3 2, 3 4 5 4). The harmony climbs with it."
+  },
+  {
+   "name": "Grow one part out of another",
+   "change": "Under a long upward sweep raise a random stepped filter movement from zero until the sweep has turned into a sequence. The new part is there before anyone saw it enter."
+  },
+  {
+   "name": "Riser and fall from one patch",
+   "change": "Turn the falling effect round for the other side of the break. Both sides stay related."
+  },
+  {
+   "name": "Bass becomes the sign",
+   "change": "The growl of the bass with its movement slowed to one long rise, lows cut, large reverb. Or a plain acid phrase that appears only between two bars."
+  },
+  {
+   "name": "Badly stretched sweep",
+   "change": "Print a sweep, stretch it with a wrong tempo so that it turns grainy, and end it on the change."
+  },
+  {
+   "name": "Dive into a pulse",
+   "change": "A detuned bass falls at the phrase end until its beating becomes single hits, see crossing-the-edge."
+  }
+ ],
+ "notes": [
+  "A useful order for a drop: a sparse block, small hats added, a long strong rise, a block with few parts again, a small sound that announces, the drop, then a block that already prepares the break. The rise makes the drop, not the number of parts after it.",
+  "Falling effects have three places: beat 1 of a bar or phrase, just before a break, and over a passage without kick and bass. A zapping one whose zaps slow down as they fall suits all three. See falling-effects.",
+  "An early change works only when three things hold: the markers were always on the join before, all of them move together, and the thinning has already begun."
+ ],
+ "related": [
+  "transition-size",
+  "phrase-ends",
+  "falling-effects",
+  "risers",
+  "taking-away",
+  "syncopation-and-surprise",
+  "breakdowns",
+  "echo-and-reverb-tails"
+ ],
+ "terms": [
+  "marker sound",
+  "announcement",
+  "sign",
+  "cue",
+  "warning before a break",
+  "groove change"
+ ]
+}

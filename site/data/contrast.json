@@ -1,0 +1,489 @@
+{
+ "slug": "contrast",
+ "title": "Contrast between sections",
+ "section": "form",
+ "summary": "Each part of a track is felt against the part before it. Contrast means choosing the next section by what the last one was not: tune after rhythm, still after moving, clean after rough, almost nothing before the loudest moment.",
+ "choose": "Use it whenever a new section sounds good alone but does not feel like an arrival. Less of it suits hypnotic tracks, where steady sameness is the point: there change one thing at a time, see variation-over-bars. If two parts clash instead of contrast, the seam is missing, see announcing-a-change. A full turn into other material is on switch-up.",
+ "why": "The ear judges by difference. A dense part is only dense beside a thin one, a tune is only sweet after noise, and a drop (the moment the full groove lands) is only loud after something quiet. A line that climbs all the time soon feels level.",
+ "layouts": [
+  {
+   "name": "A whole track as a row of opposites",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: tune and chaos in turns, a tuneful intro and tuneful breaks for a rhythmic track, a short rhythm-only part before the calm break, almost nothing before the first drop, the largest tune at the end. Bar counts are ours, on the same 272 bars as leads-over-a-track. Here the rhythm-only part is the last 8 bars of the second groove and of the main part.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Soft, tuned, wide. No beat."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Dry beat under the end of the tune."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Rhythm only. The opposite of the intro."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 88 short odd sounds over the groove, bars 89 to 96 drums and bass alone."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112 chords and the atmosphere of the intro. Bars 113 to 119 it gets dense. Bar 120 one quiet atmosphere only."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Kick and bass, dry and narrow."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 160 wild rhythmic sounds, bars 161 to 168 groove alone."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Long tune, wide space, intro atmosphere again."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Space closes, rhythm takes over. Last 2 beats empty."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Dry kick and bass."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "The largest and plainest tune over the full groove."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Tune gone, groove thins."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Tune and chords",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      3,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Rhythm and odd sounds",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      1,
+      3,
+      0,
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Wide space",
+     "on": [
+      3,
+      2,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Moving part and still part",
+   "tempo": 90,
+   "basis": "estimate",
+   "text": "For slow psychedelic dub. Taught: a part whose bass follows the chords, a small break as a seam, then a part whose bass stays on one note and which takes ever more odd sounds. The way back was left open in what we gathered, so the linking chord at the end is ours, as are all bar counts.",
+   "sections": [
+    {
+     "name": "Moving part",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bass changes note with the chords. Riff on top."
+    },
+    {
+     "name": "Seam",
+     "bars": 4,
+     "energy": 3,
+     "does": "Small break. Drums thin, last chord rings."
+    },
+    {
+     "name": "Still part opens",
+     "bars": 8,
+     "energy": 4,
+     "does": "Gong or other large hit with long reverb on beat 1. Bass on the root (key note) only."
+    },
+    {
+     "name": "Still, strings",
+     "bars": 16,
+     "energy": 5,
+     "does": "Held chord with slow growth. Small bells above."
+    },
+    {
+     "name": "Still, riff returns",
+     "bars": 16,
+     "energy": 7,
+     "does": "The riff on two or three plucked instruments in unison, one orchestral stab (short chord hit) per 8 bars."
+    },
+    {
+     "name": "Still, odd sounds",
+     "bars": 16,
+     "energy": 7,
+     "does": "One more strange synth every 4 to 8 bars, one leaves for each that comes."
+    },
+    {
+     "name": "Link",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bass out for 2 bars, then the chord that leads home."
+    },
+    {
+     "name": "Moving part again",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bass and chords move together, riff in full."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bass that moves",
+     "on": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Bass on one note",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Riff",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Odd synths",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: at least two sections that work alone, and a marker at every border.",
+  "Write one line per section with six words for it: tune or rhythm, bass moving or still, thick or thin, wide or narrow, clean or rough, sound natural or electronic.",
+  "Look at each border. If fewer than two of the six words change, choose two to change. If all six change, bring one back so that the parts still belong together.",
+  "After a dense or chaotic section place something large, plain and tuneful. After a tune of 16 bars or more place 8 bars of groove alone.",
+  "Before a calm break that follows a melodic part put 4 to 8 bars of pure rhythm, so that calm does not follow calm.",
+  "Clear the last beats before each main drop down to one quiet sound, and cut held sounds at the bar line. Printed audio cuts cleaner than a synth with a release. Lengths are on gap-before-the-drop.",
+  "Let the calm parts share one atmosphere, low in level: intro, breaks, outro. The contrast then has a thread through it.",
+  "Play the two directions of each pair, A to B and B to A. Moving to still flows after a small break. Still to moving needs a linking chord, a key change or a longer break.",
+  "Listen across each border from 8 bars before to 8 bars after, with nothing soloed."
+ ],
+ "settings": [
+  {
+   "name": "States in a whole track",
+   "sweet": "2 that differ clearly, for example still and moving",
+   "range": "2 to 4",
+   "below": "no form, one long loop",
+   "above": "no home, parts from many tracks",
+   "moves": "slow styles need only 2",
+   "basis": "several"
+  },
+  {
+   "name": "Traits that change at a main border",
+   "sweet": "2 or 3 of the six in step 2",
+   "range": "1 to 5",
+   "below": "new section passes unnoticed",
+   "above": "sounds like another track",
+   "moves": "1 at small borders",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of each side",
+   "sweet": "16 to 32 bars (27 to 54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "no time to settle",
+   "above": "the other side is forgotten",
+   "moves": "longer at slow tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rhythm-only part before a calm break",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 16 bars",
+   "below": "the break just goes on from the tune",
+   "above": "energy sags before the break",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Soaked drum loop before the drop",
+   "sweet": "last 1 or 2 bars (1.7 to 3.4 s at 142)",
+   "range": "2 beats to 4 bars",
+   "below": "heard as a glitch",
+   "above": "the beat is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Styles in one track",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "the style repeats itself",
+   "above": "each is done by halves, no identity",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Order and chaos in turns",
+   "sweet": "1 bar as written, 1 bar in random eighth-note pieces",
+   "range": "1 random bar in 8 to 1 in 2",
+   "below": "chaos is not noticed as a feature",
+   "above": "no beat to hold on to",
+   "moves": "smaller pieces blur the grid",
+   "basis": "once"
+  },
+  {
+   "name": "Steps with a wide random range",
+   "sweet": "a chosen 2 to 4 of 16",
+   "range": "1 to 8 of 16",
+   "below": "flat, no accents",
+   "above": "all sounds random",
+   "moves": "keep the rest in a narrow range",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes kept for a drop to less",
+   "sweet": "first 6 notes of the lead, looped",
+   "range": "3 to 8 notes",
+   "below": "no trace of the tune",
+   "above": "still the tune, no change",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Opening from narrow to wide in a break",
+   "sweet": "over 8 bars (13.5 s at 142)",
+   "range": "1 to 16 bars",
+   "below": "a jump, heard as an effect",
+   "above": "not heard as an event",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say in three words how each section differs from the one before.",
+  "The quiet bar before the drop is clearly the quietest place near it.",
+  "The main groove feels bigger at its return though its level is the same.",
+  "Without looking at the screen you hear where each part starts."
+ ],
+ "faults": [
+  {
+   "hear": "Drop is loud but does not hit",
+   "cause": "constant noise, pads and tails before it",
+   "fix": "leave one quiet sound for the last beats, cut all else on the bar line"
+  },
+  {
+   "hear": "Wild sounds stop being wild",
+   "cause": "no tuneful or plain part beside them",
+   "fix": "give intro and breaks a running tune, and keep the modulation depth at zero most of the time so that wildness is a gesture at bar ends"
+  },
+  {
+   "hear": "Track goes up and goes flat",
+   "cause": "a loop, then a bit more, then a bit more",
+   "fix": "alternate build and break, with a small break right before each main drop"
+  },
+  {
+   "hear": "Two good parts sound wrong side by side",
+   "cause": "bass moves in one and stands still in the other",
+   "fix": "small break, linking chord or key change between them"
+  },
+  {
+   "hear": "Two big events blur",
+   "cause": "they stand too close",
+   "fix": "put a small break of 1 to 4 bars between them"
+  },
+  {
+   "hear": "Psychedelic track turned into trance",
+   "cause": "kick and bass follow the chords of the break",
+   "fix": "let chords move in the break only, bass stays on its root in the groove"
+  },
+  {
+   "hear": "Pads swim over a rhythm-only part",
+   "cause": "they share no rhythm with it",
+   "fix": "gate them (chop their level) in the rhythm of the part"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Same loop, two harmonies",
+   "change": "First section with chords, next one with the root note and the tune only. More movement than the same loop twice, and no new part is needed. End with one last pass of the chords alone."
+  },
+  {
+   "name": "Drop to less",
+   "change": "After a tuneful, rising build let a dry rhythmic groove land instead of a bigger tune. Loop the first six notes of the lead if a trace is wanted. Wins when the build already has the most energy. As a trick before the real drop see false-drops."
+  },
+  {
+   "name": "Soaked, silent, dry",
+   "change": "Drum loop through a grain and space effect for 1 or 2 bars, then one quiet sound for up to a bar, then the dry drop. Strong contrast with nothing new written."
+  },
+  {
+   "name": "Split at the drop",
+   "change": "Before the drop bass, pads and texture act as one body with one gate. At the drop they come apart as separate parts and the drums change. An earlier pad sound played as a short sequence can be the melody."
+  },
+  {
+   "name": "Clean against rough",
+   "change": "Give the guest section its own drum group with rougher, more colourful processing, kept out of the main drum group. A change of finish marks a section more strongly than a new tune. See switch-up."
+  },
+  {
+   "name": "Natural against electronic",
+   "change": "Against sitar, flute and hand drums one plainly digital sound stands out, and the other way round. Recorded instruments over electronic drums and bass can be the whole idea of a track."
+  },
+  {
+   "name": "Soft before hard",
+   "change": "A musical intro with chords before a hard, technical bass track makes the drop heavier. Or end an ambient opening with a broken beat, and save its top melody for later."
+  },
+  {
+   "name": "Width as the event",
+   "change": "In a break take one moving pattern from narrow to fully wide while its partner drops out. The same notes seem deeper."
+  },
+  {
+   "name": "Dull first, colour later",
+   "change": "Keep one section on a plain key, change the mode (the set of notes) once in the next, then go back. More than one change per section takes attention from the rhythm. See mode-changes."
+  },
+  {
+   "name": "Free time against grid",
+   "change": "One control for the random rate: at zero the notes follow the tempo, at full they float. The same sound then serves the beat section and the break without beat."
+  },
+  {
+   "name": "Three voices with no trait in common",
+   "change": "A low rough voice with slow swells, a clean high blip with echo, a cloud behind, all on the same notes. When two voices exist already, make the third something different, not another variation."
+  },
+  {
+   "name": "Rare plain guest",
+   "change": "When all parts are complex, tuned and saturated, add a plain sine blip at a random pitch, only now and then. Rare and simple beats one more rich layer."
+  }
+ ],
+ "notes": [
+  "A still section is the place for experiments: nothing laid over it can clash with a chord change. A moving section carries tune, a still one carries sounds.",
+  "If most lines are arpeggios (chords played note by note), make one section of free sweeps only.",
+  "A new element that comes too early goes to a later section, not into the bin.",
+  "One slightly wrong or loose part in an exact mix gets attention without more level.",
+  "Something from outside the style can refresh it, such as a straight techno loop in psytrance.",
+  "Sounds of one family, such as wooden flutes and reeds, give a theme at once. What counts is what a sound makes people think of. See one-palette.",
+  "The same rule works for a row of tracks, see energy-of-a-set."
+ ],
+ "related": [
+  "energy-curve",
+  "switch-up",
+  "gap-before-the-drop",
+  "taking-away",
+  "two-versions-of-a-part",
+  "breakdowns",
+  "repetition-and-expectation"
+ ],
+ "terms": [
+  "contrast",
+  "opposites",
+  "A and B part",
+  "static bass",
+  "chaos and melody",
+  "dynamics between sections",
+  "drop to less"
+ ]
+}

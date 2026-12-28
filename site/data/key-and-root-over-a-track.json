@@ -1,0 +1,462 @@
+{
+ "slug": "key-and-root-over-a-track",
+ "title": "Key and root over the track",
+ "section": "harmony",
+ "summary": "How to choose the root (the key note that kick and bass stand on), how long to stay on it, where a change of root is safe, and how to keep every part in the same key.",
+ "choose": "One held root is the first choice for psychedelic, hypnotic and techno tracks. Take moving roots when the track should sound uplifting, sung or song-like, see chords-over-a-track. If you want new colour but the same root, change the scale instead, see mode-changes.",
+ "why": "A root that never moves becomes a drone. The ear stops following chords and hears rhythm, tone and small notes against it, and that repetition brings on the trance. A move of the root is then a big event: it lifts, but it also interrupts the momentum of kick and bass.",
+ "layouts": [
+  {
+   "name": "One root, chords only in the main break",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: keep a change of key for the break, where no bass plays, so that the steady bass hits harder at its return. Bar counts and example notes (root F) are ours, same 272 bars as on kick-and-bass-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Drone or deep hit on F. No chord that states major or minor yet."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick alone, tuned to F. The drone goes on."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Everything repeating or held is on F or its octaves."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "F below. One line adds C (the fifth) and D# (the seventh)."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112: scale shown for the first time, F minor or phrygian (minor with a lowered second note). Build: only F."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128: F alone."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168: F below, the lead uses the whole scale. One or two parts change notes, no more."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192: no bass. Chords move, for example F, C#, G#, D#, 2 bars each, three rounds."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208: chords stop on F, one note of tension at the end."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216: F alone. The return of the root is the event."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256: F below, full scale above. Sparse bass fills on D#."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "F only, for an easy blend into another track."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bass on the root",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Notes of the scale above",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Moving chords",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Drone or root pad",
+     "on": [
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From one note to a moving bass",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "Taught: a static one-note sequence serves for one part, the same sound on a progression of notes leads into the next, and the bass takes its steps from the lead. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Static",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bass and sequence on the root. The lead's rhythm is there, its notes are not."
+    },
+    {
+     "name": "Lead moves",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bass stays. The lead shows its four steps, 2 bars each."
+    },
+    {
+     "name": "Short break",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bass out, lead goes on alone."
+    },
+    {
+     "name": "Bass follows",
+     "bars": 16,
+     "energy": 8,
+     "does": "Same bass sound, now on the lead's four steps, 2 bars each. All sequences move with it."
+    },
+    {
+     "name": "Home",
+     "bars": 8,
+     "energy": 7,
+     "does": "Back to the root."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bass on the root",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Moving bass",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      2,
+      3,
+      1,
+      3,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick, a bass, one theme or lead, even if it is one long note, all as notes and not as audio.",
+  "Write in one key you know, C minor (C D D# F G G# A#) or C phrygian (C C# D# F G G# A#).",
+  "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best.",
+  "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips. Set audio samples by hand, since they don't follow.",
+  "Tune the kick to the root, or try its fifth (7 semitones up). Then tune hits, impacts and resonating percussion to the root or fifth in different octaves.",
+  "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers.",
+  "Add one or two parts whose notes change. Keep them inside the scale; held notes need more care than passing ones.",
+  "Decide whether the root moves at all. If so, place the move in a break without bass, and bring the bass back on beat 1 after it.",
+  "At the end mute part by part and listen for one that is off against bass and kick alone. Print to audio only when the key is final."
+ ],
+ "settings": [
+  {
+   "name": "Bass root for club sound",
+   "sweet": "F, F# or G (43.7, 46.2, 49.0 Hz)",
+   "range": "D to B (36.7 to 61.7 Hz)",
+   "below": "many speakers can't follow",
+   "above": "the low punch goes, it becomes a middle part",
+   "moves": "E to A is common, C is too low or too high",
+   "basis": "several"
+  },
+  {
+   "name": "Root for bright, melodic full-on",
+   "sweet": "A# (58 Hz)",
+   "range": "F to B (43.7 to 61.7 Hz)",
+   "below": "darker, heavier",
+   "above": "no sub left",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Roots in one track",
+   "sweet": "1, plus chords in a break",
+   "range": "1 to 4",
+   "below": "no fault, the drone is wanted",
+   "above": "reads as uplifting or pop",
+   "moves": "4 for uplifting trance",
+   "basis": "several"
+  },
+  {
+   "name": "Time on one root before the first change",
+   "sweet": "the whole first half, up to bar 169 (4:44 at 142)",
+   "range": "16 bars to the whole track",
+   "below": "no centre forms",
+   "above": "no fault, if layers and tone change",
+   "moves": "much shorter in chord music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break before a new bass root",
+   "sweet": "8 to 24 bars (13.5 to 41 s at 142) without bass",
+   "range": "1 to 32 bars",
+   "below": "momentum breaks in the open",
+   "above": "the old root is forgotten, no contrast",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of each root in a progression",
+   "sweet": "2 bars (3.4 s at 142)",
+   "range": "1 to 8 bars",
+   "below": "restless",
+   "above": "heard as a key change",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts that change notes over a fixed root",
+   "sweet": "1 or 2",
+   "range": "0 to 3",
+   "below": "relies on tone",
+   "above": "the root loses its hold",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes that fit over one chord",
+   "sweet": "3 to 5",
+   "range": "2 to 7",
+   "below": "bare",
+   "above": "clashes at the change",
+   "moves": "over a held root the whole scale fits all the time",
+   "basis": "once"
+  },
+  {
+   "name": "Notes allowed in wild or random lines",
+   "sweet": "5 of the 7 phrygian notes: 0, 1, 3, 8, 10 semitones",
+   "range": "1 to 7",
+   "below": "one colour",
+   "above": "wrong notes are held",
+   "moves": "2 or 3 for pads and texture",
+   "basis": "once"
+  },
+  {
+   "name": "Shift of a finished sample",
+   "sweet": "up to 1 semitone",
+   "range": "0 to 5 semitones, more with a suited stretch method",
+   "below": "no fault",
+   "above": "audible artefacts",
+   "moves": "short hits take more",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute everything but kick, bass and one part, one part after the other: none sounds sour.",
+  "A new track of another root laid over the outro doesn't clash with more than kick, bass and root.",
+  "When the bass returns after the break the first note feels like home."
+ ],
+ "faults": [
+  {
+   "hear": "Vocal or loop is a little off",
+   "cause": "it is in another key",
+   "fix": "shift it to the root before you blame its sound"
+  },
+  {
+   "hear": "Everything sounds out of tune, but the notes are right",
+   "cause": "a drone with tones between the notes, or a bend control left off centre",
+   "fix": "mute the drone first, then check the controls"
+  },
+  {
+   "hear": "Bass is weak or boomy",
+   "cause": "root too low, too high, or C",
+   "fix": "move the whole track to F, F# or G"
+  },
+  {
+   "hear": "New bass notes sound like a mistake",
+   "cause": "root changed in the middle of a groove",
+   "fix": "move the change behind a break and build"
+  },
+  {
+   "hear": "Lead and bass don't fit",
+   "cause": "only the lowest note of the lead was moved",
+   "fix": "move both or neither"
+  },
+  {
+   "hear": "Overlapping lines rub",
+   "cause": "phrygian root and flat second ring together in long reverb",
+   "fix": "take plain minor; the more overlap, the fewer neighbours a semitone apart"
+  },
+  {
+   "hear": "Riser clashes",
+   "cause": "a tuned riser is in the wrong key",
+   "fix": "tune it, or use noise, which has no key"
+  },
+  {
+   "hear": "After a wild glitch passage the key is lost",
+   "cause": "no pitch centre",
+   "fix": "lead into a pad that holds root and scale"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Four roots all the way",
+   "change": "The bass repeats four roots through the whole track and every sequence moves along. An arpeggio left on one chord above is correct, but weaker. Wins for uplifting and melodic tracks."
+  },
+  {
+   "name": "Held root with microtones",
+   "change": "Notes between the 12 steps sound good over a drone. Over chords they go wrong at the first change."
+  },
+  {
+   "name": "Key by the most stubborn instrument",
+   "change": "If a sitar or another sampled instrument has strings that ring along, try it in several keys first and build the rest around it."
+  },
+  {
+   "name": "Key by the lead",
+   "change": "With only kick and percussion, move the main sequence through several keys, for example D#, F, G, and keep the best. Then tune the rest."
+  },
+  {
+   "name": "Acoustic instrument over a static key",
+   "change": "Short phrases or single hits of flute or reed. Borrow the instrument, not its key and mode changes: much harmonic movement breaks the trance."
+  },
+  {
+   "name": "Foreign vocal",
+   "change": "Find its tempo, stretch it, find the note most phrases hover on and shift the whole so that this note is the root. Major phrase in a minor track: then lower only the clashing notes (third, seventh, sixth) by a semitone. Moving a few notes gives a second ending."
+  },
+  {
+   "name": "Off the key on purpose",
+   "change": "Resonators set off the root give tension in a break. Unlocked random pitch sounds eerie, the same movement through a scale sounds musical, so one switch turns noise into tune."
+  },
+  {
+   "name": "Whole set down a step",
+   "change": "Everything moved at once from G to F and to 136 beats a minute feels groovier and more progressive. Needs one transposition for all parts."
+  }
+ ],
+ "notes": [
+  "With one root the interest must come along time: when a scale changes, how many layers and notes play, small bass fills. See energy-curve and mode-changes.",
+  "Low roots leave room for an octave jump in the bass. From F it still works, from A the upper note already sounds like a lead.",
+  "Tracks at 145 to 150 often stand in G, A, F, D or E.",
+  "Minor is the safe start for darker styles, phrygian gives the eastern colour, pentatonic minor (0, 3, 5, 7, 10) is hard to get wrong.",
+  "Effects and squelches with a fast sweep hardly show their key, so leave them on one note. Arpeggios hold a track together and must stay in the scale.",
+  "Speech grains stay on the root, musical grains on fifths or the scale, beats on octaves.",
+  "To find the key of a reference, move your bass until its low peak covers theirs in an analyser. To find a scale, shift all bass notes so that the first is C and compare.",
+  "Pitch of a noisy texture: huge reverb, then a tuner. If it flips between two notes a fifth apart, the lower is the root.",
+  "One low root note under a slowly opening filter, with reverb, makes a sweep that fits anywhere in the track.",
+  "Sending sequence, pad and random notes through one shared scale makes them sound composed together. Instruments tuned to one scale, such as hand pan or tongue drum, do the same by themselves.",
+  "Noise or drums through narrow filters tuned to root or chord make intros and transitions in key.",
+  "Sample all shots so that one key plays the root. Then they can swap places in the arrangement.",
+  "A scale lock that counts from the held key only fits while you hold the root. For playing over a track use fixed notes, and change the list at every key change.",
+  "Colour notes by name: a glance then shows how often root and third return."
+ ],
+ "related": [
+  "mode-changes",
+  "chords-over-a-track",
+  "tension-notes",
+  "melody-development",
+  "kick-and-bass-over-a-track",
+  "bass-line-development",
+  "breakdowns",
+  "dj-friendly-tracks"
+ ],
+ "terms": [
+  "key",
+  "root",
+  "tonic",
+  "transpose",
+  "key change",
+  "scale",
+  "phrygian",
+  "minor",
+  "drone",
+  "modal"
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "slug": "outros",
+ "title": "Outros",
+ "section": "sections",
+ "summary": "The last bars: how the track lets go of its parts, what a DJ (someone who blends tracks) can still use, and how it ends for a listener at home.",
+ "choose": "A club track needs a plain, loopable end of 16 to 48 bars. A listening track, song or score wants a short one that closes the story. Both can be served by one ending, see the second layout. For places to mix over the whole track see dj-friendly-tracks, for the mix itself mixing-by-phrase.",
+ "why": "An ending that takes parts away in the reverse order of the opening feels finished. A DJ needs a beat to match and room for the next low end. A listener needs something that still sounds like this track.",
+ "layouts": [
+  {
+   "name": "Outro on the shared track, with a tune at the end",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: hats leave before the end and kick and bass run on, then one rhythmic, tuneful loop goes on after the drums stop. It is the same loop that led into the break. Bar counts are ours. Bars 257 to 272 are those of leads-over-a-track, the 8 bars after them are an extra for both kinds of listeners.",
+   "sections": [
+    {
+     "name": "Final part ends",
+     "bars": 8,
+     "energy": 10,
+     "does": "Bars 249 to 256. Last full 8 bars."
+    },
+    {
+     "name": "Leads out",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 257 to 264. Open hat and main lead gone at bar 257. The arpeggio (chord played note by note) starts softly."
+    },
+    {
+     "name": "Kick and bass",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 265 to 272. All hats out. Arpeggio thinned to a few notes. Can be looped."
+    },
+    {
+     "name": "Arpeggio alone",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 273 to 280. Drums and bass stop on beat 1 of bar 273. Loop plays on and fades in the last 4 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Main lead",
+     "on": [
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      2,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ending for a listener, made by removing",
+   "tempo": 120,
+   "basis": "estimate",
+   "text": "Taught: copy the main part, take out percussion and bass first, then a few lead notes, and let the last pattern fade. An early pattern comes back near the end. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Main part",
+     "bars": 16,
+     "energy": 8,
+     "does": "As before."
+    },
+    {
+     "name": "No percussion, no bass",
+     "bars": 8,
+     "energy": 5,
+     "does": "Kick may stay soft. The lead stands free."
+    },
+    {
+     "name": "Early pattern returns",
+     "bars": 8,
+     "energy": 4,
+     "does": "The figure from the opening under a thinner lead."
+    },
+    {
+     "name": "Few notes",
+     "bars": 4,
+     "energy": 3,
+     "does": "Half of the lead notes."
+    },
+    {
+     "name": "Fade",
+     "bars": 4,
+     "energy": 1,
+     "does": "Last pattern and its echo die away."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Percussion",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      3,
+      3,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Opening figure",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the final part, the intro, and the loop that led into the main break.",
+  "Copy the last 16 bars of the final part four times. Now only delete.",
+  "For the dance floor: at the first border take out main lead and open hat, 8 bars later all hats and percussion. Leave kick and a plain bass for 8 to 16 bars.",
+  "For listening: take out percussion and bass first and let the tune thin out instead.",
+  "Let one loop with rhythm and tune, best the one from the way into the break, go on for 8 bars after the last kick.",
+  "Fade that loop over its last 4 bars, or let its echo ring. No bars of plain silence or of a bare pad in between.",
+  "Test the loop points: repeat the kick and bass part four times, then the last loop four times. Neither may show a seam or a half phrase.",
+  "Leave the echo and reverb their time, then end the file about 1 bar after the last sound."
+ ],
+ "settings": [
+  {
+   "name": "Outro in a club track",
+   "sweet": "32 bars (54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "no time to mix",
+   "above": "listeners leave",
+   "moves": "16 when the next track is mixed fast",
+   "basis": "estimate"
+  },
+  {
+   "name": "Outro in a listening track",
+   "sweet": "8 to 24 bars (16 to 48 s at 120)",
+   "range": "2 to 32 bars",
+   "below": "cut off",
+   "above": "the story is over but goes on",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick and bass without hats",
+   "sweet": "8 to 16 bars (13.5 to 27 s at 142)",
+   "range": "4 to 48 bars",
+   "below": "next hats collide",
+   "above": "empty",
+   "moves": "it can be looped, so it need not be long",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop alone after the last kick",
+   "sweet": "8 bars, one loop of 4 or 8",
+   "range": "4 to 16 bars",
+   "below": "no hand-over",
+   "above": "no beat to match by",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between removals",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 16 bars",
+   "below": "falls apart",
+   "above": "drags",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "What stays longest",
+   "sweet": "one loop with rhythm and tune",
+   "range": "1 or 2 parts",
+   "below": "bare bars, nobody knows if it is over",
+   "above": "still a full track",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lead notes kept near the end",
+   "sweet": "about half",
+   "range": "a quarter to three quarters",
+   "below": "tune is lost",
+   "above": "no sign of an end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Final fade",
+   "sweet": "4 bars (7 to 8 s)",
+   "range": "1 to 16 bars",
+   "below": "a stop",
+   "above": "slow death",
+   "moves": "a clean last hit instead is fine",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The last thing heard belongs to this track and to no other.",
+  "Any 8 bars of the plain part can loop without being noticed.",
+  "The next hats could enter at the bar where yours leave.",
+  "At home it feels like an end, not like a missing file."
+ ],
+ "faults": [
+  {
+   "hear": "Two sets of hats clash in the mix",
+   "cause": "your hats run to the last bar",
+   "fix": "take them out 8 to 16 bars before the end"
+  },
+  {
+   "hear": "Ending feels like a fault",
+   "cause": "bare bars with nothing of the track in them",
+   "fix": "let one tuneful loop run on"
+  },
+  {
+   "hear": "A melody repeats oddly when the end is looped",
+   "cause": "the lead still plays over the plain part",
+   "fix": "keep only kick and bass there"
+  },
+  {
+   "hear": "Track stops in mid air",
+   "cause": "all parts end on one line",
+   "fix": "remove in two or three steps, or keep the echo of the last hit"
+  },
+  {
+   "hear": "Outro sounds like another track",
+   "cause": "new sounds at the end",
+   "fix": "use the opening figure or the loop from the break"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mirror of the intro",
+   "change": "Copy the intro, reverse the order of entries. Quick, and it frames the track. Wins when the intro has a clear figure."
+  },
+  {
+   "name": "B part as the way out",
+   "change": "Let the second main idea return thinned, losing one part every 8 bars. Known material tells the listener that the track is closing, and nothing new has to be written. See second-half."
+  },
+  {
+   "name": "Two files",
+   "change": "One with a long plain end for DJs, one with a short end for listening, see dj-friendly-tracks."
+  }
+ ],
+ "notes": [
+  "The two ways of removing differ on purpose. A DJ needs your kick and bass last, because the bass is swapped in one move. A listener needs the tune last.",
+  "The loop that stays alone must be simple enough to lie over a foreign bass line for a while: few notes, little low end.",
+  "When two leads answer each other near the end, mute the short chord hits that sit on the grid between them.",
+  "Intro and outro are easiest to make last, from finished main parts, see intro-material."
+ ],
+ "related": [
+  "dj-friendly-tracks",
+  "mixing-by-phrase",
+  "final-section",
+  "intro-for-the-dj",
+  "intro-for-the-listener",
+  "taking-away",
+  "echo-and-reverb-tails"
+ ],
+ "terms": [
+  "outro",
+  "ending",
+  "lead-out",
+  "fade",
+  "wind-down",
+  "mix-out",
+  "last bars"
+ ]
+}

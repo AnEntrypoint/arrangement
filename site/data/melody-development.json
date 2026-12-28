@@ -1,0 +1,486 @@
+{
+ "slug": "melody-development",
+ "title": "Developing a melody",
+ "section": "harmony",
+ "summary": "How to get a line out of few notes and let it grow over bars, phrases and the whole track without writing a new one each time.",
+ "choose": "For leads, arpeggios (chord notes played one by one), acid lines and singing basses. If one sound with a moving filter already holds the section, stay on one note. For what makes a phrase stick see hooks-and-themes, for the layout of several leads see leads-over-a-track, for change of notes in a plain bass see bass-line-development.",
+ "why": "The ear learns a small shape quickly and then enjoys every small departure from it. Few notes make each change clear. A line that is thinner early in the track and fuller later seems to grow, though it is the same line.",
+ "layouts": [
+  {
+   "name": "One melody grows through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: write the full line first, strip it for the earlier parts, stay on the root first, and take most notes out again for the biggest moment. Bar counts are ours, same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "One root note (the key note) every 4 bars."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Root and its octave, rhythm of the later line, few steps on."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Root only in a busy pattern, filter in motion. Steps are switched on one by one."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "From bar 73 two or three more notes, close to the root. Every fourth pass answers higher."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112: first three notes of the full line, then four. Build: only its last bar, repeated."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "No line. Bass on the root."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168: full line. From bar 145 every fourth pass ends upward instead of downward."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192: the airy version, about a fifth of the notes, long echoes."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "The full line, top notes only, thinned by a high-pass (lows removed)."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "No line."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256: rhythm and root notes as before, top notes in reversed order. Last 8 bars one octave higher."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Back to root and octave, steps switched off one by one."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Root and octave",
+     "on": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Two or three notes more",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Full line",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Airy version",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bass on the root",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eight bars from one motif",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: small move repeated, carried to other notes, last piece repeated when a change is expected, home at the end. The bar grid is ours.",
+   "sections": [
+    {
+     "name": "Motif",
+     "bars": 3,
+     "energy": 5,
+     "does": "One bar, three equal passes, for example 0 3 0 5 in semitones above the root."
+    },
+    {
+     "name": "Change",
+     "bars": 1,
+     "energy": 6,
+     "does": "Same rhythm, last two notes other. Ends low: the question."
+    },
+    {
+     "name": "Motif, moved",
+     "bars": 2,
+     "energy": 6,
+     "does": "Same shape started on the next scale note up. Notes outside the scale corrected."
+    },
+    {
+     "name": "Last piece again",
+     "bars": 1,
+     "energy": 8,
+     "does": "The last 2 beats of the motif, then the same twice in double speed."
+    },
+    {
+     "name": "Home",
+     "bars": 1,
+     "energy": 6,
+     "does": "Short run down, last note on the root with the bass, then 2 beats of rest."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Motif",
+     "on": [
+      3,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Changed piece",
+     "on": [
+      0,
+      2,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass on the root",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: key, kick and bass loop, and one plain sound. Use one short default note length and think only of pitch and place.",
+  "Choose 3 to 5 notes, not the whole scale. In semitones above the root: 0, 3, 5, 7, 10 for minor, or 0, 1, -2 and their octaves for a dark acid line. Natural minor in full is 0, 2, 3, 5, 7, 8, 10, 12.",
+  "Rhythm: fill a bar with sixteenths (four to a beat) on the root. While kick and bass play, switch steps off until it dances. Or count: groups of three, sometimes two or four, and change the note at each new group.",
+  "Move single notes by one or two scale steps. To pull upward go in pairs, root pair then higher pair: 0 0 7 7, 0 0 8 8, 0 0 10 10, 12 (an eighth) 8 5. Passing fifth, sixth and seventh before the octave makes the ear wait for the top.",
+  "Set the joins: accents by lowering all other notes, one or two octave jumps, and slides on 1 to 3 chosen notes by overlapping them in mono legato (one voice, no new start of the sound).",
+  "Make a phrase: three equal passes, the fourth changed. End the 4 bars downward the first time and upward the second time, so that two passes are question and answer.",
+  "Over a chord change copy the bar, shift it so that it starts on the root of the new bar, then correct notes that left the scale. Move the highest part an octave up at the end of the phrase.",
+  "Make versions from the full line: thin (root plus two notes), plain, airy (about 80% deleted), and one with the top notes in reversed order. Keep each as a real copy.",
+  "Lay them along the track: thin first, full after the first drop, airy in the main break, reversed or higher in the final part."
+ ],
+ "settings": [
+  {
+   "name": "Different notes in the line",
+   "sweet": "3, or up to 5 with octaves",
+   "range": "1 to 7",
+   "below": "rhythm and tone have to do it all",
+   "above": "wanders, no shape",
+   "moves": "2 or 3 for acid and hypnotic leads",
+   "basis": "several"
+  },
+  {
+   "name": "Step between notes",
+   "sweet": "1 or 2 scale steps",
+   "range": "0 to 12 semitones",
+   "below": "one-note line",
+   "above": "restless, no line",
+   "moves": "an octave jump is a safe exception",
+   "basis": "several"
+  },
+  {
+   "name": "Range of the line",
+   "sweet": "1 octave",
+   "range": "3 semitones to 2 octaves",
+   "below": "chant, very hypnotic",
+   "above": "two lines instead of one",
+   "moves": "copy the real range when imitating an instrument",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes changed at a return",
+   "sweet": "1 or 2 per phrase",
+   "range": "0 to a quarter of them",
+   "below": "loop is noticed",
+   "above": "a new tune",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Notes kept in the peak version",
+   "sweet": "about 20%",
+   "range": "10 to 50%",
+   "below": "bare",
+   "above": "gaps are filled, no big moment",
+   "moves": "more in fast, rhythmic leads",
+   "basis": "once"
+  },
+  {
+   "name": "Loop length against the bar",
+   "sweet": "6 steps against 16, relocks after 3 bars (5.1 s at 142)",
+   "range": "3 to 15 steps",
+   "below": "plain triple pulse",
+   "above": "the shift is not noticed",
+   "moves": "see odd-lengths",
+   "basis": "several"
+  },
+  {
+   "name": "Notes on the root in a riff with a held centre",
+   "sweet": "about 60%",
+   "range": "30 to 100%",
+   "below": "centre is lost",
+   "above": "no tune",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Accents: how far the others are lowered",
+   "sweet": "10 to 30% in velocity (how hard a note is played)",
+   "range": "5 to 60%",
+   "below": "flat",
+   "above": "soft notes vanish",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Glide time at 140 to 150",
+   "sweet": "about 110 ms (one sixteenth is 103 ms at 145)",
+   "range": "40 to 250 ms",
+   "below": "not heard as a slide",
+   "above": "never lands on the note",
+   "moves": "longer in slow music",
+   "basis": "once"
+  },
+  {
+   "name": "Time for one small pattern before the next",
+   "sweet": "8 to 16 bars (13.5 to 27 s at 142)",
+   "range": "2 to 32 bars",
+   "below": "no hold",
+   "above": "stale",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The rhythm alone, tapped on a table, is recognisable.",
+  "Two versions played one after the other sound related, not equal.",
+  "The highest note of a phrase comes once, late in the phrase."
+ ],
+ "faults": [
+  {
+   "hear": "A repeated line goes static",
+   "cause": "it moves up once and then only repeats",
+   "fix": "change the last quarter: keep the chord, change only the accented notes"
+  },
+  {
+   "hear": "A one-note line stays dead",
+   "cause": "sound is changed again and again",
+   "fix": "first move a few notes an octave up or down"
+  },
+  {
+   "hear": "The arpeggio sounds like a machine",
+   "cause": "untouched device output",
+   "fix": "print it to notes, mute some, lengthen every second or third note of one pitch, shift one note after every fourth cycle"
+  },
+  {
+   "hear": "Random melody wanders",
+   "cause": "all notes are equally likely",
+   "fix": "open only 2 to 4 notes, make root and one colour tone more likely, play some beats on the root between"
+  },
+  {
+   "hear": "Notes land between the scale",
+   "cause": "the depth of a pitch modulation is half open",
+   "fix": "use it as a switch, 0 or 100%, or put a scale filter after it"
+  },
+  {
+   "hear": "Slurs in a chopped line",
+   "cause": "pitch glides while a step opens",
+   "fix": "change pitch only where a step starts, 8 or 16 to a bar; allow glide per step"
+  },
+  {
+   "hear": "The big moment is crowded",
+   "cause": "gaps were filled",
+   "fix": "delete notes until the echo is heard"
+  },
+  {
+   "hear": "Line is weak on this sound",
+   "cause": "phrase and envelope don't fit",
+   "fix": "try it on a pluck; give a rich held sound a simple rhythm"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Notes first or rhythm first",
+   "change": "Notes first gives tunes. Rhythm first gives driving, acid-like lines. When stuck, change over."
+  },
+  {
+   "name": "Counting game",
+   "change": "Note on every fifth sixteenth (steps 1, 6, 11, 16), 7 semitones up or the nearest scale note. Fill the gaps with the root or its octave. Copy the bar and change only some top notes. Try other numbers."
+  },
+  {
+   "name": "Acid",
+   "change": "Few notes, two octaves, varied accents, a few slides. Fill a bar with sixteenths, throw dice on velocity, mutes, notes and octaves until a phrase works, then edit. The joins make the style more than the sound does."
+  },
+  {
+   "name": "Jumps over a repeated root",
+   "change": "0 0 10, 0 0 12, 0 13 held, 0 0 12, 0 0 0 12 in sixteenths. Seventh, octave and flat ninth over the root give it life."
+  },
+  {
+   "name": "One held note",
+   "change": "A stepped pitch curve plays the tune, a second one with 12 instead of 16 steps opens and closes the sound. Or leave the pitch alone and step the tone: quarter notes are calm, sixteenths make a riff. Random jumps kept in one octave sound deep, wide ones hectic. Moving the held note moves all."
+  },
+  {
+   "name": "Four small patterns, long form",
+   "change": "Four related one-bar patterns and one slow selector: for example 64 bars as pattern 1 for 16, 2 for 8, 3 for 8, 1 an octave up for 8, 4 for 16, 1 an octave down for 8. Wins for arpeggios that run for minutes."
+  },
+  {
+   "name": "Random, then lock",
+   "change": "Raise the chance of change until a good loop comes, set it to zero. Freeze pitch, rhythm and accents separately. Or keep random notes only in a sparse rhythm (note, two empty, note, one empty) and put all other steps on the root. See random-to-phrases."
+  },
+  {
+   "name": "Growing scale",
+   "change": "Let a random or drawn line pass only the root and its octaves, then the fifth, then the scale. Works over 16 to 64 bars, also with hand percussion tuned to the root and an echo. Reducing pitch depth in front of the scale filter does the same with one control."
+  },
+  {
+   "name": "Gesture",
+   "change": "With the scale locked, bend and circle around a tone, record long, keep the best. Good for goa lines that turn off the grid. Holding one key and flicking the scale note above gives a trill."
+  },
+  {
+   "name": "One melody for all parts",
+   "change": "Copy it to bass, middle and top, move by octaves, thin out and slow some. The ear hears relation, not clutter."
+  },
+  {
+   "name": "Uneven loop with a landing",
+   "change": "5 or 6 notes run for 8 beats, are copied, and the last copy is altered to land on the bar."
+  },
+  {
+   "name": "Order of keys",
+   "change": "Let the arpeggiator play in the order you press the notes: that order is the tune. Or draw a contour (low, high, middle) and let each new chord fill it."
+  }
+ ],
+ "notes": [
+  "Shapes that are enough for a lead: two or three notes going up, down, down, up between the kicks; or 7, 8, 12, 14, 15 semitones, up and then down again; or a riff on 3 or 4 pentatonic notes (0, 3, 5, 7, 10) where only slides and phrasing vary.",
+  "Copy one bar several times and change one thing in each: an octave, a note, a rest. The best become verse, fill and answer, see bank-of-variations.",
+  "A loop that changes its length along the track evolves without new notes. The velocity of a line that stays on the root can move the tone as a second sequence.",
+  "A loop added to a slower one, both about 4 steps, gives a long line that keeps its shape.",
+  "One ring per note, one hit each, offset by a step, is an arpeggio. Rings of 3, 7 and 9 steps repeat only after 63 sixteenths, almost 4 bars.",
+  "A piece that climbs belongs at the end of a bar or phrase. A small figure can repeat right after itself.",
+  "A simple step sequencer with equal steps leads to good patterns faster than free drawing. Record a good loop before you change it. Longer phrase: add steps.",
+  "A second pass sets lengths, bends, cutoff and vibrato for each note, like writing for a player. Then reduce the total a little: right when missed only once it is off.",
+  "Programmed arpeggios sit exactly on the grid. Play by hand only what should breathe.",
+  "For a flute call use two or three gliding notes, breath only on the first of a phrase, one or two notes changed at each return. An imitation needs the range, typical riff and odd notes of the instrument.",
+  "From a natural call take the movement (long sweep, quick shake, pause, jump), not the sound.",
+  "Chords can come after the melody if both use one scale. Root, fifth and octave stacked fit on every scale note; major or minor stacks only on some. See chords-over-a-track.",
+  "Moving whole sections down by scale steps keeps the mood dark; three up already sounds light.",
+  "Keep clips of your melodies in C for later tracks. Reversing the order of the top notes makes an old one new.",
+  "Played live, patterns started on the next quarter note feel loose, on the next 1 or 2 bars they are safe."
+ ],
+ "related": [
+  "hooks-and-themes",
+  "leads-over-a-track",
+  "tension-notes",
+  "key-and-root-over-a-track",
+  "odd-lengths",
+  "random-to-phrases",
+  "density-and-note-length",
+  "call-and-response"
+ ],
+ "terms": [
+  "melody",
+  "motif",
+  "arpeggio",
+  "riff",
+  "phrase",
+  "acid",
+  "step sequencer",
+  "glide",
+  "accent",
+  "pentatonic"
+ ]
+}

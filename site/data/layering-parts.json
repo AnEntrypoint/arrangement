@@ -1,0 +1,484 @@
+{
+ "slug": "layering-parts",
+ "title": "Layering parts",
+ "section": "parts",
+ "summary": "Several sounds that act as one part, or several simple parts that act as one section. Each layer gets a job, enters by itself and can be left out by itself.",
+ "choose": "For a part that lacks body, bite or height, or for growth without a new idea. Not for a weak line: a layer makes it bigger, not better, see hooks-and-themes. If neither height nor width is missing, work on movement and groove instead (variation-over-bars).",
+ "why": "Layers on the same notes or accents melt into one sound, so the ear hears size and not number. Because they are separate, each entry or exit is a step of energy that costs no new material.",
+ "layouts": [
+  {
+   "name": "One dub loop filled layer by layer",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Taught: the order and kind of the parts. The eight-bar steps and the tempo are ours. This is a way to find material. For the track take two or three of these parts at a time.",
+   "sections": [
+    {
+     "name": "Bass",
+     "bars": 8,
+     "energy": 3,
+     "does": "Dub bass with slides and holes, pumping with the kick."
+    },
+    {
+     "name": "Tuned drums",
+     "bars": 8,
+     "energy": 4,
+     "does": "Two parts: one plays the chords, one a rhythm. Their lows sink whenever the bass plays."
+    },
+    {
+     "name": "Bed",
+     "bars": 8,
+     "energy": 4,
+     "does": "Long reverb of single chords, cut where the chords change."
+    },
+    {
+     "name": "Two picked figures",
+     "bars": 8,
+     "energy": 5,
+     "does": "One high, one lower that weaves around it."
+    },
+    {
+     "name": "Muted figure",
+     "bars": 8,
+     "energy": 6,
+     "does": "Clean, short, in the middle."
+    },
+    {
+     "name": "Run and low riff",
+     "bars": 8,
+     "energy": 7,
+     "does": "Nine high notes in sixteenths, then a low riff with light distortion."
+    },
+    {
+     "name": "High stab",
+     "bars": 8,
+     "energy": 8,
+     "does": "Two very high notes once a bar."
+    },
+    {
+     "name": "Solo, half the bed",
+     "bars": 16,
+     "energy": 7,
+     "does": "Muted figure, run and riff out. A solo with another tone over the picked pair."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Tuned drums",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Bed",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Picked pair",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Muted figure",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Run and riff",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "High stab",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Solo",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One family grows from one player to four",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: four related parts with different attack and space, let in one after another up to a break. Bars are ours.",
+   "sections": [
+    {
+     "name": "One",
+     "bars": 8,
+     "energy": 4,
+     "does": "Short, dry, plucked figure."
+    },
+    {
+     "name": "Two",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bowed long notes on the same figure."
+    },
+    {
+     "name": "Three",
+     "bars": 8,
+     "energy": 6,
+     "does": "Plucked part with echo."
+    },
+    {
+     "name": "Four",
+     "bars": 8,
+     "energy": 7,
+     "does": "Part with much reverb. The group now sounds like many players."
+    },
+    {
+     "name": "Accents",
+     "bars": 6,
+     "energy": 8,
+     "does": "One or two hits a bar doubled on all four."
+    },
+    {
+     "name": "Out",
+     "bars": 2,
+     "energy": 3,
+     "does": "Stop. Only echo and reverb of the last hit."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Dry pluck",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bowed",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "With echo",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "With reverb",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the part that already works, alone and with kick and bass. Say what it lacks: body, bite, height or width.",
+  "Copy its notes to a second track. Choose a sound that brings only the missing thing: a wide layer for size, a narrow one an octave up for the cut, a saw for the tune, a rough one for the grind.",
+  "Set the main layer at its level. Bring the second up until you miss it when it is muted, usually 6 to 12 dB lower.",
+  "Cut the lows of all layers but one. If a filter sweep runs over the main layer, copy the curve to the others with about half its range.",
+  "Send the layers to one group with a shared effect, and give each layer one control for its level or filter.",
+  "Thin the copies. Let a second pluck play only 2 or 3 hits of the phrase, or an octave copy only every second bar.",
+  "Lay the entries: the main layer first, one more every 4 or 8 bars, all of them only in the last 8 bars before a break or in the main part.",
+  "Use an extra attack layer (a short click or pluck at the note start) only in full sections. Mute it in empty ones.",
+  "Mute layers in random pairs. Every pair should work: drums and pad alone may be your ending. See bank-of-variations.",
+  "Drums put exactly on the attacks of an odd sound seem to come out of it. Two layers that hide each other: change the sound of one, cut its lows, or take that hit out."
+ ],
+ "settings": [
+  {
+   "name": "Layers in one lead",
+   "sweet": "2: one for the note, one for size or bite",
+   "range": "1 to 4",
+   "below": "needs a strong single sound",
+   "above": "blurred start, no character",
+   "moves": "1 in very busy sections",
+   "basis": "several"
+  },
+  {
+   "name": "Bands of a big pad",
+   "sweet": "3: low, middle, high, each its own source",
+   "range": "2 to 4",
+   "below": "thin at one end",
+   "above": "nothing else fits beside it",
+   "moves": "the middle may be two layers",
+   "basis": "several"
+  },
+  {
+   "name": "Second layer against the main one",
+   "sweet": "6 to 12 dB lower",
+   "range": "3 to 18 dB lower",
+   "below": "two sounds are heard",
+   "above": "no effect",
+   "moves": "closer for a noise or attack layer that has its own band",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance of a copy",
+   "sweet": "1 octave",
+   "range": "unison to 3 octaves",
+   "below": "only thicker",
+   "above": "the pair falls apart",
+   "moves": "a fifth for a chant, checked note by note",
+   "basis": "several"
+  },
+  {
+   "name": "Sweep on the filler layer",
+   "sweet": "about 50% of the main range",
+   "range": "20 to 80%",
+   "below": "filler stands still",
+   "above": "both vanish at once",
+   "moves": "less on a high-pass",
+   "basis": "once"
+  },
+  {
+   "name": "Spread of a chord",
+   "sweet": "4 notes over 2 or 3 octaves",
+   "range": "1 to 4 octaves",
+   "below": "small, and cloudy if low",
+   "above": "notes no longer form a chord",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Copies of one voice with one change each",
+   "sweet": "2 for two clear lines, 4 or 5 on a slower clock for a web",
+   "range": "2 to 5",
+   "below": "one plain line",
+   "above": "a haze with no line",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Jobs in a full section",
+   "sweet": "4: percussion, low pulse, held pad, moving lead",
+   "range": "2 to 6",
+   "below": "bare",
+   "above": "jobs are done twice",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Distance between entries in a family",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "all come at once",
+   "above": "growth stalls",
+   "moves": "4 bars in a build",
+   "basis": "estimate"
+  },
+  {
+   "name": "Timing between related players",
+   "sweet": "5 to 15 ms apart, never the same twice",
+   "range": "0 to 30 ms",
+   "below": "one stamped sound",
+   "above": "sloppy",
+   "moves": "none on kick and bass",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The layers are heard as one sound until one is muted.",
+  "The start of each note is as clear as with one layer.",
+  "The part can shrink to one layer and still be known.",
+  "The group has one control that fades all of it."
+ ],
+ "faults": [
+  {
+   "hear": "Few tracks, but it sounds like many",
+   "cause": "several share middle and top at the same moment",
+   "fix": "vary, echo out or remove one before you equalise. If an arpeggio (chord notes one by one) carries the section, drop the shot that doubles it"
+  },
+  {
+   "hear": "The sound collapses in the middle of a sweep",
+   "cause": "all layers follow the same full sweep",
+   "fix": "scale the curve per layer, add a quiet high-passed saw that stays"
+  },
+  {
+   "hear": "A minor line suddenly sounds bright",
+   "cause": "a fifth is stacked in the sound",
+   "fix": "check stacked notes before you change the tune"
+  },
+  {
+   "hear": "Smeared clash in overlapping voices",
+   "cause": "scale with close neighbours, long reverb, many voices",
+   "fix": "use a scale with fewer half steps, plain minor for example, or fewer voices"
+  },
+  {
+   "hear": "Low chords boom",
+   "cause": "the low layer plays all chord notes",
+   "fix": "one note at a time for the low layer, on the root"
+  },
+  {
+   "hear": "Drone and melody sound like one chord",
+   "cause": "both swell together",
+   "fix": "give each its own swell, unlinked"
+  },
+  {
+   "hear": "Copied group sounds stamped",
+   "cause": "same force and time on all",
+   "fix": "small random differences in force and timing"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Sketch on one note track",
+   "change": "Bass, horns and high pluck all play the same notes with slightly random force. You hear the full range from a few notes. The horns open a little later than the bass. Then split them and give the bass a simpler line of its own."
+  },
+  {
+   "name": "One pattern shared out",
+   "change": "Write one string pattern. Low voices keep only the lowest notes, middle and top theirs. A long note marks the start of each group."
+  },
+  {
+   "name": "Same row in all heights",
+   "change": "Copy one row to bass, middle and top, an octave apart, thin the copies and slow some down. Or start each voice some steps later, see interlocking-parts."
+  },
+  {
+   "name": "Drums in two layers",
+   "change": "A base with the main rhythm and an extra layer that makes sense only on top of it. One groove, two energies. Big drums take three: main hits, accents that miss every second repeat, and a last layer of rolls with the main hits taken out."
+  },
+  {
+   "name": "Main hits and helpers",
+   "change": "Offbeat hat, snare on 2 and 4 and crash lightly ducked. Loops, fills and second snares lower and ducked more, so that the main hits stand out."
+  },
+  {
+   "name": "Low pulse under everything",
+   "change": "A short single-note sound, 2 or 3 octaves down, in even steps on the root. Chords above do not stack on it. A one-note blown drone works the same way, with rhythm in its overtones."
+  },
+  {
+   "name": "Struck partner for a soft lead",
+   "change": "Add a hit of nearly pure attack at the start of every few bars, plus a few flourishes inside the scale of the lead and not much above it."
+  },
+  {
+   "name": "Long chord on beat 1",
+   "change": "One held heavy chord per bar or per two bars in place of a busy riff. Soften its start if it fights the drum."
+  },
+  {
+   "name": "Choir from one sample",
+   "change": "Copy the chant a fifth or an octave higher, tune each note to the scale, and shift the vowel colour of the copy so that it sounds like another singer."
+  },
+  {
+   "name": "Noise and tone by hand",
+   "change": "Keep one unpitched and one pitched layer ready and ride them in under a part."
+  }
+ ],
+ "notes": [
+  "Before a layer comes in, find it a free height, tone and place, see free-register. Two tunes at once compete, see leads-over-a-track.",
+  "A saw carries many notes. A metallic sound is best on one note. A last lead beside hook, bass and acid line should be cutting and rhythmic. A classic main groove takes one grinding sound, one acid stab and one vowel stab.",
+  "Behind the main lead: a wide gliding line with loud echo, a soft vowel sound with more low middle, or a sparser copy of the lead itself in much echo and reverb, which always fits.",
+  "Wide sounds belong in bare sections. In a busy one use a single voice.",
+  "Bass, pads and texture from one source, with one gate pattern (chopped level) and one duck to the kick, read as a single wide instrument. That and a beat can be a track.",
+  "Useful material: one random row through several tones with noise hits on the same steps, one voice through several filters, one gated growl over another at twice the speed with an octave drop now and then. Foley (everyday noises) on several tracks with other tone and room, between the beats, gives a complex groove.",
+  "Fade a rough copy of a sound in over the last 4 to 8 bars before a wild section. Prepared layers may wait: strong colours need not start with their section.",
+  "One control for note length on the group changes the character while the rhythm stays.",
+  "Print a complex sound as a sum and as single layers, best on all twelve notes. Then a disturbing layer can go later. See print-and-cut.",
+  "Four live voices with one job each are enough for a stage: singing squelch, metallic rhythm, quick hits, vowel sounds."
+ ],
+ "related": [
+  "free-register",
+  "interlocking-parts",
+  "how-many-layers",
+  "one-sound-many-roles",
+  "leads-over-a-track",
+  "pads-and-atmospheres",
+  "percussion-over-a-track",
+  "order-of-work"
+ ],
+ "terms": [
+  "layer",
+  "doubling",
+  "stack",
+  "filler",
+  "attack layer",
+  "group",
+  "unison",
+  "body",
+  "choir"
+ ]
+}

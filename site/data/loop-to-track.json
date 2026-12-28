@@ -1,0 +1,539 @@
+{
+ "slug": "loop-to-track",
+ "title": "From an 8 bar loop to a full track",
+ "section": "work",
+ "summary": "The complete path from one good loop to a track of 6 to 8 minutes: make a second loop, move the full section to about 3 minutes, copy it backwards with parts taken out, then cut the breaks, the joins and the ending.",
+ "choose": "When a loop of 4 to 16 bars sounds good and you don't know what comes next. If the loop itself does not hold for two minutes, repair it first (order-of-work, how-many-layers). If you have a melody but no groove, start at first-sketch. For film, games and songs the form comes from the scene or the text: see blank-blocks-and-markers and trailer-and-score.",
+ "why": "A full loop already contains the whole track. Taking parts away is a choice between things you can hear, while adding from an empty start is guessing. With the peak fixed first, no earlier section can turn out fuller than it.",
+ "layouts": [
+  {
+   "name": "The loop spread over 272 bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the full section goes in first at about 3 to 4 minutes, everything before it is that section with parts missing, and a break and a build sit in front of it. The bar counts are ours. They match kick-and-bass-over-a-track, bass-line-development, percussion-over-a-track and leads-over-a-track, which give the detail part by part.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16. Printed or filtered pieces of A: atmosphere, one echoed note of the hook, odd percussion. No kick, no bass."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32. Copy of the next section without bass. Kick with its lows cut, opening slowly. Offbeat closed hat from bar 25."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Copy of the second groove without clap, loops and leads. Bass in its simplest form."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Copy of A without open hat and main hook. Clap from bar 65, one rhythmic line on the key note from bar 73, loop from bar 81. One bar of tension and release at bar 80."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. 16 bars of pad and a hint of the hook, 8 bars of build with roll and riser. Bass out in bars 119 and 120."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Kick, full bass and open hat, nothing else."
+    },
+    {
+     "name": "Main part, loop A",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. The loop you started from, complete from bar 137 when the percussion loop joins. Every 8 bars one small change, B answers from bar 145."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. No kick, no bass. The hook alone, pad, one voice or effect."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Simple copy of the groove, lows cut, roll and riser grow. Bass out in bars 207 and 208."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. As bars 121 to 128, with one new detail."
+    },
+    {
+     "name": "Final part, A plus B",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Loop A with the second version of the hook and everything from B that fits."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 272. The kick-in section run backwards: leads, loops, bass and clap leave in turn."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Hats and clap",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Loops and odd hits",
+     "on": [
+      1,
+      1,
+      0,
+      2,
+      2,
+      0,
+      2,
+      1,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hook of A",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      2,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Parts of B",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pads and atmosphere",
+     "on": [
+      2,
+      1,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      2,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Risers and rolls",
+     "on": [
+      0,
+      1,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      3,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Short form from one loop",
+   "tempo": 124,
+   "basis": "estimate",
+   "text": "Taught: intro, main, break, main, with drums and bass muted at the start and the bass back in the last part of the intro. Lengths are ours. Wins for a piece of 3 to 5 minutes and for a first try.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 12,
+     "energy": 3,
+     "does": "The loop without drums, break and bass."
+    },
+    {
+     "name": "Intro with bass",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bass joins, a one-bar fill in bar 16."
+    },
+    {
+     "name": "Main",
+     "bars": 32,
+     "energy": 8,
+     "does": "Whole 8 bar loop: three plain passes, the fourth with a fill."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Chords and one piece of the hook, no kick."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Kick with cut lows, roll, everything out for the last beat."
+    },
+    {
+     "name": "Main again",
+     "bars": 40,
+     "energy": 9,
+     "does": "Whole loop with the second version of the hook and one part not heard before."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Drums and bass, then drums."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      2,
+      3,
+      0,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Chords or pad",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Hook",
+     "on": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Fills and risers",
+     "on": [
+      0,
+      2,
+      1,
+      0,
+      3,
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing.",
+  "Make loop B in an empty place to the right: 8 bars, same key and tempo, new hook or bass pattern, nothing copied. Keep kick and hats if time is short. Then let A and B borrow one part from each other. Print 3 or 4 versions of the hook (thin, normal, busy, only echo), see bank-of-variations.",
+  "Decide the form in a few minutes with empty blocks (blank-blocks-and-markers) or take the plan above. Move all old material far to the right as a store. Put A at bar 121 (3:23 at 142) and call it the main drop.",
+  "Lay out the peak. Bars 121 to 128: kick, bass and open hat alone. Bars 129 to 168: A in full, five passes of 8 bars, with one small change per pass (variation-over-bars), parts of B as answers from bar 145.",
+  "Copy backwards and take away. Bars 65 to 96: A without open hat and main hook. Bars 33 to 64: also without clap and loops, bass simplified. Bars 17 to 32: kick with cut lows and hat. Bars 1 to 16: only atmosphere, one echoed note of the hook, odd percussion. The open hat goes first, then synths, then loops, bass and kick last. See taking-away and intro-material.",
+  "Cut the breaks. Bars 97 to 120 and 169 to 208 lose kick and bass. One block of 16 bars is enough if the break climbs straight to the drop. Take two if you want calm first and then a climb. Pad and hook carry them. See breakdowns and build-ups.",
+  "Copy forward. Bars 209 to 216 repeat the bare drop, bars 217 to 256 are A plus B with the second version of the hook, the fullest place of the track. Bars 257 to 272 take out leads, loops, bass and clap in turn. See final-section and outros.",
+  "Join the sections. Before each new section put one sign: a fill in the last bar for small steps, a 4 bar riser for a new idea, 8 to 16 bars of roll and riser before a drop. Take the bass out for the last 2 bars before both drops. transition-size tells which size where.",
+  "Listen from bar 1 to the end without stopping. Write notes on the timeline where you get bored, where a hit is missing, where a section is too long. Then fix from note to note. See listening-pass.",
+  "Fill the plan with versions of what exists: filter, echo, half of the notes, another octave. Allow one new sound per large section at most. Then delete what is still muted, replace stand-ins, and go to finishing."
+ ],
+ "settings": [
+  {
+   "name": "Start of the first full section",
+   "sweet": "about 3 minutes (bar 97 to 121 at 142 to 145)",
+   "range": "2:00 to 4:00",
+   "below": "no way up, nothing left for later",
+   "above": "listener leaves before the point",
+   "moves": "4 to 5 minutes in progressive and long DJ versions, under 1 minute in short pieces",
+   "basis": "several"
+  },
+  {
+   "name": "Loops ready before you lay out",
+   "sweet": "2 (A and B)",
+   "range": "1 to 4",
+   "below": "the second half repeats the first",
+   "above": "a medley, nothing is known by heart",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Passes of a loop before the next idea",
+   "sweet": "4 (32 bars of an 8 bar loop, 54 s at 142), effects changing each time",
+   "range": "2 to 8",
+   "below": "ideas fly past",
+   "above": "loop fatigue",
+   "moves": "fewer in short pieces",
+   "basis": "once"
+  },
+  {
+   "name": "Parts taken out per step back",
+   "sweet": "1 or 2",
+   "range": "1 to 3",
+   "below": "sections sound alike",
+   "above": "holes, the intro is empty too early",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Room for break and build",
+   "sweet": "1 block of the grid, 2 for calm and then climb",
+   "range": "1 to 3 blocks",
+   "below": "calm and climb both lack time",
+   "above": "the floor cools down",
+   "moves": "a block is 16 bars here (27 s at 142)",
+   "basis": "once"
+  },
+  {
+   "name": "Time on the loop before leaving it",
+   "sweet": "1 session, 2 to 4 hours",
+   "range": "30 minutes to 2 days",
+   "below": "nothing worth spreading",
+   "above": "you stop hearing it and fear to change it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for the first whole draft",
+   "sweet": "1 to 2 hours, joins still rough",
+   "range": "20 minutes to 1 day",
+   "below": "form not thought about",
+   "above": "details eat the overview",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sounds not in A or B",
+   "sweet": "1 per large section, 5 at most",
+   "range": "0 to 8",
+   "below": "may need stronger versions",
+   "above": "no identity",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Moments of release before the main drop",
+   "sweet": "2: one short, then the real break",
+   "range": "1 to 3",
+   "below": "one straight climb, too quick",
+   "above": "the big one loses weight",
+   "moves": "also gives a DJ two places to mix",
+   "basis": "once"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "6:30 to 8:00 at 142 (230 to 284 bars)",
+   "range": "3:00 to 10:00",
+   "below": "sections too short to settle",
+   "above": "needs a third idea",
+   "moves": "see section-lengths",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The fullest 8 bars of the first four minutes lie after bar 128, the fullest of all after bar 216.",
+  "Mute any one section and the next one loses its effect.",
+  "You can hum the hook after the first break and know it at the first drop.",
+  "Every section is traceable to A or B.",
+  "At two or three places a DJ could mix in or out."
+ ],
+ "faults": [
+  {
+   "hear": "Loops standing in a row",
+   "cause": "each idea plays once and is replaced",
+   "fix": "let the first run about four times with changing effects, bring back an older part in every new section"
+  },
+  {
+   "hear": "The drop is no bigger than what came before",
+   "cause": "built from bar 1 upward and full by bar 65",
+   "fix": "fix the peak first, then strip bars 33 to 96 until each lacks the open hat and the hook"
+  },
+  {
+   "hear": "The loop is good but leads nowhere",
+   "cause": "no exit was made",
+   "fix": "throw a transition effect on it, listen where it goes, and write the next section to match"
+  },
+  {
+   "hear": "All sections change on the grid but feel cut",
+   "cause": "joins missing",
+   "fix": "one sign before each change, tails across the line, see crossing-the-edge"
+  },
+  {
+   "hear": "An effect or fill gets on your nerves",
+   "cause": "used at every turn",
+   "fix": "use it every second time and put a variant of the same sound in the other places"
+  },
+  {
+   "hear": "Second half sags",
+   "cause": "same material with nothing held back",
+   "fix": "keep the second hook version, B and one percussion layer unused before bar 200, see second-half"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Peak at bar 97",
+   "change": "At 145 this is 2:39. Leave 16 or 32 bars free before it for break and build. Wins for tracks of 6 to 7 minutes."
+  },
+  {
+   "name": "Peak at 4 minutes",
+   "change": "Bar 143 at 142. Copy backwards in more steps, one part per 16 bars. Wins in progressive and hypnotic styles."
+  },
+  {
+   "name": "Main versions first, then stitches",
+   "change": "Place two or three full versions of the loop, then fill the spaces between with simpler copies of the neighbours. There is never an empty page."
+  },
+  {
+   "name": "Play the order",
+   "change": "Put each pattern in a clip slot, trigger by hand and record the run. The order comes from hearing instead of drawing. See playing-an-arrangement."
+  },
+  {
+   "name": "Mute at random",
+   "change": "Switch groups off and ask what each subset is good for: drums and pad only may be the outro, bass and voice the break, percussion alone the DJ intro."
+  },
+  {
+   "name": "Grow new parts outside",
+   "change": "Loop 8 finished bars of kick, bass and percussion in an empty place, try new instruments over them, move back what works. If a sound gets too deep, close it and return."
+  },
+  {
+   "name": "Two running leads become a dialogue",
+   "change": "Keep the full 32 bars aside. On a copy of 16 bars cut both leads on the grid, delete pieces so that gaps appear, slide the rest so that A and B alternate, lengthen the echo to fill the gaps, raise both a little. See call-and-response."
+  }
+ ],
+ "notes": [
+  "Three kinds of exit effects are worth having ready: a switch that does everything, simple ones to combine, and a detailed one with separate controls for filter in, filter out and amount.",
+  "From a melodic loop you may need only one or two hits. Mute the rest, repeat those, and lay the same cut pattern over other loops to find the best source.",
+  "A cheap fill for the fourth pass: take the first six sixteenths of the pattern and repeat them.",
+  "If all patterns follow one clock, a new tempo alone takes the material into another style. Try it before writing more.",
+  "Work from a messy sketch in the same way: look for the best rhythms, put one hook in the main place, replace weak sounds on the same notes."
+ ],
+ "related": [
+  "build-from-the-peak",
+  "blank-blocks-and-markers",
+  "bank-of-variations",
+  "taking-away",
+  "second-half",
+  "transition-size",
+  "listening-pass",
+  "getting-unstuck"
+ ],
+ "terms": [
+  "loop",
+  "8 bar loop",
+  "arrangement",
+  "start arranging",
+  "copy backwards",
+  "finish a track",
+  "A and B"
+ ]
+}

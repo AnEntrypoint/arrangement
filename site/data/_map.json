@@ -1,0 +1,30 @@
+{"sections": [
+["form", "The whole track", "How a track is laid out from first bar to last, and how energy moves through it"],
+["sections", "Section by section", "Intro, groove, breakdown, build, drop, final part and outro"],
+["joins", "Transitions and fills", "What leads from one section into the next, and how big it should be"],
+["parts", "Parts over the track", "When kick, bass, percussion, leads, pads and voices enter, change and leave"],
+["motion", "Variation and tension", "Keeping a loop alive over 2, 8 and 64 bars"],
+["harmony", "Melody and harmony over the track", "Hooks, themes, keys and chords as form"],
+["styles", "Layouts by style", "Worked track plans with bars, minutes and parts"],
+["work", "From loop to finished track", "Order of work, sketches, templates, getting unstuck, finishing"],
+["live", "For the dance floor and the stage", "DJ use, live sets and playing an arrangement by hand"]],
+"start": [
+["I have a loop and no track", ["loop-to-track", "build-from-the-peak", "bank-of-variations", "getting-unstuck"]],
+["I want to know what a whole track looks like", ["track-form", "section-lengths", "energy-curve", "full-on-psytrance", "techno"]],
+["The beginning is weak", ["intro-for-the-listener", "intro-material", "hinting-at-the-hook", "intro-for-the-dj"]],
+["The drop does not hit", ["gap-before-the-drop", "drops", "build-ups", "taking-away", "contrast"]],
+["The middle gets boring", ["variation-over-bars", "repetition-and-expectation", "call-and-response", "switch-up", "second-half"]],
+["Changes sound abrupt", ["transition-size", "announcing-a-change", "crossing-the-edge", "fills"]],
+["It is too full", ["how-many-layers", "taking-away", "free-register", "interlocking-parts"]],
+["It is nearly done", ["listening-pass", "outros", "finishing"]]],
+"pages": {
+"form": ["track-form", "section-lengths", "energy-curve", "build-from-the-peak", "taking-away", "contrast", "repetition-and-expectation", "how-many-layers", "second-half"],
+"sections": ["intro-for-the-listener", "intro-for-the-dj", "intro-material", "first-groove", "main-section", "breakdowns", "short-breaks", "build-ups", "false-drops", "gap-before-the-drop", "drops", "after-the-drop", "switch-up", "final-section", "outros"],
+"joins": ["transition-size", "announcing-a-change", "fills", "drum-rolls", "risers", "falling-effects", "impacts-and-crashes", "reverse-lead-ins", "filter-transitions", "echo-and-reverb-tails", "crossing-the-edge", "phrase-ends"],
+"parts": ["kick-and-bass-over-a-track", "bass-line-development", "percussion-over-a-track", "leads-over-a-track", "pads-and-atmospheres", "one-shots-and-ear-candy", "voices-and-samples", "call-and-response", "interlocking-parts", "free-register", "layering-parts", "space-and-tails", "one-sound-many-roles", "one-palette"],
+"motion": ["variation-over-bars", "two-versions-of-a-part", "density-and-note-length", "automation-over-sections", "odd-lengths", "random-to-phrases", "effect-sequences", "tension-tools", "syncopation-and-surprise", "triplets-and-other-metres"],
+"harmony": ["hooks-and-themes", "hinting-at-the-hook", "melody-development", "key-and-root-over-a-track", "chords-over-a-track", "mode-changes", "tension-notes"],
+"styles": ["full-on-psytrance", "progressive-psytrance", "forest-and-night-psytrance", "goa-trance", "uplifting-trance", "techno", "psytech-and-minimal", "psydub-and-psybient", "ambient", "breakbeat-and-jungle", "glitch-hop-and-bass-music", "lo-fi-beat", "synthwave", "trailer-and-score", "orchestral-writing", "game-music"],
+"work": ["order-of-work", "loop-to-track", "first-sketch", "templates", "blank-blocks-and-markers", "reference-tracks", "bank-of-variations", "print-and-cut", "linked-copies", "versions-and-deleting", "getting-unstuck", "listening-pass", "finishing"],
+"live": ["dj-friendly-tracks", "mixing-by-phrase", "live-set-from-loops", "energy-of-a-set", "playing-an-arrangement"]
+}}

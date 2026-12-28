@@ -1,0 +1,454 @@
+{
+ "slug": "bass-line-development",
+ "title": "How the bass line develops",
+ "section": "parts",
+ "summary": "How one bass goes from a simple pattern to its richest form over a track, and how to vary it inside a phrase without losing the drive.",
+ "choose": "For tracks where the bass runs most of the time. If the bass is a sung or slid melody of its own, use melody-development. When the leads are busy, keep the bass almost flat and let them do the moving.",
+ "why": "More notes and more movement read as more energy, even at the same level. A flat line makes each changed note an event. A line that moves all the time becomes a tune, competes with the leads and leaves nothing for the last drop (where full kick and bass land).",
+ "layouts": [
+  {
+   "name": "Bass ladder over a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The rungs and their order are taught: one offbeat note, gallop, break, flat roll, then the moving line in pieces and at last in full. The bar counts are ours. Same 272 bars as on kick-and-bass-over-a-track, percussion-over-a-track and leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "No bass."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick only."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. One long note on the eighth between the kicks. The end of every fourth bar changes. Silent under the kick fill in bar 64."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Gallop: two short notes on the last two sixteenths of each beat."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. Bars 105 to 112 a dark, filtered hint of the moving line. Bars 113 to 118 the same line through a high-pass filter that sinks. Bars 119 and 120 no bass."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Flat roll: three sixteenths after each kick, all on the root (the key note)."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Flat roll. From bar 145 one changed beat at the end of every fourth bar, from bar 153 every second bar. Silent under the fill in bar 144."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "No bass."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 206 the moving line high-passed, sinking. Bars 207 and 208 no bass."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Flat roll again."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. The moving line in full. Silent under the fills in bars 232 and 248."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 264 flat roll, bars 265 to 272 none."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Offbeat bass",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Gallop",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Flat roll",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      2,
+      0,
+      0,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Moving roll",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Offbeat to roll in the open, without a break",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The method is taught: keep the offbeat notes and let the missing sixteenths grow in by velocity (how hard a note is played). The lengths are ours.",
+   "sections": [
+    {
+     "name": "Offbeat",
+     "bars": 8,
+     "energy": 5,
+     "does": "One note between the kicks."
+    },
+    {
+     "name": "Growing",
+     "bars": 8,
+     "energy": 6,
+     "does": "The other two sixteenths of each beat are written in, velocity from near zero up to full. No audio fade."
+    },
+    {
+     "name": "Full roll",
+     "bars": 16,
+     "energy": 8,
+     "does": "All three notes at equal weight."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Offbeat notes",
+     "on": [
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Added sixteenths",
+     "on": [
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One 8-bar phrase of the moving line",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Mostly flat, with a change every 4 bars. That rhythm is taught, the split is ours.",
+   "sections": [
+    {
+     "name": "Flat",
+     "bars": 3,
+     "energy": 6,
+     "does": "Three sixteenths per beat on the root."
+    },
+    {
+     "name": "Small change",
+     "bars": 1,
+     "energy": 7,
+     "does": "Last beat: third note up 1 or 3 semitones."
+    },
+    {
+     "name": "Flat",
+     "bars": 3,
+     "energy": 6,
+     "does": "As before."
+    },
+    {
+     "name": "Phrase end",
+     "bars": 1,
+     "energy": 8,
+     "does": "Second or third notes move, one jumps an octave, and the first note of the last beat may leave the root as a signal."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Root notes",
+     "on": [
+      3,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Moved notes",
+     "on": [
+      0,
+      1,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick, one bass sound, the key, and a drum loop to judge against. Finish the bass with the kick before other parts cover it.",
+  "Write the richest line first. Take 2 bars with three sixteenths after each kick, all on the root, and cut them into 8 clips of one beat.",
+  "Keep one clip flat. In each of the others move one note, at most two: by +1, -2, +2, +3 or +7 semitones or an octave, inside the scale. Leave the first note after the kick on the root.",
+  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Alternate which note moves: third, second, third, none. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority.",
+  "Make a true separate copy of the winner, not a linked one, and give it its own colour. Now flat and moving stretches can be seen at a glance.",
+  "Work backwards. In the main part replace most changed beats by flat ones. For the second groove keep only the last two sixteenths of each beat, for the first groove one long note between the kicks.",
+  "Lay the ladder: offbeat from bar 33, gallop from bar 65, flat roll on the first drop at bar 121, the moving line in full only from bar 217.",
+  "Hint at the moving line in the break, and run it through a sinking high-pass in the build. Then drop into the flat roll.",
+  "Change patterns across a break, or fade the added notes in by velocity over about 8 bars. Do not switch in the middle of a running groove.",
+  "At the end of a phrase add one gesture: an octave slide, a last-beat change, or a bar with little sub so that the next beat 1 has weight."
+ ],
+ "settings": [
+  {
+   "name": "Time before the full roll",
+   "sweet": "about 2 minutes (71 bars at 142)",
+   "range": "0:30 to 4:00",
+   "below": "the lift is spent early",
+   "above": "the track seems not to start",
+   "moves": "sooner in short tracks; bar 121 (3:23) in the chart",
+   "basis": "once"
+  },
+  {
+   "name": "Changed notes in a beat",
+   "sweet": "1 of 3, at most 2",
+   "range": "0 to 2",
+   "below": "flat, pure drive",
+   "above": "a tune that fights the leads",
+   "moves": "fewer when leads are melodic",
+   "basis": "several"
+  },
+  {
+   "name": "Note that may move",
+   "sweet": "second or third after the kick",
+   "range": "first only at a bar or phrase end",
+   "below": "no movement",
+   "above": "with many moved first notes weight and direction go",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Size of the change",
+   "sweet": "1 to 3 semitones, 7, or an octave",
+   "range": "1 to 12 semitones",
+   "below": "no change",
+   "above": "slips out of the bass range and vanishes on small speakers",
+   "moves": "octaves sound dark, scale notes melodic",
+   "basis": "several"
+  },
+  {
+   "name": "Share of flat beats",
+   "sweet": "about three quarters",
+   "range": "half to all",
+   "below": "restless, changes stop counting",
+   "above": "static, fine under busy leads",
+   "moves": "lower in the final part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change at the phrase end",
+   "sweet": "every 4 bars (6.8 s at 142)",
+   "range": "every 2 to 16 bars",
+   "below": "fussy",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Growing in the extra sixteenths",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "sounds like a switch",
+   "above": "the middle state sounds undecided",
+   "moves": "short after a break in which the pulse slowed down",
+   "basis": "estimate"
+  },
+  {
+   "name": "Octave slide at a bar end",
+   "sweet": "about 380 ms (nearly one beat at 142)",
+   "range": "80 to 420 ms",
+   "below": "heard as two notes",
+   "above": "eats into the next bar",
+   "moves": "use it once per phrase at most",
+   "basis": "once"
+  },
+  {
+   "name": "Sub in the last bar of a loop",
+   "sweet": "few or no notes",
+   "range": "last beat to last bar",
+   "below": "beat 1 has no extra weight",
+   "above": "a hole that breaks the drive",
+   "moves": "slower music takes the longer gap",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "With the leads muted the flat stretch still drives for 16 bars.",
+  "When the moving line arrives in full it feels known."
+ ],
+ "faults": [
+  {
+   "hear": "The track peaks at the first drop and goes nowhere",
+   "cause": "the richest line came first",
+   "fix": "swap in the flat version until the final part and leak in single changed beats"
+  },
+  {
+   "hear": "The groove trips where the bass changes",
+   "cause": "a new kick and bass pattern in the open",
+   "fix": "move the change behind a break and build, or fade the new notes in"
+  },
+  {
+   "hear": "Swung or triplet parts sound muddy",
+   "cause": "three notes per beat put an attack on every sixteenth",
+   "fix": "use about five bass notes in the pattern and leave holes, or give every part the same swing"
+  },
+  {
+   "hear": "Lead sounds wrong after a move",
+   "cause": "only the lead or only the bass changed root",
+   "fix": "move both or neither"
+  },
+  {
+   "hear": "Momentum breaks near the end",
+   "cause": "a gliding bass section with no way back",
+   "fix": "write a second transition to the normal bass, or leave the section out"
+  }
+ ],
+ "variants": [
+  {
+   "name": "The change of bass is the drop",
+   "change": "Offbeat bass for intro and transition, full bass for the main part. Two or three patterns are enough for a track."
+  },
+  {
+   "name": "Answering stab",
+   "change": "Every 2 bars take out the bass under the first kick and put one long note there that starts an octave up and slides down. It sits between offbeat and gallop. See call-and-response."
+  },
+  {
+   "name": "Slide into the root",
+   "change": "To go from a part without bass to one with it, let one gliding note reach the root exactly on the bar line. No other bass or sub at that moment."
+  },
+  {
+   "name": "Bass that carries the harmony",
+   "change": "Four roots, for example F sharp, A, B, D, stay through the track and all sequences move with them. A low, low, high octave pattern keeps the pitch audible. See key-and-root-over-a-track."
+  },
+  {
+   "name": "Bass follows the lead",
+   "change": "Find the lead's moving line first and let the bass take the same steps. One section on a static note, the next on the progression."
+  },
+  {
+   "name": "Two basses taking turns",
+   "change": "Low notes on a deep sound, answers on a plucked one, one shared rhythm. Heard as one lively bass."
+  },
+  {
+   "name": "Chance as the writer",
+   "change": "Play a random one-beat clip every beat, record some minutes, keep the bars that groove, correct by hand."
+  },
+  {
+   "name": "5 against 16",
+   "change": "A 5-step pitch row over 16 steps changes the note order every bar. See odd-lengths."
+  },
+  {
+   "name": "Fills from the bass itself",
+   "change": "Record its mid layer through stutter effects, put a few fragments into the holes, leave the sub alone. Or repeat one hit in thirty-seconds at a phrase end."
+  }
+ ],
+ "notes": [
+  "A plain bass line can breathe without new notes: alternate long and short decays (long, short, short, long), or open the filter a little slower for bounce.",
+  "A weak line cannot be saved by its sound: notes first, then slides, ducking, tone last.",
+  "Raise the brightness slightly on higher notes and differ a little between sections.",
+  "Record a slow, long phrase over half-time drums, then return them to normal speed. The phrases come out longer.",
+  "Write a sub line one octave up, where small speakers show the pitch, then move it down.",
+  "In dub leave gaps and overlap notes for slides (legato on, or each slide has a second attack). Bends drawn per note give every slide its own shape and enliven a one-note line. In garage accent the second beat, with few notes.",
+  "A key change in the bass shifts the momentum, so place it after a break. With busy drums a steady pulse wins.",
+  "When a sketch bores you, rewrite only the bass and keep the drums: it feels like another track.",
+  "In a reference track look at key and note pattern first, the bass sound is mostly the usual one. Keep approved one-beat clips in C and transpose them to each track.",
+  "A bass that turns out one or two steps late once the drums are in may groove better. Listen before correcting."
+ ],
+ "related": [
+  "kick-and-bass-over-a-track",
+  "leads-over-a-track",
+  "two-versions-of-a-part",
+  "linked-copies",
+  "build-from-the-peak",
+  "hinting-at-the-hook",
+  "variation-over-bars",
+  "key-and-root-over-a-track"
+ ],
+ "terms": [
+  "bass line",
+  "offbeat bass",
+  "gallop",
+  "rolling bass",
+  "root",
+  "bass variation",
+  "glide",
+  "slide",
+  "octave",
+  "sub"
+ ]
+}

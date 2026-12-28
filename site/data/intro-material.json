@@ -1,0 +1,463 @@
+{
+ "slug": "intro-material",
+ "title": "What an intro is made of",
+ "section": "sections",
+ "summary": "Where the sounds of an intro come from and how to lay them: pieces of the finished track, one bed, one low note, a big first hit, one theme sound, noise, a filtered beat.",
+ "choose": "When the main part exists and the bars before it are empty. For order, timing and tension see intro-for-the-listener, for the plain kick intro-for-the-dj. If the track has no main part yet, wait: without it you can only collect effects. For how long sounds behave over the whole track see pads-and-atmospheres.",
+ "why": "A tone heard before is known again when the full sound comes, so the entry is half expected and still new. An intro made of the track itself belongs to it from the first second, needs few layers and is in key without effort.",
+ "layouts": [
+  {
+   "name": "One minute built backwards from the beat",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: about one minute of empty time in front of the loop, 1 spare bar, one bed for the whole intro, a splash with a downlifter (a sound that falls away) at the new part, a filtered copy of the beat, a wind instrument on top, a small gap, a beat without percussion. Bars of the parts are ours. Fill it from the end: gap first, bed next, events last.",
+   "sections": [
+    {
+     "name": "Spare bar",
+     "bars": 1,
+     "energy": 1,
+     "does": "Tail of an atmosphere drawn as a swell, a quiet reversed splash."
+    },
+    {
+     "name": "First hit and bed",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 2 to 9. Deep hit with extra reverb, bed in the key of the track, one low note, a tonal sweep timed on the hit."
+    },
+    {
+     "name": "Theme",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 10 to 17. A flute or other wind instrument in the same room. One cut hit of the main lead."
+    },
+    {
+     "name": "New part",
+     "bars": 12,
+     "energy": 4,
+     "does": "Bars 18 to 29. Splash and downlifter on bar 18. Second bed, or higher notes in the first. Printed kick and bass or a percussion loop, lows cut, low-pass opening."
+    },
+    {
+     "name": "Climb",
+     "bars": 5,
+     "energy": 6,
+     "does": "Bars 30 to 34. An uplifter (rising sound), noise rises, the theme gives its last note to an echo."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bar 35. Only the echo."
+    },
+    {
+     "name": "First beat",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bar 36, exactly 1:00. Clean kick and bass, no percussion. Bed and low note are out."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bed",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Low note",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Hits, splashes, sweeps",
+     "on": [
+      1,
+      3,
+      0,
+      2,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Theme sound",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Hit of the lead",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Filtered beat",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Noise",
+     "on": [
+      1,
+      1,
+      0,
+      1,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A bed that grows by its notes",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: one sound in several frequency bands, two root notes first, the clip doubled and higher notes added in the second half, then a filtered kick, then a build. Lengths are ours.",
+   "sections": [
+    {
+     "name": "Two low notes",
+     "bars": 12,
+     "energy": 2,
+     "does": "Root and its octave. Wind instrument and a kick with a long room on bar 1."
+    },
+    {
+     "name": "Higher notes",
+     "bars": 12,
+     "energy": 3,
+     "does": "Copy of the clip with one or two notes more on top. One plain sweep."
+    },
+    {
+     "name": "Filtered kick",
+     "bars": 8,
+     "energy": 4,
+     "does": "The pulse starts thin. The lowest band of the bed is cut."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bed fades up in tone, a plucked figure may join."
+    },
+    {
+     "name": "First beat",
+     "bars": 8,
+     "energy": 8,
+     "does": "Kick and bass. The bed is out."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bed, low band",
+     "on": [
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bed, middle and top",
+     "on": [
+      1,
+      3,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Wind instrument",
+     "on": [
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Kick",
+     "on": [
+      1,
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Sweeps",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the finished main part, its key, an empty stretch before the first beat, and a group for the intro. Start the group fader at about -10 dB, because ready-made samples are loud.",
+  "Walk through the track and stop wherever the colour turns into something else. Take one element from each place, 3 in all: a chant, a hand drum loop, a high squeak. Voices and played instruments serve best, since they carry a theme alone.",
+  "Clean the copies. Use a second channel without the sidechain (the level dip that makes room for a kick), because here no kick plays and the loop would lose its attack. Switch the delay off and print to audio.",
+  "Make the first hit from the track's own kick: one hit, highs cut, no drive, into a very large reverb. Render 2 to 4 bars of tail. Put it on bar 1. Lead into it with a reversed crash that went through the same reverb.",
+  "Lay one bed in the key under the whole intro. If it is full by itself, add only events. If you need growth after 8 to 16 bars, copy the clip and add higher notes before you add another sound.",
+  "Add one low held root note, about C2, until kick and bass start. Pieces of the main part have had their lows removed, so without it the intro has a hole at the bottom. Let it bend down in the last 1 or 2 bars.",
+  "Choose one playable theme sound from one family (all wind, all plucked, all metal). Slow, low, in the reverb of the first hit.",
+  "Cut 1 to 3 hits out of the main lead, filter them and wash them in reverb. Whole phrases spend the interest: see hinting-at-the-hook.",
+  "Let one noise source run through the intro at level zero. Draw brightness and volume: up and down on the first hit for a splash, a slow rise of 4 to 8 bars for a riser. Set it lower than seems right.",
+  "Bring a printed bar or two of the beat in at a splash, lows cut, low-pass opening over 8 to 16 bars. Check all of it together with nothing soloed, because alone everything seems to fit."
+ ],
+ "settings": [
+  {
+   "name": "Beds at once",
+   "sweet": "1, at most 2",
+   "range": "0 to 3",
+   "below": "bare, may be right with a strong theme",
+   "above": "no room for hit, theme and beat",
+   "moves": "one bed when it is full by itself",
+   "basis": "once"
+  },
+  {
+   "name": "Elements taken from the main part",
+   "sweet": "3",
+   "range": "1 to 6",
+   "below": "later colours come out of nowhere",
+   "above": "a preview, nothing left to find",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail of the first hit",
+   "sweet": "2 bars (3.4 s at 140)",
+   "range": "1 to 8 bars",
+   "below": "a plain kick",
+   "above": "covers the theme",
+   "moves": "longer at slow tempo",
+   "basis": "once"
+  },
+  {
+   "name": "Shift of a sample to the key",
+   "sweet": "0 to 1 semitone, 2 or 3 at most",
+   "range": "0 to 3 semitones, up to 12 as an effect",
+   "below": "no fault",
+   "above": "played instruments and voices sound false",
+   "moves": "fix tempo by stretching at constant pitch",
+   "basis": "several"
+  },
+  {
+   "name": "Low cut on the filtered beat",
+   "sweet": "about 120 to 150 Hz",
+   "range": "80 to 300 Hz",
+   "below": "the real beat has nothing to add, and the sweep lifts the bottom",
+   "above": "a tin sound",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on the filtered beat",
+   "sweet": "from 300 Hz to about 4 kHz over 8 to 16 bars",
+   "range": "200 Hz to 8 kHz, 4 to 32 bars",
+   "below": "not recognised as a beat",
+   "above": "the first beat is given away",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hits kept of a sliced sixteenth part",
+   "sweet": "every fourth",
+   "range": "every second to every sixteenth",
+   "below": "the full part is there already",
+   "above": "lost as a figure",
+   "moves": "long echo with much feedback (repeats) fills the holes",
+   "basis": "once"
+  },
+  {
+   "name": "Bed before it changes",
+   "sweet": "8 to 12 bars (14 to 21 s at 140)",
+   "range": "4 to 32 bars",
+   "below": "restless",
+   "above": "stands still",
+   "moves": "32 only when the sound moves inside",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of the intro group",
+   "sweet": "-10 dB to start from",
+   "range": "-14 to -4 dB",
+   "below": "the listener turns up, then the beat is too loud",
+   "above": "the beat brings no lift",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Mute any one part and something you can name is gone.",
+  "The bottom is filled in the gaps between the effects.",
+  "All of it seems to stand in one room.",
+  "When the lead enters later it feels familiar, but nobody could have sung it."
+ ],
+ "faults": [
+  {
+   "hear": "Thin, with holes between the effects",
+   "cause": "pieces from the main part have no lows",
+   "fix": "one low held note, only while kick and bass are silent"
+  },
+  {
+   "hear": "A loop breathes to a kick that is not there",
+   "cause": "sidechain still on",
+   "fix": "take it off on the copied channel"
+  },
+  {
+   "hear": "Echoes are chopped",
+   "cause": "the delay was printed before cutting",
+   "fix": "print dry, cut, then add the delay"
+  },
+  {
+   "hear": "Something is out of tune, but fits alone",
+   "cause": "sample shifted too far or checked in solo",
+   "fix": "choose another sample within 3 semitones, listen with all parts on"
+  },
+  {
+   "hear": "The same swell twice",
+   "cause": "two takes of one sample side by side",
+   "fix": "swap one of them"
+  },
+  {
+   "hear": "Effects everywhere, no place",
+   "cause": "too many beds and sweeps",
+   "fix": "keep one bed and one event every 4 bars"
+  },
+  {
+   "hear": "Muddy bed",
+   "cause": "wide detuned layers share the low middle",
+   "fix": "give each layer its own band and only one of them the lows"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One held note",
+   "change": "A patch with several slow layers (falling tail, wind, low part, texture) carries 16 to 32 bars from one root note. Keep a folder of them and try five on the root of each unfinished track. Wins when a track lacks only its intro."
+  },
+  {
+   "name": "Portable scene",
+   "change": "Drums, pulse, pad and lead in one instrument, drums tied to the tempo and not to the keys: 4 or 5 one-shots (single sounds) with long tails, low pulse 2 to 3 octaves down, pad, gliding lead above. Slower and in another key it passes for a new piece. Keep a copy without the low hits for use over a running bass."
+  },
+  {
+   "name": "All from the hook",
+   "change": "Print a few dry hits of each lead. Slowed and an octave down they give a pad, with long reverb an atmosphere, with endless echo a stab, reversed a lead-in. Fade these in and out."
+  },
+  {
+   "name": "All from one run",
+   "change": "Let a pattern or a patch run and evolve, record a few minutes, and scan the recording in small grains at random places, pitch untouched. Keep the few seconds that work."
+  },
+  {
+   "name": "Percussion through filter and crusher",
+   "change": "The filtered kick and bass is worn. Take a percussion loop, a resonant filter and a bit crusher (makes sound coarse), both opened by one control over 8 to 16 bars."
+  },
+  {
+   "name": "One full-range loop",
+   "change": "Bass, pads and texture grouped, chopped by one gate and ducked by one beat, printed as one file. At the drop it splits into bass, pad and tune. Wins in short pieces."
+  },
+  {
+   "name": "Chords",
+   "change": "Strummed piano, each chord note a little after the last, with a dub echo. Try it when long strings do not suit. A gated choir gives a Goa colour."
+  },
+  {
+   "name": "Figure into fog",
+   "change": "A plucked cycle of 6 notes against 4/4 whose reverb grows until it is only air, or the reverse: fog that turns into the theme."
+  }
+ ],
+ "notes": [
+  "Other first hits: layered gongs with a very large reverb plus small bright bells, a distorted boom whose reverb is turned up until it becomes a pad, a low horn stab with falling pitch and its octave on top.",
+  "Percussion or noise through resonators set to the chord of the track is always in key.",
+  "A little hiss or motor noise makes clean electronic beds pleasant. With reverb it can be an intro texture by itself.",
+  "Use the same atmosphere in the breaks. It ties the calm places together. One that grows can serve as riser.",
+  "Sounds too soft or odd for the drop often suit the intro or the break.",
+  "An intro may have few highs. Do not let a balancing tool correct that.",
+  "Keep fast movement inside the sound fixed and do the slow opening and closing with an extra filter on the channel.",
+  "If a lead idea comes now, build a quick main part at an empty place first, then return and quote from it.",
+  "Or copy the main part and remove: percussion and bass first, then lead notes. See taking-away."
+ ],
+ "related": [
+  "intro-for-the-listener",
+  "hinting-at-the-hook",
+  "pads-and-atmospheres",
+  "one-palette",
+  "print-and-cut",
+  "impacts-and-crashes",
+  "space-and-tails",
+  "voices-and-samples"
+ ],
+ "terms": [
+  "intro sounds",
+  "atmosphere",
+  "drone",
+  "foley",
+  "reverb kick",
+  "sub impact",
+  "noise riser",
+  "filtered loop",
+  "theme sound",
+  "cinematic intro"
+ ]
+}

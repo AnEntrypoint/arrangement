@@ -1,0 +1,449 @@
+{
+ "slug": "interlocking-parts",
+ "title": "Interlocking parts",
+ "section": "parts",
+ "summary": "Parts whose hits fall into each other's gaps, or on the same accents, so that several simple patterns are heard as one lively phrase. The unit is the step inside a bar, not the bar.",
+ "choose": "For grooves with short sounds: bass, stabs, plucks, percussion. Best when each part is simple and there are too many of them. When long phrases should take turns use call-and-response. When one full, wide sound is the aim, stack instead, see layering-parts.",
+ "why": "The ear joins short sounds in a steady grid into one line, whoever plays them. Two sounds that never start together do not hide each other, so each can be quieter and still be clear. A shared rhythm source makes a new part sound as if it had been there all along.",
+ "layouts": [
+  {
+   "name": "Three parts enter one groove",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: work over a finished loop, mark taken steps, put each new part only in the gaps, keep room for the third. Bar counts and steps are ours. Steps count the 16 sixteenths of a bar, the kick is on 1, 5, 9 and 13.",
+   "sections": [
+    {
+     "name": "Kick and bass",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bass on the 12 steps without a kick. One bar long."
+    },
+    {
+     "name": "Drums copy the bass",
+     "bars": 8,
+     "energy": 6,
+     "does": "Percussion on the loud bass notes only, for example steps 4, 7, 12 and 15."
+    },
+    {
+     "name": "Stab",
+     "bars": 8,
+     "energy": 6,
+     "does": "Steps 3, 8 and 11. In every second bar step 11 stays empty."
+    },
+    {
+     "name": "Second stab",
+     "bars": 8,
+     "energy": 7,
+     "does": "Other sound on steps 6 and 14. Never together with the first."
+    },
+    {
+     "name": "Squelch in the free place",
+     "bars": 8,
+     "energy": 8,
+     "does": "Step 16, and step 10 of the bars where 11 is empty."
+    },
+    {
+     "name": "Exception",
+     "bars": 8,
+     "energy": 8,
+     "does": "Doubled, reversed and missing hits, one per 2 bars. Bar 48 has two stepped notes into the next part."
+    },
+    {
+     "name": "Thin",
+     "bars": 8,
+     "energy": 6,
+     "does": "First stab out. The second one and the squelch keep their places, so the holes are heard."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "First stab",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Second stab",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Squelch",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One row of notes as a canon",
+   "tempo": 90,
+   "basis": "estimate",
+   "text": "Taught: several voices play the same row some steps apart, and slowing them down pulls the voices apart into a big part. Bar counts are ours. For beatless or slow music.",
+   "sections": [
+    {
+     "name": "One voice",
+     "bars": 8,
+     "energy": 3,
+     "does": "A row of 16 notes from one scale."
+    },
+    {
+     "name": "Second voice",
+     "bars": 8,
+     "energy": 4,
+     "does": "The same row 3 steps later, an octave higher."
+    },
+    {
+     "name": "Third voice",
+     "bars": 8,
+     "energy": 5,
+     "does": "The same row 2 steps later than the second. The low voice stays undelayed."
+    },
+    {
+     "name": "Pulled apart",
+     "bars": 16,
+     "energy": 8,
+     "does": "The row at half speed, later at a quarter. Notes of different places meet as long chords."
+    },
+    {
+     "name": "Back together",
+     "bars": 8,
+     "energy": 4,
+     "does": "Normal speed, one voice less every 4 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Low voice",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Second voice",
+     "on": [
+      0,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Third voice",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a finished loop of kick, bass and drums, 1 or 2 bars long, that already works. Fix the swing and the key.",
+  "Find the open steps. Loop it and listen where it asks for something, mostly where drums are silent or where a bass note jumps up.",
+  "Sing a rhythm for the first part and draw it with a plain sound. Three to five hits a bar are enough. Give it its real sound once it moves.",
+  "Copy this pattern to the next track and mute the notes there. They stay visible as taken places. Write the second part only between them.",
+  "Do the same for a third part and leave at least a quarter of the steps empty.",
+  "Alternate unlike sounds: after a low dark hit a high bright one, after a short pluck a chord, a slide or a sweep.",
+  "Give the first hit of the phrase its own track and sound, so that the round has a clear start.",
+  "No idea for a rhythm? Copy the bass pattern, delete the root notes (the key note) or the steps on the kick, put the rest on one pitch an octave or two up, even out the velocities (how hard notes are played), change a few notes.",
+  "After 8 bars change one part only: double a hit, reverse one, or play its answer in the second half of a 2-bar clip."
+ ],
+ "settings": [
+  {
+   "name": "Grid length",
+   "sweet": "16 or 32 sixteenths (1 or 2 bars, 1.7 or 3.4 s at 142)",
+   "range": "8 to 64 steps",
+   "below": "a stutter",
+   "above": "no pattern is learned",
+   "moves": "32 for choppier runs",
+   "basis": "several"
+  },
+  {
+   "name": "Parts taking turns besides kick and bass",
+   "sweet": "3 simple ones",
+   "range": "2 to 6",
+   "below": "gaps stay open",
+   "above": "no one can be followed",
+   "moves": "fewer in techno",
+   "basis": "several"
+  },
+  {
+   "name": "Hits per part and bar",
+   "sweet": "3 to 5, another number for each",
+   "range": "1 to 7",
+   "below": "no pattern",
+   "above": "no gaps for others",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steps where two parts start together",
+   "sweet": "none",
+   "range": "up to 2 a bar, as an accent",
+   "below": "no harm",
+   "above": "they hide each other and level jumps",
+   "moves": "copied accents are the exception, see below",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steps left empty by all added parts",
+   "sweet": "about 25%",
+   "range": "10 to 60%",
+   "below": "mechanical",
+   "above": "falls apart",
+   "moves": "20 to 40% when a random source shares hits out",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick and bass split",
+   "sweet": "4 kick steps, 12 bass steps of 16",
+   "range": "2 to 6 kick steps",
+   "below": "bass loses its pulse",
+   "above": "the bass becomes holes",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Places of a repeated row, apart",
+   "sweet": "2 and 3 steps",
+   "range": "1 to 16 steps",
+   "below": "only a thicker sound",
+   "above": "no link is heard",
+   "moves": "longer in slow music",
+   "basis": "once"
+  },
+  {
+   "name": "Instruments on one set of 16 notes",
+   "sweet": "2 or 3, other order or speed each",
+   "range": "2 to 5",
+   "below": "no interplay",
+   "above": "a mess, lower the chance of notes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo as an extra pattern",
+   "sweet": "one eighth left, dotted quarter right, little feedback",
+   "range": "one sixteenth to a half note",
+   "below": "only width",
+   "above": "smears the gaps",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Stab behind the kick",
+   "sweet": "5 to 15 ms late",
+   "range": "0 to 25 ms",
+   "below": "hides in the kick",
+   "above": "heard as late",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change of the pattern",
+   "sweet": "one part every 8 bars",
+   "range": "every 2 to 16 bars",
+   "below": "the pattern is not learned",
+   "above": "loop fatigue",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Mute any one part: a hole opens and the others still groove.",
+  "At half volume the parts read as one phrase.",
+  "The level meter stays steady without heavy compression."
+ ],
+ "faults": [
+  {
+   "hear": "Good parts, crowded groove",
+   "cause": "each plays all the way through",
+   "fix": "delete half, then move what is left into the gaps"
+  },
+  {
+   "hear": "Hats and arpeggio rub",
+   "cause": "one has swing and the other not",
+   "fix": "same swing of the sixteenths for all"
+  },
+  {
+   "hear": "A stab vanishes",
+   "cause": "it starts exactly with the kick",
+   "fix": "put it on another step, or a little late with a soft start"
+  },
+  {
+   "hear": "Mechanical",
+   "cause": "no rests, or equal lengths everywhere",
+   "fix": "leave a quarter empty, give each part other note lengths"
+  },
+  {
+   "hear": "The parts do not belong together",
+   "cause": "another key, swing or room for each",
+   "fix": "one root key, one rhythm source, a shared echo"
+  },
+  {
+   "hear": "The bass groove is lost",
+   "cause": "low synth plays a rhythm under busy drums",
+   "fix": "plain even pulse in the low part, two or three octaves down"
+  },
+  {
+   "hear": "A held sound does not fit",
+   "cause": "it has no rhythm of its own",
+   "fix": "chop it with the groove, see pads-and-atmospheres"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Same accents instead of gaps",
+   "change": "Put the squelch or drum hit on the bass notes that jump up. Two unlike sounds on one rhythm fuse. Wins with few elements and when a new part should seem to grow out of an old one."
+  },
+  {
+   "name": "Hits to one, gaps to the other",
+   "change": "A pattern triggers the kick and its opposite triggers the bass. Change the kick and the bass fills in, which gives ready rolls. The bass then hardly needs to be pulled down by the kick."
+  },
+  {
+   "name": "Rules",
+   "change": "Snare on every second step but not with the kick, fast repeats only where neither plays. Holds even when patterns change by chance. Of two rhythms, 3 against 4: hits they share make rare accents, all hits one rich rhythm, unshared hits leave gaps."
+  },
+  {
+   "name": "Even spread",
+   "change": "Spread 3, 5 and 7 hits as evenly as possible over 16 steps, one number per part. Quick to build, check for shared steps."
+  },
+  {
+   "name": "One held note, three gates (chopped levels)",
+   "change": "Three unlike sounds on one long root note, each opened by its own step pattern, never two at once. Easy to judge as one phrase."
+  },
+  {
+   "name": "One sound, several paths",
+   "change": "Send one source through 2 or 3 filters with other envelopes (sharp, soft, repeated) and rhythms. Stays coherent."
+  },
+  {
+   "name": "Borrowed groove",
+   "change": "Let the level of a grooving part control level and filter of a part that is only colour. Its source may be silent."
+  },
+  {
+   "name": "Low parts take turns",
+   "change": "In dub styles the bass leaves holes. Let another instrument's lows, up to about 325 Hz, sound only while the bass rests, by pulling down just that band when the bass plays."
+  },
+  {
+   "name": "Two arpeggios",
+   "change": "Same chords, other rhythm and a lower position. The second weaves around the first and is no plain harmony line. Each must be good alone, so that they can enter one at a time."
+  },
+  {
+   "name": "Shared gesture",
+   "change": "Put one automation curve on several synths. The first plays the start of it, the next carries on in the middle. The ear follows one movement through changing sounds."
+  },
+  {
+   "name": "Two melodies",
+   "change": "Write upper and lower line together on a plain piano: one moves while the other holds. Each must work alone. Then cast the instruments, first from those already in the piece."
+  },
+  {
+   "name": "Third part from two",
+   "change": "Let the pitch of the lead move the filter of the pad, or let the slides of the sub (lowest bass) show where a middle bass should answer, its lows cut."
+  }
+ ],
+ "notes": [
+  "Keep a small bank of rhythms that work and show one on a muted track as a guide.",
+  "The bass leaves the kick steps free, so some notes of a copied lead can go exactly there.",
+  "Put the main rhythm pattern at one place for the whole project, so that percussion and effects follow it and one edit changes a whole section.",
+  "To fit chopped sound to a loop, start pieces at their attack on every sixteenth, then mute sixteenths one by one until it matches.",
+  "Parts that never overlap can be rendered to one or two tracks. Order need not follow the recording.",
+  "If similar hits come too often, leave the first and replace the second with another sound.",
+  "Two routes to one groove: alternate, or share one rhythm. Mixing both on the same steps is what gets crowded.",
+  "A row of different one-shots on one rhythm is on one-shots-and-ear-candy."
+ ],
+ "related": [
+  "call-and-response",
+  "percussion-over-a-track",
+  "bass-line-development",
+  "one-shots-and-ear-candy",
+  "layering-parts",
+  "free-register",
+  "syncopation-and-surprise",
+  "triplets-and-other-metres"
+ ],
+ "terms": [
+  "interlocking",
+  "hocket",
+  "juggling",
+  "grid",
+  "gaps",
+  "canon",
+  "even spread rhythm",
+  "complementary rhythm",
+  "shared rhythm"
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "slug": "order-of-work",
+ "title": "Order of work",
+ "section": "work",
+ "summary": "Which job comes when, from the first idea to the mix, and how to split the hours. Make sounds, arrange and mix as three separate stages, and write the fullest section before the intro.",
+ "choose": "For every track longer than a sketch, and for anyone whose projects stay loops. Skip the strict order when an idea is hot: get it down first (first-sketch) and tidy later. With a template ready, steps 2 to 4 shrink to minutes, see templates.",
+ "why": "Making and judging pull against each other. Judging too early kills ideas, and inventing during the mix breaks what already works. Work done on the fullest section first also gives every earlier bar something to point at.",
+ "steps": [
+  "Have ready: a mood in one sentence or a small picture board, the style, a tempo, a key and a rough length. For commissioned work read the brief two or three times and ask about anything unclear before the first note. Length, mood and any sound that must be used are settled there.",
+  "On another day, without a beat and without a track in mind, make stock: single sounds, 5 to 10 transition effects, a set of drums in 20 to 30 minutes. Sort it the next day with fresh ears and keep about a fifth. In a later technical session turn the takes into presets and named files.",
+  "Find the idea and the hook (the short figure people remember) over a quick stand-in beat, so you hear at once whether it fits. Develop the one or two strongest sounds into the theme. Use plain sounds and one short note length, and think only of pitch and place. Lengths, slides and effects come in a second pass.",
+  "Set kick and sub (the lowest part of the bass) in an 8 bar loop. Go on when the two alone make you move. Put every held or repeating sound on the same root note at first. Add one or two parts with a changing melody only when the loop works on that single note.",
+  "Add percussion, then stabs (short chord hits) and atmosphere. Lay out hits with plain sounds first: their place in the bar matters more than their tone. Stop when the 8 bars feel like the high point of the track.",
+  "Make two or more versions of the full loop and of its main parts, and name them (straight bass, busy bass). Print (render to audio) the pads and atmospheres. See bank-of-variations and print-and-cut.",
+  "Lay out the track from the peak: full section at about 3 minutes, thinner copies to the left, then breaks, final part and outro. Write the intro last, because it needs hints of what the rest contains. loop-to-track has the bars.",
+  "Now build the joins and only then decorate: filter moves, fills and effects make sense once you know what they lead to. Start each joining section as a simpler copy of its neighbour.",
+  "Replace the stand-ins against the full track. Give the main lead a session of its own. Set the balance of kick and bass again with everything playing.",
+  "Mix when notes, sounds and form are done, in fixed steps you don't reopen: tidy and route, timing of kick and bass, cuts by EQ, rest and compare, dynamics, rest and compare, width, mono check, levels. One return to the EQ step after the comparison is allowed. At the end export the best hits and stabs for later tracks."
+ ],
+ "settings": [
+  {
+   "name": "Stages kept apart",
+   "sweet": "3: sounds, arrangement, mix",
+   "range": "2 to 5",
+   "below": "all jobs at once, a loop plays for hours",
+   "above": "the thread is lost between stages",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Kick and sub against all production work",
+   "sweet": "about 50% of the effort",
+   "range": "25 to 60%",
+   "below": "the parts above cover a weak base",
+   "above": "nothing is left for the hook",
+   "moves": "lower in ambient and scores",
+   "basis": "several"
+  },
+  {
+   "name": "Hours by stage",
+   "sweet": "sounds and loop 45%, arrangement 30%, details 10%, mix 15%",
+   "range": "arrangement 20 to 50%",
+   "below": "a polished loop with no track around it",
+   "above": "form without detail",
+   "moves": "with a stock and a template: sounds and loop 25%, arrangement 45%",
+   "basis": "estimate"
+  },
+  {
+   "name": "Own transition effects before laying out",
+   "sweet": "5 to 10",
+   "range": "3 to 20",
+   "below": "every change needs a stop to build something",
+   "above": "time spent on effects nobody hears",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Session for drums alone",
+   "sweet": "20 to 30 minutes, keep about 1 in 5",
+   "range": "10 to 60 minutes",
+   "below": "too few tries",
+   "above": "ears dull, all sound alike",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Side job while writing",
+   "sweet": "under 5 minutes, else a stand-in",
+   "range": "0 to 10 minutes",
+   "below": "no harm",
+   "above": "the idea fades while you turn knobs",
+   "moves": "a plain riser made from nothing costs 5 to 10 minutes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts with a changing melody over one root",
+   "sweet": "1 or 2",
+   "range": "0 to 3",
+   "below": "fine in hypnotic styles",
+   "above": "keys clash, the base stops being home",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Break before judging a combination",
+   "sweet": "1 hour, or the next day",
+   "range": "20 minutes to 1 week",
+   "below": "you hear what you hoped for",
+   "above": "you forget what you wanted",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Channels in the project",
+   "sweet": "20 to 50",
+   "range": "8 to 80",
+   "below": "may be thin, may be perfect",
+   "above": "new parts replace decisions. Growing from 60 to 120 without a last drop is the warning sign",
+   "moves": "scores take more",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With all but kick and bass muted you still want to move.",
+  "At any moment you can say which stage you are in.",
+  "The intro contains something that returns in the main part.",
+  "No part was finished in solo before the others existed."
+ ],
+ "faults": [
+  {
+   "hear": "The same 8 bars for hours",
+   "cause": "making and judging are mixed",
+   "fix": "name the stage. In the making stage nothing gets analysed, and after a set time the loop goes onto the timeline"
+  },
+  {
+   "hear": "The track sounds like parts added one after another",
+   "cause": "written from bar 1 forward",
+   "fix": "write the main part, then arrange toward it"
+  },
+  {
+   "hear": "Perfect kick, but wrong in the track",
+   "cause": "polished alone with nothing to balance against",
+   "fix": "use a decent stand-in, return when bass and leads play. A kick judged alone often comes out too clicky"
+  },
+  {
+   "hear": "The project grows and never ends",
+   "cause": "sound research inside the song",
+   "fix": "move it to a separate project, for example over the stems (printed groups) of an old track. In the song use only what exists"
+  },
+  {
+   "hear": "A weak line in a great sound",
+   "cause": "sound came before notes",
+   "fix": "go back to a plain tone, fix the notes, then slides, then ducking (level dips under the kick), then EQ"
+  },
+  {
+   "hear": "Effects pull toward nothing",
+   "cause": "decorated before the order of sections stood",
+   "fix": "mute them, fix the order, then put back those that lead somewhere"
+  },
+  {
+   "hear": "Follows the rules and bores",
+   "cause": "breaks planned before there was music",
+   "fix": "start from piano, pad and beat. If those three work, the rest is decoration"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Kick and bass first, finished",
+   "change": "Shape the bass while nothing else plays, since a full track hides the lows. Wins in styles that live on the low end, and in slow sparse grooves: kick plus sub, then low mids, then buzz."
+  },
+  {
+   "name": "Kick and bass last",
+   "change": "Load stand-ins, write everything, then build both against the full track. Wins when you tend to polish for hours."
+  },
+  {
+   "name": "Melody first",
+   "change": "A very simple line shows the direction before any drum. Then kick and bass around it. Without an idea do the reverse: loop kick and bass and play over it."
+  },
+  {
+   "name": "Drums first",
+   "change": "Go back and forth on the drum groove until it moves by itself, then bass and melody. Wins in techno and broken beats."
+  },
+  {
+   "name": "Separate, then together",
+   "change": "Program drums early, mute them while writing harmony, combine an hour later. If it works at once, keep it."
+  },
+  {
+   "name": "Collage",
+   "change": "Collect loops, one-shots (single hits), recordings and risers in the key on the right channels, then arrange only from that basket."
+  },
+  {
+   "name": "From a template",
+   "change": "Find the key by jamming, try the loaded sounds in that key, write the hook, a more exciting bass for the main section, then break, build and simpler drop, joins, and last the intro and first build."
+  },
+  {
+   "name": "Nine steps for a club track",
+   "change": "Idea and hook, kick and bass, percussion, stabs and atmosphere, arrangement and effects, lead, transitions, refinement, mix."
+  },
+  {
+   "name": "Layer order in a techno loop",
+   "change": "Sub drone, mid bass on the same notes but shorter, kick, group ducking, clap with printed echo, more drums, low growls in versions, offbeat hat, shaker, shared reverb, and the simple long melody last. The other way round also works: a simple melody line first as guide, then kick, a reverb copy of the kick under it, a two-note pinging percussion line, offbeat hat."
+  },
+  {
+   "name": "Layer order in a dub or ethnic loop",
+   "change": "Bass with slides and holes, two melodic percussion parts (one chords, one rhythm), an ambient bed cut at the chord changes, then plucked or guitar parts in pairs, a very high stab once a bar, and a solo kept for later."
+  },
+  {
+   "name": "Layer order in a score cue",
+   "change": "Empty named blocks, samples and atmospheres sorted into them, hits, themes one after another, low kick on the accents, big drums in four passes (main hits, accents, rolls, last layer), held chord on beat 1, strings, a phrase into the next part, reversed hats, then hours of repeat listening for what does not fit."
+  },
+  {
+   "name": "Main part in the middle of arranging",
+   "change": "If a lead idea comes while you lay out sections, copy the parts to an empty spot to the right, build a quick main part there, then go back. Use a piece of that lead in the intro."
+  }
+ ],
+ "notes": [
+  "Both sides of kick first or last are taught. They agree that neither is finished in solo.",
+  "Play first, name folders later, but save as you go. Hundreds of prepared projects give few tracks.",
+  "Build on constant sixteenth notes to hear all movement of a sound, then swap in the sparse real notes.",
+  "Sing the rhythm, draw it with a blank sound, then decide each hit: short pluck, chord, long glide or sweep. Fix how long a hit lasts against the kick, for example one beat or half a bar, before you fit any movement to it.",
+  "Test one melody on several sounds, in the key of the track, with kick and bass running.",
+  "Spend most time on the part that matters most in this track. A ready preset for a side part, or for the lead in a style new to you, is no shame.",
+  "Build a simple bass yourself; browse presets when you want surprise, with their effects off. Sounds too weak for the drop often serve the intro or the break.",
+  "Sort by ear while you go: what stands out becomes a lead, what does not becomes background or a step from bar to bar.",
+  "Add a sound when you hear a gap and can imagine what fits. Opening sounds without a gap adds clutter.",
+  "Keep a stock of melodies written in C. Transpose in one place per track only.",
+  "Play the rough version in its real setting early (in the game, in a set, in the car) and only then refine sounds.",
+  "Don't copy a method note by note. Join it with an idea of your own or use it somewhere else at once. Time away from the work shows your habits: always the same sound, the same filter."
+ ],
+ "related": [
+  "loop-to-track",
+  "first-sketch",
+  "build-from-the-peak",
+  "templates",
+  "bank-of-variations",
+  "getting-unstuck",
+  "finishing",
+  "track-form"
+ ],
+ "terms": [
+  "workflow",
+  "order",
+  "stages",
+  "sound design session",
+  "placeholder",
+  "stand-in",
+  "brief",
+  "mood board"
+ ]
+}

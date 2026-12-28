@@ -1,0 +1,623 @@
+{
+ "slug": "uplifting-trance",
+ "title": "Uplifting trance",
+ "section": "styles",
+ "summary": "Trance built around one long breakdown with chords and a melody, a climb, and an anthem in which the same melody returns over the full beat.",
+ "choose": "When you have a chord progression and a tune that people should raise their arms to. If the track sits on one held root and wants to be strange, take goa-trance or full-on-psytrance. If the best thing is groove, take techno or progressive-psytrance.",
+ "why": "The melody is first heard without a beat, slow and bare, so everyone learns it. The climb holds back the low end for about half a minute. When kick, bass and the known melody arrive together, memory and force meet in one moment.",
+ "layouts": [
+  {
+   "name": "Full track with one great breakdown",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "Little of this style is taught: a lead pattern played four times with a run at its end, a lead that comes in dark through a filter, and that moving chords are what separates this style from psytrance. Order, bars and tempo come from general knowledge of the style and are our estimate.",
+   "sections": [
+    {
+     "name": "Beat for mixing",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 1 to 32. Kick, offbeat hat, clap from bar 17, one filtered noise."
+    },
+    {
+     "name": "Bass groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Rolling or offbeat bass on one root, percussion loop, short plucks."
+    },
+    {
+     "name": "Riff",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. A rhythmic riff on two chords or one. Last 4 bars: bass out, falling noise."
+    },
+    {
+     "name": "Great breakdown",
+     "bars": 40,
+     "energy": 3,
+     "does": "Bars 97 to 136. 8 bars of fall and pad, 16 of chords with a thin version of the melody, 16 with the wide one."
+    },
+    {
+     "name": "Climb",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 137 to 152. Snare roll, riser, filter opens. Last beat or last bar empty."
+    },
+    {
+     "name": "Anthem",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 153 to 184. Full melody and chords, bass follows the chords. Two passes of 16 bars."
+    },
+    {
+     "name": "Anthem, more",
+     "bars": 32,
+     "energy": 10,
+     "does": "Bars 185 to 216. Same with a counter-line or an octave on top, open crash every 8 bars."
+    },
+    {
+     "name": "Breath",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 217 to 224. Kick out for 4 bars, one held chord, short roll."
+    },
+    {
+     "name": "Riff returns",
+     "bars": 24,
+     "energy": 7,
+     "does": "Bars 225 to 248. Bass back on one root, melody only in bits."
+    },
+    {
+     "name": "Beat for mixing out",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 249 to 280. Bass 16 bars longer, then kick and hats."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      3,
+      3,
+      0,
+      0,
+      3,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Hats and clap",
+     "on": [
+      2,
+      2,
+      3,
+      0,
+      2,
+      3,
+      3,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Riff or plucks",
+     "on": [
+      0,
+      1,
+      3,
+      1,
+      0,
+      1,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Chords and pad",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      3,
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Main melody",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      2,
+      3,
+      3,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Riser and roll",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The great breakdown close up",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "The 56 bars from the first plan, cut fine, plus the first 8 bars of the anthem. All bars are ours. Taught: the last of four rounds ends in a run with one or two notes not heard before.",
+   "sections": [
+    {
+     "name": "Fall",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 1 to 8. Bass gone, falling noise, last chord rings. Bars are counted from the start of the break."
+    },
+    {
+     "name": "Chords",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 9 to 16. Pad alone, one chord per 2 bars."
+    },
+    {
+     "name": "Melody, thin",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 17 to 24. Piano, pluck or soft lead, sparse."
+    },
+    {
+     "name": "Melody, wide",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 25 to 40. The big lead comes in dark: a low-pass after its distortion opens over 16 bars. Two rounds of 8."
+    },
+    {
+     "name": "Climb",
+     "bars": 12,
+     "energy": 7,
+     "does": "Bars 41 to 52. Kick or snare roll doubles its speed twice, melody repeats its first half."
+    },
+    {
+     "name": "Last run",
+     "bars": 3,
+     "energy": 8,
+     "does": "Bars 53 to 55. All notes climb, or four up and four down, with one foreign note."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bars 56 to 56. Only the echo."
+    },
+    {
+     "name": "Anthem",
+     "bars": 8,
+     "energy": 10,
+     "does": "Bars 57 to 64. Everything on beat 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Chords",
+     "on": [
+      2,
+      3,
+      2,
+      3,
+      3,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Main melody",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Riser and roll",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Short edit",
+   "tempo": 138,
+   "basis": "estimate",
+   "text": "For a download or a stream. Bars are ours. The anthem comes at 1:23 because there is no beat for mixing.",
+   "sections": [
+    {
+     "name": "Opening",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 1 to 8. Hook on a pluck with a light beat."
+    },
+    {
+     "name": "Groove",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 9 to 24. Kick, bass, riff."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 25 to 40. Chords and melody."
+    },
+    {
+     "name": "Climb",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 41 to 48. Roll and riser."
+    },
+    {
+     "name": "Anthem",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 49 to 80. Two passes."
+    },
+    {
+     "name": "Second breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 81 to 96. Voice or piano, other chord order."
+    },
+    {
+     "name": "Climb",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 97 to 104. As before, one new sound."
+    },
+    {
+     "name": "Last anthem",
+     "bars": 32,
+     "energy": 10,
+     "does": "Bars 105 to 136. With counter-line."
+    },
+    {
+     "name": "End",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 137 to 144. Last chord and tail."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      3,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Chords",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Main melody",
+     "on": [
+      2,
+      0,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Counter-line",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready, at 136 to 140 in a minor key: a progression of 4 chords over 8 bars, a melody of 8 bars over it, kick, a bass that can play one root and also follow the chords, a big lead, a soft sound for the same melody, a pad.",
+  "Check the melody on the soft sound alone. If it does not work there, no lead saves it.",
+  "Shape the melody: one pattern of 2 bars played four times, and in the last round a run upward (or four notes up, four down) with one or two notes that have not been heard. Quantise the run again if you made it by reversing.",
+  "Put the anthem at bar 153 (4:24 at 138), two passes of 16 bars. Add an octave or a counter-line for two more.",
+  "In front of it lay 16 bars of climb and 40 of breakdown. Order inside: fall, chords, thin melody, wide melody.",
+  "Before that 96 bars of beat without the full melody. Keep the bass on one root here, so that its later movement is felt.",
+  "Bring the lead in dark in the second half of the breakdown. The filter sits after the distortion, so the sound keeps its force while it opens.",
+  "End the climb with a run, then 1 beat to 1 bar of nothing but echo.",
+  "After the second anthem give 8 bars of breath, the riff once more, then 32 bars of plain beat."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "136 to 140",
+   "range": "130 to 145",
+   "below": "drags, turns progressive",
+   "above": "melody rushes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chords",
+   "sweet": "4 over 8 bars (14 s at 138)",
+   "range": "2 to 8 over 4 to 16 bars",
+   "below": "static, sounds like psytrance",
+   "above": "reads as a song",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes that fit over one chord",
+   "sweet": "3 to 5, new ones at each change",
+   "range": "2 to 7",
+   "below": "bare",
+   "above": "rubs against the chord",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Start of the great breakdown",
+   "sweet": "2:30 to 3:00 (bar 87 to 105 at 138)",
+   "range": "1:30 to 4:00",
+   "below": "no groove built yet",
+   "above": "the anthem comes too late",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Great breakdown with climb",
+   "sweet": "56 bars (1:37 at 138)",
+   "range": "32 to 80 bars",
+   "below": "melody not learned",
+   "above": "the floor stands still",
+   "moves": "shorter in a set at full speed",
+   "basis": "estimate"
+  },
+  {
+   "name": "Climb",
+   "sweet": "16 bars (28 s at 138)",
+   "range": "8 to 32 bars",
+   "below": "no tension",
+   "above": "roll wears out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gap before the anthem",
+   "sweet": "1 beat to 1 bar",
+   "range": "0 to 2 bars",
+   "below": "no intake of breath",
+   "above": "reads as an error",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rounds of the pattern before a run",
+   "sweet": "3 plain, the fourth with the run",
+   "range": "1 to 7 plain",
+   "below": "not learned yet",
+   "above": "predictable",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Anthem",
+   "sweet": "2 passes of 32 bars, the second larger",
+   "range": "16 to 96 bars in all",
+   "below": "over before the arms are up",
+   "above": "glory wears off",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "7 to 8 minutes, edit 3:30 to 4:30",
+   "range": "3:00 to 9:30",
+   "below": "the tune is heard once and gone",
+   "above": "long beat parts drag",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can sing the melody before the anthem starts.",
+  "The first beat of the anthem feels lower and wider than anything before it.",
+  "The second anthem adds one thing you can name."
+ ],
+ "faults": [
+  {
+   "hear": "The anthem falls flat",
+   "cause": "breakdown already as loud, wide and bright",
+   "fix": "keep the wide lead under a filter, hold back sub, crash and octave"
+  },
+  {
+   "hear": "The breakdown is pretty and leads nowhere",
+   "cause": "all 40 bars have the same strength",
+   "fix": "three steps: chords, thin melody, wide melody"
+  },
+  {
+   "hear": "Melody forgotten at once",
+   "cause": "too many different phrases",
+   "fix": "one pattern four times, change only the end"
+  },
+  {
+   "hear": "Muddy anthem",
+   "cause": "bass, pad and lead all play full chords",
+   "fix": "bass one note, pad in the middle, lead one line, see free-register"
+  },
+  {
+   "hear": "Sounds cheap",
+   "cause": "riser, roll, crash and voice all at once at each border",
+   "fix": "full set only before the anthem, see transition-size"
+  },
+  {
+   "hear": "The run falls off the grid",
+   "cause": "reversed notes of unequal length",
+   "fix": "quantise and shift it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Two breakdowns",
+   "change": "First one of 16 bars at about 2:00 with only the chords, the great one at about 4:00. Wins for longer tracks and for a tune in two parts."
+  },
+  {
+   "name": "Tougher version",
+   "change": "Bass on one root also under the anthem, melody shortened to its first half. Moves towards tech trance and mixes with techno."
+  },
+  {
+   "name": "With psychedelic parts",
+   "change": "Let the breakdown be tuneful and the beat parts strange, on one root. That is melodic psytrance, see full-on-psytrance."
+  },
+  {
+   "name": "Key lift",
+   "change": "Last pass of the anthem 1 or 2 semitones higher after the breath. Effective once, cheap when expected, see key-and-root-over-a-track."
+  }
+ ],
+ "notes": [
+  "The more the bass follows the chords, the nearer to this style. A bass held on one root pulls towards psytrance. That one choice is the border.",
+  "Most values here are ours, since the style is hardly touched in what is taught."
+ ],
+ "related": [
+  "breakdowns",
+  "build-ups",
+  "chords-over-a-track",
+  "hooks-and-themes",
+  "gap-before-the-drop",
+  "drops",
+  "melody-development",
+  "goa-trance"
+ ],
+ "terms": [
+  "uplifting",
+  "trance",
+  "epic trance",
+  "anthem",
+  "breakdown with chords",
+  "supersaw lead",
+  "melodic trance"
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "slug": "listening-pass",
+ "title": "The listening pass",
+ "section": "work",
+ "summary": "Play the whole track without touching it, mark what is wrong or missing, then fix only the marks. The quickest way to find dragging parts, empty places and missing fills.",
+ "choose": "When every section exists from first to last bar. Too early for a loop, see loop-to-track. For the last decisions after the marks are done see finishing.",
+ "why": "While you can stop and edit you hear one bar, not the track. Without the picture of the arrangement on the screen you hear when a part is too long. A list holds the later faults while you fix the first one.",
+ "layouts": [
+  {
+   "name": "Before the shortening pass",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "A full plan with parts that drag. Only the method is taught, and that it can save about a minute. All bars are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 32,
+     "energy": 3,
+     "does": "Marked: drags after bar 25."
+    },
+    {
+     "name": "Groove",
+     "bars": 64,
+     "energy": 6,
+     "does": "Bars 33 to 96. Marked: sounds like a loop from bar 73."
+    },
+    {
+     "name": "Break",
+     "bars": 24,
+     "energy": 3,
+     "does": "Bars 97 to 120. Marked: long tail."
+    },
+    {
+     "name": "Build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 121 to 136. Fine."
+    },
+    {
+     "name": "Drop",
+     "bars": 64,
+     "energy": 9,
+     "does": "Bars 137 to 200. Marked: one repeat too many near the end."
+    },
+    {
+     "name": "Outro",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 201 to 232. Fine."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      3,
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      2,
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      0,
+      1,
+      2,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "After it",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "36 bars are gone, 61 seconds at this tempo. Order and parts are the same.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 24,
+     "energy": 3,
+     "does": "8 bars out."
+    },
+    {
+     "name": "Groove",
+     "bars": 48,
+     "energy": 6,
+     "does": "Bars 25 to 72. 16 bars out."
+    },
+    {
+     "name": "Break",
+     "bars": 20,
+     "energy": 3,
+     "does": "Bars 73 to 92. The last 4 bars of tail out."
+    },
+    {
+     "name": "Build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 93 to 108."
+    },
+    {
+     "name": "Drop",
+     "bars": 56,
+     "energy": 9,
+     "does": "Bars 109 to 164. 8 bars out. A one-off effect was added at bar 141, where a mark said empty."
+    },
+    {
+     "name": "Outro",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 165 to 196. Left long for the DJ."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      3,
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      2,
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      0,
+      1,
+      2,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the track from first to last bar, saved under a new number. Render it.",
+  "Open the file elsewhere: empty project, phone on a walk, or with the screen covered.",
+  "Play it once on speakers without a stop. Note time and one word per fault: drags, loop, empty, fill, harsh.",
+  "Play it again on headphones, on another day if you can. Add to the list.",
+  "Put the list into the project as markers or empty clips. Change nothing yet.",
+  "Shorten first: where a mark says drags or loop, cut whole blocks of 4 or 8 bars, trim tails, slide all later tracks and automation left. Play over each cut from 4 bars before.",
+  "Then fill: go from mark to mark and make sounds for those places only. A phrase that rises makes one expect something on the next beat 1, so put a hit there.",
+  "Check each chopped part alone, since percussion hides bad timing. Check doubtful sounds in place, since an ugly one can be right when short, reversed or late in the bar.",
+  "Test the music: mute all one-off effects and listen whether the patterns still move forward.",
+  "Render and listen once more. If the list is done, the track is done. Do not start a new wish list."
+ ],
+ "settings": [
+  {
+   "name": "Full passes before a change",
+   "sweet": "2: one on speakers, one on headphones",
+   "range": "1 to 4",
+   "below": "faults of one system only",
+   "above": "you get used to the faults",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time away before a pass",
+   "sweet": "1 night",
+   "range": "1 hour to 1 week",
+   "below": "you hear what you meant, not what is there",
+   "above": "the reasons behind the marks are forgotten",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Taken out in a shortening pass",
+   "sweet": "about 1 minute, 36 bars at 142",
+   "range": "10 seconds to 2 minutes",
+   "below": "still drags",
+   "above": "sections feel rushed",
+   "moves": "none in a track that is short already",
+   "basis": "once"
+  },
+  {
+   "name": "Smallest block to cut",
+   "sweet": "4 or 8 bars",
+   "range": "1 to 16 bars",
+   "below": "phrases limp",
+   "above": "the change is lost with the bars",
+   "moves": "single bars only in breaks without a beat",
+   "basis": "estimate"
+  },
+  {
+   "name": "Marks per pass",
+   "sweet": "10 to 25",
+   "range": "5 to 40",
+   "below": "you are not listening closely, or it is done",
+   "above": "fix the form first, not the details",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Words for marks",
+   "sweet": "4 or 5 kinds",
+   "range": "2 to 8",
+   "below": "unclear later",
+   "above": "you think, you do not listen",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop while correcting drums",
+   "sweet": "2 bars, always from the same spot",
+   "range": "1 to 8 bars",
+   "below": "no groove",
+   "above": "slow",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Longest stretch with no event",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "crowded",
+   "above": "marked as empty",
+   "moves": "longer in ambient and hypnotic styles",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You hear the whole track without wishing it would move on.",
+  "Every mark is done or crossed out on purpose.",
+  "With one-off effects muted it still develops.",
+  "Odd cuts sound natural, and the kick stays in step over them."
+ ],
+ "faults": [
+  {
+   "hear": "You fixed the first snare and forgot the rest",
+   "cause": "you stopped the pass to edit",
+   "fix": "write only, edit later"
+  },
+  {
+   "hear": "Track is complete but bare",
+   "cause": "one-off effects are missing",
+   "fix": "mark empty places, make sounds only for them, see one-shots-and-ear-candy"
+  },
+  {
+   "hear": "A hole after a rising phrase",
+   "cause": "nothing lands on the next beat 1",
+   "fix": "put a hit there, see impacts-and-crashes"
+  },
+  {
+   "hear": "A chopped part sounds sloppy",
+   "cause": "drums hid its timing",
+   "fix": "listen alone, correct or go back to the uncut version"
+  },
+  {
+   "hear": "A pad stays too long after a change",
+   "cause": "fades were set by eye",
+   "fix": "loop the change, move the fade slowly from bottom to top and listen to how the layers hand over"
+  },
+  {
+   "hear": "Bar numbers no longer make sense after an odd cut",
+   "cause": "the count runs on",
+   "fix": "put a time signature marker at the cut so that the count starts new"
+  },
+  {
+   "hear": "Days of looping, no progress",
+   "cause": "listening was taken for work",
+   "fix": "render, close the project, listen elsewhere"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Repeat listening near the end",
+   "change": "Loop the nearly finished track for a long time and note only what sticks out. Wins when nothing is wrong and something still disturbs. No adding."
+  },
+  {
+   "name": "Markers while it plays",
+   "change": "Stay in the project and only drop markers. Faster than a written list, but you see the arrangement and hear less honestly."
+  },
+  {
+   "name": "Against a reference",
+   "change": "Play a finished track of the style after yours and note where the changes come, see reference-tracks."
+  },
+  {
+   "name": "Voice missing in a break",
+   "change": "If no voice fits an empty break, let one or two synth sounds carry it."
+  }
+ ],
+ "notes": [
+  "Cuts and effects can hide a weak idea. If the muted test fails, work on the patterns, not on more effects.",
+  "Sounds and mix can be nearly done while the transitions still do not work. That is normal and takes a few sessions, see finishing.",
+  "Set playback to jump back to its start on stop. Play two bars, change, play the same two bars."
+ ],
+ "related": [
+  "finishing",
+  "reference-tracks",
+  "one-shots-and-ear-candy",
+  "versions-and-deleting",
+  "blank-blocks-and-markers",
+  "section-lengths",
+  "phrase-ends"
+ ],
+ "terms": [
+  "listen through",
+  "notes",
+  "markers",
+  "shortening",
+  "drags",
+  "too long",
+  "boring",
+  "fault list",
+  "headphones"
+ ]
+}

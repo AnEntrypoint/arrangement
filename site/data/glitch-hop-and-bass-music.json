@@ -1,0 +1,671 @@
+{
+ "slug": "glitch-hop-and-bass-music",
+ "title": "Glitch hop and bass music",
+ "section": "styles",
+ "summary": "Slow, heavy beats in which the bass is the singer. It changes its sound every half beat, one voice at a time, held together by a plain heavy hit every two bars.",
+ "choose": "Take this when sound design should be the melody and the beat is felt slow, about 80 to 115, or 140 to 150 at half speed. If the bass should just roll under other leads, this is the wrong form: take a psytrance or techno page. As a guest of 20 to 60 seconds in a faster track read switch-up as well.",
+ "why": "The ear follows change. If only one sound plays at a time, even an extreme change stays readable, and the large hit every two bars tells where one is. The drop feels large because the material before it was one simple block.",
+ "layouts": [
+  {
+   "name": "Glitch hop track grown from the drop",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Taught: write the drop first, move it to its place, then make to its left a simpler groove, a washed-out breakdown with the same chords, a build from the filtered drum loop and one or two held bars. All bars and what follows the drop are ours. At 100, 8 bars last 19 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 8,
+     "energy": 2,
+     "does": "The chords as a thin pad, one chopped voice or bass fragment."
+    },
+    {
+     "name": "First groove",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bass and drums of the drop in a simpler version, one or two bass sounds only."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "The same chords as a washy pad in other octaves, no drums."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Drum loop as audio with a filter opening over it."
+    },
+    {
+     "name": "Held moment",
+     "bars": 2,
+     "energy": 4,
+     "does": "One fragment of the coming bass line, almost nothing else."
+    },
+    {
+     "name": "Main drop",
+     "bars": 32,
+     "energy": 9,
+     "does": "Heavy hit every 2 bars, the bass relay between, hats from bar 9, arpeggio from bar 17."
+    },
+    {
+     "name": "Short break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Chords and voice, last beat empty."
+    },
+    {
+     "name": "Second drop",
+     "bars": 24,
+     "energy": 10,
+     "does": "New order of the bass pieces, one new sound, arpeggio at double speed."
+    },
+    {
+     "name": "Outro",
+     "bars": 8,
+     "energy": 3,
+     "does": "The heavy hit and the pad. Echo tails."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      2,
+      1,
+      1,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Heavy bass hit",
+     "on": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass relay",
+     "on": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      3,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Chord pad",
+     "on": [
+      2,
+      0,
+      3,
+      2,
+      1,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hats and shaker",
+     "on": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One block that splits at the drop",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: up to the drop only one printed loop (bass, pads and texture in one file) plus a beat; at the drop it splits into separate bass, pads and a melody and the beat changes; a fill of one hit divided into 24. Bars and tempo are ours. The beat is felt at 70.",
+   "sections": [
+    {
+     "name": "Bed",
+     "bars": 8,
+     "energy": 3,
+     "does": "The block alone, moving by its own chopped level and by sends into reverb."
+    },
+    {
+     "name": "Block and beat",
+     "bars": 24,
+     "energy": 6,
+     "does": "The same block with a beat. Small gaps are cut straight into the file."
+    },
+    {
+     "name": "Fill",
+     "bars": 1,
+     "energy": 5,
+     "does": "One drum hit split into 24 repeats, closer and closer, reverb only at its end."
+    },
+    {
+     "name": "Drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Bass by itself, pads by themselves, the chord sound now plays a melody, new beat."
+    },
+    {
+     "name": "Drop, second pass",
+     "bars": 16,
+     "energy": 9,
+     "does": "Melody an octave up or answered, bass gaps longer."
+    },
+    {
+     "name": "Exit",
+     "bars": 8,
+     "energy": 3,
+     "does": "The first block comes back and is cut dead."
+    }
+   ],
+   "parts": [
+    {
+     "name": "One block",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Beat",
+     "on": [
+      0,
+      3,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass alone",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pads alone",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Melody",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Split hit",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bass music as a guest in psytrance",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: the order and the events. Bars and tempo are ours. The guest part lasts 22 bars, 36 seconds.",
+   "sections": [
+    {
+     "name": "Straight groove",
+     "bars": 16,
+     "energy": 7,
+     "does": "Kick on every beat, rolling bass."
+    },
+    {
+     "name": "Lead-in",
+     "bars": 2,
+     "energy": 6,
+     "does": "The first chop of the coming drop repeated faster and faster at uneven distances, higher and louder, ending exactly on beat 1."
+    },
+    {
+     "name": "Guest drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "Tuned wobbling bass in long phrases with bends, cut by a second bass, voice chops in the gaps, its own kick and snare."
+    },
+    {
+     "name": "Dive",
+     "bars": 4,
+     "energy": 5,
+     "does": "The bass bends down until it breaks up into single clicks with an odd rhythm."
+    },
+    {
+     "name": "The rhythm again",
+     "bars": 4,
+     "energy": 6,
+     "does": "The same clicks once more, now with a drum loop hitting on the same places."
+    },
+    {
+     "name": "Way back",
+     "bars": 4,
+     "energy": 6,
+     "does": "Percussion leads into the even grid."
+    },
+    {
+     "name": "Straight groove",
+     "bars": 16,
+     "energy": 8,
+     "does": "Clean kick and bass, one voice chop remains as a trace."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Even kick and bass",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Guest bass",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Own kick and snare",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Voice chops",
+     "on": [
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Percussion loop",
+     "on": [
+      2,
+      0,
+      0,
+      1,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eight bars of the bass relay",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Taught: a heavy hit every two bars, pieces of half a beat from 4 or 5 sounds, one at a time. The bars show one way to order them.",
+   "sections": [
+    {
+     "name": "Bars 1 and 2",
+     "bars": 2,
+     "energy": 8,
+     "does": "Heavy hit on beat 1. Two sounds in turns, gaps of a beat."
+    },
+    {
+     "name": "Bars 3 and 4",
+     "bars": 2,
+     "energy": 8,
+     "does": "Heavy hit. The same notes, other two sounds."
+    },
+    {
+     "name": "Bars 5 and 6",
+     "bars": 2,
+     "energy": 9,
+     "does": "Heavy hit. All sounds, a change every half beat."
+    },
+    {
+     "name": "Bar 7",
+     "bars": 1,
+     "energy": 9,
+     "does": "Heavy hit. The best single moment, repeated twice."
+    },
+    {
+     "name": "Bar 8",
+     "bars": 1,
+     "energy": 5,
+     "does": "One long bend down, then 2 beats of silence or one voice chop."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Heavy hit",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sound one",
+     "on": [
+      3,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sound two",
+     "on": [
+      3,
+      0,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Sound three",
+     "on": [
+      0,
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Sound four",
+     "on": [
+      0,
+      3,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: 3 or 4 chords with a rhythm of their own (not one on each beat 1), a drum kit with a thick snare, one plain saw bass, and 4 or 5 other bass sounds.",
+  "Set the drums to half tempo and write the bass over them. The slower beat makes you play a longer phrase. Then put the drums back.",
+  "Split the bass into two jobs: a plain heavy hit with the kick once every 2 bars, and a melodic line in between.",
+  "Print the melodic line with 4 or 5 sounds, same notes. Cut all files at every half beat and mute until only one piece sounds at any time. Now leave the old order and keep the best moments.",
+  "Add snare, then the offbeat hat, shaker, last the sixteenth hat. An arpeggio from the same chords over 2 octaves may enter in the second half of the drop.",
+  "Drag this finished loop of 8 or 16 bars to its place, about 1:30 to 2:00 in a track of 5 minutes, and grow to the left: simpler groove, breakdown, build.",
+  "Insert 1 or 2 bars between the full build and the drop, with one fragment of the bass line. Do it once in the track, not every time.",
+  "Print everything with an echo tail so that it can stop dead at the drop or run backwards into it.",
+  "For the second drop keep drums and heavy hit and give the relay a new order and one new sound."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "95 to 110, or 140 to 150 felt at half speed",
+   "range": "80 to 115, or 130 to 160",
+   "below": "heavy hip-hop",
+   "above": "no room for half beat changes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Heavy hit",
+   "sweet": "1 every 2 bars, with the kick",
+   "range": "1 every 4 bars to 1 a bar",
+   "below": "the ground is lost in the cuts",
+   "above": "no room for the relay",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a bass piece",
+   "sweet": "half a beat (0.3 s at 100)",
+   "range": "a sixteenth to 1 bar",
+   "below": "noise",
+   "above": "an ordinary bass line",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass sounds in one drop",
+   "sweet": "4 or 5",
+   "range": "2 to 8",
+   "below": "a call and response of two (question and answer)",
+   "above": "a catalogue",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass pieces at the same time",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "a rest, good for up to a beat",
+   "above": "mud, and the mix gets hard",
+   "moves": "a sub under it does not count",
+   "basis": "once"
+  },
+  {
+   "name": "Held bars before the drop",
+   "sweet": "1 or 2 (2.4 or 4.8 s at 100)",
+   "range": "1 beat to 4 bars",
+   "below": "the drop comes on time",
+   "above": "the listener thinks it stopped",
+   "moves": "only sometimes",
+   "basis": "once"
+  },
+  {
+   "name": "Drop length",
+   "sweet": "16 to 32 bars (38 to 77 s at 100)",
+   "range": "8 to 48 bars",
+   "below": "over before it is understood",
+   "above": "change stops being a surprise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "3:30 to 5:00",
+   "range": "1:30 to 6:00",
+   "below": "a sketch",
+   "above": "needs a third character",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Silence inside the bass line",
+   "sweet": "a quarter of the bar",
+   "range": "10 to 50 percent",
+   "below": "tiring",
+   "above": "no drive",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Repeats in a split hit",
+   "sweet": "24 inside one note",
+   "range": "8 to 64",
+   "below": "a normal roll",
+   "above": "a buzzing tone",
+   "moves": "spacing bent towards the end",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "At any moment you can name the one sound that is speaking.",
+  "You can nod to the beat through the wildest bar.",
+  "The drop is larger although not many more parts play, because one block became several."
+ ],
+ "faults": [
+  {
+   "hear": "A wall of noise",
+   "cause": "bass layers overlap",
+   "fix": "mute until one sounds at a time, let echoes stop at each cut"
+  },
+  {
+   "hear": "Clever, but no groove",
+   "cause": "no fixed point",
+   "fix": "heavy hit with the kick every 2 bars, plain snare on 3 (half time) or on 2 and 4"
+  },
+  {
+   "hear": "The drop is no larger than the part before",
+   "cause": "the full relay was already in the first groove",
+   "fix": "one or two sounds before the drop, all of them after"
+  },
+  {
+   "hear": "The build ends and the drop feels late or lost",
+   "cause": "the held bars are empty and long",
+   "fix": "1 or 2 bars, with a recognisable piece of the bass"
+  },
+  {
+   "hear": "The guest part breaks the set",
+   "cause": "no way back",
+   "fix": "let the strange rhythm come twice, the second time with percussion that leads into the even grid"
+  },
+  {
+   "hear": "A tail hangs over the silence",
+   "cause": "live echo",
+   "fix": "print it and cut"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Whole track from two states of one loop",
+   "change": "One file before the drop, its parts after it. Wins for short pieces and when time is limited."
+  },
+  {
+   "name": "Dive as exit",
+   "change": "Bend a many-voiced bass down as far as it goes until it turns into clicks. Automate its tone away at the same time. The accidental rhythm becomes the groove of the next part."
+  },
+  {
+   "name": "Bass answers voice",
+   "change": "Long bass phrase of 1 bar, voice chops in the gap, both tuned to a five note minor scale."
+  },
+  {
+   "name": "Rhythm loops under a messy kit",
+   "change": "Quiet loops from other parts of the track under the new drums keep the family sound."
+  },
+  {
+   "name": "Effects on steps instead of new sounds",
+   "change": "One bass, with a different effect on each half beat, see effect-sequences. Wins with few sounds, needs strong effects."
+  }
+ ],
+ "notes": [
+  "The order of the pieces need not follow the recording they came from.",
+  "Reduced to one or two audio tracks, the whole bass is easy to mix and quick to copy with small changes.",
+  "A single hit with a very long reverb is enough atmosphere for a drop.",
+  "The half-speed drums are a way of writing. In the finished track the slow bass runs over the quick drums."
+ ],
+ "related": [
+  "call-and-response",
+  "one-palette",
+  "print-and-cut",
+  "gap-before-the-drop",
+  "build-from-the-peak",
+  "switch-up",
+  "effect-sequences",
+  "lo-fi-beat"
+ ],
+ "terms": [
+  "glitch hop",
+  "bass music",
+  "dubstep",
+  "colour bass",
+  "color bass",
+  "halftime",
+  "mid bass",
+  "wobble",
+  "chopped bass"
+ ]
+}

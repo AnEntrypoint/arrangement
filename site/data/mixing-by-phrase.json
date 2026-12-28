@@ -1,0 +1,490 @@
+{
+ "slug": "mixing-by-phrase",
+ "title": "Mixing two tracks by phrase",
+ "section": "live",
+ "summary": "How to change from one finished track to another, or lay a part of one over the other, so that their sections line up and only one low end sounds at a time.",
+ "choose": "For DJ sets, for live sets with two players, and inside an arrangement when two sections with different kick and bass must meet. When two tracks clash in key or differ by more than about 6% in tempo, don't blend them: cut on a phrase end, or use the echo bridge on energy-of-a-set.",
+ "why": "Dance music is built in phrases (groups of 8 or 16 bars), so listeners expect changes at their borders. If both tracks turn a phrase on the same beat, the change sounds composed. Two kicks and basses at once cancel and boost each other in the lows, which the body feels first.",
+ "layouts": [
+  {
+   "name": "Handing over at a drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught order: hats first, middle range slowly, lows last and fast at a drop or break. Bar counts are ours. A is the outgoing track, B the incoming one. A drop is where full kick and bass land.",
+   "sections": [
+    {
+     "name": "A, last tune",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bars 1 to 16. B waits at the bar where its rolling hats come in, lows fully out, mids well down."
+    },
+    {
+     "name": "Hats change owner",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 17 to 24. On beat 1 of bar 17 A's hats stop and B's hats start. A runs on kick and bass. Loop 8 bars of it now."
+    },
+    {
+     "name": "Mids cross",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 25 to 40. B's mids rise, A's mids fall, in small steps every 2 bars."
+    },
+    {
+     "name": "B builds over A's loop",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 41 to 48. B's build is heard. A gives only kick and bass. In the last 2 beats A goes out."
+    },
+    {
+     "name": "B drops",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bar 49, beat 1: lows of B full in one short move. A's lows stay out."
+    },
+    {
+     "name": "B alone",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 57 to 64. Stop A, set its controls back to normal."
+    }
+   ],
+   "parts": [
+    {
+     "name": "A kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "A hats",
+     "on": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "A mids",
+     "on": [
+      3,
+      2,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "B hats",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "B mids",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "B kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A build and drop that must be heard whole",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: match on the plain kick, loop it, take the other track out, leave the loop, then let build, gap and drop play as they were made. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "A's last main part",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 1 to 16. B only in the headphones, matched on its kick."
+    },
+    {
+     "name": "A's ending",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 17 to 32. A has kick and bass left. B's plain kick stretch enters without lows and is looped, 8 bars."
+    },
+    {
+     "name": "Lows swap",
+     "bars": 1,
+     "energy": 5,
+     "does": "Bar 33. Beat 1: A's lows out, B's in."
+    },
+    {
+     "name": "A leaves",
+     "bars": 15,
+     "energy": 4,
+     "does": "Bars 34 to 48. A fades out. Leave the loop at bar 48."
+    },
+    {
+     "name": "B's build and gap",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 49 to 64. Nothing of A is left. Hands off."
+    },
+    {
+     "name": "B's drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Bars 65 to 80."
+    }
+   ],
+   "parts": [
+    {
+     "name": "A kick and bass",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "A tune and hats",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "B kick",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "B bass and tune",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Percussion of B over a bare part of A",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught order, our bar counts. The result is a version of A that doesn't exist in the studio.",
+   "sections": [
+    {
+     "name": "A is bare",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 1 to 8. Kick, bass, little percussion. B is set to a stretch with good percussion, loop on, lows and mids out."
+    },
+    {
+     "name": "B creeps in",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 9 to 16. Start B on beat 1 of bar 9 and raise its fader over 8 bars."
+    },
+    {
+     "name": "Play with it",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 17 to 32. Filter, echo, stutter on B only. A stays untouched."
+    },
+    {
+     "name": "B leaves",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bars 33 to 36. Filter closes, echo of the last hit."
+    },
+    {
+     "name": "A goes on",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 37 to 44. A moves into its own next part."
+    }
+   ],
+   "parts": [
+    {
+     "name": "A kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "A percussion",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "B percussion loop",
+     "on": [
+      0,
+      1,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Effects on B",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: two tracks with true tempo, first hit exactly on bar 1, and marks at the points where bass and hats enter, breaks, drops and hats leave. How to lay them into your own tracks is on dj-friendly-tracks.",
+  "Compare keys. Best is the same root (key note), or roots a fifth apart. Compare the kicks in headphones too.",
+  "Set both players to the same tempo before the first sound, not while playing, since the jump is heard.",
+  "Incoming track B: lows fully out, mids about 12 dB down, fader down.",
+  "Start B on beat 1 of a phrase of A: bar 1 on bar 1, not only beat on beat. Best where A loses its hats and B gains them.",
+  "Loop the last 8 bars of kick and bass of A at once. Now you have as much time as you need.",
+  "Raise B's fader over 8 bars, then exchange the mids over 16 bars, one up while the other goes down.",
+  "On beat 1 of a drop or break swap the lows with one short move, out here and in there.",
+  "Take A away within 8 to 16 bars, before B's next big moment. Reset all controls.",
+  "If it doesn't work, stay in the loop, take B out and try at the next phrase. Practise fixed pairs at home."
+ ],
+ "settings": [
+  {
+   "name": "Whole blend",
+   "sweet": "48 bars (81 s at 142)",
+   "range": "a cut on beat 1 to 128 bars",
+   "below": "reads as a cut, fine between contrasting tracks",
+   "above": "two tracks blur, neither is heard",
+   "moves": "shorter with two busy tracks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where the incoming track starts",
+   "sweet": "first bar of a phrase of the other",
+   "range": "any 8-bar line",
+   "below": "hits and fills fall in wrong places",
+   "above": "waiting for a 16 or 32 bar line is safe, only slower",
+   "moves": "4-bar lines are enough for loops of percussion only",
+   "basis": "once"
+  },
+  {
+   "name": "Low ends at once",
+   "sweet": "1",
+   "range": "1, overlap of a beat at the swap",
+   "below": "with 0 the floor empties after 4 bars or more",
+   "above": "hollow or booming bass",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Swap of the lows",
+   "sweet": "one short move, last, at a drop or break",
+   "range": "an instant to 1 bar",
+   "below": "an instant swap in mid-phrase is heard as a jolt",
+   "above": "both kicks are weak for a while",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Exchange of the mids",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "the change is sudden",
+   "above": "two tunes compete",
+   "moves": "4 bars if one of the two has no tune",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mids of the incoming track at its start",
+   "sweet": "12 dB down",
+   "range": "6 to 24 dB down",
+   "below": "more than 24 dB down it is only hats, and its entry later is sudden",
+   "above": "it takes over too early",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop on the outgoing ending",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "1 to 16 bars",
+   "below": "clearly a loop",
+   "above": "a fill or change comes round",
+   "moves": "1 or 2 bars for kick only",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift between two kicks that knock",
+   "sweet": "a few milliseconds",
+   "range": "0 to 10 ms",
+   "below": "the knock stays",
+   "above": "two hits are heard",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Tempo difference to even out",
+   "sweet": "up to 2% (3 beats a minute at 142)",
+   "range": "0 to 6% (about one semitone if pitch follows)",
+   "below": "no fault",
+   "above": "track sounds wrong in pitch or stretched",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to remove the old track before a big moment",
+   "sweet": "8 bars before the build",
+   "range": "4 to 16 bars",
+   "below": "its remains cover the build",
+   "above": "plain beat goes on too long",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The low end never gets louder, thinner or hollow during the change.",
+  "Phrase ends of both tracks fall on the same bar.",
+  "You can't name the moment when the mids changed, but the drop is clear.",
+  "The build and drop of the new track sound the same as in the file."
+ ],
+ "faults": [
+  {
+   "hear": "Bass gets hollow or thin in the middle of the blend",
+   "cause": "a plain crossfade lets both low ends sound",
+   "fix": "keep B's lows out, swap in one move"
+  },
+  {
+   "hear": "Kicks knock or sound doubled though both are on the grid",
+   "cause": "their bodies are out of phase",
+   "fix": "shift one track by a few ms until the knock is gone"
+  },
+  {
+   "hear": "Drops come at odd moments",
+   "cause": "beats match, phrases don't",
+   "fix": "start B again on bar 1 of the next phrase"
+  },
+  {
+   "hear": "Mix feels sudden",
+   "cause": "mids and lows changed together",
+   "fix": "mids first over 16 bars, lows after"
+  },
+  {
+   "hear": "Hole in the top",
+   "cause": "A's hats stop before B's start",
+   "fix": "start B so that its hats enter on the beat where A's leave"
+  },
+  {
+   "hear": "A tune over a tune sounds sour",
+   "cause": "keys clash",
+   "fix": "use only percussion of B until A's tune ends"
+  },
+  {
+   "hear": "Kick turns soft or grainy",
+   "cause": "tempo is stretched while the pitch is kept",
+   "fix": "let pitch follow, change by a few beats a minute only"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Cut",
+   "change": "Echo or reverb on the last beat of A, stop it, B starts on its drop. Wins for tracks with different tempo, key or style, and in glitch hop and bass music."
+  },
+  {
+   "name": "Jump points only",
+   "change": "No loops switched on and off, only jump points. Runs more solidly in time, but you must fit the length of A's ending."
+  },
+  {
+   "name": "Third layer by hand",
+   "change": "A synth over a track: set its oscillators to the root of the track, listen in headphones against the bass, move the note until it agrees, then raise the fader."
+  },
+  {
+   "name": "Inside one arrangement",
+   "change": "Treat two sections with other bass sounds as A and B: new hats first, new mids under a filter, bass swap on beat 1. See crossing-the-edge."
+  },
+  {
+   "name": "Stay on a groove",
+   "change": "If people react, loop 8 or 16 bars and stretch the moment. How long is on live-set-from-loops."
+  }
+ ],
+ "notes": [
+  "Volume and lows do most of the work. Touch the mids when two tunes meet, the rest seldom.",
+  "Automatic beat sync is no shame in psytrance: it frees both hands for loops, layers and effects.",
+  "Key lock (pitch stays while tempo changes) can dull the kick. Listen before you use it.",
+  "For small tempo changes such as 140 to 142 prepare one ramp up and one back down, each started with one press and named after what it does.",
+  "Entry marks for each track: a loop over the opening that waits, first kick and bass, halfway, near the end.",
+  "Prepare routines: the drop of one track with a part of another, a filter move for certain changes. Improvised blends of unknown tracks sound rough.",
+  "Look for what a section lacks and pick from your own tracks one that has just that. You need to know them well."
+ ],
+ "related": [
+  "dj-friendly-tracks",
+  "energy-of-a-set",
+  "live-set-from-loops",
+  "playing-an-arrangement",
+  "crossing-the-edge",
+  "filter-transitions",
+  "key-and-root-over-a-track",
+  "phrase-ends"
+ ],
+ "terms": [
+  "blend",
+  "bass swap",
+  "crossfade",
+  "beat matching",
+  "cue point",
+  "phrase matching",
+  "sync",
+  "DJ transition"
+ ]
+}

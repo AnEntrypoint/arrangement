@@ -1,0 +1,416 @@
+{
+ "slug": "risers",
+ "title": "Risers",
+ "section": "joins",
+ "summary": "A riser is a sound that climbs in pitch, brightness, level or speed and ends on the first beat of the next section. How long it should be, what to make it from, how it should end, and how to keep a track from using the same one twice.",
+ "choose": "Before a change that goes up: a groove that starts, a drop (the point where full kick and bass land), a new peak. For a change that goes down take falling-effects. For a small join at the end of a phrase a fill or a reversed hit of one beat is enough, see fills and reverse-lead-ins. If the last bar already holds a stop or a stutter, leave the riser out. How big a join should be at all is on transition-size.",
+ "why": "A steady climb has an end that the ear can foresee, so the listener waits for the landing. The effect is strongest when level, brightness, pitch and speed grow together, and when the sound that climbs is one the listener already knows from the track.",
+ "layouts": [
+  {
+   "name": "Kick that speeds up into a tone",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a loop of the track's own kick, one ramp over 8 bars, start at track tempo, end as a buzz. The numbers are worked out by us for kicks on every eighth and an even climb of half an octave a bar. If the climb starts slowly, the change from beat to tone comes later, in bar 6 or 7.",
+   "sections": [
+    {
+     "name": "Beats",
+     "bars": 2,
+     "energy": 5,
+     "does": "Kick loop at its true speed, 4.8 hits a second. It sounds like part of the groove."
+    },
+    {
+     "name": "Faster",
+     "bars": 2,
+     "energy": 6,
+     "does": "One octave up at the end of bar 2, two at the end of bar 4. Hits still heard one by one. High-pass (removes lows) starts to rise."
+    },
+    {
+     "name": "Blur",
+     "bars": 2,
+     "energy": 7,
+     "does": "About 20 to 40 hits a second. The rhythm turns into a rough low tone."
+    },
+    {
+     "name": "Tone",
+     "bars": 1,
+     "energy": 8,
+     "does": "A buzz that keeps climbing. Reverb share up a little."
+    },
+    {
+     "name": "Last bar",
+     "bars": 1,
+     "energy": 9,
+     "does": "Steepest part, ends exactly on the bar line at about 77 hits a second. Other parts thin out."
+    },
+    {
+     "name": "Landing",
+     "bars": 4,
+     "energy": 9,
+     "does": "Real kick and bass, dry. Only the reverb tail of the riser, gone within 1 bar."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick loop riser",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Noise riser below",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Three sizes of riser around one break",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: small joins get one riser, the largest gets the stack, and a one-bar rising squelch (a sweep through a resonant filter) is a standard join. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 3,
+     "energy": 7,
+     "does": "No riser."
+    },
+    {
+     "name": "Small join",
+     "bars": 1,
+     "energy": 7,
+     "does": "One squelch that rises for exactly 1 bar, 1.7 s."
+    },
+    {
+     "name": "Break",
+     "bars": 8,
+     "energy": 3,
+     "does": "No riser. A pad or a voice carries it."
+    },
+    {
+     "name": "First climb",
+     "bars": 4,
+     "energy": 5,
+     "does": "One riser alone, made from a slice of the lead."
+    },
+    {
+     "name": "Second climb",
+     "bars": 4,
+     "energy": 7,
+     "does": "Stack: the lead slice goes on, noise and a sped-up percussion loop join it. All steepen in the last beat."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "All risers out on beat 1. Tails without lows."
+    }
+   ],
+   "parts": [
+    {
+     "name": "One-bar squelch",
+     "on": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Riser from the lead",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Noise riser",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Pad or voice",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      2,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the section before, the section after, and the bar line where the second one starts. Decide how large the change is. Give the riser 1 bar for a small join, 4 for a middle one, 8 for the main drop.",
+  "Choose a source from the track: one beat of kick and bass, a steady slice of the lead, a percussion loop, a held note of the pad. Noise is neutral, it has no key.",
+  "For a loop: cut it exactly to the tempo, one beat or one eighth long, and play it from one long held note in a sampler where pitch and speed move together. Start the sound without any fade in time, so the first hit is on the grid.",
+  "Draw one curve over the whole length and send it to everything: pitch, high-pass, level, reverb share. For noise also to the speed and feedback of a flanger (a short moving delay that sounds metallic). Let it climb slowly and shoot up in the last beat.",
+  "Make the curve run once and hold its last value. If it repeats it falls back to zero at the end and cuts off the echo with a jump.",
+  "Cut the lows below about 200 Hz as soon as kick and bass are still playing or about to return.",
+  "Render it to audio. Move the clip until its end falls exactly on beat 1 of the new section. Leave the reverb or echo tail on, if it holds no lows.",
+  "Let the rest follow it: a voice phrase that ends at the same moment, percussion that leaves, a last bar with less in it.",
+  "Render more versions at once: 4 and 8 bars, with and without pitch, with another ending. Use a different one, or another pair of layers, at every place."
+ ],
+ "settings": [
+  {
+   "name": "Length before a main drop",
+   "sweet": "8 bars (13.2 s at 145)",
+   "range": "2 to 32 bars",
+   "below": "a mere flick, nobody waits",
+   "above": "tension turns into waiting",
+   "moves": "4 bars for smaller builds",
+   "basis": "several"
+  },
+  {
+   "name": "Length at an ordinary join",
+   "sweet": "1 bar (1.7 s at 145)",
+   "range": "1 beat to 4 bars",
+   "below": "passes unnoticed",
+   "above": "promises more than comes",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Risers at once",
+   "sweet": "1 at small joins, 2 or 3 at the largest",
+   "range": "1 to 5",
+   "below": "large joins feel like small ones",
+   "above": "a wall of hiss, nothing leads",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Total climb of a sped-up loop",
+   "sweet": "4 octaves over the riser, from a one-beat or one-eighth loop",
+   "range": "2 to 6 octaves",
+   "below": "stays a rhythm, never becomes a tone",
+   "above": "thin, broken digital noise at the top",
+   "moves": "stop where it turns ugly, that point differs by sampler",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where the beat becomes a tone",
+   "sweet": "from about 20 hits a second",
+   "range": "15 to 30",
+   "below": "single hits are heard",
+   "above": "the pitch is clear, the beat is forgotten",
+   "moves": "one hit per beat is tempo divided by 60 a second, so 2.4 at 145",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steep end of the curve",
+   "sweet": "the last beat (0.41 s at 145)",
+   "range": "last sixteenth to last bar",
+   "below": "even climb, no push at the end",
+   "above": "the peak comes too soon and must wait",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Peak level",
+   "sweet": "about 6 dB under the kick of the next section",
+   "range": "3 to 15 dB under",
+   "below": "the build seems empty",
+   "above": "the drop sounds smaller than its riser",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "200 Hz",
+   "range": "100 to 500 Hz",
+   "below": "muddy with kick and bass",
+   "above": "only a thin whistle",
+   "moves": "lower if kick and bass are out",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail after the landing",
+   "sweet": "half a bar to 1 bar, quiet",
+   "range": "0 to 4 bars",
+   "below": "sudden hole",
+   "above": "covers the first hits",
+   "moves": "longer when a break follows",
+   "basis": "estimate"
+  },
+  {
+   "name": "Flanger or phaser feedback on noise",
+   "sweet": "rising to 85 or 90 percent",
+   "range": "0 to 97 percent",
+   "below": "plain hiss",
+   "above": "at 100 it runs away",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With eyes closed you can count down to the landing.",
+  "The first beat of the new section is louder and clearer than the last beat of the riser.",
+  "You can tell from the riser which track it belongs to.",
+  "No two joins next to each other use the same riser."
+ ],
+ "faults": [
+  {
+   "hear": "Drop feels late or early",
+   "cause": "riser does not end on the bar line",
+   "fix": "render it and move the clip, check at beat 1 with the kick alone"
+  },
+  {
+   "hear": "Riser starts out of time with the groove",
+   "cause": "loop not cut exactly to tempo, or the sampler fades in",
+   "fix": "trim the loop, attack at zero"
+  },
+  {
+   "hear": "Echo jumps or stops at the end",
+   "cause": "the curve repeats or resets",
+   "fix": "run it once and hold the last value"
+  },
+  {
+   "hear": "Sour clash in the last bars",
+   "cause": "a tonal riser leaves the key while chords still play",
+   "fix": "use noise, start from the key note, or thin out the chords in the last bar"
+  },
+  {
+   "hear": "All transitions sound alike",
+   "cause": "one stock sweep used everywhere",
+   "fix": "make risers from slices of the lead and kick, change the pair of layers"
+  },
+  {
+   "hear": "Drop is a letdown",
+   "cause": "riser is brighter, wider and louder than what follows",
+   "fix": "lower it by 3 dB, leave a short gap, see gap-before-the-drop"
+  },
+  {
+   "hear": "Abrupt start of a loop riser",
+   "cause": "the loop begins at full level",
+   "fix": "fade it in over 1 bar. A bare kick loop needs no fade, it should start like the groove"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One beat of the drop",
+   "change": "Loop one kick and its bass notes, raise it over 4 bars and bring a chorus up from dry with the same curve. The clearest base for a sped-up loop. Wins when kick and bass are the heart of the track."
+  },
+  {
+   "name": "Slice of the coming lead",
+   "change": "Loop its tone and not its whole pattern. It hints at what arrives. Fade it in. Process it apart from the kick loop, so one can rise while the other falls."
+  },
+  {
+   "name": "First sound of the drop",
+   "change": "Copy the first hit or voice chop of the drop to its own channel, repeat it closer and closer, raise level and pitch, stop exactly on beat 1."
+  },
+  {
+   "name": "Loop that shrinks",
+   "change": "Raise the pitch and shorten the loop at the same time: rough material such as crinkled foil begins to stutter and buzz. Backwards it is a falling effect."
+  },
+  {
+   "name": "Held pad",
+   "change": "Run the pad that already plays through a frequency shifter (moves all partials by the same number of Hz). Let the shift grow from 0 to at most 20 Hz over 4 bars, mixed with the dry pad: the two beat faster and faster. Back to 0 on beat 1. Wins when nothing new should enter."
+  },
+  {
+   "name": "Frozen chord",
+   "change": "Play one chord of the track as a pluck into a large reverb, freeze the tail, let it stand, then shrink the room size slowly and at the end steeply. It bends from the key into the foreign. Set it wetter than usual."
+  },
+  {
+   "name": "Frozen tone into crushed noise",
+   "change": "Bring reverb in on a short sound, freeze it, move a band-pass on every sixteenth, then speed that filter movement up until it is a rough noise. Kick and bass enter on top."
+  },
+  {
+   "name": "Echo that climbs",
+   "change": "A small pitch step inside the feedback of a delay makes every repeat higher. Endless, so good for a build of unknown length. Downward it calms."
+  },
+  {
+   "name": "Endless riser",
+   "change": "Stacked octaves that fade in below and out above seem to rise for ever. Render it and draw the swell with level alone. Mixed low under pads it only gives a push, see tension-tools."
+  },
+  {
+   "name": "Two drums in turn",
+   "change": "Two drums alternate faster and faster under one slow ramp. Goes with drum-rolls."
+  },
+  {
+   "name": "Soft riser without noise",
+   "change": "Slow upward bends in the notes of a pad, over 4 bars or more. Quick bends sound like a mistake. For intros."
+  },
+  {
+   "name": "Growl or root note",
+   "change": "Take the bass growl or one low held root note, slow its filter to a single opening, cut the lows, add much reverb. A join in the same family of tone."
+  }
+ ],
+ "notes": [
+  "Harshness can climb with pitch. If one control raises both the speed and the depth of a modulation, the climax is far more drastic than with pitch alone.",
+  "One patch can give both directions. Turn its curve round and the riser is a falling effect, so both sides of a break are related.",
+  "One noise instrument can play through the whole intro at zero level. Draw brightness and level where they are needed: up then down is a splash, a slow rise is a riser. Set it lower than seems right.",
+  "White noise can be bent in pitch without any clash. Tonal risers cannot.",
+  "Two controls serve a long sweep better than one: one for the sweep, one for the level.",
+  "Steps in place of a smooth climb: move the pitch of a loop in jumps on the grid, the speed follows and the stutter stays in rhythm.",
+  "Do not judge a riser by starting playback in its middle. Many instruments start its curve from the beginning there. Start before it, or render it.",
+  "Audio is easier to stretch, cut and reverse than notes. Keep a few empty audio tracks with echo and reverb ready. Store sounds without a sweep, one sample then gives many.",
+  "A long recorded note of the track with a rising pitch shift is the quickest riser of all."
+ ],
+ "related": [
+  "build-ups",
+  "falling-effects",
+  "reverse-lead-ins",
+  "transition-size",
+  "gap-before-the-drop",
+  "drum-rolls",
+  "tension-tools",
+  "drops"
+ ],
+ "terms": [
+  "riser",
+  "uplifter",
+  "sweep",
+  "noise sweep",
+  "build-up effect",
+  "swell",
+  "squelch"
+ ]
+}

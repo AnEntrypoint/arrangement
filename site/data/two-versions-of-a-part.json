@@ -1,0 +1,436 @@
+{
+ "slug": "two-versions-of-a-part",
+ "title": "Two versions of a part",
+ "section": "motion",
+ "summary": "One thin or calm form and one full or wild form of the same part, made from the same material and placed in different sections. It gives a track development without new sounds.",
+ "choose": "Use it when a part is good enough to come back later, and when the second half of a track needs to be more than the first. Take small turns instead when the part only has to last 8 to 32 bars in one place, see variation-over-bars. Take a really new part when the listener should feel that the scene has changed, see switch-up. Do not make a second version of a part that has not yet earned its first one.",
+ "why": "The listener recognises notes, rhythm or tone and hears growth in the rest. Because one is a cut of the other, the two always fit the same mix and key.",
+ "layouts": [
+  {
+   "name": "One lead in five forms over a track",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "The order is taught: thin first, calm in the break, harsh faded in over the build, dense for the return. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Thin announcement",
+     "bars": 16,
+     "energy": 3,
+     "does": "Every fourth slice of the lead only, with a long echo that fills the holes."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Half of the notes, or the first half of the melody. The bass leads."
+    },
+    {
+     "name": "Break",
+     "bars": 32,
+     "energy": 4,
+     "does": "The full melody, calm take, little modulation."
+    },
+    {
+     "name": "Build",
+     "bars": 16,
+     "energy": 6,
+     "does": "The mild take is crossfaded into the harsh one. The filter opens."
+    },
+    {
+     "name": "Return",
+     "bars": 32,
+     "energy": 9,
+     "does": "The running version: fast root notes between the melody notes."
+    },
+    {
+     "name": "B section",
+     "bars": 16,
+     "energy": 7,
+     "does": "Same synths, other or lower notes, some muted, sounds take turns."
+    },
+    {
+     "name": "Last statement",
+     "bars": 16,
+     "energy": 9,
+     "does": "Roles swapped: the rhythmic sound plays the melody, the melodic one plays the rhythm."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      3,
+      0,
+      1,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Lead, thin cut",
+     "on": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Lead, half or calm",
+     "on": [
+      0,
+      2,
+      3,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Lead, harsh or running",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "B part",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Echo and reverb on the lead",
+     "on": [
+      3,
+      1,
+      2,
+      3,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A, B and both inside one drop",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "A is dense and layered. B is open and takes turns. C uses only what A and B already showed. Lengths are ours.",
+   "sections": [
+    {
+     "name": "A",
+     "bars": 16,
+     "energy": 8,
+     "does": "All layers of the hook together."
+    },
+    {
+     "name": "B",
+     "bars": 8,
+     "energy": 7,
+     "does": "Same sounds, a few notes lower or on another chord, some muted so that long notes become stabs."
+    },
+    {
+     "name": "A again",
+     "bars": 16,
+     "energy": 8,
+     "does": "The hook, with one effect or fill where an element was muted."
+    },
+    {
+     "name": "Short build",
+     "bars": 8,
+     "energy": 7,
+     "does": "Kick thins out, both parts close down by filter."
+    },
+    {
+     "name": "C",
+     "bars": 16,
+     "energy": 9,
+     "does": "A and B together with swapped roles."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Melodic sound",
+     "on": [
+      3,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Rhythmic sound",
+     "on": [
+      2,
+      3,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Gaps",
+     "on": [
+      0,
+      2,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Finish the full version first, in the main section, where it has to stand up to kick and bass. Write it as one line even if two sounds will share it later.",
+  "Switch echo and reverb off and print a dry pass, or work on the notes. Cuts through a wet recording chop the tails.",
+  "Copy the clip before every change. Keep the first one: it is often the best.",
+  "Make the thin version by taking away. Cut the pass into equal slices of a sixteenth or an eighth, mute 3 of 4 for an intro or about half for a calm groove, then move one or two slices.",
+  "Put the echo back on the thin version, longer and with more feedback than on the full one, until the repeats just reach the next hit.",
+  "Make the third form only if a section asks for it: calm for the break, harsh for the build, reversed for the way out.",
+  "Keep version one playing while you judge version two. It should answer or lift the first one. If they sound nearly equal, make the difference larger or delete one.",
+  "Place them so that the section gains: thin before full, simple before running. Give each 8 or 16 bars before you swap.",
+  "Test the join in a loop of 4 bars, two from each side, with the full track."
+ ],
+ "settings": [
+  {
+   "name": "Versions of one part in a track",
+   "sweet": "2, at most 3 for the main lead",
+   "range": "2 to 5",
+   "below": "the part returns unchanged",
+   "above": "none is remembered",
+   "moves": "a long track carries more",
+   "basis": "several"
+  },
+  {
+   "name": "Slices kept in the intro version",
+   "sweet": "1 in 4",
+   "range": "1 in 8 to 1 in 2",
+   "below": "it reads as separate effects",
+   "above": "it gives the full version away",
+   "moves": "feedback goes up as hits go down",
+   "basis": "once"
+  },
+  {
+   "name": "Notes kept in a calmer groove version",
+   "sweet": "about half",
+   "range": "a third to three quarters",
+   "below": "a different part",
+   "above": "no relief",
+   "moves": "keep the first note of the phrase and the last",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length before the swap",
+   "sweet": "8 or 16 bars (13 or 26 s at 145)",
+   "range": "2 to 32 bars",
+   "below": "call and response rather than two versions",
+   "above": "the change comes after attention has gone",
+   "moves": "slower music takes the longer one",
+   "basis": "estimate"
+  },
+  {
+   "name": "What stays the same",
+   "sweet": "2 of these 3: notes, rhythm, tone",
+   "range": "1 of 3 to all but a detail",
+   "below": "heard as a new part",
+   "above": "not heard as a change",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Mild to harsh crossfade in a build",
+   "sweet": "8 to 16 bars, harsh one full in the last 2",
+   "range": "2 to 32 bars",
+   "below": "a switch, not a rise",
+   "above": "the ear gets used to it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Running version of a melody",
+   "sweet": "2 fast root notes before each melody note, low then an octave up",
+   "range": "1 to 3",
+   "below": "little gain in energy",
+   "above": "the melody drowns",
+   "moves": "where a melody note already has the place, drop the low one and keep the upper",
+   "basis": "once"
+  },
+  {
+   "name": "One chop and its silence",
+   "sweet": "1 chop, then about 3 bars free",
+   "range": "1 to 7 bars free",
+   "below": "no longer an event",
+   "above": "forgotten",
+   "moves": "raise echo mix and feedback to fill it",
+   "basis": "once"
+  },
+  {
+   "name": "Sounds on one switch",
+   "sweet": "2 to 5 states",
+   "range": "2 to 8",
+   "below": "no choice",
+   "above": "steps get too small to hit",
+   "moves": "slow automation to change from section to section, random for glitch",
+   "basis": "once"
+  },
+  {
+   "name": "Lower copy as a side voice",
+   "sweet": "1 octave down, short pieces only",
+   "range": "1 to 2 octaves",
+   "below": "clashes with the lead",
+   "above": "runs into the bass",
+   "moves": "use another filter curve on every piece",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Played one after the other, someone else says they belong together and can still name the difference.",
+  "The second one has more of something: notes, brightness, length or width.",
+  "Muting the second version leaves the section working but flat."
+ ],
+ "faults": [
+  {
+   "hear": "The full part feels like an anticlimax",
+   "cause": "The fuller form came first",
+   "fix": "Swap the order. Thin first, full after the break or build."
+  },
+  {
+   "hear": "The two versions are hardly different",
+   "cause": "Made apart from each other, or only the tone knob moved",
+   "fix": "Play one while you edit the other. Change rhythm or density as well as colour."
+  },
+  {
+   "hear": "Echoes are cut off in the thin version",
+   "cause": "It was cut from a wet recording",
+   "fix": "Print dry, cut, then add the echo again."
+  },
+  {
+   "hear": "The thin version sounds like a mistake",
+   "cause": "Holes with nothing in them",
+   "fix": "Lengthen echo and reverb, or keep one more hit in each bar."
+  },
+  {
+   "hear": "Swapped roles sound wrong",
+   "cause": "Velocities, filter and effects still fit the old role",
+   "fix": "Set them again for the new part and mute some notes if every sixteenth is filled."
+  },
+  {
+   "hear": "Random take is too much for the melodic section",
+   "cause": "It never settles and plays on every step",
+   "fix": "Use the simple take as the main version, the wild one after 8 or 16 melodic bars or in the break. Narrow its range and let some steps rest."
+  }
+ ],
+ "variants": [
+  {
+   "name": "Split by gesture",
+   "change": "Hand the notes of one phrase to two similar sounds, slides to one and wobbles to the other. Different filter curves and amounts of room keep them apart. See call-and-response."
+  },
+  {
+   "name": "One patch, three ways to drive it",
+   "change": "Velocity on the filter gives a composed riff, random sixteenth steps a restless machine line, and a hand on the knob over held notes the sweep for a build. Give the stepped one short and long notes, or it stays a texture."
+  },
+  {
+   "name": "Raise the sustain",
+   "change": "Same synth, same notes: short gated pulses become a singing lead. Lifts the second half of a part without a new layer."
+  },
+  {
+   "name": "Reverse a whole phrase",
+   "change": "Print all layers together, turn the print round and use it as second version. Loud places swell and get sucked away. Works because key and density stay the same."
+  },
+  {
+   "name": "One filter effect on a copy",
+   "change": "Same notes, other colour, by one effect with character. The fastest second lead."
+  },
+  {
+   "name": "Three takes by harmony",
+   "change": "Root with octaves, root with fifths, full scale. A crossfade between them is a tension control from open to melodic. Better than three similar takes, whose blend changes nothing."
+  },
+  {
+   "name": "Dry and wet prints of the same cuts",
+   "change": "Two tracks with the same cuts, one with echo. Use one, then the other. The space opens and closes in rhythm."
+  },
+  {
+   "name": "Chaos on a knob",
+   "change": "Put pitch randomness on a second control. At zero the line plays in key, turned up it is alien squelch for fills."
+  },
+  {
+   "name": "Two switchable patterns",
+   "change": "Make two related patterns with the same few notes, accents and slides, and switch between them for a part. On a held note, crossfade two gate patterns, switch the melody off and on, and add extra stabs for tension."
+  },
+  {
+   "name": "Rewrite only the bass",
+   "change": "Copy an earlier section and give it a more driving, melodic bass line. Everything else stays and the track still moves on."
+  },
+  {
+   "name": "Build backwards",
+   "change": "Finish the main drop, copy it to the left and take parts away. See build-from-the-peak."
+  }
+ ],
+ "notes": [
+  "After a passage with the melody, a straight groove-only version is the strongest contrast.",
+  "A sparse form of a melody can hold back the root until its very last note. The running form ends on a low root. Put the first before the build or break and the second after it.",
+  "A phrase of root, fifth, root, third, root, fifth, second with a new tone on each note is enough material. Print it plain, filtered in, with echo, and as a roll of 16 uneven repeats for the build.",
+  "Two sounds that groove but carry no strong melody serve better as B than as the main hook. B also works as a transition, because nothing foreign enters.",
+  "When a part repeats the one before, mute something first and listen. Only then fill the hole with an effect.",
+  "For an answer, strip a copy of the stab down to fewer oscillators and shorter envelopes. Relatives fit each other. See one-sound-many-roles.",
+  "One patch can be a pad on long notes and a riff on short single notes with an odd high one. A dense rhythm with little echo is a drop part, three hits in a bar with much echo a background.",
+  "If both recorded takes of a riff work, use both in different places. See bank-of-variations.",
+  "Keep a clean second version of any glitched lead for the calm sections.",
+  "A player that runs through a loop in order with a little randomness makes a transition from known material that never repeats exactly."
+ ],
+ "related": [
+  "variation-over-bars",
+  "density-and-note-length",
+  "one-sound-many-roles",
+  "call-and-response",
+  "bank-of-variations",
+  "second-half",
+  "build-from-the-peak",
+  "hinting-at-the-hook"
+ ],
+ "terms": [
+  "A and B section",
+  "sparse version",
+  "full version",
+  "second version",
+  "B part",
+  "thin out",
+  "copy and mute",
+  "reverse phrase",
+  "calm take",
+  "same material",
+  "development",
+  "roles swapped"
+ ]
+}

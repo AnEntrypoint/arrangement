@@ -1,0 +1,436 @@
+{
+ "slug": "energy-of-a-set",
+ "title": "Energy over a whole set",
+ "section": "live",
+ "summary": "How to order tracks, tempo, key and mood over an hour or more, and how to react when the floor wants something else.",
+ "choose": "When you play several tracks in a row, as a DJ or live, or order an album or a continuous mix. For the curve inside one track see energy-curve. If your slot is only 30 minutes, take one rise and one peak and leave the dip out.",
+ "why": "A floor can't stay at the top. After two strong tracks the same level feels lower, so a dip makes the next peak large again. Small steps of tempo and brightness are felt as lift without being noticed as change.",
+ "layouts": [
+  {
+   "name": "Peak-time set of about 86 minutes",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Our plan, 12 tracks of about 256 bars (7:13 each) after blends. Taught in it: tempo in steps of 1 or 2 beats a minute, played at the tempo each track was written in. Clock times are for 142 all through.",
+   "sections": [
+    {
+     "name": "Take over",
+     "bars": 512,
+     "energy": 5,
+     "does": "2 tracks at 140. Start near the energy of whoever played before. Few tunes, clear groove."
+    },
+    {
+     "name": "Lift",
+     "bars": 512,
+     "energy": 6,
+     "does": "2 tracks at 142. More percussion, first known hook."
+    },
+    {
+     "name": "First peak",
+     "bars": 512,
+     "energy": 8,
+     "does": "2 tracks at 142 or 143. Your second best track is here."
+    },
+    {
+     "name": "Dip",
+     "bars": 256,
+     "energy": 5,
+     "does": "1 track at 142, deep and hypnotic, or one with a long break. The key may go down a step."
+    },
+    {
+     "name": "Climb",
+     "bars": 512,
+     "energy": 7,
+     "does": "2 tracks at 143. No long breaks."
+    },
+    {
+     "name": "Main peak",
+     "bars": 512,
+     "energy": 10,
+     "does": "2 tracks at 144. The best one second."
+    },
+    {
+     "name": "Landing",
+     "bars": 256,
+     "energy": 6,
+     "does": "1 melodic track, plain ending for the next player."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drive of kick and bass",
+     "on": [
+      2,
+      2,
+      3,
+      2,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Tunes and hooks",
+     "on": [
+      0,
+      1,
+      2,
+      1,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Long breaks",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      0,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sunrise slot of about 58 minutes",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a slot that begins at sunrise opens with darker night tunes and moves over to melodic daytime ones. Counts are ours, 8 tracks of 256 bars.",
+   "sections": [
+    {
+     "name": "Still night",
+     "bars": 512,
+     "energy": 8,
+     "does": "2 dark tracks, one root, noises and percussion."
+    },
+    {
+     "name": "First light",
+     "bars": 512,
+     "energy": 7,
+     "does": "2 tracks: the first dark with one tune, the second with chords in its break."
+    },
+    {
+     "name": "Sun up",
+     "bars": 256,
+     "energy": 5,
+     "does": "1 track with a long, bright break of 32 bars or more. This is the turning point, place it by the real sunrise."
+    },
+    {
+     "name": "Day",
+     "bars": 512,
+     "energy": 9,
+     "does": "2 melodic tracks with strong grooves."
+    },
+    {
+     "name": "Open end",
+     "bars": 256,
+     "energy": 6,
+     "does": "1 warm track, long ending."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Dark, rhythmic sounds",
+     "on": [
+      3,
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Tunes and chords",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Drive",
+     "on": [
+      3,
+      3,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From 140 down to 85 through echoes",
+   "tempo": 140,
+   "basis": "once",
+   "text": "Taught in this order. Bar counts are our estimate, counted at 140. Wins for a jump that no blend can cross.",
+   "sections": [
+    {
+     "name": "Old track",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 1 to 8. The groove at 140."
+    },
+    {
+     "name": "Echo grows",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bars 9 to 12. Send the whole track into a delay synced to the tempo, feedback (how much of the echo repeats) up to very high."
+    },
+    {
+     "name": "Only echoes",
+     "bars": 2,
+     "energy": 3,
+     "does": "Bars 13 and 14. Take the track out."
+    },
+    {
+     "name": "Tempo falls",
+     "bars": 2,
+     "energy": 3,
+     "does": "Bars 15 and 16. One prepared ramp to 85. The echoes slow down and bend in pitch."
+    },
+    {
+     "name": "New track",
+     "bars": 8,
+     "energy": 8,
+     "does": "Beat 1: slam it in at 85, cut the echoes. They were in time with it."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Old track",
+     "on": [
+      3,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Echoes",
+     "on": [
+      0,
+      2,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "New track",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: finished tracks that you know, each with tempo, key and an energy from 1 to 10. Gather half as many again as you need.",
+  "Write down the slot: hour, length, room, who plays before and after. Choose the colour from it: darker for night and indoor rooms, brighter for day and open air.",
+  "Take out tracks that sound weaker than the rest, or redo them. One new, better track shows up the old ones.",
+  "Place the main peak at about 75 to 85% of the time, the first at about 35 to 45%, and one calm track between them.",
+  "Set the opener near the energy of the set before you, then rise by one step per track.",
+  "Order the tempo so that it moves by 1 or 2 beats a minute at a time, for example 140, 142, 143, 144. Let the pitch follow the tempo.",
+  "Check each neighbour pair for key and for a plain stretch to blend on, see mixing-by-phrase. Swap the order where neither fits.",
+  "Colour tracks or blocks by energy, light for quiet and dark for full, one colour used only for the safe drops to jump to.",
+  "Play and watch the people, not the screen. If they react to a groove, loop it. If a track doesn't take, leave at the next phrase end with a plain beat.",
+  "Afterwards note where the floor lifted and where it stopped. Take that into the arrangement of those tracks."
+ ],
+ "settings": [
+  {
+   "name": "Tempo step between neighbours",
+   "sweet": "1 or 2 beats a minute",
+   "range": "0 to 4",
+   "below": "no lift from tempo, which is fine",
+   "above": "the push is noticed and pitch moves",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Tempo rise over a set",
+   "sweet": "4 beats a minute in 60 to 90 minutes",
+   "range": "0 to 10",
+   "below": "energy must come from the music alone",
+   "above": "last tracks sound rushed or pitched up",
+   "moves": "down instead of up towards the morning",
+   "basis": "estimate"
+  },
+  {
+   "name": "Full peaks in 90 minutes",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "flat",
+   "above": "none feels like the top",
+   "moves": "1 in an hour or less",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strong tracks in a row",
+   "sweet": "2 (about 14 minutes)",
+   "range": "1 to 4",
+   "below": "peak is over at once",
+   "above": "people leave to rest",
+   "moves": "4 at the height of the night",
+   "basis": "estimate"
+  },
+  {
+   "name": "Dip between peaks",
+   "sweet": "1 track (about 7 minutes), 2 to 3 steps lower",
+   "range": "half a track to 2 tracks",
+   "below": "next peak feels the same",
+   "above": "floor empties",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of the main peak",
+   "sweet": "75 to 85% of the set",
+   "range": "60 to 95%",
+   "below": "long way down after it",
+   "above": "no time to land",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tracks prepared",
+   "sweet": "one and a half times what you play",
+   "range": "1 to 3 times",
+   "below": "you can't react",
+   "above": "you search instead of playing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time given to a track that doesn't take",
+   "sweet": "32 to 64 bars (54 to 108 s at 142)",
+   "range": "16 bars to the next break",
+   "below": "you judge the opening only",
+   "above": "the floor is gone",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift of the whole set in key",
+   "sweet": "2 semitones down for a deeper stretch, such as G to F",
+   "range": "0 to 5 semitones",
+   "below": "no fault, the root may stay all night",
+   "above": "kick and bass change character",
+   "moves": "with live gear only",
+   "basis": "once"
+  },
+  {
+   "name": "Level between tracks",
+   "sweet": "within 1 dB in average loudness",
+   "range": "within 2 dB",
+   "below": "no fault",
+   "above": "a jump is taken for energy, then tires",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Drawn as numbers from 1 to 10 the set shows two hills and no plateau longer than three tracks.",
+  "No track makes the one before it sound poor.",
+  "You can leave every track before its end and still have a beat to mix on.",
+  "You looked at the people more than at the screen."
+ ],
+ "faults": [
+  {
+   "hear": "Floor thins out though every track is strong",
+   "cause": "no dip, all at 9",
+   "fix": "put in one calmer, hypnotic track"
+  },
+  {
+   "hear": "A track you love falls flat",
+   "cause": "wrong hour or place",
+   "fix": "keep it for a slot that fits its colour"
+  },
+  {
+   "hear": "One track sounds dull and small",
+   "cause": "older or weaker mix",
+   "fix": "redo it or leave it out"
+  },
+  {
+   "hear": "Live synths are out of tune with the track",
+   "cause": "pitch follows a changed tempo",
+   "fix": "start each track at the tempo it was written in"
+  },
+  {
+   "hear": "Hard to react, the set runs by itself",
+   "cause": "fixed project from start to end",
+   "fix": "play finished tracks, or give each block a loop and an exit"
+  },
+  {
+   "hear": "Loud masters sound dull on the big system",
+   "cause": "the system limits them again",
+   "fix": "for your own set use less squeezed masters, raised to the same average level"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Finished tracks at big shows, live gear at small ones",
+   "change": "On a loud stage headphones hardly allow a judgement, and a wrong fader can send a dangerous level into the crowd. A set of finished tracks also lets you skip. Live work wins at small events."
+  },
+  {
+   "name": "Live gear with one clock and one transposition",
+   "change": "One device sends pitch and tempo to everything. Dropping from G to F and to 136 beats a minute in one move turns the set to a deeper, more groovy feel."
+  },
+  {
+   "name": "More dynamic masters",
+   "change": "Peaks stand higher over the same average, so the kick hits harder. Only for your own set, with the sound engineer told and no sudden loud spots. Tracks for other DJs stay near the usual level."
+  },
+  {
+   "name": "Colours by filling up",
+   "change": "Percussion blocks from yellow over orange to red as they fill, white where kick and bass fade or rest. The controller then shows the curve."
+  }
+ ],
+ "notes": [
+  "Store the tempo with every block of a live set, not only the first, so that you can jump in anywhere. More on blocks is on live-set-from-loops.",
+  "Keeping the pitch while tempo changes damages the sound, letting it follow as on a turntable is cleanest.",
+  "A controller with much light feedback lets you look up.",
+  "What people do in a set is the test of an arrangement: which break, which drop, which sound moves whom.",
+  "Test every live channel for its loudest possible sound before the show. A bare sine or 6 dB too much on one channel is dangerous on a big system."
+ ],
+ "related": [
+  "energy-curve",
+  "mixing-by-phrase",
+  "dj-friendly-tracks",
+  "live-set-from-loops",
+  "playing-an-arrangement",
+  "contrast",
+  "key-and-root-over-a-track"
+ ],
+ "terms": [
+  "set order",
+  "DJ set",
+  "peak time",
+  "sunrise set",
+  "warm-up",
+  "tempo change",
+  "track order",
+  "album order"
+ ]
+}

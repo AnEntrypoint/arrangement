@@ -1,0 +1,384 @@
+{
+ "slug": "syncopation-and-surprise",
+ "title": "Syncopation and surprise",
+ "section": "motion",
+ "summary": "Placing hits, notes and whole changes beside the spot where they are expected. It gives a stiff groove life and a predictable track an event, without a new sound.",
+ "choose": "When a groove is correct but stiff, when everything enters on beat 1 of a new block, or when the listener can count the changes. Not before a pattern has been heard straight at least twice, and not on kick and bass together. In very hypnotic psytrance move single sounds only. For loops that move by themselves see odd-lengths.",
+ "why": "A listener guesses the next beat from what was repeated. A hit beside the guess makes the body fill the gap, and the return to the expected place is a small reward. Without a rule there is no surprise, only disorder.",
+ "layouts": [
+  {
+   "name": "The change comes one bar early",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the same marker sounds announce every change, an 8-bar block is thinned toward its end, and then markers and new part all come one bar early, after 7 bars. The number of blocks before it is ours.",
+   "sections": [
+    {
+     "name": "Block one",
+     "bars": 8,
+     "energy": 5,
+     "does": "Three marker sounds (for example a shaker fall, a low accent, a synth sweep) in its last bar, change on bar 9."
+    },
+    {
+     "name": "Block two",
+     "bars": 8,
+     "energy": 6,
+     "does": "Same markers, same place. The ear learns the rule."
+    },
+    {
+     "name": "Block three",
+     "bars": 8,
+     "energy": 7,
+     "does": "Once more."
+    },
+    {
+     "name": "Block four starts",
+     "bars": 4,
+     "energy": 7,
+     "does": "As usual."
+    },
+    {
+     "name": "Thinning",
+     "bars": 3,
+     "energy": 5,
+     "does": "Bass goes bit by bit, then some percussion. One cut bass note repeats on the offbeat (halfway between two kicks). All three markers sound in the third of these bars."
+    },
+    {
+     "name": "New part, early",
+     "bars": 8,
+     "energy": 9,
+     "does": "Enters after 7 bars instead of 8, with everything together."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      3,
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Markers",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "New part",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Snare leaves its place and snaps back",
+   "tempo": 130,
+   "basis": "estimate",
+   "text": "Taught: move the snare for some bars while the kick stays on all four beats, then return to the straight pattern. The return is half of the effect. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Straight",
+     "bars": 4,
+     "energy": 6,
+     "does": "Snare on beats 2 and 4."
+    },
+    {
+     "name": "Shifted",
+     "bars": 3,
+     "energy": 7,
+     "does": "First snare a sixteenth early, second a sixteenth late."
+    },
+    {
+     "name": "Hole",
+     "bars": 1,
+     "energy": 5,
+     "does": "No snare. A short triplet fill (three hits in the space of two) in the last beat."
+    },
+    {
+     "name": "Straight again",
+     "bars": 4,
+     "energy": 8,
+     "does": "Snare back on 2 and 4."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Snare",
+     "on": [
+      2,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Hats",
+     "on": [
+      2,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a groove that runs straight, with kick on every beat, and a list of what always lands on beat 1.",
+  "Rotate before you add. Move one stiff pattern by one sixteenth, listen for 4 bars, then by two and three. Keep hits and lengths as they are and let the loop wrap round.",
+  "Or build a pattern from gaps: 3 hits in 16 steps lie 5, 5 and 6 apart, 7 hits lie 3, 2, 2, 3, 2, 2 and 2 apart. Rotate the start until it fits the kick.",
+  "For a melody, count groups of three with a two or four now and then over the sixteenths, and change the note at each new group. A few scale notes are enough.",
+  "Set accents. A few hits near full level, all about equal, some off the beat. The rest clearly softer.",
+  "Print a stab or chopped voice and slide the whole file half a beat later. Compare on the beat and between the beats, then decide.",
+  "Teach, then break. Play a one-shot (a sound played once) twice in the same place. The third time move it or change its length. Do this every few bars.",
+  "Let some new parts enter on beat 3, or a few beats after beat 1, or start with only their echo.",
+  "Once in the track move a change itself: markers and new part one bar early.",
+  "After each shift return to the straight pattern and hold it for as long as the shift lasted, or longer."
+ ],
+ "settings": [
+  {
+   "name": "Rotation of a stiff pattern",
+   "sweet": "1 to 3 sixteenths",
+   "range": "1 to 8 sixteenths",
+   "below": "still stiff",
+   "above": "8 is only half a bar later and often sounds straight again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Evenly spread hits in 16 steps",
+   "sweet": "3 or 7",
+   "range": "3 to 11",
+   "below": "too sparse to lead",
+   "above": "a stream",
+   "moves": "lower counts for bass, higher for hats",
+   "basis": "once"
+  },
+  {
+   "name": "Same place before you break it",
+   "sweet": "2 times, the third is different",
+   "range": "1 to 7 times",
+   "below": "no rule to break",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a shifted snare or lead",
+   "sweet": "2 or 3 bars, then straight",
+   "range": "half a bar to 8 bars",
+   "below": "sounds like a slip",
+   "above": "becomes the new straight",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Early change",
+   "sweet": "1 bar early in a block of 8 (1.7 s at 142)",
+   "range": "half a bar to 2 bars",
+   "below": "an edit fault",
+   "above": "a short block, no surprise",
+   "moves": "once or twice in a track",
+   "basis": "once"
+  },
+  {
+   "name": "Parts that leave the grid at once",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "stiff",
+   "above": "the beat is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Entry off the first beat",
+   "sweet": "beat 3",
+   "range": "an eighth late to 1 bar late",
+   "below": "reads as sloppy",
+   "above": "reads as another block",
+   "moves": "first bars of a drop stay clean",
+   "basis": "once"
+  },
+  {
+   "name": "Short fill in triplets",
+   "sweet": "1 beat, 6 hits (0.41 s at 145)",
+   "range": "half a beat to 1 bar",
+   "below": "a buzz",
+   "above": "groove stumbles",
+   "moves": "only as an accent",
+   "basis": "estimate"
+  },
+  {
+   "name": "Swing (every second sixteenth late)",
+   "sweet": "psytrance none. House, techno, hip-hop 54 to 58 percent",
+   "range": "50 to 66 percent",
+   "below": "straight",
+   "above": "limps, reaches triplets at 66",
+   "moves": "single sounds may move in any style",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo taps",
+   "sweet": "3, 5, 7, 10 or 11 sixteenths",
+   "range": "2 to 15 sixteenths",
+   "below": "heard as a flam (a doubled hit)",
+   "above": "late taps blur the next bar",
+   "moves": "avoid times that divide each other",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "You can still tap the kick while the shifted part plays.",
+  "The second listen still gives a small jolt, but no longer sounds like a fault.",
+  "The return to straight feels like a lift."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like a mistake",
+   "cause": "no rule was taught, or only one of several parts moved",
+   "fix": "repeat straight first, and move all markers of a change together"
+  },
+  {
+   "hear": "Every change can be counted",
+   "cause": "something happens only at each sixteenth bar, always on beat 1",
+   "fix": "use blocks of 2, 4 and 8 bars, enter on beat 3, start one part late"
+  },
+  {
+   "hear": "Hats like a machine",
+   "cause": "all hits at one level",
+   "fix": "accents on a few, off the beat"
+  },
+  {
+   "hear": "Drunken groove",
+   "cause": "bass hits loose as well",
+   "fix": "put most bass hits on the grid and keep one early hit on purpose"
+  },
+  {
+   "hear": "Shifted pattern slides out of time",
+   "cause": "the shift is not snapped",
+   "fix": "move by whole steps of the pattern"
+  },
+  {
+   "hear": "Loses its hypnosis",
+   "cause": "swing on the whole psytrance groove",
+   "fix": "straight grid, one sound off it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Same rhythm, three starts",
+   "change": "A small riff played three times in the bar: from beat 1, from the second sixteenth of beat 2, from the last sixteenth of beat 3. Cheapest way to get more from one idea."
+  },
+  {
+   "name": "Shift the gate, keep the notes",
+   "change": "Start an 8-step gate at another step while the melody stays: 8 versions. Split the last pulse in two for a fast ending."
+  },
+  {
+   "name": "Two plain rhythms combined",
+   "change": "A hit every 3 and a hit every 4 steps. Play only where both meet for rare accents, play all hits for a rich line, or leave out the shared ones where two parts would clash."
+  },
+  {
+   "name": "Offbeat, then the one after",
+   "change": "Accents take turns between the offbeat and the sixteenth after it, so the line leans against the kick."
+  },
+  {
+   "name": "False start",
+   "change": "Start the break lead and the first kicks of the build off the grid by the same amount. The drop on the true grid then seems to come early. Needs exact work."
+  },
+  {
+   "name": "Two beats of nothing",
+   "change": "A slow fall and a quick build point at one exact spot. Stop all there for two beats. See gap-before-the-drop and false-drops."
+  },
+  {
+   "name": "Bar of another length",
+   "change": "A bar of 10 beats where 8 are expected (two bars), or a drop shifted off its beat. Found in finished tracks when they are laid next to a grid, see reference-tracks."
+  },
+  {
+   "name": "Borrowed for a moment",
+   "change": "Hint at a sound the listener knows from elsewhere, then go another way."
+  },
+  {
+   "name": "Late lead after a clean drop",
+   "change": "First bars of the drop nearly empty, lead some bars later. See after-the-drop."
+  }
+ ],
+ "notes": [
+  "In dance styles the kick stays on all four beats and snare, percussion and synths move. Shift the kick itself only in breaks.",
+  "Try a sound that by plan belongs on the bar line a little earlier. Cut, slide, listen and keep what falls into place.",
+  "If a bass turns out a step or two off after the drums are added, listen before you correct it. It may groove better.",
+  "Two different one-shots that take turns do more than one repeated.",
+  "Prepare blank blocks of several lengths and build the arrangement from them. Intro in eights, breakdown and lead-in in twos. See blank-blocks-and-markers.",
+  "You can also choose the order of gaps first. Gaps of 1, 2, 1, 2 steps give 11 hits in 16. Think in gaps, not in hits.",
+  "A held lead that swells in slowly can carry a two against four figure, its last two sixteenths pulled slightly early.",
+  "The number of new layers is not what counts, the broken guess is."
+ ],
+ "related": [
+  "odd-lengths",
+  "triplets-and-other-metres",
+  "repetition-and-expectation",
+  "false-drops",
+  "announcing-a-change",
+  "percussion-over-a-track",
+  "section-lengths",
+  "fills"
+ ],
+ "terms": [
+  "syncopation",
+  "offbeat",
+  "surprise",
+  "euclidean rhythm",
+  "rotation",
+  "accents",
+  "swing",
+  "groove",
+  "early change",
+  "off the grid",
+  "displacement"
+ ]
+}

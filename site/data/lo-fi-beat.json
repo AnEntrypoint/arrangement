@@ -1,0 +1,454 @@
+{
+ "slug": "lo-fi-beat",
+ "title": "Lo-fi and hip-hop beats",
+ "section": "styles",
+ "summary": "Short, slow pieces built on one loop of 4 or 8 bars with a worn, warm sound. The form is made by who is missing, small gaps and uneven playing, not by breaks and drops.",
+ "choose": "Take this for a relaxed piece of 1:30 to 3 minutes, a bed for a voice, or a rest in a set. Not for a dance floor that needs a climb. For chopped bass and heavy drops go to glitch-hop-and-bass-music, for a broken beat at speed to breakbeat-and-jungle.",
+ "why": "The listener uses this music while doing something else, or listens to a voice over it. A loop that never surprises but always moves a little in timing and loudness is restful. When so little happens, one bar without drums is already an event.",
+ "layouts": [
+  {
+   "name": "Lo-fi beat of about two minutes",
+   "tempo": 80,
+   "basis": "estimate",
+   "text": "Taught: crackle under everything, no hats at first, keys chosen last from free takes, and a small breakdown in one bar added after the loop. The order of the sections and their bars are ours. At 80 a bar lasts 3 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 4,
+     "energy": 2,
+     "does": "Crackle, chords through a dull filter, one everyday noise."
+    },
+    {
+     "name": "Beat",
+     "bars": 8,
+     "energy": 5,
+     "does": "Soft kick, dull snare, bass and chords."
+    },
+    {
+     "name": "Beat with keys",
+     "bars": 8,
+     "energy": 6,
+     "does": "The chosen keys line enters. No hats yet."
+    },
+    {
+     "name": "Thin",
+     "bars": 4,
+     "energy": 3,
+     "does": "Drums out for 4 bars, bass plays only the first note of each bar."
+    },
+    {
+     "name": "Beat, second colour",
+     "bars": 8,
+     "energy": 7,
+     "does": "Drums back with a soft hat, keys play the second half of the take."
+    },
+    {
+     "name": "Extra bar",
+     "bars": 1,
+     "energy": 2,
+     "does": "Everything stops but crackle and a chord tail. Two late keys lead back."
+    },
+    {
+     "name": "Last round",
+     "bars": 8,
+     "energy": 6,
+     "does": "All parts, keys sparser."
+    },
+    {
+     "name": "Leave",
+     "bars": 4,
+     "energy": 2,
+     "does": "Drums stop, chords and crackle ring out."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Crackle",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Kick and snare",
+     "on": [
+      0,
+      2,
+      2,
+      0,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      2,
+      2,
+      1,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Chords",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Keys line",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      2,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Soft hat",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Old-school beat for a voice",
+   "tempo": 80,
+   "basis": "estimate",
+   "text": "Taught: 80 beats a minute in F, four samples (a soft pad, a slap bass cut down to two main hits, a drum loop, one string stab) and a small gap at the end of the bar. The song form over it is ours. A bar lasts 3 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 4,
+     "energy": 3,
+     "does": "Pad and bass figure, drums in the last bar."
+    },
+    {
+     "name": "Verse one",
+     "bars": 16,
+     "energy": 5,
+     "does": "Drums, bass, pad. The stab stays out so that the voice has room. Drums drop for the last 2 beats of bars 8 and 16."
+    },
+    {
+     "name": "Hook",
+     "bars": 8,
+     "energy": 7,
+     "does": "String stab every bar, short voice or scratch phrase."
+    },
+    {
+     "name": "Verse two",
+     "bars": 16,
+     "energy": 6,
+     "does": "As before, stab once every 4 bars, bass muted for bars 9 and 10."
+    },
+    {
+     "name": "Hook",
+     "bars": 8,
+     "energy": 7,
+     "does": "The same."
+    },
+    {
+     "name": "Bridge",
+     "bars": 8,
+     "energy": 3,
+     "does": "Pad and the muted bass lick that was cut away before, no kick."
+    },
+    {
+     "name": "Last hook",
+     "bars": 8,
+     "energy": 8,
+     "does": "All, with an answer to the stab."
+    },
+    {
+     "name": "Outro",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bass figure and pad, hard stop or fade."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad bed",
+     "on": [
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Bass, two main hits",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Drum loop",
+     "on": [
+      1,
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "String stab",
+     "on": [
+      0,
+      0,
+      3,
+      1,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Voice",
+     "on": [
+      0,
+      3,
+      3,
+      3,
+      3,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a sample or sound with mood (pad, old keys), a kick, a snare, a bass, and a tempo of 70 to 90. Judge every step by whether you could leave it on for an hour.",
+  "Lay the bed first. For crackle or room noise use a recording of 16 bars or more (48 s at 80) and loop that, so that no repeat is heard.",
+  "Make a loop of 4 or 8 bars. Bass: keep the two hits that matter and mute the lick after them. Fit the drums to the bass figure, not the other way round.",
+  "Tune the pad to the bass. Now that key and tempo stand, look for one more melodic thing.",
+  "Push hits that annoy onto the grid. Leave one bass hit slightly before the beat. If the whole loop limps, straighten more.",
+  "Decide who leads. In a calm piece it is the chords or keys, so take the bright click out of the kick and the low part out of the snare.",
+  "Let the loop run and record 3 to 5 free takes of a keys line by hand. Choose one. Keep the uneven loudness.",
+  "Cut a small gap at the end of the bar or of every fourth bar: the last beat without drums.",
+  "Copy to 40 to 60 bars. Mute per block of 8: first without keys, then all, then without drums for 4 bars, then all with a hat. Add one single bar after a round and let nearly everything stop in it."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "80",
+   "range": "65 to 95",
+   "below": "drags",
+   "above": "turns into a dance or trap feel",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "1:30 to 3:00 (30 to 60 bars at 80)",
+   "range": "1:00 to 4:30",
+   "below": "a sketch",
+   "above": "one loop is not enough",
+   "moves": "4 minutes only with a voice",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop",
+   "sweet": "4 or 8 bars (12 or 24 s at 80)",
+   "range": "1 to 16 bars",
+   "below": "wears out, unless a voice leads",
+   "above": "no longer heard as a loop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Crackle or noise recording",
+   "sweet": "16 bars or more before it repeats",
+   "range": "16 bars to the whole piece",
+   "below": "the repeat is heard as a pattern",
+   "above": "no harm, the whole piece is the end",
+   "moves": "shorter only if it is ducked and very quiet",
+   "basis": "once"
+  },
+  {
+   "name": "Parts",
+   "sweet": "4 to 6: drums, bass, chords or pad, bed, one line",
+   "range": "3 to 8",
+   "below": "a sketch",
+   "above": "too much percussion, no calm",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Small breakdown",
+   "sweet": "1 added bar after the loop",
+   "range": "2 beats to 4 bars",
+   "below": "a stumble",
+   "above": "the mood breaks",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hits left off the grid",
+   "sweet": "1 bass hit slightly early",
+   "range": "1 to 3 in a bar",
+   "below": "straight and cold",
+   "above": "sounds like a mistake",
+   "moves": "by ear, not by rule",
+   "basis": "once"
+  },
+  {
+   "name": "Free takes of the keys",
+   "sweet": "3 to 5, one kept",
+   "range": "1 to 10",
+   "below": "the first idea, good or not",
+   "above": "choice becomes work",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Change",
+   "sweet": "one part in or out every 8 bars (24 s)",
+   "range": "every 4 to 16 bars",
+   "below": "restless",
+   "above": "asleep",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread of loudness in played keys",
+   "sweet": "about a third between soft and strong notes",
+   "range": "15 to 60 percent",
+   "below": "typed in",
+   "above": "single notes jump out",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can leave it on for ten rounds without wanting to skip.",
+  "The head nods later than the metronome, but nothing trips.",
+  "If you mute the keys, the bed still has a mood."
+ ],
+ "faults": [
+  {
+   "hear": "It sounds like quiet dance music",
+   "cause": "bright kick, hats from the start, all on the grid",
+   "fix": "dull the kick, take hats out for the first half, move or play in one part"
+  },
+  {
+   "hear": "The loop gets on your nerves",
+   "cause": "short noise loop, or all notes equally loud",
+   "fix": "longer noise recording, played keys, one gap every 4 bars"
+  },
+  {
+   "hear": "Crowded, not calm",
+   "cause": "many percussion parts",
+   "fix": "kick, snare, bass, chords, bed and one line. Everything else must replace something"
+  },
+  {
+   "hear": "Sloppy instead of relaxed",
+   "cause": "many hits are loose at once",
+   "fix": "grid for nearly all of them, one early hit kept"
+  },
+  {
+   "hear": "Samples don't belong together",
+   "cause": "each in its own key",
+   "fix": "choose the bass first and tune pad and stab to it"
+  },
+  {
+   "hear": "The voice fights the beat",
+   "cause": "stab and keys play all through the verse",
+   "fix": "leave them for the hook, 1 stab in 4 bars in the verse"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Mood first",
+   "change": "Pad, then bass as hook, then drums, then key, then one more melodic sample. Wins with samples."
+  },
+  {
+   "name": "Drums and dirt first",
+   "change": "Crackle, dulled kick and snare, bass, chords, and the line last as an answer to the finished bed. Wins when you play yourself."
+  },
+  {
+   "name": "One stab from a phrase",
+   "change": "From a long string sample keep a single hit and loop it. The rest of the phrase can appear once in the bridge as a reward."
+  },
+  {
+   "name": "Chain of beats",
+   "change": "For half an hour of background, make 10 to 12 pieces of about 2 minutes in related keys and overlap them by one bar of crackle."
+  }
+ ],
+ "notes": [
+  "In club styles filter and effect moves keep a loop alive. Here the uneven touch of the hands does that work, so don't make all notes equal.",
+  "The background can carry the brightness: crackle, strings and keys may own the top once the drums give it up.",
+  "The bar cut out for a gap is also the best place for a one-shot (a sound played once), such as a door, a breath or a tape stop.",
+  "Write a slow bass this way for faster music too, see breakbeat-and-jungle."
+ ],
+ "related": [
+  "glitch-hop-and-bass-music",
+  "variation-over-bars",
+  "taking-away",
+  "short-breaks",
+  "voices-and-samples",
+  "how-many-layers",
+  "repetition-and-expectation",
+  "one-palette"
+ ],
+ "terms": [
+  "lo-fi",
+  "lofi",
+  "hip-hop",
+  "hip hop",
+  "boom bap",
+  "chill beat",
+  "beat tape",
+  "sample based",
+  "study music"
+ ]
+}

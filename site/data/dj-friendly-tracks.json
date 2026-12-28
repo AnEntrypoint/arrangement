@@ -1,0 +1,472 @@
+{
+ "slug": "dj-friendly-tracks",
+ "title": "Tracks a DJ can use",
+ "section": "live",
+ "summary": "How to lay out a whole track so that a DJ can get in, let its best moment play untouched, and get out again. It needs plain stretches of beat in the right places, and clear marks where parts change.",
+ "choose": "For any club or festival track that will be played between other tracks, also when you are the only one who plays it. Not needed for listening music, score, songs and most ambient. There, or for streaming, make a short version without the plain ends and keep the long one for DJs. How to write the opening itself is on intro-for-the-dj, the ending on outros, the mix from the DJ side on mixing-by-phrase.",
+ "why": "In a mix two tracks sound at once. Two full main sections on top of each other are a mess, and a drum roll or drop (where full kick and bass land) is lost under the outgoing track. A plain stretch gives time to match the beats and take the other track away, so the build and drop are heard as made. The delay also makes the peak feel earned.",
+ "layouts": [
+  {
+   "name": "Seven and a half minutes with places to mix",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: raw kick and bass first and percussion slowly after it, two places to come in, a small tension and release before the real break, hats leaving before kick and bass at the end, and a rhythmic tune that outlasts the drums. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Kick",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16. Kick alone, at most a quiet noise or drone. First place to come in."
+    },
+    {
+     "name": "Kick and bass",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32. Plain bass on the root (the key note). No fills, no tune."
+    },
+    {
+     "name": "Percussion grows",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Rolling hats at bar 33, open hats at bar 49, one small sound of interest. Second place to come in."
+    },
+    {
+     "name": "Small tension",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 65 to 72. Filter rises, kick out in the last 2 beats."
+    },
+    {
+     "name": "Groove",
+     "bars": 24,
+     "energy": 6,
+     "does": "Bars 73 to 96. Full beat without the main tune. By now the other track is gone."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. Rhythmic arpeggio (chord notes played one after another) leads in, hook is shown, build."
+    },
+    {
+     "name": "Main part",
+     "bars": 56,
+     "energy": 8,
+     "does": "Bars 121 to 176. Heard as designed."
+    },
+    {
+     "name": "Second break and build",
+     "bars": 24,
+     "energy": 3,
+     "does": "Bars 177 to 200. The arpeggio leads in again."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 201 to 240. Everything. The tune stops at bar 240."
+    },
+    {
+     "name": "Hats out",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 241 to 256. Kick and bass only. Main place to mix out."
+    },
+    {
+     "name": "Arpeggio alone",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 257 to 264. Drums stop, the arpeggio runs on and can be looped or faded. For a listener it is a real ending."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      1,
+      3,
+      1,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      2,
+      2,
+      2,
+      3,
+      0,
+      3,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      1,
+      3,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Main tune",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      2,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Rhythmic arpeggio",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      1,
+      3,
+      2,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DJ copy of a short track",
+   "tempo": 128,
+   "basis": "estimate",
+   "text": "A short track of 96 bars (3 minutes) gets plain ends. Taught: a stretch of plain kick before the part to be heard, and the same at the end. The rest is ours.",
+   "sections": [
+    {
+     "name": "Added kick",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16, 30 s. The track's own kick, alone."
+    },
+    {
+     "name": "Added kick and hats",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32. Closed hats and one percussion loop from the track."
+    },
+    {
+     "name": "Original opening",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 33 to 40. As it was."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 7,
+     "does": "Bars 41 to 72."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 73 to 96."
+    },
+    {
+     "name": "Drop",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bars 97 to 128. The original ended here."
+    },
+    {
+     "name": "Added exit",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 129 to 144. Tune and open hats out, kick and bass stay."
+    },
+    {
+     "name": "Added kick",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bars 145 to 152. Kick alone, last hit on beat 1 of bar 153."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      2,
+      3,
+      1,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      0,
+      2,
+      1,
+      3,
+      1,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Tune",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      3,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a track laid out from first groove to final part, on one fixed tempo, and a list of the moments that an audience must hear whole. Mostly these are one build and one or two drops.",
+  "Put a stretch of plain main beat before each of these moments, 16 bars or more. A silent gap and a drop with nothing to match to can hardly be mixed in.",
+  "Open with 16 bars of kick alone, then 16 bars of kick and plain bass. Take tune, fills and big effects out of these 32 bars.",
+  "Let percussion in slowly from bar 33: rolling hats first, open hats 16 bars later. This is the second entry point, with some interest.",
+  "Put 8 bars of small tension and release about bar 65, then more groove, then the real break. Going from section to section at once is too quick.",
+  "After the final part reverse the order: tune out, then open hats, then all hats. Kick and bass run on for 16 bars.",
+  "End with 8 bars of a rhythmic tune or arpeggio known from the track, not with empty bars.",
+  "Start the first kick exactly at the start of the file and check that the last bar still sits on the grid.",
+  "Test: place the track over the last 64 bars of another one, bar 1 on the first bar of a phrase. Does the drum roll play alone?",
+  "Mark the points: first kick, bass in, hats in, break, drop, halfway, hats out. If you find no clear place for a mark, the sections are too alike, see contrast."
+ ],
+ "settings": [
+  {
+   "name": "Plain beat at the front",
+   "sweet": "32 bars (54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "no time to match and fade",
+   "above": "a listener skips it",
+   "moves": "short if you know that DJs will loop it, longer in techno",
+   "basis": "estimate"
+  },
+  {
+   "name": "What plays in it",
+   "sweet": "kick alone, or kick and plain bass",
+   "range": "kick alone to kick, bass and light percussion",
+   "below": "silence or a drone can't be matched",
+   "above": "two basses or two full grooves collide",
+   "moves": "kick alone is cleaner, kick and bass is more music",
+   "basis": "several"
+  },
+  {
+   "name": "Places to come in before the main part",
+   "sweet": "2, one raw and one with percussion",
+   "range": "1 to 4",
+   "below": "the DJ has no choice",
+   "above": "the track doesn't get going",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Gap between entries of kick, bass and percussion",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "it is a main section at once",
+   "above": "opening drags",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main beat before a moment that must be heard",
+   "sweet": "at least 16 bars",
+   "range": "8 to 96 bars",
+   "below": "it plays under the other track",
+   "above": "the moment comes late",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick and bass without hats at the end",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 48 bars",
+   "below": "the exit is rushed unless looped",
+   "above": "reads as an unfinished track",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rhythmic tune after the last kick",
+   "sweet": "8 bars, loopable",
+   "range": "0 to 16 bars",
+   "below": "ends in bare beats, weak for a listener",
+   "above": "floor loses its beat",
+   "moves": "0 in tool-like techno",
+   "basis": "estimate"
+  },
+  {
+   "name": "Marks per track",
+   "sweet": "5 or 6",
+   "range": "3 to 10",
+   "below": "you scroll and search on stage",
+   "above": "too many to read",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "6:30 to 8:00 at 142",
+   "range": "4 to 10 minutes",
+   "below": "no plain ends left",
+   "above": "most sets leave it early",
+   "moves": "shorter in glitch hop and bass music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo",
+   "sweet": "one value from start to end",
+   "range": "a ramp inside a break without beat",
+   "below": "no fault",
+   "above": "beat matching breaks",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Laid over the end of another track, the opening adds beat and never tune against tune.",
+  "Every big moment has 16 bars of steady beat before it, and nothing of the outgoing track needs to remain under it.",
+  "Muted down to kick and bass, the last stretch loops without giving itself away.",
+  "A listener who hears it alone accepts the ending as an ending."
+ ],
+ "faults": [
+  {
+   "hear": "In a mix it sounds as if two main parts run together",
+   "cause": "kick, bass, percussion and tune all enter in the first bars",
+   "fix": "spread the entries over 32 bars or more"
+  },
+  {
+   "hear": "Nobody hears your drum roll",
+   "cause": "it lies in the first 32 bars, under the outgoing track",
+   "fix": "move it behind a long raw stretch"
+  },
+  {
+   "hear": "The best drop can't be mixed in",
+   "cause": "there is only atmosphere before it",
+   "fix": "put 16 bars of main beat before the build"
+  },
+  {
+   "hear": "Long opening bores at home",
+   "cause": "plain beat with no development",
+   "fix": "one new small sound every 8 bars, or a separate short version"
+  },
+  {
+   "hear": "The end just stops",
+   "cause": "bare bars, then nothing",
+   "fix": "let one rhythmic tune run 8 bars past the drums"
+  },
+  {
+   "hear": "A loop of the ending gives itself away",
+   "cause": "a tune or fill repeats in it",
+   "fix": "keep 8 bars of only kick and bass"
+  },
+  {
+   "hear": "Beat drifts against another track",
+   "cause": "file starts with a gap, or the tempo is not a clean value",
+   "fix": "cut to the first hit, write the true tempo in the name"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Lean opening",
+   "change": "8 to 16 bars of beat, since many DJs loop the start until they are ready. Wins on short tracks and for DJs you know. The slow start is still what dance music is expected to sound like."
+  },
+  {
+   "name": "Filtered kick and bass",
+   "change": "If you want bass from bar 1, take the lows out with a high-pass filter and bring them back at bar 17. The DJ can then lay it over another low end."
+  },
+  {
+   "name": "Hats before the beat gets full",
+   "change": "Start with rolling hats and keep open hats back for 16 bars. A DJ can swap the hats of two tracks at that point."
+  },
+  {
+   "name": "Stretches left bare on purpose",
+   "change": "Kick, bass and little percussion for 16 bars in the middle. In a set this is the place to lay a percussion loop or a live instrument on top."
+  },
+  {
+   "name": "Leaving early",
+   "change": "Put a small break and a kick and bass stretch about halfway (bar 130 to 140 of 264). A DJ whose floor is not taken can leave after 4 minutes and not after 7."
+  }
+ ],
+ "notes": [
+  "Think of the place before the colour: dark indoor rooms suit darker, lower tones, open-air festivals brighter ones.",
+  "On a loud stage even matching beats by headphone is hard. Clear kick and bass without busy top helps.",
+  "Keep the loudness near that of other tracks in the style if other DJs will play it. For your own set see energy-of-a-set.",
+  "The arpeggio that led into the breakdown is the best candidate for the ending, because it recalls something known.",
+  "A layout that serves DJs can serve you too: plain stretches are easy to cut into loops, see live-set-from-loops."
+ ],
+ "related": [
+  "intro-for-the-dj",
+  "outros",
+  "mixing-by-phrase",
+  "energy-of-a-set",
+  "track-form",
+  "first-groove",
+  "live-set-from-loops",
+  "phrase-ends"
+ ],
+ "terms": [
+  "DJ intro",
+  "DJ outro",
+  "mix in",
+  "mix out",
+  "entry point",
+  "cue point",
+  "extended version",
+  "plain beat"
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "slug": "density-and-note-length",
+ "title": "Density and note length",
+ "section": "motion",
+ "summary": "How many notes sound in a bar and how long each one lasts. Together they are the quickest energy control there is, and need no new part and no extra volume.",
+ "choose": "Use it when a section should rise or calm down while the sounds stay the same, when a straight row of sixteenths has no groove, or when parts are in each other's way. Leave the density alone where a steady stream is the point: a rolling bass, a hypnotic hat, or a filter show that needs every step filled. If the mix is crowded although each part is thin, there are too many parts, see how-many-layers.",
+ "why": "More starts and shorter notes at the same tempo are heard as faster. Fewer and longer ones are heard as slower and larger. Gaps let the ear measure time against the kick, and give echo and moving tone room to be heard.",
+ "layouts": [
+  {
+   "name": "One part, five densities",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Percentages are the share of sixteenths that start a note, so 4 of 16 is 25 percent. That a dense form suits the drop and three hits in a bar with much echo the background is taught. Order and lengths are ours.",
+   "sections": [
+    {
+     "name": "Background figure",
+     "bars": 8,
+     "energy": 3,
+     "does": "3 hits in a bar, long echo. About 20 percent."
+    },
+    {
+     "name": "Line with gaps",
+     "bars": 16,
+     "energy": 5,
+     "does": "4 or 5 hits in a bar, one of them long. About 30 percent."
+    },
+    {
+     "name": "Riff",
+     "bars": 16,
+     "energy": 7,
+     "does": "8 hits, two or three lengthened. 50 percent."
+    },
+    {
+     "name": "Hold back",
+     "bars": 4,
+     "energy": 4,
+     "does": "Only long notes, 1 or 2 in a bar. The echo comes forward."
+    },
+    {
+     "name": "Drive",
+     "bars": 16,
+     "energy": 9,
+     "does": "12 to 16 short hits, level dips between them, echo pulled down."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      2,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Note starts",
+     "on": [
+      1,
+      1,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Note length",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Echo and reverb",
+     "on": [
+      3,
+      2,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A pulse that grows into a held lead",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: raise only the sustain (the level a note holds while the key is down) over a few bars, and short pulses become a held lead. The steps in bars are ours.",
+   "sections": [
+    {
+     "name": "Pulses",
+     "bars": 4,
+     "energy": 4,
+     "does": "Sixteenth pulses, sustain at zero."
+    },
+    {
+     "name": "Opening",
+     "bars": 4,
+     "energy": 6,
+     "does": "Sustain rises to about half. The notes begin to touch."
+    },
+    {
+     "name": "Held",
+     "bars": 8,
+     "energy": 8,
+     "does": "Sustain full. The rhythm is only a dip in the level."
+    },
+    {
+     "name": "Cut back",
+     "bars": 2,
+     "energy": 5,
+     "does": "Pulses again, as a turn into the next section."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead rhythm",
+     "on": [
+      3,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Lead held tone",
+     "on": [
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Start full: put a note on every sixteenth (or eighth) for 2 bars, on one pitch or with the final notes. At this stage you hear all modulation. The rhythm comes last.",
+  "Loop it with kick and bass, never alone.",
+  "Mute about half of the notes. Begin with those that land on a kick or on another part. Mute, do not delete: the muted ones are your next variation.",
+  "If you mute at random, listen for two or three passes, then bring all notes back before the next try. Otherwise the mutes add up until nothing is left.",
+  "Make two or three of the remaining notes longer, about 2 to 4 sixteenths, and leave the rest short. Decide the length against the kick first, for example a quarter or half a bar, then fit the filter or envelope movement to the same length.",
+  "Make at least one gap of 3 or 4 sixteenths, so an echo can answer.",
+  "For the next section change one thing by a clear step: about double or half the notes, or mostly short to mostly long.",
+  "Set the echo against the density: more feedback and mix as notes go away, less as they come back.",
+  "Print a good random pass and keep it."
+ ],
+ "settings": [
+  {
+   "name": "Filled steps, random line on sixteenths",
+   "sweet": "25 to 30 percent (4 or 5 in a bar)",
+   "range": "5 to 60 percent",
+   "below": "only accents",
+   "above": "busy, near a constant buzz",
+   "moves": "20 percent and less for a background, more in a drop",
+   "basis": "several"
+  },
+  {
+   "name": "Filled steps, random line on eighths",
+   "sweet": "40 to 50 percent (3 or 4 in a bar)",
+   "range": "20 to 75 percent",
+   "below": "the line falls apart",
+   "above": "straight and square",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes left after thinning a straight line",
+   "sweet": "about half",
+   "range": "a quarter to three quarters",
+   "below": "a different part",
+   "above": "no groove gained",
+   "moves": "move the grid lines where a phrase needs it",
+   "basis": "several"
+  },
+  {
+   "name": "Longest gap in a riff",
+   "sweet": "3 or 4 sixteenths",
+   "range": "2 sixteenths to 3 bars",
+   "below": "parts still collide and no echo is heard",
+   "above": "the riff becomes single events",
+   "moves": "longer in slow styles",
+   "basis": "once"
+  },
+  {
+   "name": "Pulses made longer in a row of 8",
+   "sweet": "2 or 3",
+   "range": "1 to 4",
+   "below": "machine gun",
+   "above": "the short ones become the exception",
+   "moves": "one 1/32 double may close the bar",
+   "basis": "once"
+  },
+  {
+   "name": "Rare accents",
+   "sweet": "5 percent of the sixteenths, about 1 in a bar",
+   "range": "2 to 10 percent",
+   "below": "missed",
+   "above": "no longer rare",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass notes when other parts swing",
+   "sweet": "about 5 in the pattern",
+   "range": "3 to 8",
+   "below": "the floor is gone",
+   "above": "a click on every sixteenth, against which swing sounds wrong",
+   "moves": "three bass notes between the kicks is the choice for a straight drive",
+   "basis": "once"
+  },
+  {
+   "name": "Step in density between sections",
+   "sweet": "double or half",
+   "range": "1.3 to 4 times",
+   "below": "not heard as a change of energy",
+   "above": "another track",
+   "moves": "smaller inside a section",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for pulses to grow into a held note",
+   "sweet": "4 to 8 bars (7 to 14 s at 140)",
+   "range": "1 to 16 bars",
+   "below": "a switch",
+   "above": "the rise is not noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest level between hits of a pulsed line",
+   "sweet": "10 to 30 percent of full",
+   "range": "0 to 60 percent",
+   "below": "separate notes instead of one line",
+   "above": "the pulse is lost",
+   "moves": "up for flowing, down for percussive",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The part is felt as faster or slower though tempo and level have not moved.",
+  "With the part muted, kick and bass have clear gaps where it was, and its hits are not all on theirs.",
+  "You can hear the end of an echo at least once in 2 bars.",
+  "No two adjacent notes need to be pulled down in volume to make the rhythm clear."
+ ],
+ "faults": [
+  {
+   "hear": "Good sound, dull riff",
+   "cause": "Every sixteenth filled with equal length",
+   "fix": "Mute about half, lengthen two or three."
+  },
+  {
+   "hear": "Line has all kinds of loudness and still no groove",
+   "cause": "Random level on every step",
+   "fix": "Make each step on or off. Then add two levels at most, accent and ghost."
+  },
+  {
+   "hear": "Swung or triplet part sounds muddy",
+   "cause": "The bass puts a click on every sixteenth",
+   "fix": "Thin the bass to about five notes, or give every part the same swing."
+  },
+  {
+   "hear": "Drop feels no bigger than the groove before it",
+   "cause": "Same density, only louder",
+   "fix": "Shorten notes and double the starts in the drop, or thin the 8 to 16 bars before it."
+  },
+  {
+   "hear": "Several random voices turn to mud",
+   "cause": "Each has a fair density, together they are a carpet",
+   "fix": "Lower the chance of each voice as voices are added, until one or two speak on a step. Spread them over octaves."
+  },
+  {
+   "hear": "Squelches or talking sounds are not understood",
+   "cause": "Too many and too short",
+   "fix": "Fewer and longer notes, so the movement has time."
+  },
+  {
+   "hear": "Clicks at the cuts",
+   "cause": "Slices end at full level",
+   "fix": "A short fade-out at the end of each slice."
+  }
+ ],
+ "variants": [
+  {
+   "name": "Length instead of level",
+   "change": "On constant sixteenths move only the decay, for hats and bass alike. Decays in the order open, closed, closed, open make a bass breathe while its level stays equal. Random velocity can switch notes between short pluck and full sixteenth. Wins where the stream must not stop."
+  },
+  {
+   "name": "Draw gate lengths",
+   "change": "A one-bar row of 16 lengths, some long, some short, some half, on a held or smeared sound. Length carries the rhythm, not on and off. Begin with 16 or 32 equal ones and alter a few."
+  },
+  {
+   "name": "Chance as thinning",
+   "change": "A probability on each step, so that no bar is alike. The useful zone between silence and buzz is small, so turn slowly. Freeze a good pass. Wins for noise, drops and squelch textures."
+  },
+  {
+   "name": "A part that rewrites itself",
+   "change": "Gates and velocities new on each bar, pitch fixed or kept inside a held chord. Density is the only control you need. Record several minutes and keep the best bars."
+  },
+  {
+   "name": "Cut and sort by length",
+   "change": "Slice a loop at its attacks. Replace most long slices with short ones and it seems to speed up. Only long ones calm it down."
+  },
+  {
+   "name": "One knob from plucks to cloud",
+   "change": "On a granular sound (one made of many tiny slices) let one control raise slice length and count together. It goes from single plucks to a pad with no break, over a section if you like. Works on phrases as well."
+  },
+  {
+   "name": "One knob from few hats to a roll",
+   "change": "A sixteenth clock passes only while a narrow pulse is open. A faster pulse lets more hits through. Use a 1/32 clock for rolls. Restart it each bar to bring it back to the beat."
+  },
+  {
+   "name": "Phrase, silence, phrase",
+   "change": "One short phrase, some bars of echo, nearly the same phrase again. For a moving lead this beats filling the bar. Or one or two gliding stabs on odd positions in several bars, while the running acid line is saved for transitions."
+  },
+  {
+   "name": "Running notes around a melody",
+   "change": "Two fast root notes before every melody note for the form after the drop. See two-versions-of-a-part."
+  }
+ ],
+ "notes": [
+  "Work on density before loudness. More notes and faster steps raise tension, fewer and slower calm it.",
+  "In dub the missing notes make the groove as much as the slides do.",
+  "Print an arpeggio to notes, check that it sounds the same, then mute some and lengthen every second or third note of one pitch. An untouched arpeggiator sounds mechanical.",
+  "A held note whose tone steps on the clock is heard as melody: calm on quarters, a riff on sixteenths. Let the volume follow the same clock.",
+  "For a background lead write for the tail: echo mix above half, feedback until the repeats just reach the next phrase, and gaps left on purpose. For a front lead the note is louder than its tail. See space-and-tails.",
+  "Bright metallic sounds are often more use as short sixteenth hits than held.",
+  "A pulse dip that is made shallower calms a gated lead for a quiet section without changing a note.",
+  "In sound recordings, one long found moment may stay whole. Cut the rest short and let the gaps make a rhythm.",
+  "Off-grid rolls such as three hits in a space or five in two beats need a thin bass. See triplets-and-other-metres."
+ ],
+ "related": [
+  "variation-over-bars",
+  "two-versions-of-a-part",
+  "space-and-tails",
+  "interlocking-parts",
+  "how-many-layers",
+  "energy-curve",
+  "percussion-over-a-track",
+  "triplets-and-other-metres"
+ ],
+ "terms": [
+  "density",
+  "note length",
+  "gate length",
+  "gaps",
+  "sparse",
+  "busy",
+  "thin out",
+  "mute notes",
+  "sixteenths",
+  "probability",
+  "energy without volume",
+  "machine gun",
+  "decay",
+  "rests"
+ ]
+}

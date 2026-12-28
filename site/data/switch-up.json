@@ -1,0 +1,518 @@
+{
+ "slug": "switch-up",
+ "title": "Switch-up and B section",
+ "section": "sections",
+ "summary": "A section in which the track turns: other notes, another groove, or a guest style, usually past the middle. It needs a way in, a way out, and something that stays.",
+ "choose": "Take it when both halves share one mood and a listener could guess the rest after three minutes. Leave it out in short tracks, in very hypnotic ones, and in the last push, where there is no time to return (see final-section). If only a part should grow, two-versions-of-a-part is enough. For triplets see triplets-and-other-metres.",
+ "why": "After several minutes even good material is used up. A turn clears the ear, and the main part sounds new when it comes back. What stays the same tells the listener that it is still one track.",
+ "layouts": [
+  {
+   "name": "Where the turn goes in a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: main material, a stretch in the middle that moves into something else, back to the main material, winding down. A new sequence takes the place of the melody instead of lying on top. Bar counts are ours, on the same 272 bars as leads-over-a-track: the turn takes the last 16 bars of its main part.",
+   "sections": [
+    {
+     "name": "Intro and kick",
+     "bars": 32,
+     "energy": 3,
+     "does": "As on intro-for-the-dj."
+    },
+    {
+     "name": "Grooves",
+     "bars": 64,
+     "energy": 6,
+     "does": "Bars 33 to 96."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128."
+    },
+    {
+     "name": "Main part, melodic",
+     "bars": 24,
+     "energy": 8,
+     "does": "Bars 129 to 152."
+    },
+    {
+     "name": "Switch-up",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 153 to 168. Melody out, rhythmic sequence in. Same kick, bass and level. Open hats in place of closed ones."
+    },
+    {
+     "name": "Main break and build",
+     "bars": 40,
+     "energy": 4,
+     "does": "Bars 169 to 208. The turn is digested, the tune comes back."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Main material again, the new sequence only as an answer."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 272."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Main melody",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "New sequence",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      2,
+      1,
+      3,
+      3,
+      3,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Guest style as an episode",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught, in this order: a roll made from the first cut of the coming drop, the drop in the other style, a deep bend that turns the bass into clicks, drums on those clicks, percussion back into the straight groove. Bar counts are ours. The guest part can be felt at half speed at the same tempo.",
+   "sections": [
+    {
+     "name": "Straight groove",
+     "bars": 16,
+     "energy": 8,
+     "does": "Exact and clean."
+    },
+    {
+     "name": "Guest break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Beat out. Hints of the other style."
+    },
+    {
+     "name": "Roll in",
+     "bars": 2,
+     "energy": 6,
+     "does": "First chop of the drop repeated faster and faster, rising in pitch and level, ends exactly on the drop."
+    },
+    {
+     "name": "Guest drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Tuned bass in long phrases, voice cuts in the gaps, own rough kick and snare."
+    },
+    {
+     "name": "Dive",
+     "bars": 2,
+     "energy": 5,
+     "does": "Bass bends down as far as it goes, its tone fades, separate clicks remain."
+    },
+    {
+     "name": "Rhythm shows",
+     "bars": 2,
+     "energy": 5,
+     "does": "The clicks come round a second time. Hand drums hit on exactly those places."
+    },
+    {
+     "name": "Drums lead back",
+     "bars": 8,
+     "energy": 6,
+     "does": "Percussion alone, straight kick returns in the last 4 bars."
+    },
+    {
+     "name": "Straight groove",
+     "bars": 16,
+     "energy": 9,
+     "does": "Clean again, one more part than before."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Straight kick and bass",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Guest bass",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Guest drums",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Hand drums",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "New bass groove without a break",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: keep the offbeat notes, add the missing sixteenths (four per beat) from very soft to full, and point to the change with a lead chopped on the beat. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Offbeat bass",
+     "bars": 8,
+     "energy": 5,
+     "does": "One bass note between the kicks."
+    },
+    {
+     "name": "Sixteenths creep in",
+     "bars": 4,
+     "energy": 6,
+     "does": "Missing notes added, velocity (how hard a note is played) from about 10 to 100 of 127."
+    },
+    {
+     "name": "Lead chopped",
+     "bars": 3,
+     "energy": 7,
+     "does": "Printed lead with opening high-pass, one beat of it repeated."
+    },
+    {
+     "name": "Let go",
+     "bars": 1,
+     "energy": 7,
+     "does": "The last piece plays to its end."
+    },
+    {
+     "name": "Rolling bass",
+     "bars": 16,
+     "energy": 8,
+     "does": "Full groove. The lead rests for 8 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Offbeat notes",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Added sixteenths",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Chopped lead",
+     "on": [
+      0,
+      1,
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a finished main part. Write the turn on another day. After hours in one track every idea comes out like the rest.",
+  "Write down what the main part is: tuneful or rhythmic, dense or open, straight or broken, clean or rough. Choose two of these to turn over and keep the others.",
+  "Cheap first try: same synths, other notes or a lower position, some notes muted until short hits remain, sounds taking turns instead of lying over each other. 16 bars.",
+  "Place it past the middle, with room for at least 32 bars of main material after it.",
+  "Build the way in from the new part itself: its first cut as a roll over 1 or 2 bars, or 4 bars in which its rhythm already shows.",
+  "Put a new kick and bass pattern after a break and build, not in the open groove. If there is no break, change it inside the notes over 4 to 8 bars.",
+  "Build the way out before you polish the middle: something that belongs to both worlds, mostly percussion, for 4 to 8 bars.",
+  "Bring the main material back with one change and listen from 16 bars before the turn to 16 bars after it."
+ ],
+ "settings": [
+  {
+   "name": "Length",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 48 bars",
+   "below": "heard as a fill",
+   "above": "a second track begins",
+   "moves": "32 for a guest style with its own drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place",
+   "sweet": "55 to 65% of the track",
+   "range": "40 to 80%",
+   "below": "main part not yet known",
+   "above": "no time to return",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Traits turned over",
+   "sweet": "2 of 4 (step 2)",
+   "range": "1 to 3",
+   "below": "passes unnoticed",
+   "above": "nothing holds the track together",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Turns of this size in one track",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "one mood to the end, fine in hypnotic tracks",
+   "above": "a medley",
+   "moves": "a second small one before the end can work",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main material after it",
+   "sweet": "32 to 56 bars (54 to 95 s at 142)",
+   "range": "16 to 96 bars",
+   "below": "the turn seems a mistake",
+   "above": "turn is forgotten",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Roll into a guest drop",
+   "sweet": "2 bars (3.4 s at 142)",
+   "range": "1 beat to 4 bars",
+   "below": "a jump",
+   "above": "a build of its own",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Growth of new bass notes in the open",
+   "sweet": "4 to 8 bars, velocity from very soft to full",
+   "range": "2 to 16 bars",
+   "below": "sudden and wrong",
+   "above": "weak low end for long",
+   "moves": "no growth needed after a break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bend down that uncovers the rhythm",
+   "sweet": "as far as it goes, up to 75 semitones",
+   "range": "36 to 75 semitones",
+   "below": "still a tone, no clicks",
+   "above": "clicks lie too far apart",
+   "moves": "needs a detuned chord or two voices",
+   "basis": "once"
+  },
+  {
+   "name": "Passes before drums join the uncovered rhythm",
+   "sweet": "1, drums on the second",
+   "range": "1 to 3",
+   "below": "rhythm not understood",
+   "above": "flow stops",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Smallest change that marks a part",
+   "sweet": "open hats instead of closed on every fourth sixteenth",
+   "range": "one hat to the whole kit",
+   "below": "border passes unheard",
+   "above": "heard as a new groove",
+   "moves": "see percussion-over-a-track",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "The first beat of the turn surprises, the bars before and after it do not.",
+  "When the main part returns it feels fresh.",
+  "You can name what stayed: key, kick, one sound or tempo.",
+  "Cut the turn out and the track feels shorter than it is long."
+ ],
+ "faults": [
+  {
+   "hear": "Sounds like two tracks",
+   "cause": "no prepared way in and out",
+   "fix": "make a roll from the new part and a percussion bridge back"
+  },
+  {
+   "hear": "New bass pattern feels wrong",
+   "cause": "it changes in the middle of a running groove",
+   "fix": "put it after a break and build, or let the notes grow in"
+  },
+  {
+   "hear": "Groove change goes unnoticed",
+   "cause": "only the bass tells it",
+   "fix": "underline it with a second part, for example a chopped lead"
+  },
+  {
+   "hear": "The turn sounds like the main part",
+   "cause": "written on the same day with the same sounds",
+   "fix": "leave it for a day, then start from another instrument"
+  },
+  {
+   "hear": "Guest part sounds tame",
+   "cause": "it runs through the clean main drum group",
+   "fix": "route its drums and bass to a group of their own"
+  },
+  {
+   "hear": "Cheap effect",
+   "cause": "only the speed changes (half, double, triplets after a break)",
+   "fix": "change what the parts do, or slip in and out of the other feel unannounced while the melody keeps its notes"
+  },
+  {
+   "hear": "Main section is overfull",
+   "cause": "the new sequence was laid on top",
+   "fix": "play it after the melody, in its place"
+  }
+ ],
+ "variants": [
+  {
+   "name": "B from the hook",
+   "change": "Same sounds on another chord movement or lower, with rests. Dense A against open B. Works as a transition too, since nothing foreign comes in. Two grooving sounds without a strong tune are better as B than as the main hook."
+  },
+  {
+   "name": "Straight cut to rhythm",
+   "change": "Melody for 16 bars, rhythmic sequence for 16 bars at the same energy. The quickest one, and enough in many club tracks."
+  },
+  {
+   "name": "Voice that becomes a rhythm",
+   "change": "In the silence after a build a chant ends on a held vowel. A gate (level chopped in rhythm) opens on it slowly and gives the rhythm of the next part. Worked layout on triplets-and-other-metres."
+  },
+  {
+   "name": "Develop the drone instead",
+   "change": "Hold one groove, take many parts out for the next section and let the rest change slowly. Slower to make than a tempo trick, and it tells more."
+  },
+  {
+   "name": "Mood breaker",
+   "change": "After a long soft opening a hard broken beat. Save the soft tune and bring it back later."
+  },
+  {
+   "name": "Change where time is loose",
+   "change": "After a stretch in which the pulses slow down and scatter nobody is counting. Any new groove can start there."
+  }
+ ],
+ "notes": [
+  "Changing how clean the sound is marks a section more strongly than another tune does. More on contrast.",
+  "A key change in the bass shifts the momentum. Try other means first, see key-and-root-over-a-track.",
+  "A gap between two finished sections is a good place for the turn: fill it with a stronger sound that has a real chord movement, and let it run into the next build. A preset can hold the place until the final sound exists.",
+  "A detuned chord hides a rhythm. Its slow beating becomes countable hits when it is bent far down, so the way out can be made from the sound itself.",
+  "A track with a good main part and no turn in the middle is not finished, however full it is."
+ ],
+ "related": [
+  "contrast",
+  "second-half",
+  "two-versions-of-a-part",
+  "triplets-and-other-metres",
+  "announcing-a-change",
+  "bass-line-development",
+  "breakdowns",
+  "percussion-over-a-track"
+ ],
+ "terms": [
+  "switch-up",
+  "B section",
+  "turn",
+  "guest style",
+  "style change",
+  "groove change",
+  "middle part",
+  "bridge"
+ ]
+}

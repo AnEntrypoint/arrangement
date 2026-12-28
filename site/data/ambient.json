@@ -1,0 +1,505 @@
+{
+ "slug": "ambient",
+ "title": "Ambient",
+ "section": "styles",
+ "summary": "Music with no beat, or almost none, in which a few long sounds change slowly. Form comes from fades, harmony, density and register instead of drums.",
+ "choose": "Take this for a beatless piece, a bed under something else, or a long rest. For the calm middle of a dance track read the page on breakdowns, because there the way back to the beat matters most. For slow music with a bass groove take psydub-and-psybient.",
+ "why": "Without a beat the listener has no counting to do, so attention moves to colour, distance and harmony. Slow change is noticed after it has happened. A steady small amount of chance keeps the ear from finding the loop, and rest between sounds lets each tail be heard.",
+ "layouts": [
+  {
+   "name": "Beatless piece of eight minutes",
+   "tempo": 60,
+   "basis": "estimate",
+   "text": "Counted at 60 so that a bar lasts 4 seconds. Taught: no drums by decision, real chords in the pad, few pings with long echoes, chance in the notes, noise as a bed, an open middle. Order and bars are ours.",
+   "sections": [
+    {
+     "name": "Bed",
+     "bars": 16,
+     "energy": 1,
+     "does": "Quiet hiss, water or motor noise with reverb. One low root note fades in over 8 bars."
+    },
+    {
+     "name": "First chords",
+     "bars": 24,
+     "energy": 3,
+     "does": "Pad with full chords. The first chord lasts 8 bars, the next ones 4 each."
+    },
+    {
+     "name": "Pings",
+     "bars": 24,
+     "energy": 4,
+     "does": "Sparse bell or pluck notes, about half of them left to chance. One foreign sound on beat 1 of every second bar."
+    },
+    {
+     "name": "Opening",
+     "bars": 24,
+     "energy": 6,
+     "does": "Pad brighter and an octave wider, second voice from the same instrument, slower and higher. The fullest place."
+    },
+    {
+     "name": "Hollow",
+     "bars": 8,
+     "energy": 2,
+     "does": "Pad out. Only tails, noise and the low note."
+    },
+    {
+     "name": "Last chord",
+     "bars": 16,
+     "energy": 4,
+     "does": "The pad returns with another top note and stays on the last chord."
+    },
+    {
+     "name": "Leave",
+     "bars": 8,
+     "energy": 1,
+     "does": "The sounds go one at a time over 4 bars each, noise last."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Noise bed",
+     "on": [
+      2,
+      2,
+      1,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Low root note",
+     "on": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Chord pad",
+     "on": [
+      0,
+      3,
+      2,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Pings",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Second voice",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Foreign hits",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pluck as pulse, no drums",
+   "tempo": 70,
+   "basis": "estimate",
+   "text": "Taught: in beatless music a melodic sound with a clear attack carries the pulse. Bars ours. A bar lasts 3.4 seconds.",
+   "sections": [
+    {
+     "name": "Noise and pad",
+     "bars": 8,
+     "energy": 2,
+     "does": "Bed plus one chord."
+    },
+    {
+     "name": "Pad moves",
+     "bars": 16,
+     "energy": 3,
+     "does": "Four chords of 4 bars, not in scale order."
+    },
+    {
+     "name": "Pluck",
+     "bars": 24,
+     "energy": 5,
+     "does": "A plucked line of 2 bars, soft and repeated, with holes. Pad steps back."
+    },
+    {
+     "name": "Two plucks",
+     "bars": 24,
+     "energy": 6,
+     "does": "Copy of the line, reversed or an octave higher, slower clock. They answer each other."
+    },
+    {
+     "name": "Pluck alone",
+     "bars": 8,
+     "energy": 3,
+     "does": "No pad. The echo is the harmony."
+    },
+    {
+     "name": "Pad out",
+     "bars": 16,
+     "energy": 2,
+     "does": "Last chord held, filter closes over 12 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Noise bed",
+     "on": [
+      2,
+      2,
+      1,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Pad",
+     "on": [
+      2,
+      3,
+      2,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Pluck",
+     "on": [
+      0,
+      0,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Second pluck",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Low note",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One held note, music by chance",
+   "tempo": 60,
+   "basis": "estimate",
+   "text": "Taught: an hour can be made from one held note whose sound is changed only by random movement inside the instrument, with nothing drawn on the timeline. Here 16 minutes with a hand on 3 levels. Blocks of 60 bars are 4 minutes.",
+   "sections": [
+    {
+     "name": "Fade in",
+     "bars": 15,
+     "energy": 1,
+     "does": "One note, all random movement slow and shallow."
+    },
+    {
+     "name": "Slow web",
+     "bars": 60,
+     "energy": 3,
+     "does": "Two voices with their own clocks."
+    },
+    {
+     "name": "Denser",
+     "bars": 60,
+     "energy": 5,
+     "does": "Four voices. More movement in filter and octave."
+    },
+    {
+     "name": "Thinner",
+     "bars": 60,
+     "energy": 3,
+     "does": "Two voices leave over 8 bars each. Wider space."
+    },
+    {
+     "name": "Fade out",
+     "bars": 45,
+     "energy": 1,
+     "does": "Rate and depth go down, then the level."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Held note",
+     "on": [
+      2,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Voices from chance",
+     "on": [
+      1,
+      2,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Filter movement",
+     "on": [
+      1,
+      2,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Space",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Write the rule at the top: ambient, no kick, no beat, one hour for sounds. Without it a beat creeps in by habit.",
+  "Have ready: one scale, one pad with a separate filter movement for each voice, one sound with an attack (bell, pluck, hand pan), one noise recording of 1 minute or more, one long reverb, one long echo.",
+  "Write 3 or 4 chords of 3 or 4 notes each. Don't leave them in scale order and don't give all the same length: let the first last twice as long as the others, then stretch the row until a chord lasts 10 to 30 seconds. Let the last one hang.",
+  "Start the notes of a chord at different times, up to a bar apart. Set random movement and slow waves free, so that they don't restart with each note.",
+  "Add pings: play or generate a few notes of the scale, slow attack, long echo. Set the chance that a note sounds to about 50 percent. On beat 1 of every second bar put one foreign sound, another one each time.",
+  "Before you add a fifth layer, move something that is there: filter, distance, octave, amount of echo.",
+  "Lay out one arc on the clock: 1 minute of bed, about 5 minutes of slow gain in width and brightness with the fullest place at 55 to 70 percent, a hollow of about 30 seconds, one last return, 30 seconds of leaving.",
+  "Fade every entry over 4 to 8 bars. Record hand moves of 2 to 4 controls instead of drawing them.",
+  "Listen once from another room. Cut any place where you begin to wait, and any place where you count."
+ ],
+ "settings": [
+  {
+   "name": "Beat",
+   "sweet": "none, decided before you start",
+   "range": "none to a soft pulse of one low hit a bar",
+   "below": "nothing, no beat is the lower end",
+   "above": "the piece drifts into slow dance music",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Counting tempo",
+   "sweet": "60 to 75",
+   "range": "40 to 100, or no grid",
+   "below": "edits by the clock are easier",
+   "above": "pings sound hurried",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "5 to 10 minutes",
+   "range": "2 to 60 minutes",
+   "below": "an intro without a track",
+   "above": "only as a background, or with more chance",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time per chord",
+   "sweet": "12 to 32 s (3 to 8 bars at 60)",
+   "range": "5 s to the whole piece",
+   "below": "sounds like a ballad",
+   "above": "a drone, which is fine if its colour moves",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "First chord against the others",
+   "sweet": "twice as long",
+   "range": "equal to four times",
+   "below": "all chords equal: mechanical",
+   "above": "the others sound like an ending",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Chance that a ping sounds",
+   "sweet": "50 to 60 percent",
+   "range": "20 to 80 percent",
+   "below": "single drops without relation",
+   "above": "tails cover each other",
+   "moves": "lower with longer echoes",
+   "basis": "once"
+  },
+  {
+   "name": "Foreign hit",
+   "sweet": "1 on the first beat of every second bar",
+   "range": "1 a bar to 1 in 8 bars",
+   "below": "forgotten",
+   "above": "becomes a beat",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Copies of one voice",
+   "sweet": "4 or 5 with slower clock and chance",
+   "range": "2 to 7",
+   "below": "2 copies are heard as two clear lines",
+   "above": "fog, and a heavy load on the computer",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Layers at once",
+   "sweet": "4: bed, low note, pad, one voice in front",
+   "range": "1 to 6",
+   "below": "needs strong inner movement",
+   "above": "nothing can be heard ringing out",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade of an entry",
+   "sweet": "4 to 8 bars (16 to 32 s at 60)",
+   "range": "1 to 32 bars",
+   "below": "a switch is heard",
+   "above": "nobody notices the entry, which can be wanted",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You cannot say where the bar starts, or it does not matter.",
+  "Skipping forward by a minute always shows another picture, listening through never shows a cut.",
+  "Each ping has died away, or nearly, before you want another one."
+ ],
+ "faults": [
+  {
+   "hear": "It feels like the intro of a track that never comes",
+   "cause": "a riser, a filter opening or a thin beat promises a drop",
+   "fix": "remove the promise, let the pad reach its widest point instead"
+  },
+  {
+   "hear": "It loops",
+   "cause": "short noise or note loops, movement restarts with each note",
+   "fix": "noise loop of 1 minute or more, free running movement, loops of different lengths, see odd-lengths"
+  },
+  {
+   "hear": "Cold and thin",
+   "cause": "single notes in the pad and clean digital silence",
+   "fix": "full chords and a quiet bed of hiss or nature"
+  },
+  {
+   "hear": "Busy fog",
+   "cause": "layer on layer",
+   "fix": "mute half, set play chance to 50 percent, use effects on what stays"
+  },
+  {
+   "hear": "Random notes, no sense",
+   "cause": "too much chance in time and pitch",
+   "fix": "favour the root, fewer notes in the scale, less random in the clock"
+  },
+  {
+   "hear": "The piece grew twice as long as planned",
+   "cause": "blocks of 32 or 64 bars taken over from dance tempo",
+   "fix": "half the tempo doubles the clock: a 7 minute plan becomes 14. Halve the bars"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Random lines from tuned instruments",
+   "change": "Sources tuned to one scale, such as hand pan, tongue drum or wooden flute, can't play a wrong note, so chance or loose playing may order them. A few free takes are enough. With a chromatic instrument play only notes of the scale."
+  },
+  {
+   "name": "Bed from one synth",
+   "change": "A random line in Phrygian with some notes left out, 32 steps, the root more likely than the rest, moving filter, and a reverb fed before the filter so that one sound gives two layers. Play four controls by hand and record. Written notes sound stiffer."
+  },
+  {
+   "name": "Expressive pad",
+   "change": "Each note has its own filter, vibrato and chorus. Hold a chord as a drone and it works like a slow sequence. Wins when the pad is the only part."
+  },
+  {
+   "name": "Random level picks the notes",
+   "change": "Random values pass through a scale and are held. Many notes with slow change are dense and calm, few with fast change are nervous."
+  },
+  {
+   "name": "Rhythm guest",
+   "change": "For an ambient place inside a dance set, let one low hit a bar enter in the last third. The way in is then ready for the next track."
+  }
+ ],
+ "notes": [
+  "The amount of chance in the clock is the main control of a self-playing voice. With too little it is a loop, with too much all sense of phrase is lost. Start low and raise it until the loop disappears.",
+  "A self-playing voice needs four things: a clock whose speed wanders, a pulse at the end of each round, a random value taken on the pulse, and a level curve tied to the same round.",
+  "To multiply a voice, copy it and change one thing in each copy: direction, speed, octave, place left to right, decay or chance. Don't write new sequences.",
+  "Set a time limit for one stubborn sound, for example 45 minutes, and then leave it out.",
+  "More on beds and drones on pads-and-atmospheres, on tails on space-and-tails, on slow moves on automation-over-sections."
+ ],
+ "related": [
+  "psydub-and-psybient",
+  "pads-and-atmospheres",
+  "random-to-phrases",
+  "space-and-tails",
+  "automation-over-sections",
+  "odd-lengths",
+  "density-and-note-length",
+  "taking-away"
+ ],
+ "terms": [
+  "ambient",
+  "drone",
+  "beatless",
+  "no drums",
+  "generative",
+  "soundscape",
+  "atmosphere",
+  "meditation",
+  "chance"
+ ]
+}

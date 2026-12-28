@@ -1,0 +1,529 @@
+{
+ "slug": "hinting-at-the-hook",
+ "title": "Hinting at the hook",
+ "section": "harmony",
+ "summary": "How to let small traces of the main sounds and phrases appear before their real entry, so that the ear knows them and still finds them new. Covers intro, breakdown, build and the last drop.",
+ "choose": "For any track whose main lead, voice or bass enters after the first minute. Leave it out when the shock of an unknown sound is the point of the drop, or when the hook already plays from the start, as in short songs. Then vary its density or tone instead, see two-versions-of-a-part.",
+ "why": "A sound heard faintly before is recognised at its entry, so it feels right at once and does not seem foreign. As the whole idea was never shown, there is still something to gain. If the full phrase is heard in the intro, its real entry has no interest left.",
+ "layouts": [
+  {
+   "name": "Where the traces go in a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: single hits in the intro, a lead that rises and goes again, a dark hint in the break, a filter opening over the build, a cut phrase in the build and the whole one after it. Bar counts are ours, same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Two or three single hits of the lead, far back, at bars 5, 9 and 13. A chant, everyday noise or another organic sound of the main part."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32: a pad made of the slowed lead. No recognisable note of the tune."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64: fills use two notes of the hook. One hit of the lead at bar 49."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96: from bar 81 to 88 the lead fades in quietly under another sound and goes again."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112: two or three notes of the tune, dark. Bars 113 to 120: a drum fill in the rhythm of the lead, then nothing."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128: no trace. Kick and flat bass, only the echo of the last hint."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168: the lead in full. Small pieces of the richest bass line, more and more often."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192: the lead bare with long echoes, plus two notes of its second version."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208: a cut of 1 bar of the lead repeats, filter opening. Bar 208 almost empty."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216: single notes of the lead only."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256: second version in full, with the moving bass in full."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "One hit of the lead, as in the intro."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead, trace",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Lead, whole",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      2,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Made from the lead: pad, tails",
+     "on": [
+      2,
+      2,
+      1,
+      1,
+      2,
+      0,
+      1,
+      2,
+      2,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Moving bass, trace",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Moving bass, whole",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A tune revealed in 16 bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: three notes, then four, then three again, then the whole line, over 16 bars. Equal quarters are ours. The listener half knows the end already, so the full line feels right.",
+   "sections": [
+    {
+     "name": "First three notes",
+     "bars": 4,
+     "energy": 4,
+     "does": "Notes 1 to 3 of the phrase, the rest silent or echo."
+    },
+    {
+     "name": "Four notes",
+     "bars": 4,
+     "energy": 5,
+     "does": "One note more. The ear guesses the rest."
+    },
+    {
+     "name": "Three again",
+     "bars": 4,
+     "energy": 4,
+     "does": "A step back. This makes the wish."
+    },
+    {
+     "name": "Whole line",
+     "bars": 4,
+     "energy": 7,
+     "does": "The complete phrase, same sound, a little brighter."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead",
+     "on": [
+      1,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Echo in the gaps",
+     "on": [
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chopped in the build, whole at the drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: loop a shortened slice in the build, play the whole phrase at the drop, or let the lead run under a filter that opens over the build. Here both are joined. Lengths are ours.",
+   "sections": [
+    {
+     "name": "Break ends",
+     "bars": 8,
+     "energy": 2,
+     "does": "Atmosphere falls away, so that it can't cover the entry."
+    },
+    {
+     "name": "Slice, dark",
+     "bars": 8,
+     "energy": 4,
+     "does": "The first bar of the lead repeats, muffled. Filter opens slowly."
+    },
+    {
+     "name": "Slice, short",
+     "bars": 4,
+     "energy": 6,
+     "does": "Only its first 2 beats repeat."
+    },
+    {
+     "name": "Slice, shorter",
+     "bars": 3,
+     "energy": 7,
+     "does": "1 beat, then half a beat. Filter nearly open."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 3,
+     "does": "Silence or one hit."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "The whole phrase, filter fully open."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the main part, with its lead, voice and richest bass line at full strength. Hints are taken from it, so make it first. If the idea comes while you are laying out the track, build a quick main part at an empty place of the timeline and return later.",
+  "Walk through the finished main part and stop wherever the colour suddenly changes. Take one element from each of those places. Voices and organic instruments serve best.",
+  "Copy the lead to a second channel. Switch off its delay and reverb, set full level, keep a filter that belongs to its character, and print it to audio.",
+  "Cut the hits apart and delete most. Put 1 to 3 of them into the intro at bar starts, for example bars 5, 9 and 13, with a strong low-pass (highs removed) and a large reverb, about 12 to 18 dB below the lead's later level.",
+  "Make pad and atmosphere from the same print: half speed, an octave down, long reverb, reversed. They fit the key at once and can fade into the very lead they were made from.",
+  "Fade the lead in quietly under another sound for 4 to 8 bars and take it out again before its idea is understood.",
+  "In the build repeat a slice of 1 bar, then 2 beats, then 1 beat, or run the whole lead under a filter that opens in a curve over 8 to 16 bars. Remove atmospheres first.",
+  "Leave 1 beat to 1 bar of near silence, then play the whole phrase: on the drop itself, or one pass of the groove later, so kick and bass land first.",
+  "Listen from bar 1. If you can sing the tune before its entry, take out half of the hints."
+ ],
+ "settings": [
+  {
+   "name": "Hits of the lead in the intro",
+   "sweet": "1 to 3 in 16 bars",
+   "range": "1 to 8",
+   "below": "the ear doesn't store it",
+   "above": "it is an entry, not a hint",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "First hint before the entry",
+   "sweet": "2 to 3.5 minutes (bar 5 to bar 129 at 142 is 3:30)",
+   "range": "8 bars to 5 minutes",
+   "below": "sounds like an early mistake",
+   "above": "forgotten, needs a reminder on the way",
+   "moves": "repeat it every 32 to 64 bars in long tracks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Level of a hint",
+   "sweet": "12 to 18 dB below the later lead",
+   "range": "6 to 24 dB below",
+   "below": "heard as the lead itself",
+   "above": "inaudible on a club system",
+   "moves": "louder when strongly filtered",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low-pass on a hint",
+   "sweet": "about 500 to 1000 Hz",
+   "range": "250 Hz to 3 kHz",
+   "below": "only a thud",
+   "above": "the full colour is given away",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the phrase shown before its entry",
+   "sweet": "a quarter to a half",
+   "range": "one note to three quarters",
+   "below": "nothing to recognise",
+   "above": "nothing left to reveal",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lead that comes and goes",
+   "sweet": "4 to 8 bars (6.8 to 13.5 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "taken for an effect",
+   "above": "it has entered",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lead under an opening filter",
+   "sweet": "the whole build, 8 to 16 bars",
+   "range": "4 to 32 bars",
+   "below": "a sweep, no recognition",
+   "above": "the wait is dull",
+   "moves": "steeper curve in the last 2 bars",
+   "basis": "once"
+  },
+  {
+   "name": "Reveal of a tune",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 32 bars",
+   "below": "no wish for the end",
+   "above": "seems unfinished",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Slice in the build",
+   "sweet": "1 bar, then 2 beats, then 1 beat",
+   "range": "1 sixteenth to 2 bars",
+   "below": "a buzz",
+   "above": "already the whole phrase",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Vowels or syllables of the voice",
+   "sweet": "1 every 2 to 4 bars in the section before",
+   "range": "1 a bar to 1 in 8 bars",
+   "below": "no link",
+   "above": "the chant has started",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At its real entry the lead feels expected and still gives something new.",
+  "Muting all hints makes that entry sound foreign.",
+  "No section before the entry holds the whole phrase."
+ ],
+ "faults": [
+  {
+   "hear": "The drop brings nothing new",
+   "cause": "the full sound or phrase was heard in the intro",
+   "fix": "show single hits only, more filter, more reverb"
+  },
+  {
+   "hear": "The lead feels pasted in",
+   "cause": "it had no trace before",
+   "fix": "add three hits, or a fill in its rhythm just before"
+  },
+  {
+   "hear": "Hint sounds like a wrong entry",
+   "cause": "too loud, dry, or on beat 1 of a main block",
+   "fix": "filter it, set it back, place it a bar or two into the block"
+  },
+  {
+   "hear": "Cut hits have chopped echoes",
+   "cause": "the delay was printed",
+   "fix": "switch delay and reverb off before printing, add new ones after cutting"
+  },
+  {
+   "hear": "The filtered lead can't be heard in the build",
+   "cause": "atmospheres and risers (rising sounds) cover it",
+   "fix": "let them fall away in the break"
+  },
+  {
+   "hear": "The moving bass lost its lift",
+   "cause": "it stood in full early",
+   "fix": "keep it for the late part: a filtered hint in the break, flat bass at the drop, then pieces"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Early section from the hook's own sounds",
+   "change": "Print one or a few dry hits of each main lead and build a whole kick-and-bass section only from versions of them: slowed pads, pumping reverb, endless delay stabs, double time and reversed copies, filtered in and out. The lead feels known though it never played."
+  },
+  {
+   "name": "Rhythm first",
+   "change": "Set placeholder kicks by ear on the rhythm of the lead while the section loops. Put toms, bongos and cut percussion on those places, vary drum and side, delete the placeholders, remove the lows of the group. A fill like this in the last 1 or 2 bars announces the lead. The rhythm can also be set early by percussion and used by the voice later. See fills."
+  },
+  {
+   "name": "Part announced by itself",
+   "change": "Print a loop dry, mute 3 of 4 slices, add a long delay with high feedback (many repeats). Play this for 4 to 8 bars before the full loop."
+  },
+  {
+   "name": "Riser in the lead's colour",
+   "change": "A print of the lead that comes after the break, sped up or swept, gives its tone but not its pattern. Layer it with a rising hat loop. See risers."
+  },
+  {
+   "name": "Mini break with one hit",
+   "change": "Just before the main drop 1 to 4 bars of deep hit, atmosphere, solo instrument and one hit of the lead. Wins when the build has already run long. See short-breaks."
+  },
+  {
+   "name": "Slowly blurred lead",
+   "change": "Smear a harsh lead until each part of its sound fades in, add reverb, print it, and let it fade into the real lead."
+  },
+  {
+   "name": "Lead into the next part",
+   "change": "Keep the high notes of the present tune where they are, remove the rest and put lower rhythmic notes between. Familiar, yet moving."
+  },
+  {
+   "name": "Backwards from the full loop",
+   "change": "Copy the full loop to the place before the drop and simplify: closed hat on the offbeat instead of open ones, no lead or one under an opening filter, atmosphere instead. See build-from-the-peak."
+  }
+ ],
+ "notes": [
+  "Two ways at the drop: release the filtered lead exactly on beat 1 (an arrival, best for tuneful tracks), or hold it back for 8 bars (best when kick and bass are the event).",
+  "Hints can also be notes: small fills that use the motifs of the main part prepare it without its sound.",
+  "For the most energy play percussion and lead in the same rhythm together just before the drop.",
+  "A deep hit is a good first sound; the traces come after it.",
+  "The way a hint is thinned matters: reverb with little direct sound puts it far away, a low-pass puts it behind a wall."
+ ],
+ "related": [
+  "hooks-and-themes",
+  "intro-material",
+  "intro-for-the-listener",
+  "build-ups",
+  "build-from-the-peak",
+  "leads-over-a-track",
+  "bass-line-development",
+  "reverse-lead-ins"
+ ],
+ "terms": [
+  "hint",
+  "tease",
+  "teaser",
+  "foreshadow",
+  "preview",
+  "reveal",
+  "promise",
+  "filtered lead"
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "slug": "game-music",
+ "title": "Game music",
+ "section": "styles",
+ "summary": "Music without a fixed length. Loops run as long as the player needs them, and layers come and go with one value that says how dangerous, fast or far the moment is.",
+ "choose": "Take this when somebody else's actions decide what happens next: a game, an installation, a live set with one large control. If the order is fixed, use trailer-and-score or a style page. For simple menus and short levels one good loop with an intro and an ending is enough, and layers are wasted work.",
+ "why": "The player feels one thing: it gets more serious. If density and danger rise together, no cue point is needed and nothing can come too late. Because the same bars return for minutes, the loop must be open, without a phrase that begs for its answer.",
+ "layouts": [
+  {
+   "name": "Seven layers against an intensity value",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "Read from left to right as the value rises from 0 to 100, not as time: a sweep with 8 bars for each band. Taught: seven layers in order of tension, the pad fading out just before 50, the heaviest layer coming in near the end and full at 90, the large drums leaving as it comes. The values in the middle are ours. All layers are loops of one length that run together all the time.",
+   "sections": [
+    {
+     "name": "0 to 15",
+     "bars": 8,
+     "energy": 1,
+     "does": "Airy pad alone. Safe, menu, start."
+    },
+    {
+     "name": "15 to 30",
+     "bars": 8,
+     "energy": 3,
+     "does": "Large low drums play the main rhythm."
+    },
+    {
+     "name": "30 to 45",
+     "bars": 8,
+     "energy": 4,
+     "does": "Second drum loop with no rhythm of its own, only more drive. The pad begins to leave."
+    },
+    {
+     "name": "45 to 60",
+     "bars": 8,
+     "energy": 5,
+     "does": "Pad gone. One sliding siren note: tension without a chord."
+    },
+    {
+     "name": "60 to 75",
+     "bars": 8,
+     "energy": 7,
+     "does": "Choir and a small arpeggio (chord notes one by one): the first real harmony."
+    },
+    {
+     "name": "75 to 90",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bass with a moving filter. Drum kit and distorted guitars fade in, the large drums fade out."
+    },
+    {
+     "name": "90 to 100",
+     "bars": 8,
+     "energy": 10,
+     "does": "Drum kit and guitars full, large drums gone. Hardly bearable for long, and so is the game."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Airy pad",
+     "on": [
+      3,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Large drums, main",
+     "on": [
+      0,
+      2,
+      3,
+      3,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Large drums, drive",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Siren",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Choir and arpeggio",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Drum kit and guitars",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Loop with an intro and an ending",
+   "tempo": 120,
+   "basis": "estimate",
+   "text": "Wholly our own judgement of the plain form for a menu or a short level. The intro plays once. Bars 5 to 36 repeat (64 seconds). The ending is a separate file that may start on any bar line. A bar lasts 2 seconds.",
+   "sections": [
+    {
+     "name": "Intro, once",
+     "bars": 4,
+     "energy": 3,
+     "does": "Pulse and bass, the theme only hinted at. Ends on a chord that leads to A."
+    },
+    {
+     "name": "A",
+     "bars": 8,
+     "energy": 5,
+     "does": "Theme, 2 phrases of 4 bars."
+    },
+    {
+     "name": "A, turned",
+     "bars": 8,
+     "energy": 6,
+     "does": "Same theme with a second voice, other last bar."
+    },
+    {
+     "name": "B",
+     "bars": 8,
+     "energy": 7,
+     "does": "New chords, shorter notes."
+    },
+    {
+     "name": "C, thin",
+     "bars": 8,
+     "energy": 4,
+     "does": "Theme out, bass and pulse. The last bar leads to A exactly as the intro did. Jump to bar 5."
+    },
+    {
+     "name": "Ending",
+     "bars": 2,
+     "energy": 6,
+     "does": "One closing chord with its tail. A happy and a sad version."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pulse or drums",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Theme",
+     "on": [
+      1,
+      3,
+      3,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Second voice",
+     "on": [
+      0,
+      0,
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Pad",
+     "on": [
+      2,
+      1,
+      1,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "One visit to a level",
+   "tempo": 100,
+   "basis": "estimate",
+   "text": "What a player might hear in four minutes with three states and two short signals. Lengths depend on the player, ours are an example. Taught: a change of scale list at the border of a zone, any combination of layers as a scene of its own, and drums plus pad for the lost game.",
+   "sections": [
+    {
+     "name": "Explore",
+     "bars": 32,
+     "energy": 3,
+     "does": "Pad, sparse notes from scale list one. The loop of 16 bars passes twice."
+    },
+    {
+     "name": "Danger near",
+     "bars": 12,
+     "energy": 5,
+     "does": "Drums join over 2 bars at the next bar line. Scale list two, same root."
+    },
+    {
+     "name": "Fight",
+     "bars": 32,
+     "energy": 9,
+     "does": "All upper layers. A second loop variant after 16 bars."
+    },
+    {
+     "name": "Won",
+     "bars": 2,
+     "energy": 7,
+     "does": "A signal of 2 bars on the same root, layers fall away behind it."
+    },
+    {
+     "name": "Explore, other zone",
+     "bars": 16,
+     "energy": 3,
+     "does": "Pad again with another scale list."
+    },
+    {
+     "name": "Lost or end screen",
+     "bars": 8,
+     "energy": 2,
+     "does": "Drums and pad only, without the rest."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      3,
+      2,
+      0,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Sparse notes",
+     "on": [
+      2,
+      2,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      2,
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      1,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Theme or choir",
+     "on": [
+      0,
+      0,
+      3,
+      3,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Fix what the music must follow: one value between 0 and 1 (or 0 and 100), such as danger, speed, height or distance. Combine several facts into that one value before it reaches the music.",
+  "Set mood and world first, with pictures or two or three words, and hold every sound against it.",
+  "Choose tempo, root and a loop of 16 to 32 bars. Everything will have this length, or a half or quarter of it.",
+  "Write the layers from calm to wild and number and sort them that way in the project: bed, rhythm, drive, tension, harmony, bass, heaviest. You see at once which step has nothing.",
+  "Start with rhythm and tension on the root, harmony later, so that nothing collides when a chord comes in.",
+  "Mute at random. Each layer must hold up alone and beside any other. Note good subsets as scenes: menu, lost, shop.",
+  "Render each layer as a numbered loop, equal length, with the tail wrapped to the start or allowed to ring over it. Leave room echo off where the game adds its own.",
+  "Give each layer a volume curve against the value, 10 to 25 points wide, not a switch. Write down when it enters, when it is full, and when it leaves.",
+  "Turn the value slowly from 0 to 100 while the loops run, and listen only to the handovers. Then hold it at the top and take out what is too much.",
+  "Put a rough version into the real place early, play, and exchange sounds afterwards. Add the intro, the endings and signals of 1 or 2 bars last."
+ ],
+ "settings": [
+  {
+   "name": "Layers",
+   "sweet": "7",
+   "range": "3 to 10",
+   "below": "steps are felt",
+   "above": "several can't be told apart, more work and memory",
+   "moves": "3 or 4 are enough for a short level",
+   "basis": "once"
+  },
+  {
+   "name": "Value that drives the music",
+   "sweet": "1, scaled to 0 to 1 or 0 to 100 at its source",
+   "range": "1 to 3",
+   "below": "no reaction",
+   "above": "nobody can predict what plays",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Heaviest layer",
+   "sweet": "begins late, full at 90 of 100",
+   "range": "full at 75 to 100",
+   "below": "no room left to rise",
+   "above": "never heard",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Airy pad leaves",
+   "sweet": "just before 50 of 100",
+   "range": "30 to 70",
+   "below": "the start is bare",
+   "above": "air where force is needed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Width of a fade",
+   "sweet": "10 to 25 points of 100",
+   "range": "5 to 40",
+   "below": "a switch",
+   "above": "layers in between are always half loud",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Loop length",
+   "sweet": "16 to 32 bars (38 to 77 s at 100)",
+   "range": "4 bars to 3 minutes",
+   "below": "annoys after 5 minutes",
+   "above": "states change before it is heard",
+   "moves": "longer for places where a player stays",
+   "basis": "estimate"
+  },
+  {
+   "name": "Layers at full level together",
+   "sweet": "4 or 5",
+   "range": "1 to 6",
+   "below": "thin at the peak",
+   "above": "a wall",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes in the scale list of a generator",
+   "sweet": "3 to 5 of one minor scale",
+   "range": "2 to 7",
+   "below": "a signal",
+   "above": "mood unclear",
+   "moves": "root equal in all lists",
+   "basis": "once"
+  },
+  {
+   "name": "How fast the music follows the value",
+   "sweet": "smoothed over 1 or 2 bars (2 to 5 s at 100)",
+   "range": "at once to 8 bars",
+   "below": "flutters",
+   "above": "comes when all is over",
+   "moves": "at once for a shock",
+   "basis": "estimate"
+  },
+  {
+   "name": "Signal for won, lost or found",
+   "sweet": "1 or 2 bars (2 to 5 s)",
+   "range": "1 beat to 4 bars",
+   "below": "not noticed",
+   "above": "holds up the game",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can stop at any value and leave it there for five minutes.",
+  "The seam of the loop can't be found by listening.",
+  "Somebody watching without sound and somebody listening without picture would mark the same moments as dangerous."
+ ],
+ "faults": [
+  {
+   "hear": "The top is only noise",
+   "cause": "layers were only added",
+   "fix": "swap the drum family: the first drums leave while the last layer enters"
+  },
+  {
+   "hear": "The music jumps",
+   "cause": "on and off points",
+   "fix": "curves, bend them where a fade is too sudden, let neighbours cross"
+  },
+  {
+   "hear": "The loop is noticed",
+   "cause": "a striking fill, riser or long tune always at the same place",
+   "fix": "leave such things out of the layers and give them to separate signals"
+  },
+  {
+   "hear": "Layers clash in some combinations",
+   "cause": "chords in several layers",
+   "fix": "one layer with harmony, the others on the root or without pitch"
+  },
+  {
+   "hear": "It flutters at a border",
+   "cause": "the value jumps up and down",
+   "fix": "smooth it, and let a layer leave at a lower value than it entered, about 10 points"
+  },
+  {
+   "hear": "Sounds don't fit the pictures",
+   "cause": "styles mixed, such as 8-bit sounds with realistic images",
+   "fix": "one world, decided before the first sound"
+  },
+  {
+   "hear": "A sound echoes in the open air",
+   "cause": "echo printed into the file",
+   "fix": "dry files, the game adds the room. Colour such as distortion or chorus may be printed"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Generator instead of loops",
+   "change": "A few notes picked from a list. Change the list at the border of a zone and the mood turns without a crossfade. The same notes rising or falling already sound like another part. Wins for long stays."
+  },
+  {
+   "name": "Speed as intensity",
+   "change": "More notes and faster steps for danger, fewer and slower for calm. Work on density before loudness. Wins with few layers."
+  },
+  {
+   "name": "Same sounds, other metre",
+   "change": "For the next level keep the sounds and change the time signature to one that feels a little quicker. It is heard as progress, and the theme stays known."
+  },
+  {
+   "name": "Blocks instead of layers",
+   "change": "Pieces of 4 or 8 bars that may follow each other in any order, chosen at each border. Wins when moods differ too much for one tempo or key."
+  },
+  {
+   "name": "Simple 8-bit style",
+   "change": "Three or four plain voices without effects. Nothing hides weak writing, so melody, chords and form must carry it. Good practice for any style."
+  }
+ ],
+ "notes": [
+  "The idea works in fixed music too: draw one line of intensity from 0 to 100 over the whole track first and give each layer a value for entry and exit, see energy-curve and how-many-layers.",
+  "The test with random mutes finds the break, the intro for a DJ and the outro of a normal track in material that is already there.",
+  "Pitch that slides around one note is neutral tension. Choir, arpeggio and guitars may enter over it later.",
+  "Set the musical range of each control by ear inside the sound. Then the game may change its numbers without breaking the music.",
+  "Filters can follow the value as well as volume, which often sounds more natural for bass and pads.",
+  "Update the value by a clock a few times a second, not with every picture, if the machine is short of power.",
+  "The price of an open order: no part may count on what came just before it."
+ ],
+ "related": [
+  "trailer-and-score",
+  "orchestral-writing",
+  "live-set-from-loops",
+  "how-many-layers",
+  "energy-curve",
+  "layering-parts",
+  "mode-changes",
+  "automation-over-sections"
+ ],
+ "terms": [
+  "game music",
+  "adaptive music",
+  "interactive",
+  "dynamic music",
+  "layers",
+  "intensity",
+  "loop",
+  "level music",
+  "chiptune",
+  "boss fight",
+  "menu"
+ ]
+}

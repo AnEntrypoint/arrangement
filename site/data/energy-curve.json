@@ -1,0 +1,548 @@
+{
+ "slug": "energy-curve",
+ "title": "How energy moves over a track",
+ "section": "form",
+ "summary": "How full, loud, fast and bright each part of a track feels, drawn as a line from 1 to 10. It should rise over the whole track, but by going down several times on the way.",
+ "choose": "Draw the line for every track with a peak, straight after the plan on track-form and before the details. Very hypnotic music and ambient may stay between 3 and 6 all the way. There move one slow filter or one layer instead, see automation-over-sections. For the energy of a whole evening see energy-of-a-set.",
+ "why": "Energy is felt only against what was just heard. After a full minute even more sound is no longer a rise, but 16 bare bars make the same full minute feel huge. The rise before a drop does more for the drop than the number of parts after it.",
+ "layouts": [
+  {
+   "name": "Three lines instead of one",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: draw low end, percussion and synths apart, let the synths climb while the drums are gone, empty them at the drop and bring them back slowly, and have all three full only after the second break. Same 272 bars as on track-form, bar counts ours. Energy is the sum as heard.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Synths only, quiet. Plain slow sweeps, nothing spectacular."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Low end as a hint."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Low end in its plain form. Percussion one step up."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Percussion on, synths begin. Bass still light."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Percussion and bass out, synths rise, and rise more in the last 8 bars."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Low end full, percussion on, synths nearly gone."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Synths come back layer by layer up to bar 160."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Low end gone, synths alone."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Synths climb to full, percussion as roll."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "As the first, percussion fuller."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "All three full, for the only time."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Synths leave first, then percussion."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Low end",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      0,
+      2,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Synths and effects",
+     "on": [
+      1,
+      1,
+      0,
+      1,
+      3,
+      0,
+      2,
+      2,
+      3,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Build, fall, build, fall, drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the energy falls twice before the release, a known lead returns with more push plus a kick roll, and after 4 and 4 bars the drop is held back two times. Two false ends are enough. The other lengths are ours.",
+   "sections": [
+    {
+     "name": "Main groove rises",
+     "bars": 32,
+     "energy": 7,
+     "does": "One element more every 8 bars until a change seems due."
+    },
+    {
+     "name": "First fall",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick and bass out, pad and echo."
+    },
+    {
+     "name": "Known lead returns",
+     "bars": 16,
+     "energy": 5,
+     "does": "Fuller than before, thin kick under it."
+    },
+    {
+     "name": "Kick roll",
+     "bars": 8,
+     "energy": 7,
+     "does": "4 bars and 4 bars, faster in the second half."
+    },
+    {
+     "name": "Held back",
+     "bars": 2,
+     "energy": 5,
+     "does": "The drop is expected here. Only the lead's echo and a rising noise."
+    },
+    {
+     "name": "Held again",
+     "bars": 2,
+     "energy": 6,
+     "does": "One more roll or a stop."
+    },
+    {
+     "name": "Drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Kick and bass first, lead from the ninth bar."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      0,
+      1,
+      3,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      2,
+      1,
+      3,
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Noise and rolls",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endless rise that only loses its bass",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught for Goa: the kick never stops, only the bass leaves and is built in again, so the energy dips without breaking the long rise. Bars are ours.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 32,
+     "energy": 4,
+     "does": "Kick, bass, one line."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 3,
+     "does": "Kick goes on, a filter closes on the line."
+    },
+    {
+     "name": "Second line",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bass back, one more line."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 4,
+     "does": "Shorter notes, more echo."
+    },
+    {
+     "name": "Third line",
+     "bars": 32,
+     "energy": 7,
+     "does": "Bass back, the first line with more notes."
+    },
+    {
+     "name": "Bass out",
+     "bars": 16,
+     "energy": 5,
+     "does": "The longest dip, filter opens over all 16 bars."
+    },
+    {
+     "name": "Full",
+     "bars": 32,
+     "energy": 9,
+     "does": "All lines take turns."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      0,
+      2,
+      0,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Lines",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Hats",
+     "on": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the plan in blocks with bar numbers, and the fullest loop of the track.",
+  "Draw three lanes under the blocks: low end, percussion, synths and effects. Colour each block pale, middle or strong for its energy in that lane.",
+  "Put the only strong, strong, strong at the final part. In the 272 bar plan that is bars 217 to 256.",
+  "In each breakdown empty percussion and low end and let the synths rise to the end of it.",
+  "At the first drop reverse it: low end and percussion strong, synths nearly empty for 8 bars, then one synth layer back every 8 bars.",
+  "After every peak go down before going up: open hat out, two or three synths left, the main one runs on over the border and is filtered away. Hold this for 8 to 16 bars, then build.",
+  "Give the bass a ladder: offbeat, offbeat with an answer, gallop (two short notes between kicks), half roll, full roll of three notes between kicks. Stay on the light steps for about the first 2 minutes and keep the full roll for the main drop.",
+  "Change speed and number of notes before you touch loudness: more and faster notes for tension, fewer and slower for calm.",
+  "Read the lanes from left to right. If all three go up and down together all the time, move one against the others. If the line rises in even steps, cut a small break in before each large drop."
+ ],
+ "settings": [
+  {
+   "name": "Falls in energy before the main drop",
+   "sweet": "2",
+   "range": "1 to 3",
+   "below": "one straight ramp, quickly used up",
+   "above": "tires, nobody believes the next one",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Size of a fall",
+   "sweet": "3 to 6 points of 10",
+   "range": "1 to 8 points",
+   "below": "the next rise is not felt",
+   "above": "the floor stands still",
+   "moves": "1 or 2 points in Goa, where the kick goes on",
+   "basis": "estimate"
+  },
+  {
+   "name": "Size of one step up",
+   "sweet": "1 or 2 points per section",
+   "range": "half a point to 4",
+   "below": "staircase nobody notices",
+   "above": "nothing left for later",
+   "moves": "4 at a drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Energy of the first drop against the final part",
+   "sweet": "about 70%",
+   "range": "50 to 90%",
+   "below": "feels like a mistake",
+   "above": "the second can't be larger",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Synths empty after a drop",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "2 to 32 bars",
+   "below": "low end has no room",
+   "above": "unfinished",
+   "moves": "longer at the first drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Synths back to full",
+   "sweet": "over 24 to 40 bars (41 s to 1:08 at 142)",
+   "range": "8 to 64 bars",
+   "below": "no growth inside the section",
+   "above": "the section ends before it is full",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Light bass before the full one",
+   "sweet": "about the first 2 minutes",
+   "range": "1 to 5 minutes",
+   "below": "full power shown at the start",
+   "above": "groove lacks weight for too long",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "All lanes full",
+   "sweet": "one section, 10 to 20% of the track",
+   "range": "0 to 35%",
+   "below": "no peak",
+   "above": "flat however much is playing",
+   "moves": "two sections if the first is short",
+   "basis": "estimate"
+  },
+  {
+   "name": "Calm pad gone",
+   "sweet": "just before halfway up a climb",
+   "range": "30 to 70% of the way",
+   "below": "climb starts empty",
+   "above": "air takes the weight out of the heavy parts",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Old drums out at the top",
+   "sweet": "when the heaviest layer is full, at about 90 of 100",
+   "range": "70 to 100",
+   "below": "a hole before the peak",
+   "above": "too much at once",
+   "moves": "",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "Three lanes seldom move the same way at the same time.",
+  "With the volume low you still hear where the peak is.",
+  "The last main part feels larger than the first drop even when you set both to the same loudness.",
+  "After each peak there is a stretch where you want the lost part back."
+ ],
+ "faults": [
+  {
+   "hear": "One peak, then flat to the end",
+   "cause": "only layers added after it",
+   "fix": "take away hat and lead after the peak, go down 3 points, build again"
+  },
+  {
+   "hear": "Beginning is a mess of build-up",
+   "cause": "percussion and effects are all there when kick and bass enter",
+   "fix": "give rhythm, a few effects and mood, keep melody and percussion back"
+  },
+  {
+   "hear": "Drop is loud but small",
+   "cause": "synths go on at full",
+   "fix": "empty them for 8 bars"
+  },
+  {
+   "hear": "Peak is a wall of noise",
+   "cause": "new heavy layers on top of the old ones",
+   "fix": "swap: old drums and pad out when the heavy drums come in"
+  },
+  {
+   "hear": "Lively bass has no effect later",
+   "cause": "played in full from the start",
+   "fix": "filtered hint in the break, plain bass at the drop, then pieces of the lively one more and more often"
+  },
+  {
+   "hear": "Intro promises more than the track gives",
+   "cause": "the wildest sweep stands at the start",
+   "fix": "move it to the last build, keep a plain sweep in the intro"
+  },
+  {
+   "hear": "Breaks and drops sound equally loud",
+   "cause": "automatic levelling on the whole mix",
+   "fix": "switch it off, sections are meant to differ"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Bare drop, then a bigger one",
+   "change": "Long climb, 8 to 32 bars of kick and bass nearly alone, slow climb, drop with synths and percussion. The plain stretch is a rest and the measure for the second drop. The usual choice for club tracks."
+  },
+  {
+   "name": "Break before the very first drop",
+   "change": "Even if little has happened, put 4 to 16 bars of break in front of the first entry of full bass and percussion. Release and new climb give more than parts that simply join."
+  },
+  {
+   "name": "Prepare, announce, release",
+   "change": "A block with one part, small hats, a long strong rise, release into a block with again few parts, one small sound that announces the next, drop. The last block already prepares the break."
+  },
+  {
+   "name": "One slow change through everything",
+   "change": "A drum loop sets a rhythm early. A cut voice with the same rhythm is faded in by a filter over minutes, so that drum seems to turn into voice and back. Start it where interest must begin to rise, let both play in the climb to the main drop."
+  },
+  {
+   "name": "One number for all layers",
+   "change": "Draw a single line from 0 to 100 and give every layer the values at which it enters and leaves. In a game the player's progress can move that number, see game-music. An order that works: pad, main drum, second drum, one sliding tone, choir and arpeggio, moving bass, heavy drums and guitars."
+  },
+  {
+   "name": "Low end second",
+   "change": "Classic Goa keeps kick and bass softer and rounder, and melody carries the energy. Newer psytrance puts a tight low end first."
+  },
+  {
+   "name": "Slow tempo, fast inside",
+   "change": "For weight and drive together stay at about 75 and write sixteenths inside it."
+  }
+ ],
+ "notes": [
+  "An extra hat layer, a sparse version before a full one, or a filter that opens over 16 bars are energy steps without new notes. Mute the layer and compare to hear what it adds.",
+  "Make the richest bass line first, for the last drop. Earlier versions replace its changed beats by plain ones. See build-from-the-peak.",
+  "Brightness that rises a little with pitch makes the highest notes the climax of a line.",
+  "Changes of tone on one held note: at quarter notes calm, at sixteenths a riff.",
+  "Sections that get shorter also raise energy, see section-lengths.",
+  "Judge a sound by its place in the track. An impressive one may be wrong for minute 1."
+ ],
+ "related": [
+  "track-form",
+  "contrast",
+  "taking-away",
+  "drops",
+  "after-the-drop",
+  "bass-line-development",
+  "density-and-note-length",
+  "energy-of-a-set"
+ ],
+ "terms": [
+  "energy",
+  "intensity",
+  "dynamics",
+  "tension curve",
+  "energy lanes",
+  "peak",
+  "rise and fall",
+  "climax",
+  "momentum"
+ ]
+}

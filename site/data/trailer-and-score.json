@@ -1,0 +1,527 @@
+{
+ "slug": "trailer-and-score",
+ "title": "Trailer and score",
+ "section": "styles",
+ "summary": "Music to a picture, a game scene or a fixed time. The clock and the brief come first, the bars are fitted to them, and size comes from accents, silence and rising notes instead of a dance groove.",
+ "choose": "Take this when length, mood and events are given from outside. If the player or viewer decides how long a scene lasts, take game-music. For how to write the string and brass parts see orchestral-writing. For a dance track with a film-like break stay with your style page and use only the second half of this one.",
+ "why": "A viewer reads the picture first and takes from the music how to feel about it. A slow tempo gives weight, a fast rhythm inside it gives urgency. Silence before a hit makes the body brace, and a line that climbs step by step says that this is the top more clearly than any noise.",
+ "layouts": [
+  {
+   "name": "Action trailer of 75 to 90 seconds",
+   "tempo": 75,
+   "basis": "once",
+   "text": "Three parts of 8 bars and what they do are taught, also the tempo. The edges were taught as a few seconds, here one bar each. A bar lasts 3.2 seconds, 8 bars 25.6 seconds.",
+   "sections": [
+    {
+     "name": "Pick-up",
+     "bars": 1,
+     "energy": 2,
+     "does": "A sweep in, before the counted bar 1."
+    },
+    {
+     "name": "Scene",
+     "bars": 8,
+     "energy": 4,
+     "does": "A thinner version of the main loop: atmospheres, far sounds. In the second half a pulsing lead enters, a reversed splash leads out."
+    },
+    {
+     "name": "Intense",
+     "bars": 8,
+     "energy": 10,
+     "does": "Splash and sub hit on beat 1, all drums, accents together, one long power chord on the first beat, strings climbing one step a bar."
+    },
+    {
+     "name": "Wind-down",
+     "bars": 8,
+     "energy": 4,
+     "does": "The energy falls again, drums thin, theme once more in long notes."
+    },
+    {
+     "name": "Sweep out",
+     "bars": 1,
+     "energy": 1,
+     "does": "Tail and falling noise."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Atmospheres",
+     "on": [
+      3,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Lead pulse",
+     "on": [
+      0,
+      2,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Large drums",
+     "on": [
+      0,
+      1,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Accent layer and rolls",
+     "on": [
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Rising strings",
+     "on": [
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Sub and long chord",
+     "on": [
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Sweeps",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Trailer in three acts",
+   "tempo": 90,
+   "basis": "estimate",
+   "text": "Wholly our own judgement of the common form with the peak at the end. A bar lasts 2.7 seconds.",
+   "sections": [
+    {
+     "name": "Open",
+     "bars": 8,
+     "energy": 2,
+     "does": "One tone, one motif of 2 to 4 notes, single deep hits every 2 bars. Room for a voice."
+    },
+    {
+     "name": "Question",
+     "bars": 12,
+     "energy": 5,
+     "does": "Pulse enters, a chord change every 2 bars, a hit on each cut."
+    },
+    {
+     "name": "Stop",
+     "bars": 1,
+     "energy": 1,
+     "does": "Silence, or one spoken line."
+    },
+    {
+     "name": "Drive",
+     "bars": 16,
+     "energy": 7,
+     "does": "Full drums at half force, motif in low strings, a layer more every 4 bars."
+    },
+    {
+     "name": "Stop",
+     "bars": 2,
+     "energy": 1,
+     "does": "Silence for a bar, then a reversed sound."
+    },
+    {
+     "name": "Finale",
+     "bars": 12,
+     "energy": 10,
+     "does": "Motif at full size, drums, choir, top line climbing."
+    },
+    {
+     "name": "Button",
+     "bars": 2,
+     "energy": 3,
+     "does": "One last hit, a pause, the first tone of the opening."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Motif",
+     "on": [
+      1,
+      2,
+      0,
+      2,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Pulse",
+     "on": [
+      0,
+      2,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Drums and hits",
+     "on": [
+      1,
+      1,
+      0,
+      2,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Low strings and brass",
+     "on": [
+      0,
+      1,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Choir and top line",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sound effects",
+     "on": [
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Frightening scene of two minutes",
+   "tempo": 60,
+   "basis": "estimate",
+   "text": "Taught: two kinds of recorded material carry it, one flattened into drones and one left recognisable as events on top. Order and bars are ours. A bar lasts 4 seconds.",
+   "sections": [
+    {
+     "name": "Room",
+     "bars": 6,
+     "energy": 2,
+     "does": "A low drone made from a stretched recording, nothing on top for 2 bars, then one wood creak."
+    },
+    {
+     "name": "Traces",
+     "bars": 6,
+     "energy": 3,
+     "does": "Scrapes and springs every 2 or 3 bars, never at the same distance."
+    },
+    {
+     "name": "Nearer",
+     "bars": 6,
+     "energy": 6,
+     "does": "Drone rises by a semitone, events every bar, a soft low pulse."
+    },
+    {
+     "name": "Nothing",
+     "bars": 2,
+     "energy": 1,
+     "does": "Drone cut. One breath."
+    },
+    {
+     "name": "Shock",
+     "bars": 1,
+     "energy": 10,
+     "does": "All sounds on one hit."
+    },
+    {
+     "name": "After",
+     "bars": 9,
+     "energy": 3,
+     "does": "High thin tone, the drone comes back lower, single events."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drone",
+     "on": [
+      2,
+      2,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Recognisable events",
+     "on": [
+      1,
+      2,
+      3,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Pulse",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "High tone",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      3,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Read the brief two or three times and write down length, mood, sounds that must be used, and moments that must be hit. Ask about everything that is unclear, and ask for a reference piece. A wrong start means doing all of it again.",
+  "Choose a provisional tempo and count: seconds = bars x 240 / tempo. For 1:15 at 75, three parts of 8 bars take 77 seconds, plus 3 seconds at each end for the sweeps.",
+  "Set empty blocks and give each one job: scene, intense, wind-down. Put the sweep-in before bar 1, so that the first part still begins on a clean bar.",
+  "Decide the mood, then a scale for it, and test it on plain strings or piano. Harmonic major sounds heroic, mysterious and majestic.",
+  "Make the intense loop first (8 bars). Take a theme with 3 to 5 strong accents a bar.",
+  "Copy the theme's strong notes to the low drum on the root and delete the quiet ones. Theme and drum now speak in one rhythm.",
+  "Add large drums in jobs: main hits on the beat, accents, rolls and answers at the end of the phrase. Play 8 to 16 bars, put hits on sixteenths and rolls on 1/32, growing and a little uneven.",
+  "Put one long chord on beat 1, and over it a line with fixed low notes whose top climbs one scale step a bar to the root.",
+  "Make the scene part by thinning this loop, and the wind-down by a second variation. Then hits, splash and reversed sounds at the borders.",
+  "Send a rough preview of the mood before you polish. Listen on repeat for a long while and remove what does not belong to the world of the piece."
+ ],
+ "settings": [
+  {
+   "name": "Time asked, as an example",
+   "sweet": "1:15 to 1:30",
+   "range": "0:15 to 2:30 for a trailer",
+   "below": "a logo sting",
+   "above": "needs a second stop and climb",
+   "moves": "fixed by the brief",
+   "basis": "once"
+  },
+  {
+   "name": "Tempo",
+   "sweet": "75, with fast rhythms inside",
+   "range": "60 to 110, or free time",
+   "below": "drags without inner motion",
+   "above": "loses size",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Block",
+   "sweet": "8 bars (25.6 s at 75)",
+   "range": "4 to 16 bars",
+   "below": "choppy, unless the cuts are quick",
+   "above": "no development in a short time",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loops needed for a short piece",
+   "sweet": "2, plus 1 variation as opening",
+   "range": "1 to 4",
+   "below": "one flat state",
+   "above": "too much for the time",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sweeps at the edges",
+   "sweet": "3 s each (1 bar at 75)",
+   "range": "1 to 6 s",
+   "below": "starts like a cut tape",
+   "above": "eats the scene",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Drum layers",
+   "sweet": "3: main hits, accents, rolls and answers",
+   "range": "2 to 5",
+   "below": "small",
+   "above": "cymbals and subs cover each other",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Who strikes the accents",
+   "sweet": "low drum, bass and short strings together",
+   "range": "1 to 5 groups",
+   "below": "thin",
+   "above": "nobody is left to move between them",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Climb of the top line",
+   "sweet": "1 scale step a bar",
+   "range": "1 step every 2 bars to 2 steps a bar",
+   "below": "not noticed",
+   "above": "arrives too early",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Silence before the largest hit",
+   "sweet": "1 bar (2.7 s at 90)",
+   "range": "1 beat to 2 bars",
+   "below": "no bracing",
+   "above": "the viewer thinks it is over",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between events in a tense scene",
+   "sweet": "2 to 3 bars at 60 (8 to 12 s), uneven",
+   "range": "1 to 8 bars",
+   "below": "a rhythm forms, fear goes",
+   "above": "just a drone",
+   "moves": "shorter as danger comes near",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The length fits to the second, with room for the first and last sound.",
+  "Somebody who only hears the music can point at the peak.",
+  "Without the sweeps and booms the climb is still there in the notes."
+ ],
+ "faults": [
+  {
+   "hear": "Everything is on, yet no peak is felt",
+   "cause": "only layers and noise rise",
+   "fix": "a rising top line or harmony, and take one layer out in the bar before"
+  },
+  {
+   "hear": "It sounds like a club track with strings",
+   "cause": "dance kick and hats",
+   "fix": "low drum from the accents of the theme, no even kick"
+  },
+  {
+   "hear": "Drums are a rumble",
+   "cause": "rolls and main hits lie on each other",
+   "fix": "take the main hits out where the roll plays, cut the sub of the less important layer"
+  },
+  {
+   "hear": "The drum pattern repeats audibly",
+   "cause": "all layers equal in each round",
+   "fix": "let the accent layer play in one round and rest in the next"
+  },
+  {
+   "hear": "The accents are stiff",
+   "cause": "all on the beat",
+   "fix": "move some to offbeats, then return to the beat"
+  },
+  {
+   "hear": "The scary scene is only a carpet",
+   "cause": "all material turned to texture",
+   "fix": "keep some sounds recognisable and in front"
+  },
+  {
+   "hear": "The client says it is something else",
+   "cause": "started from the headline",
+   "fix": "brief again, questions, a preview of the mood early"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Peak in the middle or at the end",
+   "change": "In a short scene the peak sits in the middle third and falls again. A trailer with a title at the end keeps it for the last act."
+  },
+  {
+   "name": "Hits to picture",
+   "change": "List the cuts in seconds. Choose a tempo at which the most important one falls on a beat 1, and move the others by odd bars or a short stop. For example at 90 a cut at 0:32 is bar 13."
+  },
+  {
+   "name": "Texture score",
+   "change": "No beat. A drone group and an event group, sorted from the start. Wins for dread and wide nature."
+  },
+  {
+   "name": "Hybrid",
+   "change": "Synth pulse and themes with played drums and strings. The pulse holds the tempo when drums stop."
+  }
+ ],
+ "notes": [
+  "Risers and sweeps only support the peak. A few reversed hats give a sweep some sizzle at its end.",
+  "Between the accents use softer and shorter ways of playing. Loudness should differ from hit to hit in a roll.",
+  "A long chord that fights the drum hit needs a softer start.",
+  "Themes can be recorded one after another on copies of one track. Several passes give the opening, the peak and the end of the same family.",
+  "A bridge out of a part can take up the rhythm already playing, see orchestral-writing.",
+  "A real film score is far longer than this. The plan stays: name the scenes, give each one a job, and reuse few themes."
+ ],
+ "related": [
+  "orchestral-writing",
+  "game-music",
+  "blank-blocks-and-markers",
+  "gap-before-the-drop",
+  "impacts-and-crashes",
+  "tension-tools",
+  "build-ups",
+  "section-lengths"
+ ],
+ "terms": [
+  "trailer",
+  "film score",
+  "cinematic",
+  "soundtrack",
+  "score",
+  "epic",
+  "horror",
+  "commissioned music",
+  "music to picture"
+ ]
+}

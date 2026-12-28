@@ -1,0 +1,449 @@
+{
+ "slug": "hooks-and-themes",
+ "title": "Hooks and themes",
+ "section": "harmony",
+ "summary": "How to choose the one thing a listener remembers, turn it into a hook, and use it in different roles from the first bar to the last. A theme is the idea or sound that marks the track; a hook is the short phrase that sticks.",
+ "choose": "For every track that should be told apart from others. When the aim is pure trance or a tool for mixing, one marked sound is enough and no tune is needed, because steady repetition is then the point. For writing and changing the tune see melody-development, for letting it shine through early see hinting-at-the-hook.",
+ "why": "People retell a track by one thing: a phrase, a voice, a strange sound. Kick and bass carry the floor and deserve much work, but hardly anybody describes a track by them. A theme that comes back in new roles ties the parts together, and each return is recognised without new notes.",
+ "layouts": [
+  {
+   "name": "One theme sound through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: one choir sound opens the track, gives its reverb tails as sweeps, turns into the lead in a break, is heard again at a drop and comes back in pieces near the end. Bar counts are ours, the same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Theme as pulsing chords. The pulse speeds up and slows down, then locks to the offbeat (halfway between two kicks). Slow, deep hits mark bars 1 and 9."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Theme shrinks to one chord every 4 bars. Its rhythm is taken over by a hat."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Theme out. Only a reversed tail of it leads into bars 49 and 65."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "A short stab (a very short chord) cut from the theme every 8 bars, so it isn't forgotten."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112: theme pulses again and slows down. From bar 105 one hit of the coming lead is laid on each pulse, until the pulse is the lead. Build from bar 113."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128: kick, bass, percussion, one atmosphere. No theme, no lead."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168: the hook in full, in call and response (one phrase, then another sound answers). Rhythmic lead without a tune from bar 145. One theme chord every 16 bars."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192: theme in its plain, clean form, longest version of the track."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208: the hook doubled by a second sound, tails of the theme as sweeps."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216: theme silent on purpose."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256: theme returns in pieces, whole from bar 233, together with the hook."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "One last chord of the theme at bar 257, then its tail."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Theme sound",
+     "on": [
+      2,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Its tails and reversals",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      1,
+      2,
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Hook (main lead)",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Rhythmic lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A known theme comes back in pieces",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: silent at the drop, then small bits here and there, then the whole phrase, with delayed and reversed copies between. The 8-bar blocks are ours (13.5 s each). They are bars 209 to 240 of the chart above.",
+   "sections": [
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 7,
+     "does": "Kick and bass alone. The listener waits for the theme."
+    },
+    {
+     "name": "Bits",
+     "bars": 8,
+     "energy": 8,
+     "does": "One cut syllable or note every 2 bars, never on beat 1 of the block."
+    },
+    {
+     "name": "More bits",
+     "bars": 8,
+     "energy": 8,
+     "does": "Two or three cuts a bar. Reversed copies fill the gaps before them."
+    },
+    {
+     "name": "Whole",
+     "bars": 8,
+     "energy": 10,
+     "does": "The full phrase from beat 1, untouched. The bits stop."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Theme, cut",
+     "on": [
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Theme, whole",
+     "on": [
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Reversed and echoed copies",
+     "on": [
+      0,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick and bass loop, the key, a rough drum loop. Work on the hook before the long timeline. Without a chosen theme there is nothing to hint at early, vary in the middle or combine at the end.",
+  "Choose the theme. Pick the one or two strongest sounds you have, or an idea one can name in two words, and sounds everybody connects with it. Say in one sentence how a listener would describe the track. If you can't, choose something more obvious.",
+  "Hum the tune several times or record it with a phone before you open the program. New sounds quickly overwrite the one in your head.",
+  "Write the hook: 1 or 2 bars of rhythm on one pitch, then move a few notes by one or two scale steps. Three equal passes and a fourth with one change make a full lead.",
+  "Check it for distinct tune, distinct rhythm and distinct sound. If fewer than two of them are there, keep the notes and change the sound, for example to a more cutting one an octave lower.",
+  "Give one feature a fixed place, for example a slide on the first note of every second beat. The ear learns where it comes.",
+  "Make four roles from the sound: chords or pulse for the intro, tails and reversals for sweeps, the plain phrase for the break, cut pieces for the final part. Print it to audio first, so the cuts fall exactly where you want them.",
+  "Lay it out: opening, a trace every 8 to 16 bars, plain in the main break, silent on the last drop, bits from bar 217, whole from bar 233.",
+  "Keep the plain theme clean. Put wild effects on a copy that only plays in the transitions."
+ ],
+ "settings": [
+  {
+   "name": "Main themes in one track",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "a well-made track that could be anybody's",
+   "above": "listeners can't say what it was about",
+   "moves": "older trance often had two or more written tunes",
+   "basis": "several"
+  },
+  {
+   "name": "Marks of a strong hook",
+   "sweet": "2 of these 3: tune, rhythm, sound",
+   "range": "1 to 3",
+   "below": "forgotten after the track",
+   "above": "a tiring hook, if all three are extreme",
+   "moves": "1 is enough when the sound is very odd",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the hook phrase",
+   "sweet": "1 or 2 bars (1.7 or 3.4 s at 142)",
+   "range": "2 beats to 4 bars",
+   "below": "a stab, not a phrase",
+   "above": "can't be hummed after one hearing",
+   "moves": "longer in breaks and ambient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spacious motif for a break",
+   "sweet": "a few notes spread over 16 bars (27 s at 142), echoes between",
+   "range": "4 to 16 bars",
+   "below": "too busy for a wide space",
+   "above": "heard as separate notes, not as a motif",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Notes that leave the first pitch",
+   "sweet": "2 to 4 in a bar, by 1 or 2 scale steps",
+   "range": "0 to 8, up to an octave",
+   "below": "only the sound can carry it",
+   "above": "rhythm no longer reads",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of the marked slide",
+   "sweet": "first note of every second beat",
+   "range": "one a bar to one a beat",
+   "below": "the ear doesn't expect it",
+   "above": "a constant smear",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Roles for one theme sound",
+   "sweet": "4",
+   "range": "2 to 6",
+   "below": "the sound is used up in one place",
+   "above": "everything sounds the same",
+   "moves": "more in sparse styles",
+   "basis": "once"
+  },
+  {
+   "name": "Longest absence of the theme",
+   "sweet": "32 bars (54 s at 142)",
+   "range": "8 to 64 bars",
+   "below": "no chance to miss it",
+   "above": "return is taken for a new idea",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Return in pieces before the whole",
+   "sweet": "16 bars of bits after 8 of silence",
+   "range": "4 to 32 bars",
+   "below": "no wait, no arrival",
+   "above": "sounds like a fault",
+   "moves": "longer at the last drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hook doubled by a second sound",
+   "sweet": "the last 8 bars of the build (13.5 s at 142)",
+   "range": "4 to 16 bars",
+   "below": "not noticed",
+   "above": "the drop has nothing bigger to offer",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can hum the hook an hour after closing the project.",
+  "Mute the theme in any section: that section still works. Mute it everywhere: the track loses its name.",
+  "Someone who doesn't know the source can still tell what the processed theme sound is."
+ ],
+ "faults": [
+  {
+   "hear": "Loud and polished, but nobody remembers it",
+   "cause": "odd sounds sprinkled over a ready-made kit vanish in the drop",
+   "fix": "make bass, plucks and atmosphere out of the odd sounds, so that they are the track"
+  },
+  {
+   "hear": "The idea is there, but no one hears it",
+   "cause": "the source is processed until the link is gone",
+   "fix": "keep one plain version, at least in the main break"
+  },
+  {
+   "hear": "The hook goes nowhere",
+   "cause": "full randomness, or rhythm and pitch without a link",
+   "fix": "fix the notes that carry the line and let only those between change; or keep one gate rhythm under changing notes"
+  },
+  {
+   "hear": "A fixed loop gets stale",
+   "cause": "nothing changes for more than about 16 bars",
+   "fix": "change the notes between, the octave or the answer, not the core. See variation-over-bars"
+  },
+  {
+   "hear": "Two leads quarrel",
+   "cause": "both have a tune",
+   "fix": "let one keep the tune and make the other short, cutting and rhythmic, written while the rest is muted"
+  },
+  {
+   "hear": "Weak tune hidden under effects",
+   "cause": "interest comes only from sound",
+   "fix": "play it with a bare wave. If it is dull, rewrite the notes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Theme from a place or family",
+   "change": "Choose instruments of one region or one kind, such as flutes and other woodwind. It counts what a sound makes people think of, not where it comes from. Break the rule for one sound that fits. Fast, needs no research."
+  },
+  {
+   "name": "Theme anyone can name",
+   "change": "A drop with only kick, bass, faint effects and one spoken line, or two or three sounds that stand for the topic, like a ticking counter and a siren for radiation. Be obvious: lead by the ear, not by cleverness."
+  },
+  {
+   "name": "Voice as hook, always in key",
+   "change": "Flatten the pitch of a sung phrase and let velocity (how hard a note is played) choose the syllable. New hooks come from the velocity lane and the notes. See voices-and-samples."
+  },
+  {
+   "name": "Speech that becomes a note",
+   "change": "Repeat a tiny slice of a speech at the speed of the played note. Low notes stutter, high notes become a tone. Play the fifth (7 semitones above the root, the key note) in several octaves through an arpeggiator, which plays held notes one by one. Change the step size for variation."
+  },
+  {
+   "name": "Playful turn",
+   "change": "Straight sixteenths (four to a beat), but the last six notes as triplets (three where two are expected). Phrasing alone gives the character."
+  },
+  {
+   "name": "Low, slow theme for the intro",
+   "change": "One playable instrument, minor, low. Later sounds take their key from it. The same reverb as the opening hit ties both."
+  },
+  {
+   "name": "Quotation that turns away",
+   "change": "Hint at a sound people know for a bar or two, then go somewhere else. Gives nostalgia without a copy. Never play the whole known phrase."
+  },
+  {
+   "name": "Rhythm and pitch from one source",
+   "change": "Derive the notes and the gate (which steps sound) from the same slow movements. Phrase and rhythm then change together and seem meant."
+  }
+ ],
+ "notes": [
+  "Two ways to a track: power by a proven frame, or character by its source. Decide early which one you want.",
+  "One-note sequences with elaborate sounds are remembered less than a small tune. Using both reaches both kinds of listeners.",
+  "Sounds may be alike from track to track, as guitar and drums are in a band. Only the one marked thing must be new.",
+  "When you take a pattern of your own into a new track, vary it and keep the versions to compare.",
+  "Writing one piece with bare waves is good practice, because tune, harmony and form have to do the work.",
+  "A theme can also be a gate or filter gesture: a gated (chopped) sound that grows into held notes by raising sustain, or a filter that is always in motion."
+ ],
+ "related": [
+  "hinting-at-the-hook",
+  "melody-development",
+  "leads-over-a-track",
+  "one-sound-many-roles",
+  "two-versions-of-a-part",
+  "voices-and-samples",
+  "call-and-response",
+  "final-section"
+ ],
+ "terms": [
+  "hook",
+  "theme",
+  "motif",
+  "identity",
+  "memorable",
+  "earworm",
+  "concept",
+  "signature sound"
+ ]
+}

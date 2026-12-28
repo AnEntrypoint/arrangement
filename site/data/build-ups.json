@@ -1,0 +1,511 @@
+{
+ "slug": "build-ups",
+ "title": "Build-ups",
+ "section": "sections",
+ "summary": "The climb from a rest or a thin groove to the drop: hits get denser, sounds brighter and higher, the low end goes missing, a known idea is shown in pieces. How long, what to raise, what to take away, and in which order.",
+ "choose": "Before each large drop (the moment when kick and bass return in full), and in a smaller form before a new main idea. Not at every join: a track that is always climbing has no top. In hypnotic and techno styles it may be better to go down to almost nothing and enter with the main melody at once, see breakdowns. For small joins see transition-size.",
+ "why": "When something grows at a steady rate, the listener works out where it will arrive and waits for that point. Taking the bass away at the same time lets the ear get used to less, so the same bass returns with more weight without being louder.",
+ "layouts": [
+  {
+   "name": "Main build, bars 193 to 212",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "A closer look at the main build of the plan on track-form. Taught: hits that double by fading in, percussion that melts into the roll, two or three risers (climbing sounds) at the end, bass out a couple of bars before the drop, the last four beats empty of kick, everything back at once. The bars before that are ours.",
+   "sections": [
+    {
+     "name": "Pulse",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bars 193 to 196. Copy of the groove with its lows cut. One snare a beat fades in. Two or three notes of the hook loop."
+    },
+    {
+     "name": "Doubling",
+     "bars": 4,
+     "energy": 5,
+     "does": "Bars 197 to 200. Snare on every eighth, each new hit rising from soft to full. Percussion starts to fade. Filter on the hook opens."
+    },
+    {
+     "name": "Climb",
+     "bars": 6,
+     "energy": 7,
+     "does": "Bars 201 to 206. Snare on sixteenths, two risers, percussion gone. High-pass on the kick moves up."
+    },
+    {
+     "name": "Bass out",
+     "bars": 1,
+     "energy": 6,
+     "does": "Bar 207. Kick doubles, no bass, the highest point of the riser."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 2,
+     "does": "Bar 208. Last four beats without kick. One short sound at most."
+    },
+    {
+     "name": "Drop",
+     "bars": 4,
+     "energy": 8,
+     "does": "Bars 209 to 212. Kick and bass, dry."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      1,
+      2,
+      2,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Snare roll",
+     "on": [
+      1,
+      2,
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Piece of the hook",
+     "on": [
+      1,
+      2,
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Risers",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Pad",
+     "on": [
+      2,
+      2,
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Growth by notes alone",
+   "tempo": 120,
+   "basis": "estimate",
+   "text": "Taught for an orchestral section: low notes of a short figure stay, the top note climbs one step of the scale a bar until it reaches the key note. Voices join one by one. Tempo and bars are ours. Works in dance music in place of a noise riser.",
+   "sections": [
+    {
+     "name": "Figure",
+     "bars": 2,
+     "energy": 3,
+     "does": "Short repeated figure on violas, one voice of a choir holds the root."
+    },
+    {
+     "name": "Second voice",
+     "bars": 2,
+     "energy": 4,
+     "does": "Top note climbs. The third of the chord joins."
+    },
+    {
+     "name": "Third voice",
+     "bars": 2,
+     "energy": 6,
+     "does": "Low notes doubled an octave down, the fifth joins."
+    },
+    {
+     "name": "Top",
+     "bars": 2,
+     "energy": 8,
+     "does": "All voices, top note arrives on the key note in the last beat. A quiet sweep supports it."
+    },
+    {
+     "name": "Arrival",
+     "bars": 4,
+     "energy": 10,
+     "does": "Whole theme with drums."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Low notes of the figure",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Climbing top note",
+     "on": [
+      1,
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Held voices",
+     "on": [
+      1,
+      2,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Sweep",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Simpler instead of fuller",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: before a join the bass pattern is replaced by one note on the offbeat (halfway between two kicks), and some stabs leave. Energy goes up without any riser. Bars are ours. For joins inside a running groove.",
+   "sections": [
+    {
+     "name": "Groove",
+     "bars": 8,
+     "energy": 6,
+     "does": "Full bass pattern and stabs."
+    },
+    {
+     "name": "One note",
+     "bars": 6,
+     "energy": 7,
+     "does": "One bass note on each offbeat, half of the stabs gone."
+    },
+    {
+     "name": "Last sign",
+     "bars": 2,
+     "energy": 7,
+     "does": "Open hat out, one stab echoes away."
+    },
+    {
+     "name": "New part",
+     "bars": 8,
+     "energy": 8,
+     "does": "Full bass, new idea."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Stabs",
+     "on": [
+      3,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Hats",
+     "on": [
+      2,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the drop itself, placed on the timeline, the hook, a print of kick, bass and drums. Build backwards from the drop.",
+  "Copy the last 16 bars of the drop section to the left of it and simplify: lows cut, open hat out, hook reduced to its first 3 or 6 sixteenths, looped.",
+  "Take away in steps from the drop leftward, so that each 4 bars is sparser than the next. Check that something changes every 4 bars, and faster in the last 4.",
+  "Set the accelerating hits: 1 a beat, then 2, then 4. Let each new layer of hits fade in, so that the doubling creeps in. Turn the row down a little as it gets denser, because quick repeats sound louder. Details on drum-rolls.",
+  "Fade the percussion down in the same bars in which the roll fades up. Keep roll and risers in another group, or they go down too.",
+  "Open one filter slowly over the hook for the whole climb. It should get brighter but hardly louder.",
+  "Add risers in the last 8 bars, one at first, two or three at the end (risers). Make at least one from the track itself: its kick, one beat of its bass, or the first sound of the drop.",
+  "Take the bass out for the last 2 bars, keep the kick so that the pulse is not lost. Then take the kick out for the last 4 beats and let every climb end there. See gap-before-the-drop.",
+  "Let the melody finish its phrase before the drop. If it does not fit, change the length of the build, not the melody.",
+  "Put filters and effects back to neutral on beat 1 in one step. Then listen from 32 bars earlier: if the last bar is louder than the drop, turn the whole build down."
+ ],
+ "settings": [
+  {
+   "name": "Whole build before a main drop",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 32 bars",
+   "below": "no time to expect anything",
+   "above": "tension turns to waiting",
+   "moves": "8 bars before the first drop, longer before the largest",
+   "basis": "estimate"
+  },
+  {
+   "name": "Steep part with roll and risers",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "a fill",
+   "above": "the climb loses its slope",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Bass out",
+   "sweet": "the last 2 bars",
+   "range": "1 beat to 16 bars",
+   "below": "the return is not noticed",
+   "above": "the floor stops moving",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Kick out",
+   "sweet": "the last 4 beats",
+   "range": "1 beat to 2 bars",
+   "below": "no edge",
+   "above": "the count is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Piece of the hook that loops",
+   "sweet": "the first 3 or 6 sixteenths",
+   "range": "1 sixteenth to 1 bar",
+   "below": "a buzz, no hint",
+   "above": "the idea is given away",
+   "moves": "shorter towards the end",
+   "basis": "several"
+  },
+  {
+   "name": "Something changes",
+   "sweet": "every 4 bars, every bar in the last 4",
+   "range": "every 1 to 8 bars",
+   "below": "restless",
+   "above": "flat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Climb of a line made of notes",
+   "sweet": "one scale step a bar",
+   "range": "a step every 4 bars to every beat",
+   "below": "barely heard as a rise",
+   "above": "a run, over too soon",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Voices added to one chord",
+   "sweet": "1 a bar: root, third, fifth",
+   "range": "1 every 4 bars to 1 every beat",
+   "below": "stands still",
+   "above": "heard as one entry",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loudest bar of the build",
+   "sweet": "about 3 dB under the drop",
+   "range": "1 to 10 dB under",
+   "below": "the build seems far away",
+   "above": "the drop is smaller than its build",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "With eyes closed you could clap on the beat where the drop will land.",
+  "Something grows in every 4 bars, and never everything at once.",
+  "The build holds a sound or a tune that the drop then gives in full.",
+  "At the same meter reading the drop still seems louder."
+ ],
+ "faults": [
+  {
+   "hear": "The build is bigger than the drop",
+   "cause": "too loud, too wide, too much low mid",
+   "fix": "bass out, low mids of synths cut in the last bar, whole build 3 dB down"
+  },
+  {
+   "hear": "The space before the next part feels wrong, whatever fill you try",
+   "cause": "nothing travels through it",
+   "fix": "write a line that moves and leads into the next part, a harder driving synth for example, not one more fill"
+  },
+  {
+   "hear": "It drags",
+   "cause": "two rests before it, or all steps equally long",
+   "fix": "start the climb where the first rest ends, halve the steps towards the end: 4, 2, 1 bars"
+  },
+  {
+   "hear": "Everything rises, yet nobody knows this is the top",
+   "cause": "only noise is climbing",
+   "fix": "give the peak to notes: a line that steps up to the key note, or a chord that gains voices"
+  },
+  {
+   "hear": "The sweep leaps in the middle",
+   "cause": "filter controls are not even, so the level bulges",
+   "fix": "print it and draw the gain down where the wave bulges"
+  },
+  {
+   "hear": "The riser snaps back before the drop",
+   "cause": "a repeating curve starts again",
+   "fix": "set it to run once and hold at the top"
+  },
+  {
+   "hear": "The energy falls in the last bar",
+   "cause": "a tape stop over a rhythm that was still speeding up",
+   "fix": "use an effect that keeps the pulse, and save the tape stop for a break"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One control for all",
+   "change": "Pitch, filter, effect depth and reverb on one control with one drawn curve. Try it with a slow repeating curve, then draw it once at the real length. High-pass, reverb and mix on the kick and bass group can share one as well: up for the build, back to dry in one step."
+  },
+  {
+   "name": "Weight arrives",
+   "change": "The high-pass on the groove moves down instead of up, with the busiest bass line running under it. The low end that returns is the build, then the drop goes back to the simple bass. Wins on the way out of a thin break."
+  },
+  {
+   "name": "Quicker instead of louder",
+   "change": "Free a simple riff from the grid and raise its speed until the drop. Or gate a hat with a pulse that speeds up, or change the number of steps of a sequence while it plays, so that it shifts against the bar."
+  },
+  {
+   "name": "Wilder instead of higher",
+   "change": "Print a mild and a screaming version and fade the second in. Or raise distortion with a high-pass in front of it, crush the loop and take hits out, widen the random range of a three-step cell while it sinks and climbs again, or mix a layer with hard sync (a harsh, tearing tone) in over time. A single held vowel in a grain player, with a ramp on its pitch that repeats ever faster, climbs again and again."
+  },
+  {
+   "name": "More melody",
+   "change": "The same rhythm with more and higher scale notes every 4 bars. Or double the hook with a second sound, the listener knows it and it feels bigger."
+  },
+  {
+   "name": "One family enters bit by bit",
+   "change": "Four string parts: mute three, bring in one more every 4 bars. Growth without a new sound."
+  },
+  {
+   "name": "Tight then wide",
+   "change": "One slow move raises brightness and detune together, so a low croak opens from mono to wide."
+  },
+  {
+   "name": "Section turned into a small build",
+   "change": "Copy the section, mute some of it, hold a pad, let the kick of the track speed up into a tone over it, cut that a little early, bring the beat back."
+  },
+  {
+   "name": "Pad that slides",
+   "change": "A pad on the root opens its filter over 8 to 16 bars, glides near the end up to the minor sixth, and is cut hard just before the bar line."
+  },
+  {
+   "name": "Tune as build",
+   "change": "A melodic part serves as the climb itself, with a rhythmic sound in its gaps, and the drop is the rhythm. Wins in styles where the drop has little melody."
+  },
+  {
+   "name": "One block for break and build",
+   "change": "With 16 bars for both, one long filter curve on the arpeggio starts at bar 1 of the block, two echo throws and the returning loop do the rest."
+  },
+  {
+   "name": "Climb twice",
+   "change": "Let the first climb end in nothing and build again. See false-drops."
+  }
+ ],
+ "notes": [
+  "Any repeated slice above about 20 hits a second is heard as a tone. That is why a kick, a beat of the drop or a slice of the lead can turn into a riser. Ways to do it stand on risers and drum-rolls.",
+  "Show half the hand: a chopped piece of the lead in the build, the whole phrase at the drop. No extra sound is needed. See hinting-at-the-hook.",
+  "Clean kick and bass is the best loop to speed up. Do percussion and synths apart, so that one can rise while another falls.",
+  "Fade groups with a separate gain stage and leave the mixer fader free.",
+  "Put the closing filter in front of the reverb: the sound thins while its tail rings on.",
+  "Echo can climb too: taps that get louder up to the bar line, or feedback and time turned by hand, then returned to the synced value and zero.",
+  "The rise may flatten in its last bar, followed by a gap with one small signature sound.",
+  "Reversed hats add some sizzle to a sweep. Risers only support, the music has to say that this is the peak."
+ ],
+ "related": [
+  "risers",
+  "drum-rolls",
+  "gap-before-the-drop",
+  "false-drops",
+  "drops",
+  "filter-transitions",
+  "breakdowns",
+  "hinting-at-the-hook"
+ ],
+ "terms": [
+  "build",
+  "buildup",
+  "build-up",
+  "climb",
+  "rise",
+  "tension before the drop",
+  "pre-drop",
+  "snare roll build"
+ ]
+}

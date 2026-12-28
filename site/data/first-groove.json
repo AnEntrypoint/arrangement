@@ -1,0 +1,476 @@
+{
+ "slug": "first-groove",
+ "title": "The first groove",
+ "section": "sections",
+ "summary": "The stretch from the first clean beat to the first large break, often two blocks of 32 bars. It gets the body moving with very little, then adds percussion and one rhythmic line while the main idea is held back.",
+ "choose": "For dance tracks longer than about 4 minutes. In a short piece go from the intro to the main part within 16 bars. If kick and bass alone don't move you, no layer added here will help: go back to kick-and-bass-over-a-track. Where the kick first appears thin and filtered is on intro-for-the-dj.",
+ "why": "After an intro the bare return of low end is an event by itself, so it needs no company. Each part held back is a step you can still take on the way to the peak. If all of them stand here, there is no road left, and in a mix two full tracks collide.",
+ "layouts": [
+  {
+   "name": "Bars 33 to 120 of the shared example track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Zooms into the first and second groove on track-form. Taught: kick and bass with a few hits cut from the main synths, then the percussion of the main part in a thinned form, no open hat, a small tension and release, and a break before the first full entry. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Kick and bass",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 33 to 48. Plain bass, a closed hat far back. One tiny stab (short single hit) every 8 bars."
+    },
+    {
+     "name": "Colour",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 49 to 64. Same groove. Two or three versions of single hits of the hook: echoed, reversed, an octave down."
+    },
+    {
+     "name": "Clap in",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 65 to 72. Clap on beats 2 and 4, rolling hats, the bass gets one more note per beat."
+    },
+    {
+     "name": "Rhythmic line",
+     "bars": 7,
+     "energy": 6,
+     "does": "Bars 73 to 79. One line on the key note, more rhythm than tune."
+    },
+    {
+     "name": "Small fall",
+     "bars": 1,
+     "energy": 4,
+     "does": "Bar 80. Kick out for the last 2 beats, short roll."
+    },
+    {
+     "name": "Loop in",
+     "bars": 14,
+     "energy": 7,
+     "does": "Bars 81 to 94. Percussion loop through an opening filter. The rhythmic line changes every fourth pass."
+    },
+    {
+     "name": "Thinning",
+     "bars": 2,
+     "energy": 5,
+     "does": "Bars 95 and 96. Bass out, last hit of the line into a long echo."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. The first large rest, then the climb to the first drop."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Closed hats",
+     "on": [
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Clap and loop",
+     "on": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Open hat",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Pieces of the hook",
+     "on": [
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Rhythmic line",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Beat, short break, breakdown",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: a beat without percussion, stabs over it, a percussion group that opens by filter and crusher on one control, a short break made of glitch snippets, a melody that is changed and echoes out before the breakdown, and one single echoing note that leads back. All bar counts are ours.",
+   "sections": [
+    {
+     "name": "Bare beat",
+     "bars": 8,
+     "energy": 5,
+     "does": "Kick and bass drop in alone."
+    },
+    {
+     "name": "Stabs",
+     "bars": 16,
+     "energy": 6,
+     "does": "One stab pattern. One extra single hit, placed where no stab sounds."
+    },
+    {
+     "name": "Percussion opens",
+     "bars": 15,
+     "energy": 7,
+     "does": "The group fades in from coarse and dull to clean and bright."
+    },
+    {
+     "name": "Short break",
+     "bars": 1,
+     "energy": 4,
+     "does": "Snippets of glitch loops: one swept up, one swept down. Splash on the next line."
+    },
+    {
+     "name": "Melody",
+     "bars": 14,
+     "energy": 7,
+     "does": "A plain tune. In the last 4 bars its notes change a little and the echo grows."
+    },
+    {
+     "name": "Thinning",
+     "bars": 2,
+     "energy": 5,
+     "does": "Lows of kick and bass turned down, two falling sounds, a short one into a longer one."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 23,
+     "energy": 3,
+     "does": "Atmosphere, wind instrument, short echoed phrases in the holes, reversed ones as lead-ins."
+    },
+    {
+     "name": "One note",
+     "bars": 1,
+     "energy": 1,
+     "does": "Silence with a single ping that bounces from side to side."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      1,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Stabs",
+     "on": [
+      0,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Melody",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Effects",
+     "on": [
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the finished main part with kick, bass, all percussion and a hook, an intro that ends in a gap, and a mark at the first large break (bar 97, 2:42 at 142).",
+  "Test the ground. Mute everything but kick, bass and one hat for 8 bars. If it doesn't move you, repair it first.",
+  "Put clean kick and bass at bar 33 with no other new part. Take the simplest bass: offbeat notes, or two short notes on the last two sixteenths of each beat (a sixteenth is a quarter of a beat). Save the full roll for later, see bass-line-development.",
+  "Render a few dry hits of the hook, delay and reverb off. Place 1 every 8 bars, from bar 49 2 or 3 in 8 bars, each version a little different. Fade some in and out by filter.",
+  "Copy the whole percussion group of the main part over bars 65 to 96. Mute by ear before you delete. Open hat out first. Put a closed hat on the same offbeat, on its own channel, until the open one comes.",
+  "Decide the pace: clap or snare on 2 and 4 for drive, a hat in that place for a lighter clock.",
+  "Let parts enter 8 to 16 bars apart. Start one of them in the middle of a block, and fade one in by filter, so that not all entries fall on the block lines.",
+  "From bar 73 add one rhythmic line on the key note. No tune yet.",
+  "Make one small fall about bar 80: 2 beats to 1 bar without kick, a roll or two glitch snippets.",
+  "Put a real break before the first full entry of percussion and bass, even though little has happened yet. Release and a new climb give that entry more force than parts that simply join."
+ ],
+ "settings": [
+  {
+   "name": "Parts at the first beat",
+   "sweet": "kick and bass, plus 1 or 2 small effects",
+   "range": "kick alone to kick, bass and one hat",
+   "below": "no arrival",
+   "above": "a main part too early, no place to mix",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "First beat to first large break",
+   "sweet": "64 bars (1:48 at 142)",
+   "range": "24 to 96 bars",
+   "below": "nothing has settled",
+   "above": "waiting for the point",
+   "moves": "shorter with an early main part",
+   "basis": "estimate"
+  },
+  {
+   "name": "Kick and bass before percussion grows",
+   "sweet": "32 bars (54 s at 142)",
+   "range": "8 to 48 bars",
+   "below": "no road left",
+   "above": "bare",
+   "moves": "8 to 16 when the thin kick already ran for 16 bars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between entries",
+   "sweet": "8 to 16 bars (13.5 to 27 s at 142)",
+   "range": "4 to 32 bars",
+   "below": "staircase",
+   "above": "stands still",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Open hat",
+   "sweet": "held back, a closed hat takes its place",
+   "range": "held back to the last 16 bars before the break",
+   "below": "the offbeat limps when nothing takes its place",
+   "above": "the main part has no new brightness",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Bits of the hook",
+   "sweet": "1 to 3 single hits in 8 bars",
+   "range": "0 to 1 a bar",
+   "below": "any track could start like this",
+   "above": "the hook is worn before it comes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rhythmic lines before the break",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "groove must carry alone, fine in techno",
+   "above": "the first main part has no news",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Small fall inside",
+   "sweet": "1 bar (1.7 s at 142), once",
+   "range": "2 beats to 4 bars, 0 to 2 times",
+   "below": "one flat climb",
+   "above": "the big break loses weight",
+   "moves": "see short-breaks",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rest before the first full entry",
+   "sweet": "16 to 24 bars (27 to 41 s at 142)",
+   "range": "4 to 40 bars",
+   "below": "the entry is only one more layer",
+   "above": "the floor cools",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You move at bar 33 with only two or three parts playing.",
+  "You can name three things that have not come yet: open hat, full bass, hook.",
+  "Bar 81 is fuller than bar 33, and you did not notice each step.",
+  "A second track could be mixed over bars 33 to 48."
+ ],
+ "faults": [
+  {
+   "hear": "Nothing to look forward to",
+   "cause": "percussion, bass and synths all enter with the kick",
+   "fix": "spread them over 48 bars, start from two parts"
+  },
+  {
+   "hear": "It limps on the offbeat",
+   "cause": "open hat taken out, hole left",
+   "fix": "closed hat on the same place"
+  },
+  {
+   "hear": "The hook is boring when it comes",
+   "cause": "its phrase ran here",
+   "fix": "only single hits, rendered dry and treated"
+  },
+  {
+   "hear": "Building blocks: each 8 bars one more thing",
+   "cause": "all entries on block lines",
+   "fix": "one entry mid-block, one by filter, one part leaves while another comes"
+  },
+  {
+   "hear": "It is long and flat",
+   "cause": "no fall inside, no change in the bass",
+   "fix": "a bar without kick at about bar 80, one more bass note per beat from bar 65"
+  },
+  {
+   "hear": "The full beat joins and nobody reacts",
+   "cause": "no rest before it",
+   "fix": "break and build in front of it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Roll straight into percussion",
+   "change": "No break. Kick and bass run, a snare roll in sixteenths or thirty-seconds grows for 1 to 4 bars, percussion and synths enter together on the next line. Wins in Goa and in fast, short forms."
+  },
+  {
+   "name": "Whole section from the hook",
+   "change": "Every sound besides kick and bass is a treated hit of the main leads: pad, atmosphere, endless echo, double speed, reversed. Wins when the track should feel of one piece."
+  },
+  {
+   "name": "Same instruments, other rhythms",
+   "change": "Add no new sounds. Change what rhythm each one plays and how sections join. Let a group enter from inside: a few voices, more, all, then the break."
+  },
+  {
+   "name": "Printed loop first",
+   "change": "Take a finished percussion loop, mute its kick and bass, and replace its clap and hats later. A quick way to a groove you can lay out."
+  },
+  {
+   "name": "Tuneful loop as early part",
+   "change": "If your loop has an open, song-like lead, it may be this part or a build and not the main one. Write a denser, more rhythmic one for the drop. See main-section."
+  }
+ ],
+ "notes": [
+  "The delay is partly for the DJ. Since DJs can loop, 16 raw bars are often enough, but the slow start has become part of how dance music sounds.",
+  "Place an extra single hit off the beat and where nothing else speaks, for example right after a run of stabs.",
+  "Try combinations as clips against each other before you draw the timeline. An hour of this can save many small edits.",
+  "Swapping the closed hat for the open one is heard as more weight and not as a new rhythm. That is why it works as a step up without a new idea."
+ ],
+ "related": [
+  "kick-and-bass-over-a-track",
+  "percussion-over-a-track",
+  "bass-line-development",
+  "intro-for-the-dj",
+  "main-section",
+  "short-breaks",
+  "hinting-at-the-hook",
+  "taking-away"
+ ],
+ "terms": [
+  "first beat",
+  "groove section",
+  "kick and bass section",
+  "early groove",
+  "second groove",
+  "first drop of the beat",
+  "rolling section",
+  "warm-up part"
+ ]
+}

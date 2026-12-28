@@ -1,0 +1,596 @@
+{
+ "slug": "breakbeat-and-jungle",
+ "title": "Breakbeat, jungle and drum and bass",
+ "section": "styles",
+ "summary": "Music led by a syncopated drum break (a short recorded drum performance, cut up and replayed). The drums are the lead, the bass is slow and strong, and large parts of the form are drums plus bass alone.",
+ "choose": "Take this when the drums should talk and the kick does not fall on every beat. If you need an even kick for a trance or techno set, take techno or full-on-psytrance and use a break only for 8 to 16 bars, see switch-up. For slow chopped beats at half this speed go to lo-fi-beat or glitch-hop-and-bass-music.",
+ "why": "A drummer's small unevenness carries far more repetition than a programmed bar, so a break can run for minutes. The bass moves at half its speed. The listener can follow the fast layer or the slow one, and that choice keeps a bare section alive.",
+ "layouts": [
+  {
+   "name": "Breakbeat track",
+   "tempo": 126,
+   "basis": "estimate",
+   "text": "Taught: the tempo, the order in which parts are made (chord figure, drums, bass, second bass, melody, dub stab, atmospheres), a part before the build made from pieces already there, and a change of key. The bars are ours. At 126, 16 bars last 30 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "One minor chord as arpeggio (its notes one after another), thin, much reverb. Atmosphere."
+    },
+    {
+     "name": "Drums in",
+     "bars": 16,
+     "energy": 4,
+     "does": "Break and swung hats join, the first beat of each bar has a long kick with reverb."
+    },
+    {
+     "name": "Bass groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bass line in, arpeggio thinner. After 16 bars the second, dirtier bass answers."
+    },
+    {
+     "name": "Pieces",
+     "bars": 8,
+     "energy": 4,
+     "does": "Kick and bass out. Short cuts of the coming melody and of the break."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Snare roll, filter opens, last 2 beats empty."
+    },
+    {
+     "name": "Main part",
+     "bars": 32,
+     "energy": 8,
+     "does": "Melody over drums and both basses. The second 16 bars play it with another sound."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 2,
+     "does": "Pads, dub stab (a short chord with echo), melody slow and wet."
+    },
+    {
+     "name": "Second main part",
+     "bars": 32,
+     "energy": 9,
+     "does": "All parts, melody and arpeggio together. A possible place for the new key."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Melody and bass leave, drums and echo stay."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Break",
+     "on": [
+      0,
+      2,
+      3,
+      1,
+      1,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Second bass",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Arpeggio",
+     "on": [
+      3,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Melody",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Stab, pads, air",
+     "on": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      3,
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jungle or drum and bass",
+   "tempo": 170,
+   "basis": "estimate",
+   "text": "Taught: intro, main, break, main as the frame, and an intro made from the loop with drums, break and bass muted, the bass returning in its last part. Tempo and bars are ours. At 170, 32 bars last 45 seconds.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 32,
+     "energy": 2,
+     "does": "Pad, one sampled chord moved up and down, voice. From bar 17 hats and thin pieces of the break, in the last 8 bars the sub bass."
+    },
+    {
+     "name": "Drums alone",
+     "bars": 16,
+     "energy": 5,
+     "does": "The break whole and dry, no bass."
+    },
+    {
+     "name": "Main part one",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bass enters on beat 1. Drums plus bass, one stab every 2 bars."
+    },
+    {
+     "name": "Main part one, turned",
+     "bars": 32,
+     "energy": 8,
+     "does": "Second bass phrase or second break, voice pieces."
+    },
+    {
+     "name": "Break",
+     "bars": 24,
+     "energy": 3,
+     "does": "No drums for 16 bars. Pads and voice. Then a slow kit or the break filtered."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Break in shorter and shorter slices, 1 beat of silence."
+    },
+    {
+     "name": "Main part two",
+     "bars": 32,
+     "energy": 9,
+     "does": "New bass sound with the old rhythm, both breaks layered."
+    },
+    {
+     "name": "Main part two, turned",
+     "bars": 32,
+     "energy": 9,
+     "does": "The richest cuts. Pads from the intro over full drums."
+    },
+    {
+     "name": "Outro",
+     "bars": 32,
+     "energy": 4,
+     "does": "Bass out after 8 bars, then drums thinned for a mix."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Break",
+     "on": [
+      1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Sub bass",
+     "on": [
+      1,
+      0,
+      3,
+      3,
+      0,
+      0,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Stab or sampled chord",
+     "on": [
+      2,
+      0,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Pads and voice",
+     "on": [
+      3,
+      1,
+      0,
+      1,
+      3,
+      2,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Hats and ride",
+     "on": [
+      1,
+      2,
+      2,
+      2,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eight bars of one break",
+   "tempo": 170,
+   "basis": "estimate",
+   "text": "Taught: the pattern three times plain and the fourth with a fill made by repeating its first 6 steps; pieces of three hits moved elsewhere; bursts of random slices as fill. Laid out as one bar each, the second row of four is ours. A bar lasts 1.4 seconds.",
+   "sections": [
+    {
+     "name": "Bar 1",
+     "bars": 1,
+     "energy": 6,
+     "does": "All slices in their old order."
+    },
+    {
+     "name": "Bar 2",
+     "bars": 1,
+     "energy": 6,
+     "does": "The same."
+    },
+    {
+     "name": "Bar 3",
+     "bars": 1,
+     "energy": 6,
+     "does": "The same."
+    },
+    {
+     "name": "Bar 4",
+     "bars": 1,
+     "energy": 7,
+     "does": "The first 6 sixteenths, then again from the start."
+    },
+    {
+     "name": "Bar 5",
+     "bars": 1,
+     "energy": 6,
+     "does": "As bar 1, with a doubled kick."
+    },
+    {
+     "name": "Bar 6",
+     "bars": 1,
+     "energy": 6,
+     "does": "One group of three slices copied to another place."
+    },
+    {
+     "name": "Bar 7",
+     "bars": 1,
+     "energy": 5,
+     "does": "As bar 1, one expected snare left out."
+    },
+    {
+     "name": "Bar 8",
+     "bars": 1,
+     "energy": 8,
+     "does": "Two beats plain, then two beats of random or reversed slices. Crash on the next bar 1."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Break in order",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Moved or repeated slices",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Random slices",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one drum break cut exactly to its loop length, a sub bass sound, one stab or sampled chord, one pad or voice, and a tempo. Settle the drums before anything else: later parts don't repair a weak groove.",
+  "Cut the break into 32 equal slices and play them in the old order. When it runs as it did, change little: double a kick, move a group of three, turn one slice round. Starting from random order loses the drummer.",
+  "Make 4 versions of the bar: plain, doubled kick, thinner, fill. Order them plain, plain, plain, fill, see the third layout.",
+  "Give the bar its line: one long kick with reverb on beat 1 only, all other kicks short and dry. End its tail before the snare.",
+  "Write the bass with the drums at half tempo. You will play longer, lazier phrases of 2 or 4 bars. Then put the drums back to full tempo.",
+  "Listen for the empty steps of the drum loop and put a stab there, 1 or 2 a bar. Repeat it with one note moved up. Cut its lows.",
+  "Copy the loop over the whole length and mute backwards: intro without drums and bass, main part full, break without drums, main part full again.",
+  "In each main part let 16 bars be drums and bass with one stab. Bring in the second bass, break or voice at bar 17. Change something small every 8 bars, something large every 32.",
+  "Print pads, stabs and atmospheres as audio and lay them last, across the joins."
+ ],
+ "settings": [
+  {
+   "name": "Tempo, breakbeat",
+   "sweet": "126",
+   "range": "115 to 140",
+   "below": "hip-hop feel",
+   "above": "the hits of the break run into each other",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Tempo, jungle and drum and bass",
+   "sweet": "165 to 175",
+   "range": "155 to 180",
+   "below": "heavy breakbeat",
+   "above": "slices lose their body",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "4:30 to 6:00 (190 to 255 bars at 170, 140 to 190 at 126)",
+   "range": "2:30 to 8:00",
+   "below": "one main part only",
+   "above": "needs a third break or bass",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Slices of a break",
+   "sweet": "32 equal",
+   "range": "16 to 64",
+   "below": "whole quarters move, little freedom",
+   "above": "clicks and no feel",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Passes before a fill",
+   "sweet": "3 plain, the fourth with a fill",
+   "range": "1 to 7 plain",
+   "below": "no groove settles",
+   "above": "a loop",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Versions of the break phrase",
+   "sweet": "4",
+   "range": "2 to 8",
+   "below": "stiff",
+   "above": "nobody can learn the groove",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Long accented kick",
+   "sweet": "1 a bar, on beat 1",
+   "range": "1 every 2 bars to 1 a bar",
+   "below": "the bar line gets lost in the cuts",
+   "above": "tails cover the snare",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Main part before a large change",
+   "sweet": "32 bars (45 s at 170, 1:01 at 126)",
+   "range": "16 to 64 bars",
+   "below": "no trance state",
+   "above": "flat",
+   "moves": "longer for DJ use",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break in the middle",
+   "sweet": "16 to 24 bars (30 s at 126, 34 s at 170)",
+   "range": "8 to 48 bars",
+   "below": "no rest for the ears",
+   "above": "the dancers stand",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts beside drums and bass in a main part",
+   "sweet": "1 or 2 at a time",
+   "range": "0 to 4",
+   "below": "fine for 16 bars",
+   "above": "the drums stop being the lead",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Break and bass alone are worth hearing for a minute.",
+  "You can clap beat 1 at any moment, also in the wild bars.",
+  "The bass can be sung slowly over the fast drums."
+ ],
+ "faults": [
+  {
+   "hear": "The cut break sounds like a machine gun",
+   "cause": "random slices from the start, all at full level",
+   "fix": "rebuild the old order, then change 1 to 3 things a bar, soften the soft hits"
+  },
+  {
+   "hear": "Two breaks don't lock",
+   "cause": "cut at the hits, so each has its own map, or lengths not exact",
+   "fix": "cut both in 32 equal parts at exact loop length, then swap single hits"
+  },
+  {
+   "hear": "The groove trips at the loop point",
+   "cause": "the sample's first slice is not its beat 1",
+   "fix": "find the true downbeat and shift the sequence"
+  },
+  {
+   "hear": "No foundation",
+   "cause": "a running arpeggio takes the place of the bass",
+   "fix": "give the bass its own slow phrase and check it on large speakers, small ones hide the gap"
+  },
+  {
+   "hear": "Parts enter stiffly",
+   "cause": "each has its own swing",
+   "fix": "take the swing of the first rhythmic part for all others"
+  },
+  {
+   "hear": "The second main part is weaker",
+   "cause": "same bass and same cuts",
+   "fix": "keep the rhythm of the bass and change its sound, or bring a second break"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One written, one wild",
+   "change": "Keep the written pattern running and lay a line of random slices over it behind a mute. Open the mute for 1 or 2 beats as a fill. Wins on stage and for quick fills."
+  },
+  {
+   "name": "Four breaks on one map",
+   "change": "Four breaks cut into the same 32 parts share a sequence. Take the kick from one and the snare from another, or switch the whole break at bar 17."
+  },
+  {
+   "name": "Slow kit for the break section",
+   "change": "At slow tempo use a played kit: strong hits on 1, 2 and 4 at full level, soft hits on the other steps, some removed, the rest uneven. Leave out an expected hit now and then, the ear puts it in. If it gets busy, move half of the additions to the second round."
+  },
+  {
+   "name": "Old jungle colour",
+   "change": "Few layers, one drum set, sped-up voices, one sampled chord moved up and down as a block, and a sub bass an octave higher than today."
+  },
+  {
+   "name": "Garage gait",
+   "change": "Put the bass accent on the second beat instead of the offbeat. Few repeated notes, then an octave jump as release."
+  },
+  {
+   "name": "A slice as effect",
+   "change": "Hold one slice and repeat it at 1/32, or stretch it in tiny synced pieces, for half a beat to 1 beat."
+  }
+ ],
+ "notes": [
+  "In drum and bass the bass sound is an attraction by itself and may take the place of a lead. In psytrance the bass is plain on purpose and other parts carry the character.",
+  "A free value on each slice (length, echo, distortion) gives variation without new notes.",
+  "The melody can be written and printed once, then played a second time by another sound. That is enough for two halves of a main part.",
+  "Playing slices an octave higher on the map plays other slices, not a higher pitch. Useful for quick variations.",
+  "The strong points of drum fills stand on fills and drum-rolls."
+ ],
+ "related": [
+  "percussion-over-a-track",
+  "fills",
+  "variation-over-bars",
+  "switch-up",
+  "effect-sequences",
+  "kick-and-bass-over-a-track",
+  "triplets-and-other-metres",
+  "dj-friendly-tracks"
+ ],
+ "terms": [
+  "breakbeat",
+  "jungle",
+  "drum and bass",
+  "dnb",
+  "garage",
+  "chopped break",
+  "break slices",
+  "old school break",
+  "syncopated drums"
+ ]
+}

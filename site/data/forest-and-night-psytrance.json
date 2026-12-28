@@ -1,0 +1,585 @@
+{
+ "slug": "forest-and-night-psytrance",
+ "title": "Forest and night-time psytrance",
+ "section": "styles",
+ "summary": "Dark psytrance for the hours after midnight. Little or no tune, rhythm made of moving sound, scenes that change by texture, and few full stops.",
+ "choose": "When mood, strangeness and drive matter more than a hook. Take the forest plan for deep, organic, woven sound and the night plan for hard full-on without sweetness. If a listener should sing it afterwards, take full-on-psytrance or goa-trance. If the floor is still filling, this is too dense: take progressive-psytrance.",
+ "why": "Without a tune the ear searches for shapes in the sound itself. A steady low end gives it something to hold, so the rest may be uncertain. Losing the pulse and getting it back does the work that chords do in tuneful styles.",
+ "layouts": [
+  {
+   "name": "Forest, scene after scene",
+   "tempo": 150,
+   "basis": "estimate",
+   "text": "Little is taught about this style. Taught: one long root note whose rhythm comes from stepped chance movement, random pitches left off the scale, two or three notes around the root. The form, the bars and the tempo are ours. No main hook: each block has its own creature.",
+   "sections": [
+    {
+     "name": "Night falls",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 1 to 24. Low drone, insects, wood, water, far voices. Nothing in a clear key."
+    },
+    {
+     "name": "Pulse",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 25 to 48. Kick and bass on one note, dry. Atmosphere stays."
+    },
+    {
+     "name": "First creature",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 49 to 80. One held root note with stepped sixteenth movement of the filter. Small percussion around it."
+    },
+    {
+     "name": "Bass out",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 81 to 88. Kick goes on, creature sinks into echo."
+    },
+    {
+     "name": "Second creature",
+     "bars": 48,
+     "energy": 7,
+     "does": "Bars 89 to 136. New texture, answers every 2 bars. Swap one percussion sound at bar 113."
+    },
+    {
+     "name": "Clearing",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 137 to 152. No kick for 12 bars. One voice, one drone, kick returns under a filter."
+    },
+    {
+     "name": "Dark roll",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 153 to 192. Bass jumps an octave at phrase ends. Fast short sounds left and right."
+    },
+    {
+     "name": "Stumble",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bars 193 to 196. Everything stops on an uneven beat, one wet tail."
+    },
+    {
+     "name": "Dense part",
+     "bars": 48,
+     "energy": 8,
+     "does": "Bars 197 to 244. Two creatures at once, atmosphere cut in rhythm."
+    },
+    {
+     "name": "Fog",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 245 to 260. Drone from the start, higher. Slow rise without a snare roll."
+    },
+    {
+     "name": "Peak",
+     "bars": 48,
+     "energy": 10,
+     "does": "Bars 261 to 308. All textures in turn, one bar each at the end."
+    },
+    {
+     "name": "Leaving",
+     "bars": 24,
+     "energy": 3,
+     "does": "Bars 309 to 332. Creatures leave, kick and bass for 16 bars, then the first drone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      0,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      1,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "First creature",
+     "on": [
+      0,
+      0,
+      3,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Second creature",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      1,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Atmosphere and drone",
+     "on": [
+      3,
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      1,
+      2,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Voices and one-shots",
+     "on": [
+      2,
+      0,
+      1,
+      1,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Night full-on, hard and short of tune",
+   "tempo": 148,
+   "basis": "estimate",
+   "text": "Taught: mostly synthetic sounds with one or two alien voices, bass with octave jumps in place of scale notes, melody kept to two notes around the root. The frame is the full-on frame with a shorter first break. Bars and tempo are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 1 to 24. Dark atmosphere, one spoken line, metal hits with long tails."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 25 to 40. Kick with cut lows, a warning sound every 4 bars."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 41 to 72. Bass on the root, closed hat, single stabs."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 73 to 88. Kick out, voice, the flat second against the root."
+    },
+    {
+     "name": "Climb",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 89 to 96. Roll, noise, 2 beats of silence."
+    },
+    {
+     "name": "Drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 97 to 104. Kick, rolling bass, hats."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 105 to 144. Running metallic line, vowel-like answers. Bass jumps an octave every fourth bar."
+    },
+    {
+     "name": "Second break",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 145 to 160. Drone and one cry with long echo."
+    },
+    {
+     "name": "Long climb",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 161 to 176. Stepped random line gets faster."
+    },
+    {
+     "name": "Second main part",
+     "bars": 48,
+     "energy": 9,
+     "does": "Bars 177 to 224. New running line, the first one in pieces."
+    },
+    {
+     "name": "Stop",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bars 225 to 228. One broken bar, then three bars of roll."
+    },
+    {
+     "name": "Last part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 229 to 268. Both lines in turn, breaks of 1 bar every 8 bars."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 269 to 284. Kick, bass, one stab."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Rolling bass",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      3,
+      3,
+      0,
+      1,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Hats and percussion",
+     "on": [
+      0,
+      1,
+      2,
+      0,
+      2,
+      2,
+      3,
+      0,
+      2,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Running line",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      3,
+      0,
+      1,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Answers",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Voices and atmosphere",
+     "on": [
+      3,
+      1,
+      0,
+      3,
+      2,
+      0,
+      1,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready, at 145 to 152: a dry kick, a bass on one root, 4 to 6 textures with movement inside, 10 or more short odd sounds, one drone, one or two voices.",
+  "Choose the notes: root, the semitone above it, and at most one more. For deep forest leave random pitches off the scale. For a track that must blend with others in a set, keep them on it.",
+  "Make each texture from one long root note. Let a stepped random movement at sixteenths open and close it. Record 5 minutes, keep the best 8 to 16 bars, see random-to-phrases.",
+  "Lay kick and bass from about 0:40 to the end and mark only 3 to 5 places where they stop.",
+  "Give each block of 32 to 48 bars one main texture. Let the next one be heard twice in the last 8 bars of the block before.",
+  "Fill holes, not beats: one odd sound per bar, placed after the texture, not over it.",
+  "Make the changes with bass out, a stumble or a tail. Keep long snare rolls and bright risers for one place or leave them out.",
+  "Put the densest block last, 8 to 12 bars before its end thin it out by half."
+ ],
+ "settings": [
+  {
+   "name": "Tempo, forest",
+   "sweet": "148 to 152",
+   "range": "140 to 160",
+   "below": "sounds slow and heavy",
+   "above": "turns into hi-tech",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo, night full-on",
+   "sweet": "146 to 150",
+   "range": "140 to 155",
+   "below": "reads as daytime full-on",
+   "above": "bass notes blur",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes in the pitched lines",
+   "sweet": "2 around the root plus the flat second",
+   "range": "1 to 5",
+   "below": "only noise, fine for forest",
+   "above": "moves towards Goa",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Bass",
+   "sweet": "one note, octave jumps at phrase ends",
+   "range": "root only, up to 1 jump per bar",
+   "below": "pure drive, no menace",
+   "above": "comic, busy",
+   "moves": "scale notes make it melodic full-on",
+   "basis": "once"
+  },
+  {
+   "name": "Step of the random movement",
+   "sweet": "sixteenths, locked to tempo",
+   "range": "eighths to thirty-seconds",
+   "below": "slow talk",
+   "above": "buzz",
+   "moves": "smooth, unstepped chance floats without aim",
+   "basis": "once"
+  },
+  {
+   "name": "Octaves used by chance",
+   "sweet": "0 for deep forest, 2 to 3 for hectic night",
+   "range": "0 to 4",
+   "below": "nothing below 0, which is the deep end",
+   "above": "no longer one voice",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Block with one main texture",
+   "sweet": "32 to 48 bars (51 to 77 s at 150)",
+   "range": "16 to 80 bars",
+   "below": "a string of effects",
+   "above": "hypnosis turns to boredom",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Places without kick",
+   "sweet": "3 or 4",
+   "range": "1 to 6",
+   "below": "no air, tiring",
+   "above": "night drive is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Length of a stop",
+   "sweet": "8 to 16 bars (13 to 26 s at 150)",
+   "range": "1 to 32 bars",
+   "below": "only a fill",
+   "above": "the floor cools",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "7:30 to 9:00 (281 to 338 bars at 150)",
+   "range": "6 to 11 minutes",
+   "below": "no journey",
+   "above": "needs a new scene",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You remember places and creatures, not a tune.",
+  "With all textures muted, kick and bass still run without a hole for minutes.",
+  "Each new texture has been heard once in small before it takes over."
+ ],
+ "faults": [
+  {
+   "hear": "Random noise over a beat",
+   "cause": "every sound changes at once",
+   "fix": "one texture leads per block, the others only answer"
+  },
+  {
+   "hear": "Sounds friendly",
+   "cause": "scale notes in the bass, thirds in the lead",
+   "fix": "root, octave and flat second only"
+  },
+  {
+   "hear": "Tiring after three minutes",
+   "cause": "no low point",
+   "fix": "8 to 16 bars without kick, or bass out for 8"
+  },
+  {
+   "hear": "A chain of tricks without form",
+   "cause": "textures never return",
+   "fix": "bring the first one back in the peak, and the opening drone in the last break"
+  },
+  {
+   "hear": "Machine-like pattern in deep forest",
+   "cause": "chance locked to scale and to one octave",
+   "fix": "let pitch run free, keep only the rhythm on the grid"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Hectic night",
+   "change": "155 to 165, chance over 2 to 4 octaves, blocks of 16 to 24 bars. Wins for the wildest hour and tires after that."
+  },
+  {
+   "name": "Deep and slow",
+   "change": "145 to 148, chance without octaves, blocks of 48 to 64 bars, longer bass-out stretches in place of breaks."
+  },
+  {
+   "name": "One bright moment",
+   "change": "A melodic break of 16 bars at about 5 minutes, then straight back into the dark. Contrast does the work, see contrast."
+  },
+  {
+   "name": "Woven on",
+   "change": "No break at all in the second half: swap one part every 8 bars, bass out for 4 bars at the borders."
+  }
+ ],
+ "notes": [
+  "Octave jumps in the bass sound dark and not melodic, a flat root is pure drive. The busier the top, the flatter the bass.",
+  "One scale in one hand position, moved to the key of the track, is enough here.",
+  "Harmony hardly helps this style. Change comes from line, rhythm and timbre.",
+  "Acoustic sounds work as nature and noise, not as instruments with a tune."
+ ],
+ "related": [
+  "full-on-psytrance",
+  "goa-trance",
+  "random-to-phrases",
+  "mode-changes",
+  "tension-tools",
+  "contrast",
+  "one-shots-and-ear-candy",
+  "taking-away"
+ ],
+ "terms": [
+  "forest",
+  "dark psytrance",
+  "darkpsy",
+  "night full-on",
+  "twilight",
+  "hi-tech",
+  "dark forest",
+  "night-time psytrance"
+ ]
+}

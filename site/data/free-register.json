@@ -1,0 +1,456 @@
+{
+ "slug": "free-register",
+ "title": "A free register for every part",
+ "section": "parts",
+ "summary": "Register means how high or low a part lies. Give every part an octave, a tone colour and a place in the bar that nobody else is using, before you touch level or equaliser.",
+ "choose": "Whenever a part is added, or when a section with four or five good sounds has turned to mud. Not when two sounds are meant to be heard as one: then let them share notes and accents, see layering-parts. For the fit of rhythms inside the bar see interlocking-parts.",
+ "why": "Sounds written around the same note come from one spot, and the ear takes them for one blurred thing. An octave of distance separates them at once and keeps the harmony, since the same note one octave away always fits.",
+ "layouts": [
+  {
+   "name": "Which height is filled when",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: fill from the bottom upward, keep the middle clear before the lead, keep lows out of the lead at the drop. The bands and bars are ours. Same 272 bars as on leads-over-a-track. Read down a column to see what is still free.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "One low held note, a bed in the low middle, a few high echoes."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "The kick takes the lows, so the held low note stops."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Bass and closed hats. The middle stays nearly empty."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. A plain line on the root takes the middle, clap and shots the high range."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. Lows go, bed returns. By bar 113 thin the low middle, since the lead comes next."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Lows and top only. Anything new here starts above the bass."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Lead in the middle, its answer an octave higher from bar 145."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. The low middle may be wide and full, because kick and bass are silent."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Low cuts rise on everything but the thin kick."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Again lows and top only."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. All five bands in use, one leader in each."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Middle and high leave first, lows and hats last."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lows, to 120 Hz",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      1,
+      3,
+      3,
+      2,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Low middle, 120 to 500 Hz",
+     "on": [
+      2,
+      1,
+      1,
+      1,
+      2,
+      0,
+      1,
+      3,
+      1,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Middle, 500 Hz to 2 kHz",
+     "on": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      0,
+      3,
+      2,
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "High, 2 to 6 kHz",
+     "on": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Very high, over 6 kHz",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clearing a place before a part comes in",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: thin the older part before the new one arrives, or fade it instead of removing it. The bar counts are ours.",
+   "sections": [
+    {
+     "name": "Old loop",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bass, tuned drum loop, high stab. The loop fills the middle."
+    },
+    {
+     "name": "Clear",
+     "bars": 3,
+     "energy": 5,
+     "does": "Low middle of the loop falls by about 6 dB. Its low note and its sparkling top stay."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 4,
+     "does": "Stab silent. The ear notices the free place."
+    },
+    {
+     "name": "New part",
+     "bars": 8,
+     "energy": 7,
+     "does": "The new line takes the middle. The loop runs on below and above it."
+    },
+    {
+     "name": "Last touch",
+     "bars": 8,
+     "energy": 8,
+     "does": "Two high notes on the last sixteenth (a quarter of a beat) of every bar."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      3,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Tuned drum loop",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "High stab",
+     "on": [
+      2,
+      2,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "New line",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a loop with kick and bass, two or three other parts, and the key. Open a spectrum display on the sum.",
+  "Write down each part in one line: lowest and highest note, clean or rough, and the sixteenths it plays on. Parts that agree in two of the three will fight.",
+  "Move, do not cut. Set one of two parts that share an octave 12 semitones up or down with a transpose control on the track, and compare. Notes stay as they are.",
+  "If a part adds nothing, for example a deep line under a full bass, try it one octave higher before you throw it away.",
+  "Listen to the 8 or 16 bars where something is missing. Say in words what they lack, such as a rhythmic, high, thin lead. Only then look for the sound.",
+  "Before the new part comes in, ask whether a running part must stop or can simply be faded by 3 to 6 dB. Thin its low middle over the 4 bars before the entry.",
+  "Fill in this order: middle, high, low above the bass, very high. Give each new part another tone as well, and start it on sixteenths that are free.",
+  "Make the last part of a full loop the simplest: two notes on the last sixteenth of beat 4, leaning into the next bar.",
+  "Check the first 8 bars of every drop. A lead that starts low there takes force from kick and bass. Start it an octave higher or cut its lows.",
+  "Mute every part once alone. Each must be missed when it goes and make sense when it plays alone."
+ ],
+ "settings": [
+  {
+   "name": "Step when moving a part",
+   "sweet": "12 semitones (one octave)",
+   "range": "12 to 36 semitones, whole octaves only",
+   "below": "smaller steps change the harmony",
+   "above": "thin and piping, or rumbling",
+   "moves": "low cut after a move down",
+   "basis": "several"
+  },
+  {
+   "name": "Leading parts in one octave",
+   "sweet": "1",
+   "range": "0 to 3",
+   "below": "that octave is a hole, fine if wanted",
+   "above": "from 4 on the section is mud",
+   "moves": "2 are fine when they take turns",
+   "basis": "estimate"
+  },
+  {
+   "name": "Heights to fill with pitched parts",
+   "sweet": "4: middle, high, low, very high",
+   "range": "2 to 5",
+   "below": "hollow, which suits a bare part",
+   "above": "no free place left for a lead",
+   "moves": "fewer in the first 8 bars of a drop",
+   "basis": "once"
+  },
+  {
+   "name": "Start of clearing before an entry",
+   "sweet": "4 bars before (6.8 s at 142)",
+   "range": "1 beat to 16 bars",
+   "below": "the new part seems to push the old one away",
+   "above": "the section sags too early",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Fade of an older layer",
+   "sweet": "3 to 6 dB",
+   "range": "2 dB to silence",
+   "below": "the new part is masked",
+   "above": "a hole where the layer was",
+   "moves": "mute it if it shares height, tone and rhythm",
+   "basis": "estimate"
+  },
+  {
+   "name": "Low cut of full chords, full section",
+   "sweet": "200 to 250 Hz",
+   "range": "80 to 400 Hz",
+   "below": "fights the bass",
+   "above": "telephone sound even in the full mix",
+   "moves": "lower in bare sections, where thinness shows",
+   "basis": "once"
+  },
+  {
+   "name": "Bass pulls down a tuned drum",
+   "sweet": "only below about 325 Hz",
+   "range": "150 to 500 Hz",
+   "below": "the lows still clash",
+   "above": "the whole drum pumps",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Last part in a dense loop",
+   "sweet": "2 notes a bar, on the last sixteenth",
+   "range": "1 to 4 notes a bar",
+   "below": "nothing marks the end of the bar",
+   "above": "it becomes one more riff",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lowest lead note at a drop",
+   "sweet": "one octave over the highest bass note",
+   "range": "half an octave to 3 octaves over it",
+   "below": "takes energy from kick and bass",
+   "above": "loses body",
+   "moves": "free again after 8 bars",
+   "basis": "estimate"
+  },
+  {
+   "name": "Chance per voice when patterns run by chance",
+   "sweet": "100% divided by the number of voices (33% each for 3)",
+   "range": "half to twice that",
+   "below": "long holes",
+   "above": "every step is full",
+   "moves": "higher when voices lie octaves apart",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can point to each part by height: low, middle, high.",
+  "A quick look at the spectrum shows no single hill where all parts sit.",
+  "The new part is heard at once at a modest level.",
+  "After the mute test no part turns out to be without effect."
+ ],
+ "faults": [
+  {
+   "hear": "Mud, though each sound is good",
+   "cause": "four or five parts sit around one note, often about C2",
+   "fix": "one down an octave, one up, pads spread. Equalise after that"
+  },
+  {
+   "hear": "A solo vanishes over its bed",
+   "cause": "same kind of sound as the bed",
+   "fix": "change the instrument first (rough over clean), then the level"
+  },
+  {
+   "hear": "The old rhythm goes weak when a voice joins it",
+   "cause": "both have tails on the same hits",
+   "fix": "shorten the tails of the drums and sharpen their start. Drums give the hit, voice gives the tail"
+  },
+  {
+   "hear": "The drop has less force with the lead",
+   "cause": "lead starts too low",
+   "fix": "start higher or cut its lows"
+  },
+  {
+   "hear": "Bad gap between bass and lead later on",
+   "cause": "the bass was given all its top at the start",
+   "fix": "decide at the kick and bass stage which later growl needs the space above the bass, and roll the bass off there"
+  },
+  {
+   "hear": "A high pad is shrill",
+   "cause": "heard alone, or an octave too high",
+   "fix": "judge it with the low pad running, then try 12 semitones down"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Room by ducking one band",
+   "change": "Split a busy loop into bands and let the new bass pull down only the band that collides. The loop makes way each time the bass speaks. Wins when you do not want to cut the loop."
+  },
+  {
+   "name": "Two floors of pads",
+   "change": "One pad in the low middle, wide at the sides, a second far higher as a sprinkle. Alone the upper one seems extreme."
+  },
+  {
+   "name": "Three voices, three characters",
+   "change": "The same notes as a low rough sound with slow swells, a clean high bleep with echo, and a cloud behind. Enough for a calm part."
+  },
+  {
+   "name": "Octaves by chance",
+   "change": "Behind the scale add a random step of 12 down, 0 or 12 up. The range spreads without a wrong note."
+  },
+  {
+   "name": "Height by filter",
+   "change": "If each note stores its own filter value, move the average up or down. The riff keeps its shape and shifts its band. As a slow move: each repeat of the cell a little lower, then the row reversed to climb, with a wider range each time."
+  },
+  {
+   "name": "Turns instead of heights",
+   "change": "Two leads that alternate can each be louder and still leave more headroom. See call-and-response."
+  },
+  {
+   "name": "Clear the stage",
+   "change": "Before a wild echo or a spoken line mute the synth that would enter there. In an empty place a voice is heard as a voice, in a full one as one more synth effect. Choose which you want."
+  }
+ ],
+ "notes": [
+  "Octave is also character. Down with a low cut is gritty texture, up is brighter and lighter.",
+  "Choosing sounds for free places with a spectrum display and a reference curve beside it, from kick and bass up to the percussion, leaves little for the equaliser. Take the curve as a rough guide, see reference-tracks.",
+  "A high-pass (removes lows) on a lead leaves room below and gives a nasal goa tone. A low-pass gives warmth. Put the sweeps of the arrangement on a second filter behind the synth.",
+  "For heavy chords also cut the top until it sounds like a filter, then go back a little.",
+  "Old jungle bass lines often lay an octave or more higher than today. For that character move the sub up, see breakbeat-and-jungle.",
+  "Soft muted strokes between the notes of a sparse part keep it moving without taking a new place."
+ ],
+ "related": [
+  "layering-parts",
+  "interlocking-parts",
+  "leads-over-a-track",
+  "kick-and-bass-over-a-track",
+  "how-many-layers",
+  "pads-and-atmospheres",
+  "call-and-response"
+ ],
+ "terms": [
+  "register",
+  "octave",
+  "mud",
+  "frequency range",
+  "free space",
+  "transpose",
+  "masking",
+  "low cut"
+ ]
+}

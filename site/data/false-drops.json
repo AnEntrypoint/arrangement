@@ -1,0 +1,477 @@
+{
+ "slug": "false-drops",
+ "title": "False drops and late drops",
+ "section": "sections",
+ "summary": "The build reaches the bar where kick and bass must come in, and they do not. Everything falls away, a second climb starts, and the real drop lands later and harder. Also: drops that seem early, and drops into less.",
+ "choose": "At one or two places in a track, best at the first entry of the beat after a long intro, at the first large drop, or at the main one. Not at every drop: from the second time on the listener expects it. Not where a DJ has to mix over the bars in question, because the phrase gets an odd length for the count. If the plain drop does not work yet, repair that first (build-ups, gap-before-the-drop). A false drop makes a good drop better, it saves no weak one.",
+ "why": "Phrases come in blocks of four bars, so everybody knows the bar in which the beat will return. When it does not, the attention doubles, and the second arrival releases both climbs. The effect rests on a count that was clear before.",
+ "layouts": [
+  {
+   "name": "False drop inside the main build, bars 193 to 212",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: build to the expected bar, everything out, build again with more risers (climbing sounds), drop late. The bars are ours and stay inside the 16 bars that the plan on track-form gives to the main build, so the real drop still lands on bar 209.",
+   "sections": [
+    {
+     "name": "First climb",
+     "bars": 8,
+     "energy": 6,
+     "does": "Bars 193 to 200. Complete build with roll and one riser. Bass out in bar 200. Everybody expects bar 201."
+    },
+    {
+     "name": "Nothing",
+     "bars": 1,
+     "energy": 2,
+     "does": "Bar 201. One low hit on beat 1, its tail, no kick."
+    },
+    {
+     "name": "Second climb",
+     "bars": 6,
+     "energy": 8,
+     "does": "Bars 202 to 207. All risers of the first climb stacked, plus a growing atmosphere. The roll starts at double speed."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bar 208. Silence or one quiet sound."
+    },
+    {
+     "name": "Real drop",
+     "bars": 4,
+     "energy": 9,
+     "does": "Bars 209 to 212."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      2,
+      0,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Snare or kick roll",
+     "on": [
+      2,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Risers",
+     "on": [
+      1,
+      0,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Low hit",
+     "on": [
+      0,
+      3,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      2,
+      1,
+      3,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Held back twice",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a known lead returns in the break with more momentum, a build of 4 and 4 bars, the drop is due and does not come, a little more, due again, a little more, then the drop. How long the two extensions last is not taught, 2 bars each is ours.",
+   "sections": [
+    {
+     "name": "Break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Opens with an echoed voice and a kick in reverb, then the known lead."
+    },
+    {
+     "name": "Build",
+     "bars": 4,
+     "energy": 5,
+     "does": "Kick roll begins."
+    },
+    {
+     "name": "Build",
+     "bars": 4,
+     "energy": 7,
+     "does": "Ends on the bar line where the drop is due."
+    },
+    {
+     "name": "Held",
+     "bars": 2,
+     "energy": 7,
+     "does": "Roll and lead simply go on, one riser starts over."
+    },
+    {
+     "name": "Held again",
+     "bars": 2,
+     "energy": 8,
+     "does": "Once more, thinner, bass range empty. Last beat silent."
+    },
+    {
+     "name": "Drop",
+     "bars": 8,
+     "energy": 9,
+     "does": "Kick and bass."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Kick roll",
+     "on": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Known lead",
+     "on": [
+      2,
+      2,
+      3,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Riser",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Voice and atmosphere",
+     "on": [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Intro with a false drop that brakes",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught order for the first entry of the beat: low hit, drone and flutes, a stretched voice, risers to the expected bar, everything out, then a second wait in which drone and voice sink together. Bars and tempo are ours.",
+   "sections": [
+    {
+     "name": "Drone",
+     "bars": 16,
+     "energy": 2,
+     "does": "Low hit, drone on the key note, short flute phrases with echo."
+    },
+    {
+     "name": "Voice",
+     "bars": 8,
+     "energy": 3,
+     "does": "A stretched phrase. The main lead fades in and out for a moment."
+    },
+    {
+     "name": "Climb",
+     "bars": 8,
+     "energy": 5,
+     "does": "Risers to the bar where the beat is due."
+    },
+    {
+     "name": "Out",
+     "bars": 1,
+     "energy": 1,
+     "does": "Only the drone."
+    },
+    {
+     "name": "Braking",
+     "bars": 7,
+     "energy": 4,
+     "does": "New risers first, then drone and voice bend down and slow together. They must move at the same moment."
+    },
+    {
+     "name": "Beat",
+     "bars": 8,
+     "energy": 8,
+     "does": "Kick and bass. The drone leaves."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drone",
+     "on": [
+      3,
+      3,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Flutes",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Voice",
+     "on": [
+      0,
+      3,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Risers",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a normal build of 8 or 16 bars that already leads to a good drop, with its risers and roll on their own channels.",
+  "Make the expected point clear. Count from the start of the section in fours: the beat is due after 8, 12 or 16 bars. Build to it without any oddity, bass out in the last bar as usual.",
+  "On the due beat take everything out. Leave one low hit or one tail, so that it is heard as intended.",
+  "Wait 2 to 4 beats.",
+  "Build again, shorter and stronger: 4 to 8 bars. Reuse and stack the risers of the first climb: one in pitch, one that stutters, one atmosphere that grows. Start the roll at the speed where the first one ended.",
+  "Leave the short gap, then drop on a bar line.",
+  "Check the count behind it. Either shorten the first climb so that the real drop keeps its place in the plan, or add whole bars and move everything after it.",
+  "Compare with the plain version: move the drop back to the regular bar and listen from 32 bars earlier. Keep the late one only if you miss it."
+ ],
+ "settings": [
+  {
+   "name": "Where the drop is expected",
+   "sweet": "at the end of a block of 4 bars, mostly after 8 or 16",
+   "range": "after 4 to 32 bars",
+   "below": "nobody expects anything yet",
+   "above": "the listener has stopped counting",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "False arrivals before one drop",
+   "sweet": "1, at most 2",
+   "range": "0 to 2",
+   "below": "the regular drop, good but expected",
+   "above": "it tires and the drop loses its meaning",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hole after the false point",
+   "sweet": "1 bar (1.7 s at 142)",
+   "range": "1 beat to 4 bars",
+   "below": "heard as a stutter",
+   "above": "a new break begins",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Second climb",
+   "sweet": "4 to 8 bars (7 to 14 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "no new tension",
+   "above": "a second build in full, tiring",
+   "moves": "never longer than the first",
+   "basis": "estimate"
+  },
+  {
+   "name": "Build simply goes on past the due bar",
+   "sweet": "1 or 2 bars, with a piece of the bass",
+   "range": "2 beats to 4 bars",
+   "below": "sounds like a wrong cut",
+   "above": "the point is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Risers in the second climb",
+   "sweet": "all of the first plus one",
+   "range": "as many as before up to 5",
+   "below": "weaker than the first climb",
+   "above": "noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Places in one track",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "nothing is missing",
+   "above": "it becomes a habit",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shift of a lead that hides the grid",
+   "sweet": "a sixteenth (0.1 s at 142)",
+   "range": "a thirty-second to an eighth",
+   "below": "not noticed",
+   "above": "two tempos seem to fight",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "At the false point someone who does not know the track moves, and stops.",
+  "You can still tap the beat through the hole.",
+  "The second climb begins where the first one ended in strength, not lower.",
+  "The section after the real drop starts on a bar line and counts in eights again."
+ ],
+ "faults": [
+  {
+   "hear": "It sounds like a mistake",
+   "cause": "no hit, no tail, no clear end at the false point",
+   "fix": "low hit on the due beat and a tail behind it"
+  },
+  {
+   "hear": "The second climb feels like a repeat",
+   "cause": "same sounds, same length",
+   "fix": "half the length, double the speed of the roll, all risers together"
+  },
+  {
+   "hear": "Nobody is fooled",
+   "cause": "the first climb was weak or had no steady count",
+   "fix": "make the first build complete, bass out and everything"
+  },
+  {
+   "hear": "The real drop is flat",
+   "cause": "all force was spent in the second climb",
+   "fix": "level down, low end empty, a gap of 2 beats to 1 bar before the drop"
+  },
+  {
+   "hear": "The track feels half a phrase off afterwards",
+   "cause": "odd bars added",
+   "fix": "shorten the first climb by what you added"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Tiny drop at the false point",
+   "change": "Let kick and bass play for one bar, or give a short fill, then start climbing again. Wins when you want the floor to move already."
+  },
+  {
+   "name": "Drop into less",
+   "change": "After a very melodic, energetic build take only the first six notes of the lead and loop them over a dry groove. A rhythm can hit harder than one more tune. Or this small drop turns out to be the way to the real one."
+  },
+  {
+   "name": "Drop that seems early",
+   "change": "Move the break lead a little off the grid, helped by its echo, and let the kick of the build follow that shifted feel. The ear counts from the wrong place, and when the full groove enters on the true grid it seems to come a moment too soon. Everything must return to the grid together at the drop."
+  },
+  {
+   "name": "Brake instead of climb",
+   "change": "The second gesture sinks: drone, voice and pad bend down and slow at the same moment. Good after a first climb full of risers."
+  },
+  {
+   "name": "Fall and climb again",
+   "change": "Break down once more between two builds instead of one straight ramp. Energy falls twice before the release. See breakdowns."
+  }
+ ],
+ "notes": [
+  "It works at the end of the intro, after breaks and at main drops alike.",
+  "For the second climb nothing new has to be written.",
+  "The simplest version needs one act: copy the last 2 bars of the build and insert them once more before the drop.",
+  "Two landing points for the same break are worth trying every time. Print both and choose by ear."
+ ],
+ "related": [
+  "build-ups",
+  "gap-before-the-drop",
+  "drops",
+  "short-breaks",
+  "syncopation-and-surprise",
+  "repetition-and-expectation",
+  "risers",
+  "odd-lengths"
+ ],
+ "terms": [
+  "false drop",
+  "fake drop",
+  "late drop",
+  "delayed drop",
+  "double build",
+  "fakeout",
+  "early drop",
+  "anti-drop"
+ ]
+}

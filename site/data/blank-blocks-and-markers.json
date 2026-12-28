@@ -1,0 +1,385 @@
+{
+ "slug": "blank-blocks-and-markers",
+ "title": "Blank blocks and markers",
+ "section": "work",
+ "summary": "Draw the whole track with empty coloured blocks before any real part is placed, check it against the clock, then fill it. Markers later show what is missing.",
+ "choose": "As soon as you have two good loops, or a length someone asked for. Not before there is any music: a plan without a hook becomes a stencil. If you find form better by playing, trigger clips (playing-an-arrangement) and draw the result.",
+ "why": "Empty blocks move without risk, while real parts leave something behind when shifted. Several lanes show at one look what a row of markers can't: whether everything peaks at once or the lanes take turns.",
+ "layouts": [
+  {
+   "name": "Seven minutes in blocks",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: this order of blocks for a full-on track, the main hook at about 3 minutes, a bass-and-kick stretch first and one with percussion after it, blocks that get shorter after the main part, and three lanes where a stronger colour is more energy. All bar counts are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16. Drawn with too little room at first is normal: shift the rest right."
+    },
+    {
+     "name": "Kick and bass only",
+     "bars": 32,
+     "energy": 4,
+     "does": "Bars 17 to 48. Long and raw, first place for a DJ to mix."
+    },
+    {
+     "name": "Percussion enters",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 49 to 80. Second place to mix, some of the track's own character shows."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 81 to 96. Kick with a long reverb on its first beat, pads, one synth begins."
+    },
+    {
+     "name": "Riser and roll",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 97 to 104. Any roll and riser as stand-ins."
+    },
+    {
+     "name": "Main part",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 105 to 136, from 2:52. Drawn first. Main hook."
+    },
+    {
+     "name": "Short break",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 137 to 144."
+    },
+    {
+     "name": "Main part, changed",
+     "bars": 24,
+     "energy": 8,
+     "does": "Bars 145 to 168. B loop."
+    },
+    {
+     "name": "Short break",
+     "bars": 8,
+     "energy": 3,
+     "does": "Bars 169 to 176."
+    },
+    {
+     "name": "Final build",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 177 to 192. Something new every 8 bars."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 193 to 232. A and B."
+    },
+    {
+     "name": "Outro",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 233 to 256."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Low end",
+     "on": [
+      0,
+      3,
+      3,
+      1,
+      1,
+      3,
+      1,
+      3,
+      0,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      0,
+      2,
+      0,
+      2,
+      2,
+      1,
+      3,
+      0,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Synths and effects",
+     "on": [
+      2,
+      1,
+      1,
+      3,
+      2,
+      3,
+      3,
+      2,
+      3,
+      2,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A commission of 75 seconds",
+   "tempo": 80,
+   "basis": "estimate",
+   "text": "Taught: turn clock time into blocks of 8 bars, one job each, peak in the middle, dip after it, a few seconds free for sweeps. At 75 beats a minute 24 bars already last 76.8 s, so the tempo here is 80, which leaves one bar.",
+   "sections": [
+    {
+     "name": "Scene",
+     "bars": 8,
+     "energy": 3,
+     "does": "0:00 to 0:24. A sweep in over the first bar, then the setting."
+    },
+    {
+     "name": "Intense",
+     "bars": 8,
+     "energy": 9,
+     "does": "0:24 to 0:48. The high part."
+    },
+    {
+     "name": "Wind-down",
+     "bars": 8,
+     "energy": 4,
+     "does": "0:48 to 1:12. A thinner version of the first loop."
+    },
+    {
+     "name": "Tail",
+     "bars": 1,
+     "energy": 1,
+     "does": "1:12 to 1:15. Last hit rings out."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Loop 1",
+     "on": [
+      2,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Loop 2",
+     "on": [
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Sweeps and tails",
+     "on": [
+      2,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: loop A and loop B, tempo, and a rough total length. Show two rulers, bars and minutes.",
+  "Set the start of the track 8 bars into the timeline, on a strong grid line. A riser or a stray hit may later come before beat 1, and nothing has to move.",
+  "Make three empty tracks: low end, percussion, synths and effects.",
+  "Draw the main part first, 32 bars at about 3 minutes (bar 105 at 145).",
+  "Draw what comes before it, backwards: riser 8, breakdown 16, percussion 32, kick and bass 32, intro 16. If the break goes straight up to the theme one block of 16 is enough. If you want calm and then a climb take two.",
+  "Draw what follows: main parts of 24 to 40 bars with short breaks of 8, a build, the final part, an outro.",
+  "Colour each block per lane, stronger for more energy. Look for places where one lane goes down as another goes up: synths high while drums are out, drums and bass high while synths rest.",
+  "Check the minutes: when is the first beat, when the main part, how long is the longest stretch without kick. Move blocks now, it costs seconds.",
+  "Fill the blocks, main part first. Any riser and falling effect will do for the moment. Leave a spare bar or more before the end of the intro, and move it to meet the drop when its length is settled. Take the automation of the groups along.",
+  "Play the whole track and only drop markers with one word where something is missing. Then go from marker to marker."
+ ],
+ "settings": [
+  {
+   "name": "Lanes",
+   "sweet": "3: low end, percussion, synths and effects",
+   "range": "2 to 6",
+   "below": "looks like a list of sections, no exchange visible",
+   "above": "you arrange instead of sketching",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Time for the drawing",
+   "sweet": "5 to 15 minutes",
+   "range": "2 to 45 minutes",
+   "below": "form not compared with the clock",
+   "above": "you should be filling it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Start of the main part",
+   "sweet": "about 3 minutes (bar 105 to 113 at 145)",
+   "range": "2:00 to 4:00",
+   "below": "no way up",
+   "above": "long wait",
+   "moves": "a habit of psytrance, not a law",
+   "basis": "several"
+  },
+  {
+   "name": "Total length",
+   "sweet": "about 7 minutes (254 bars at 145)",
+   "range": "3 to 10 minutes",
+   "below": "blocks too short to settle",
+   "above": "needs a third idea",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sizes of blocks",
+   "sweet": "1, 2, 4 and 8 phrases",
+   "range": "half a phrase to 8 phrases",
+   "below": "restless",
+   "above": "ear expects each change",
+   "moves": "long at the start, short toward the final build",
+   "basis": "once"
+  },
+  {
+   "name": "Room for break and build",
+   "sweet": "1 block, 2 for two feelings",
+   "range": "1 to 3 blocks",
+   "below": "neither has time to work",
+   "above": "floor cools",
+   "moves": "16 bars each here (26 s at 145)",
+   "basis": "once"
+  },
+  {
+   "name": "Room before beat 1 of the track",
+   "sweet": "8 bars",
+   "range": "1 to 16 bars",
+   "below": "all has to be shifted for one riser",
+   "above": "only empty screen",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Shades of colour",
+   "sweet": "4",
+   "range": "2 to 10",
+   "below": "peak and groove look alike",
+   "above": "you think about colours",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Free time at both ends of a commission",
+   "sweet": "2 seconds",
+   "range": "1 to 5 seconds",
+   "below": "sweeps are cut",
+   "above": "less music than asked for",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "From across the room you see where the peak is.",
+  "No two lanes are at full colour all the time.",
+  "The main part starts at the minute you wanted.",
+  "Every block has one job that you can say in one word."
+ ],
+ "faults": [
+  {
+   "hear": "The plan looks good, the track feels rigid",
+   "cause": "something changes at every sixteenth bar and nowhere else",
+   "fix": "mix blocks of 1, 2, 4 and 8 phrases, still on the grid"
+  },
+  {
+   "hear": "The drop comes too soon",
+   "cause": "break and climb share one block",
+   "fix": "give each its own, while the parts are still loops"
+  },
+  {
+   "hear": "After shifting a section the filter moves in the wrong bar",
+   "cause": "group automation stayed behind",
+   "fix": "select it with the parts, or shift blocks before drawing curves"
+  },
+  {
+   "hear": "A hole on beat 1 after a rising phrase",
+   "cause": "the rise promised something",
+   "fix": "put a marker there, then a hit or the next part"
+  },
+  {
+   "hear": "The first riser is cut off at the start",
+   "cause": "track begins at the first bar of the project",
+   "fix": "shift all right by 8 bars"
+  },
+  {
+   "hear": "You can't find good places for markers",
+   "cause": "sections hardly differ",
+   "fix": "raise the difference: take out a whole lane in one of them, see contrast"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Outline from a reference",
+   "change": "Put a finished track on a lane beside the blank ones and lay a block wherever it changes. See reference-tracks."
+  },
+  {
+   "name": "One marker",
+   "change": "No drawing: a single marker at 3 to 4 minutes, the fullest section written there, all else by taking away. Wins when you know the style well."
+  },
+  {
+   "name": "Paper",
+   "change": "Listen to a few tracks and write down what they do and when, then draw yours."
+  },
+  {
+   "name": "Clock first",
+   "change": "For a commission take the time, pick a tempo, count how many 8 bar blocks fit, keep some seconds free, name each block with one job. The work shrinks to two loops and a variation."
+  },
+  {
+   "name": "Sort samples into blocks",
+   "change": "While you listen through a pack put each sound at once in the block it suits: splash for the start of the main part, background for the scene. Remove the unused before going on."
+  }
+ ],
+ "notes": [
+  "Bars tell where phrases turn, minutes tell where in the track you are. At 145 a block of 16 bars lasts 26 s, at 90 it lasts 43 s.",
+  "Intros go well in units of 8, breakdowns and the lead-in to a drop in units of 2.",
+  "Written notes on the timeline, such as softer or needs answer, keep small repairs from stopping the flow.",
+  "Marks for hats, breaks, drops and good places to mix are also what a DJ needs, see dj-friendly-tracks.",
+  "The plan is only blocks. Change it as soon as the music says otherwise."
+ ],
+ "related": [
+  "loop-to-track",
+  "reference-tracks",
+  "section-lengths",
+  "track-form",
+  "energy-curve",
+  "listening-pass",
+  "build-from-the-peak"
+ ],
+ "terms": [
+  "blank clips",
+  "empty blocks",
+  "markers",
+  "cue points",
+  "sketch the form",
+  "timeline",
+  "outline",
+  "time ruler"
+ ]
+}

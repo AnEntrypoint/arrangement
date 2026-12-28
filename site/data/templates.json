@@ -1,0 +1,277 @@
+{
+ "slug": "templates",
+ "title": "Templates",
+ "section": "work",
+ "summary": "A prepared project with groups, ready sounds, stand-in parts and one plain main loop at minute 2 to 3, so that an idea can be written at once and laid out from the middle.",
+ "choose": "When you write often in the same style, and above all when you have only an hour or two in the evening. Not for a style you don't know yet (reference-tracks first), and not as a finished track to fill in: a full template makes all tracks alike.",
+ "why": "Loading instruments one by one breaks the flow. With the setup done, attention goes to the hook. A loop placed at its later spot on the timeline also asks for what must come before it.",
+ "layouts": [
+  {
+   "name": "Where a template sits on the timeline",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the full main loop stands at minute 2 to 3, everything before it stays empty for intro and builds, and the stand-ins only mark jobs. Bar counts are ours. The empty bars are part of the template.",
+   "sections": [
+    {
+     "name": "Empty road",
+     "bars": 96,
+     "energy": 1,
+     "does": "Bars 1 to 96, 0:00 to 2:42. Named blank blocks only: intro, groove, break, build."
+    },
+    {
+     "name": "Basic groove",
+     "bars": 16,
+     "energy": 6,
+     "does": "Bars 97 to 112. Kick, bass, closed hat, offbeat open hat, plain snare."
+    },
+    {
+     "name": "Groove with role parts",
+     "bars": 16,
+     "energy": 8,
+     "does": "Bars 113 to 128. Stand-ins added: one running line, one sweep, one voice, crash on bar 113."
+    },
+    {
+     "name": "Transition test",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 129 to 136. The sweep control on the kick and bass group rises from zero, a riser and a reversed crash lead out."
+    },
+    {
+     "name": "Store",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 137 to 160. Muted spares: more risers, tuned basses, hits."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass group",
+     "on": [
+      0,
+      3,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Main rhythm group",
+     "on": [
+      0,
+      2,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Odd percussion group",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Stand-in synths",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Effects in audio",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Before starting a track, open an empty project in the tempo of the style. Show two rulers, bars and minutes. Name the file after the style.",
+  "Make a kick group and a bass group, put both in one parent, and take all ducking (level dips under the kick) from the kick group. A second kick then ducks the rest too, and the low end moves along the timeline as one block.",
+  "Make the main rhythm group: closed hat, open hat on the offbeat, plain snare, a second clap-like snare. Make a second group for odd and atmospheric percussion and leave it nearly empty.",
+  "Give fills a sampler track of their own, with less low end and a little reverb, next to the printed kick. Do the same for the snare.",
+  "Load a few favourite synths in one lead group with two sends: reverb and a dotted eighth echo (three sixteenths long, 317 ms at 142). Keep more risers, basses and instruments switched off, tuned to one key.",
+  "Make an effects group in audio: crash, big drum hit with reverb, riser, white noise sweep, one voice. Add three empty audio tracks with echo and reverb connected.",
+  "Put one sweep control on the kick and bass group (high-pass, some reverb, mix). At zero it must change nothing: compare with it bypassed.",
+  "Write one plain 8 bar loop and put it at bar 97. Add a simple stand-in for each job: something runs, something sweeps, something speaks.",
+  "Loop it a few times. Stop when it is roughly right. Save.",
+  "At each new track change the key and two or three settings first, then write the hook, then loop-to-track."
+ ],
+ "settings": [
+  {
+   "name": "Place of the main loop",
+   "sweet": "minute 2 to 3 (bar 72 to 107 at 142)",
+   "range": "1:00 to 4:00",
+   "below": "no room for a way up",
+   "above": "the start becomes too long",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "How finished it is",
+   "sweet": "about half: basics work, no pattern is final",
+   "range": "20 to 70%",
+   "below": "setup still eats the evening",
+   "above": "all tracks sound related",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Templates",
+   "sweet": "1 per style, same group layout in all",
+   "range": "1 to 6",
+   "below": "forces one style on all ideas",
+   "above": "none is kept up to date",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Stand-in parts",
+   "sweet": "5 to 8, one per job",
+   "range": "3 to 12",
+   "below": "jobs get forgotten",
+   "above": "you arrange around them",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Changes on opening",
+   "sweet": "key plus 2 or 3 settings",
+   "range": "1 to 6",
+   "below": "sounds like the last track",
+   "above": "you are building a template again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Renewal",
+   "sweet": "after every 3 to 5 tracks",
+   "range": "each track to once a year",
+   "below": "never settles",
+   "above": "old habits and sounds",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Sweep control at rest",
+   "sweet": "0%, exactly neutral",
+   "range": "0%",
+   "below": "not possible",
+   "above": "colours the whole track unheard",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Groups at the top level",
+   "sweet": "5 or 6: kick and bass, rhythm, odd percussion, synths, atmospheres, effects",
+   "range": "3 to 8",
+   "below": "no block can be moved alone",
+   "above": "overview lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time to build it",
+   "sweet": "1 to 2 evenings",
+   "range": "1 hour to 1 week",
+   "below": "gaps show in the first track",
+   "above": "you polish what will be replaced",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "From opening to the first own note takes under five minutes.",
+  "One line of automation filters the whole rhythm.",
+  "You can name the job of every channel.",
+  "Two tracks from it share the groove, not the hook or the odd percussion."
+ ],
+ "faults": [
+  {
+   "hear": "All your tracks sound alike",
+   "cause": "the template is too full",
+   "fix": "empty the odd percussion and the synth parts, keep only hats, snare, kick and bass"
+  },
+  {
+   "hear": "Transitions repeat from track to track",
+   "cause": "the same sweep each time",
+   "fix": "swap one piece: echo for reverb, another filter type, another place in the track"
+  },
+  {
+   "hear": "Tones clash when you wake a sleeping sound",
+   "cause": "not tuned",
+   "fix": "store all in one key, transpose once with one control for the whole project"
+  },
+  {
+   "hear": "Slow to load, slow to play",
+   "cause": "too many heavy sounds running",
+   "fix": "switch them off, not only mute. Load at opening, never in the middle of an idea"
+  },
+  {
+   "hear": "The groove stays the one from the template",
+   "cause": "you never went back",
+   "fix": "after the hook, change two hits of the bass pattern and one hat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Limited studio",
+   "change": "Only the few sound makers a producer of the early 1990s would have owned, and the program only as a sequencer. The interest must come from notes that evolve. Wins for goa and for anyone whose tracks are all effects and no development."
+  },
+  {
+   "name": "Common rhythm group",
+   "change": "Kick, bass and percussion in one group, so a single control washes the entire rhythm for a transition. Wins for few, large transitions. Put a parent over the groups if you want both."
+  },
+  {
+   "name": "Racks with the same control",
+   "change": "All transition racks have their main control in the same place, neutral at zero. One automation curve then fits any of them and you can swap to compare, or keep several in a row and move only one."
+  },
+  {
+   "name": "Grid line in one sound",
+   "change": "For a line in which every hit has another sound, save the empty switch structure and only fill in the sounds. See interlocking-parts."
+  },
+  {
+   "name": "Scene as one sound",
+   "change": "Drums, pulse, pad and lead in one multi-layer sound to try an intro in several projects, see first-sketch."
+  }
+ ],
+ "notes": [
+  "The two percussion groups are two switches: the main rhythm carries energy up and down, the odd group gives each track and scene its face.",
+  "Keep risers, sweeps and voices as audio. They can be stretched to the gap they must fill.",
+  "Crashes and big drum hits serve both sides of a border: as they are on beat 1, reversed into it.",
+  "Sort favourite effects, sounds and folders into groups before you write, for example favourites, mix, creative.",
+  "A sound earns its place in the template if it fills the space alone, has a few useful controls, plays from one held note and needs no heavy processing.",
+  "Freezing tracks is for the mix, switching off for composing.",
+  "Renew by adding what worked in the last track. A good template serves for years."
+ ],
+ "related": [
+  "order-of-work",
+  "loop-to-track",
+  "blank-blocks-and-markers",
+  "first-sketch",
+  "one-palette",
+  "filter-transitions",
+  "percussion-over-a-track"
+ ],
+ "terms": [
+  "template",
+  "project setup",
+  "starting project",
+  "groups",
+  "placeholder",
+  "macro",
+  "routing"
+ ]
+}

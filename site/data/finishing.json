@@ -1,0 +1,189 @@
+{
+ "slug": "finishing",
+ "title": "Finishing",
+ "section": "work",
+ "summary": "How to get from nearly there to done: small goals, a clock on each job, decisions that stay decided, and a clear point at which to stop.",
+ "choose": "When the whole form stands and the list from the listening-pass is short. If sections are missing, that is not finishing: go to loop-to-track or getting-unstuck.",
+ "why": "Most of the hours in a track go into deciding and listening again. A clock and a printed part end a decision. A small goal that is reached gives the push for the next. Without a stop rule each pass brings new wishes.",
+ "steps": [
+  "Have ready: the track from first to last bar, a list of faults, and a saved version.",
+  "Write one goal for the week and two or three for the day. Not \"finish the track\", but \"bass of the last drop\", \"fill at bar 96\".",
+  "Put a clock on each job, 30 minutes for most. When it rings, the best version so far is the version.",
+  "Fix the form first: missing last drop, missing turn, dragging parts. Then transitions. Then sounds. Then the mix.",
+  "Print each part when it feels right, one at a time. Keep its source muted.",
+  "Give each remaining sound one yes or no: does it fit. Remove more than you add, see versions-and-deleting.",
+  "Judge sounds in the full track. One that is nearly there goes in now. With echo and equaliser around it nobody hears the last bit.",
+  "Expect a few sessions on transitions, on different days.",
+  "Render each arrangement as a file. Compare it with the one before.",
+  "Do the listening pass again. If its list is empty or holds only wishes, take off any test chain from the output and go to the mix."
+ ],
+ "settings": [
+  {
+   "name": "Clock per job",
+   "sweet": "30 minutes: two leads with their pattern, or a new kick and bass",
+   "range": "15 to 90 minutes",
+   "below": "rushed",
+   "above": "endless choice",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Clock for a rough full track",
+   "sweet": "1 hour",
+   "range": "30 minutes to 3 hours",
+   "below": "only a loop",
+   "above": "details creep in",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Goals",
+   "sweet": "1 for the week, 2 or 3 for the day",
+   "range": "1 to 5 a day",
+   "below": "no push",
+   "above": "most stay open",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a session",
+   "sweet": "1 or 2 hours",
+   "range": "30 minutes to 4 hours",
+   "below": "nothing is reached",
+   "above": "ears and judgement tire",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Fixed weekly time",
+   "sweet": "2 or 3 hours, kept",
+   "range": "1 to 20 hours",
+   "below": "thread is lost between sessions",
+   "above": "fine if you can keep it",
+   "moves": "beside another job",
+   "basis": "once"
+  },
+  {
+   "name": "Whole track when pushed",
+   "sweet": "about 12 hours: 4 to make, 4 to arrange, 4 to mix",
+   "range": "6 hours to 3 months",
+   "below": "a sketch",
+   "above": "you no longer hear it",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sessions on arrangement alone",
+   "sweet": "3 or 4",
+   "range": "1 to 10",
+   "below": "transitions stay rough",
+   "above": "circles",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tracks in the project",
+   "sweet": "30 to 60",
+   "range": "10 to 100",
+   "below": "parts may be missing",
+   "above": "a sign that adding has replaced deciding",
+   "moves": "fewer in minimal styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Passes after the list is done",
+   "sweet": "1",
+   "range": "0 to 2",
+   "below": "small slips stay",
+   "above": "new wishes",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The last drop exists and is the best one.",
+  "The last three changes were removals or level moves.",
+  "You can say why each part is there.",
+  "A new listener asks nothing about missing bars or sudden stops."
+ ],
+ "faults": [
+  {
+   "hear": "The project grows from 60 to 120 tracks and has no last drop",
+   "cause": "experiments run inside writing",
+   "fix": "do sound research in its own session, on old material. When writing use what exists"
+  },
+  {
+   "hear": "You tire of a good sound and change it",
+   "cause": "notes and synth stayed open",
+   "fix": "print it when it feels right"
+  },
+  {
+   "hear": "Everything was printed at once and the track feels dead",
+   "cause": "nothing left to shape",
+   "fix": "go back to the version before, print one part at a time"
+  },
+  {
+   "hear": "Always at 90%",
+   "cause": "\"finish\" is too large a goal",
+   "fix": "write the smallest next steps, each half an hour to an hour"
+  },
+  {
+   "hear": "Break and drop feel equally loud",
+   "cause": "level is ridden automatically over the whole mix",
+   "fix": "take it off. The break and the return of the beat are meant to differ"
+  },
+  {
+   "hear": "Hours went, nothing changed",
+   "cause": "loop was running while you did other things",
+   "fix": "no loop without hands on it, no screen beside it, fixed time to leave"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Table of open projects",
+   "change": "One row per project: key, tempo, file, percent done, what is good, what is missing. Pick the one that fits today's mood and time. Merge two in the same key and tempo when one has the kick and bass, the other the lead. No need to open twenty files."
+  },
+  {
+   "name": "Hire yourself",
+   "change": "Go to the studio only in fixed hours with an ordered list: bass, lead sketch, arrangement, mix. Ask if you would hire yourself again."
+  },
+  {
+   "name": "Small summits for a first track",
+   "change": "A kick that works, a bass that works, both together, each half an hour to an hour. Then percussion, then leads."
+  },
+  {
+   "name": "Four tracks or a closed box",
+   "change": "A small set of tools forces you to print and go on. Or work before an audience: the clock does the same."
+  },
+  {
+   "name": "Rough loudness while writing",
+   "change": "A light chain on the output shows about how the end result will sound and keeps the mood up. It is a reference, so remove it before the mix."
+  }
+ ],
+ "notes": [
+  "Many tracks are made and never released. Trying and failing teaches more than watching how others do it.",
+  "Good enough follows the time that is left. That is why a clock works.",
+  "For your own live set a master with more dynamics can hit harder than a flat one, if the sound engineer knows. For tracks that others play stay near the usual level, see dj-friendly-tracks.",
+  "An imitated instrument needs to convince in the full mix, not alone."
+ ],
+ "related": [
+  "listening-pass",
+  "versions-and-deleting",
+  "print-and-cut",
+  "getting-unstuck",
+  "order-of-work",
+  "reference-tracks",
+  "final-section"
+ ],
+ "terms": [
+  "finish",
+  "done",
+  "deadline",
+  "goals",
+  "unfinished projects",
+  "time",
+  "clock",
+  "stop rule",
+  "good enough"
+ ]
+}

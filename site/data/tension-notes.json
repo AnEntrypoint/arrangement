@@ -1,0 +1,401 @@
+{
+ "slug": "tension-notes",
+ "title": "Tension notes and their release",
+ "section": "harmony",
+ "summary": "Which notes rub against the root, where in the phrase to put them, and where to let them go. With an unchanged kick and bass below, one such note alone can build toward the next bar.",
+ "choose": "At phrase ends, before drops and breaks, and in lines that need bite, over a held root. In tracks with moving chords the chords do this job, see chords-over-a-track. When the next bar brings nothing new, leave it out: tension without an event teaches the listener to ignore it. For tension by rhythm, noise or filter see tension-tools.",
+ "why": "The ear has been fed the root and its fifth for many bars and expects them. A note a semitone beside one of them breaks that expectation, the consonant note on the next beat fulfils it. The sameness before is what makes the end count.",
+ "layouts": [
+  {
+   "name": "Rub at the end, solved on the first beat",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: tense pad in the last bars, consonant pad on the first beat of the next bar, kick and bass unchanged. Drives on into a bigger part. The lengths are ours (8 bars are 13.5 s). Example root C.",
+   "sections": [
+    {
+     "name": "Centre",
+     "bars": 12,
+     "energy": 6,
+     "does": "Kick, bass and all held sounds on C. Nothing in the harmony changes."
+    },
+    {
+     "name": "Hint",
+     "bars": 2,
+     "energy": 6,
+     "does": "Pad on C and G, quiet."
+    },
+    {
+     "name": "Rub",
+     "bars": 2,
+     "energy": 7,
+     "does": "Pad on C and G# (minor sixth, 8 semitones up). Filter opens a little."
+    },
+    {
+     "name": "Solved",
+     "bars": 8,
+     "energy": 8,
+     "does": "Beat 1: pad on C and G, short or ringing out. A new layer enters with it."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "New layer",
+     "on": [
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rub solved early, on the way down",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the same rub, but the consonant note comes shortly before the bar line, then percussion leaves. The ear expects less energy. Lengths are ours.",
+   "sections": [
+    {
+     "name": "Centre",
+     "bars": 13,
+     "energy": 7,
+     "does": "Kick, bass, percussion, synths."
+    },
+    {
+     "name": "Rub",
+     "bars": 2,
+     "energy": 7,
+     "does": "Pad on C and G#."
+    },
+    {
+     "name": "Solved before the line",
+     "bars": 1,
+     "energy": 5,
+     "does": "Beat 1 and 2 still rub, from beat 3 the pad is on C and G. Its printed reverb tail is cut to fit."
+    },
+    {
+     "name": "Simpler part",
+     "bars": 8,
+     "energy": 4,
+     "does": "Percussion out, synths calmer."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      0,
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      3,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sliding pad with a cut",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a pad on the root under a slowly opening filter slides up to the minor sixth near the end, is printed and cut just before the line, and a short silence follows. Lengths are ours.",
+   "sections": [
+    {
+     "name": "Held",
+     "bars": 12,
+     "energy": 5,
+     "does": "Pad on C, quiet. Its filter opens slowly."
+    },
+    {
+     "name": "Opening",
+     "bars": 2,
+     "energy": 6,
+     "does": "Same note, brighter."
+    },
+    {
+     "name": "Slide",
+     "bars": 1,
+     "energy": 8,
+     "does": "Glides from C to G# over 1 to 2 beats and stays there."
+    },
+    {
+     "name": "Slide and cut",
+     "bars": 1,
+     "energy": 7,
+     "does": "Pad holds G# and is cut hard at beat 4. One beat without it."
+    },
+    {
+     "name": "Next part",
+     "bars": 8,
+     "energy": 9,
+     "does": "Enters on beat 1 on the root."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      1,
+      2,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "New layer",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: at least 8 bars in which kick, bass and held sounds stay on one root. Decide first whether the next part is bigger or smaller.",
+  "Make a pad with root and fifth (0 and 7 semitones). Copy it and move the fifth up a semitone (0 and 8).",
+  "Place the tense copy in the last 1 or 2 bars of an 8 or 16 bar phrase. Leave the bars before it plain.",
+  "Next part bigger: put the consonant copy on beat 1 of the next bar. Next part smaller: put it on beat 3 of the last bar.",
+  "Print both copies to audio and cut the tense tail, so that it doesn't ring into the release.",
+  "The rub alone is subtle. For a main change add one or two helpers: the filter opens over the phrase, a slide into the note, 1 beat of silence.",
+  "In the melody hold the root back until the last note of the phrase, where it meets the bass. For an open end stop on another note.",
+  "Listen to the last 4 bars and the first 4 of the next part. If the release passes unnoticed, make the tense note louder or longer, not the consonant one."
+ ],
+ "settings": [
+  {
+   "name": "Length of the rub",
+   "sweet": "the last 1 or 2 bars (1.7 to 3.4 s at 142)",
+   "range": "1 beat to 4 bars",
+   "below": "taken for a wrong note",
+   "above": "the ear gets used to it, nothing to lean against",
+   "moves": "up to 8 bars in slow music or score",
+   "basis": "estimate"
+  },
+  {
+   "name": "Unchanged centre before it",
+   "sweet": "14 bars of a 16-bar phrase",
+   "range": "4 to 62 bars",
+   "below": "no expectation to break",
+   "above": "no fault, if other parts move",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Strength of notes over the root",
+   "sweet": "8 semitones (minor sixth) to build, 1 semitone for the strongest bite",
+   "range": "mild: 5. middle: 8. strong: 1, 6, 11",
+   "below": "0, 7 and 12 are at home",
+   "above": "clusters sound like horror",
+   "moves": "1 is part of phrygian, in plain minor it stands out",
+   "basis": "several"
+  },
+  {
+   "name": "Place of the release",
+   "sweet": "beat 1 of the next bar",
+   "range": "2 beats before to 1 beat after",
+   "below": "energy sinks (wanted before a break)",
+   "above": "sounds late",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Notes in a phrase that leave the scale",
+   "sweet": "0 or 1",
+   "range": "0 to 2, short ones",
+   "below": "plain, if every note is root or octave",
+   "above": "the key is lost",
+   "moves": "more in glitch and garage-derived music",
+   "basis": "estimate"
+  },
+  {
+   "name": "Longest off-scale note",
+   "sweet": "a sixteenth to an eighth",
+   "range": "up to 1 beat, held only as a build",
+   "below": "hardly heard",
+   "above": "the clash is exposed",
+   "moves": "held notes must fit the root",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bends in the scale's own steps",
+   "sweet": "+1 up, -2 down from the root",
+   "range": "+1 to +2, -1 to -12",
+   "below": "no colour",
+   "above": "sirens",
+   "moves": "-12 for a fall",
+   "basis": "several"
+  },
+  {
+   "name": "Silence after the tense note",
+   "sweet": "1 beat (0.42 s at 142)",
+   "range": "an eighth to 1 bar",
+   "below": "not noticed",
+   "above": "drive is lost",
+   "moves": "see gap-before-the-drop",
+   "basis": "estimate"
+  },
+  {
+   "name": "Big rub before a drop",
+   "sweet": "once per drop",
+   "range": "1 to 3 in a track",
+   "below": "the drop rests on drums alone",
+   "above": "loses its force",
+   "moves": "small ones every 16 or 32 bars are fine",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Stopping the music just before the release feels unbearable, just after it feels finished.",
+  "With the tense note muted the bar line has clearly less pull.",
+  "No tense tail is heard under the first beat of the next part."
+ ],
+ "faults": [
+  {
+   "hear": "The pad sounds plainly wrong",
+   "cause": "it lasts the whole phrase, or comes on beat 1 of a block",
+   "fix": "keep it for the end, after a stable stretch"
+  },
+  {
+   "hear": "Nobody notices the rub",
+   "cause": "too soft, or the bass is not steady",
+   "fix": "add filter, slide or silence; let bass and held parts stay on the root"
+  },
+  {
+   "hear": "The release is muddy",
+   "cause": "reverb of the tense note rings on",
+   "fix": "print and cut it at the line"
+  },
+  {
+   "hear": "A break after it feels like a letdown",
+   "cause": "solved on beat 1, so the ear expected more",
+   "fix": "solve it 2 beats before the line"
+  },
+  {
+   "hear": "A note works in the tune but clashes as a chord",
+   "cause": "long notes expose dissonance, for example B held over C minor",
+   "fix": "shorten it, or choose the held chord anew, for example major instead of minor"
+  },
+  {
+   "hear": "Bent chord lands off pitch",
+   "cause": "bend ranges of synth and clip differ",
+   "fix": "set both equal, listen to the landing alone"
+  },
+  {
+   "hear": "Loop gets plain although it is in key",
+   "cause": "every bend lands on root or octave",
+   "fix": "let one short sound of the set go off the key"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Chord that falls into place",
+   "change": "Each note of the chord starts off pitch, takes its own way and lands exactly as the kick enters. Keep the held start short and the movement in the last 1 or 2 bars. Strong before a main drop."
+  },
+  {
+   "name": "Chord that drifts off",
+   "change": "A plucked chord of the track, frozen in a long wet reverb, stands for a while, then the reverb size moves, slowly first and steeply at the end, so pitch bends away. From known to foreign, best over 4 to 16 bars. See risers."
+  },
+  {
+   "name": "One bent note",
+   "change": "Let a chord ring and bend only the last played note: 1 up for tension, 2 or 12 down for a slide or fall. Sounds like a player; bending all notes sounds like a slipping machine."
+  },
+  {
+   "name": "From warm to threatening",
+   "change": "Bend single notes of a pad off the scale with only reverb heard. The same sound turns to horror. For breaks and night styles."
+  },
+  {
+   "name": "Beating",
+   "change": "Detune one note of a clean chord a little. It pulses, and the pulse comes and goes with the amount. Wide detune that grows is a build."
+  },
+  {
+   "name": "Guest note",
+   "change": "Hold three notes and let a fourth from the scale come in only now and then. Movement without a chord change, for long pads."
+  },
+  {
+   "name": "Bite inside the line",
+   "change": "In acid use root, 1 up, 2 down and octaves: tension from the semitone, energy from the jump. In arpeggios jumps of 10, 12 and 13 over a repeated root do the same. See melody-development."
+  },
+  {
+   "name": "Lead beside the key",
+   "change": "In garage-derived grooves even a lead a quarter to half a tone off can work when the rhythm carries. Judge over 8 bars. The sub stays in tune."
+  }
+ ],
+ "notes": [
+  "Other ends of a phrase with the same rule: random notes that fall back into the pattern on beat 1, a frequency shifter, silence. Order is broken only at the end and restored at the start.",
+  "In a scale the notes next to the root are heard most, since bass, chords and stabs stand on it. A changed note far from the root colours less.",
+  "The fourth (5 semitones) also pulls a little over the root and is a softer choice than the sixth.",
+  "Phrygian is minor with the second lowered by a semitone. That one note, used just around the root, makes the eastern colour. See mode-changes.",
+  "A wrong note that sounds good may stay. Listen again if the tuning of the track changes.",
+  "A repeated phrase that ends on the bass note helps the trance; an open end pulls into the next part."
+ ],
+ "related": [
+  "tension-tools",
+  "mode-changes",
+  "key-and-root-over-a-track",
+  "build-ups",
+  "gap-before-the-drop",
+  "phrase-ends",
+  "crossing-the-edge",
+  "pads-and-atmospheres"
+ ],
+ "terms": [
+  "dissonance",
+  "tension",
+  "release",
+  "resolution",
+  "minor sixth",
+  "flat second",
+  "phrygian",
+  "pitch bend",
+  "clash",
+  "horror"
+ ]
+}

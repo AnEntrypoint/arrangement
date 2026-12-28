@@ -1,0 +1,478 @@
+{
+ "slug": "one-shots-and-ear-candy",
+ "title": "One-shots and ear candy",
+ "section": "parts",
+ "summary": "One-shots are single sounds played once: a zap, a squelch, a stab (short hard chord or note), a bleep. They work like punctuation between the main parts, mark places in the form and hide the loop.",
+ "choose": "Use them when kick, bass, leads and percussion are right and the track still feels bare. They also replace leads in very hypnotic styles. When the groove itself is weak, or a bar lacks a tune, a one-shot will not help. See leads-over-a-track. For long sounds into a new section see risers and falling-effects.",
+ "why": "The ear learns a place after two hits and waits there for the third. Moving that hit surprises without any new sound. A hit with much space after it counts as an event, a hit in every bar becomes part of the pattern.",
+ "layouts": [
+  {
+   "name": "One-shots through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: strange spacious sounds in the open sections, out when momentum builds, short ones between the leads, bleeps out of the last main part. Bar counts are ours. Same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "One spacious hit every 4 bars. The first comes on beat 2 or 3, not on beat 1."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32. One hit every 4 bars, shorter tail."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. From bar 41 one short shot every 2 bars. From bar 49 a second one alternates with it."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. A row of different one-shots on one fixed rhythm from bar 81."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112 big spacious sounds. Bars 113 to 120 none."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. One hit in bar 124 at most, one in bar 128."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Short shots answer the lead. The row from bar 145. In bars 165 to 168 loose sine bleeps point to the break."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. Big stab every 4 bars, an octave higher each time."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. None until the one shot in the gap of bar 208."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. As in the first drop."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. The row and the short shots, with doubled and reversed hits every 4 bars."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 264 one shot every 2 bars, then none, so that the next track has room."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Big spacious hits",
+     "on": [
+      2,
+      1,
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Short answering shots",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Row of one-shots",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bleeps",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Two shots over 16 bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: twice in the same place, then moved, two shots that alternate, one change every 2 bars. The exact places are ours. Repeat with other sounds.",
+   "sections": [
+    {
+     "name": "Shot A",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bar 1, beat 4. Echo runs through bar 2."
+    },
+    {
+     "name": "Again",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bar 3, beat 4, the same."
+    },
+    {
+     "name": "Moved",
+     "bars": 2,
+     "energy": 7,
+     "does": "Bar 5, on the second half of beat 2."
+    },
+    {
+     "name": "Shot B",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bar 8, beat 3. Another sound, reversed copy of it before."
+    },
+    {
+     "name": "Shot A",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bar 9, beat 4."
+    },
+    {
+     "name": "Doubled",
+     "bars": 2,
+     "energy": 7,
+     "does": "Bar 11, two hits an eighth note apart, second one softer."
+    },
+    {
+     "name": "Shot B",
+     "bars": 2,
+     "energy": 6,
+     "does": "Bar 13, an octave lower and shorter."
+    },
+    {
+     "name": "Lead-out",
+     "bars": 2,
+     "energy": 7,
+     "does": "Dry shot on beat 2 of bar 16, crossfaded into a wet one that carries over the line."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Shot A",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      2,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Shot B",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Echo",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a section with kick, bass and main parts in place, and the root (the key note). Listen through once and mark every bar that feels empty. Make sounds for those places only.",
+  "Decide per place what is missing. A melody or character belongs to the leads, a step into the next bar is a small effect.",
+  "Lay out the pattern with one plain sound first. Try it on the beat, on the off-beat (halfway between beats) and in the last beat. If the place is wrong, a better sound will not save it.",
+  "Tune every sound so that the same key gives the root. Then any shot can take the place of another.",
+  "Render the shots dry and at equal peak level, turn the channel down, cut the lows and put an echo on the channel.",
+  "Place one hit per 2 bars. After two hits in the same place move the next by a half beat or more, or change its length.",
+  "Add a second shot elsewhere in the bar so that the two alternate.",
+  "Every 4 bars add one exception: a doubled hit, a reversed one, an octave jump or an empty place.",
+  "Solo kick, bass and shots. Remove every hit that covers a snare fill, a vocal end or the first beat of a drop (the return of the full groove)."
+ ],
+ "settings": [
+  {
+   "name": "How often",
+   "sweet": "1 hit or 1 change per 2 bars (3.4 s at 142)",
+   "range": "1 per bar to 1 per 8 bars",
+   "below": "at 1 per 8 bars and rarer, the track feels bare",
+   "above": "echoes pile up and the loop shows",
+   "moves": "denser in a final part",
+   "basis": "several"
+  },
+  {
+   "name": "Same place before moving",
+   "sweet": "2 times",
+   "range": "1 to 4 times",
+   "below": "no expectation to break",
+   "above": "becomes part of the loop",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Big stab",
+   "sweet": "1 per 4 bars, about 1 bar long, for example in bar 2 of 4",
+   "range": "1 per 2 bars to 1 per 16 bars",
+   "below": "no longer an event if closer",
+   "above": "forgotten between hits",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "First shot in a break",
+   "sweet": "1 or 2 beats after the bar line",
+   "range": "on the line to 1 bar late",
+   "below": "lost in the last hit of the old part",
+   "above": "seems a mistake",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Different sounds in a row of one-shots",
+   "sweet": "5 to 10",
+   "range": "3 to 16",
+   "below": "heard as one part",
+   "above": "no pattern stays in the ear",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Different loose shots in a section",
+   "sweet": "2, alternating",
+   "range": "1 to 4",
+   "below": "one trick",
+   "above": "a bag of samples",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pitch moves of zaps",
+   "sweet": "whole octaves",
+   "range": "0 to 4 octaves",
+   "below": "all hits alike",
+   "above": "only a click is left",
+   "moves": "free in breaks",
+   "basis": "once"
+  },
+  {
+   "name": "Unease by bending",
+   "sweet": "less than 2 semitones down, best on low notes",
+   "range": "0.2 to 2 semitones",
+   "below": "not noticed",
+   "above": "heard as a melody note",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Low cut",
+   "sweet": "about 250 Hz for short shots",
+   "range": "120 to 500 Hz",
+   "below": "meets kick and bass",
+   "above": "thin and clicky",
+   "moves": "350 to 400 Hz for large distorted swells",
+   "basis": "once"
+  },
+  {
+   "name": "Exceptions in a row",
+   "sweet": "1 every 4 bars",
+   "range": "every 2 to 8 bars",
+   "below": "the row falls apart",
+   "above": "sounds like a loop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tail",
+   "sweet": "1 to 1.5 bars, gone before the next shot",
+   "range": "2 beats to 4 bars",
+   "below": "the gap is empty",
+   "above": "smears into the next event",
+   "moves": "up to 8 bars in breaks",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Take the shots away: the section feels longer and plainer.",
+  "You cannot predict every hit after hearing 8 bars.",
+  "No shot makes you miss the kick or the bass."
+ ],
+ "faults": [
+  {
+   "hear": "Crowded and restless",
+   "cause": "a new hit in each bar with long echoes",
+   "fix": "halve or quarter the number of hits and let the echo work"
+  },
+  {
+   "hear": "Effects sound pasted on",
+   "cause": "off the key, or strange sounds laid over ready-made loops",
+   "fix": "tune them to the root, make a bass or a pluck from the odd sound itself"
+  },
+  {
+   "hear": "A shot is not noticed",
+   "cause": "it lands with a stab or a kick",
+   "fix": "move it to a beat where nothing plays"
+  },
+  {
+   "hear": "The melody gets confused",
+   "cause": "zaps and squelches move to other notes",
+   "fix": "keep them on one note or move them by octaves"
+  },
+  {
+   "hear": "A falling zap is only noise",
+   "cause": "no clear pitch at the start",
+   "fix": "begin on the root for a moment, then fall. Land on the root again"
+  },
+  {
+   "hear": "Energy sags in the build",
+   "cause": "spacious effects still play",
+   "fix": "take them out when momentum rises"
+  },
+  {
+   "hear": "Someone knows the sample",
+   "cause": "a stock melodic loop",
+   "fix": "keep stock impacts and risers, make loops and synth hits yourself"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Row of different one-shots",
+   "change": "Play the root through 5 to 10 patches, render each short, and place them one after another on a fixed rhythm. Rhythm and key hold it together while the sound changes. Wins in psychedelic main parts. An instrument that picks a new state per note gives the same from one track, see effect-sequences."
+  },
+  {
+   "name": "One patch, a family",
+   "change": "Change one or two controls per hit, or the force of each note, and render. The hits are related and different."
+  },
+  {
+   "name": "Second track of the same notes",
+   "change": "Copy a sequence to another pluck and let it play only a few of its hits now and then. Colour without a new idea."
+  },
+  {
+   "name": "Foreign hit",
+   "change": "One plucked string on beat 1 of every second bar with a long echo, another sound each time. Enough detail for a bare pad loop."
+  },
+  {
+   "name": "Pure bleeps off the scale",
+   "change": "Random high sine notes stand out without being loud when all else is rich and in key. Use them to fill a gap between phrases or to lead from a main part into a break."
+  },
+  {
+   "name": "Same stab across octaves",
+   "change": "Low it is a bass growl, in the middle it is brass. Change the octave every few bars or climb step by step through a break."
+  },
+  {
+   "name": "Squelch into sweep",
+   "change": "The pitch falls to the root in the first half of the bar, then a filter moves on. Only the second half feeds the echo, so the hit stays clear."
+  },
+  {
+   "name": "Loose timing",
+   "change": "In organic and tribal styles effect hits may sit slightly off the grid. Lock the last hit of a fill to the off-beat eighth note, so that the ear finds the pulse again."
+  }
+ ],
+ "notes": [
+  "Keep main leads and small effects in two separate groups. Effects do the step into the next bar, so the leads need not.",
+  "Print one large stab with its reverb as a short sample and keep it aside for the strongest places. Whether it is used is decided last.",
+  "Split a small figure over several sounds, some dry and short, some long, one with echo, and double single hits for stress. Each can then enter or leave by itself, and one group control fades them all.",
+  "A recorded sweep of a minute is raw material. Take one or two seconds from its start or middle.",
+  "A formless noise fits once it has a pulse: chop part of it with a gate, or put it on one long note with two curves of 1 to 2 bars.",
+  "Sparkles at a free rate sound like a cloud, locked to the grid they belong to the groove.",
+  "Failed notes, squeaks and breath from recordings give a moment of tension. Keep them in a folder.",
+  "Copy the movement of a natural call (long sweep, short shake, pause, jump), not its sound.",
+  "A dark chord stab: put the top note of the triad at the bottom and use it once per phrase as its first hit.",
+  "Drop short pieces of a lead tuned down an octave around a section with another curve each time. Two sounds give many hits."
+ ],
+ "related": [
+  "call-and-response",
+  "interlocking-parts",
+  "effect-sequences",
+  "variation-over-bars",
+  "echo-and-reverb-tails",
+  "syncopation-and-surprise",
+  "phrase-ends",
+  "leads-over-a-track"
+ ],
+ "terms": [
+  "one-shot",
+  "ear candy",
+  "zap",
+  "squelch",
+  "stab",
+  "bleep",
+  "twinkle",
+  "effect hit",
+  "grid of sounds"
+ ]
+}

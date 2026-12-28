@@ -1,0 +1,461 @@
+{
+ "slug": "one-palette",
+ "title": "One palette for the whole track",
+ "section": "parts",
+ "summary": "A small fixed cast of sounds that belong together and stay from start to end. What changes is their rhythm, notes and order, not their number.",
+ "choose": "For hypnotic and story-like tracks, for goa, and whenever a track is full of events and lacks a thread. Less strict for glitch-hop-and-bass-music, where change of sound is the subject: there hold only the key, the drums and one voice constant.",
+ "why": "A listener needs time to learn a sound. With few voices each can carry a long stretch and be missed when it stops. Sounds of one kind also call up one picture, and a track with a picture is remembered.",
+ "layouts": [
+  {
+   "name": "Five voices for a whole track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a small cast from start to end, each voice with other rhythms in other parts, movement by layering. Cast and bars are ours. Same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Voice 5 (texture) and the theme sound once."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick. Texture thins."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Bass, first rhythm. Voice 2 as single hits."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Voice 2 gets a rhythm of 3 hits a bar."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. Voice 3 (lead) hinted. Voice 4 (pluck) in long notes."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Drums and bass, second bass rhythm."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Lead. From bar 145 voice 2 answers, texture out."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. Lead and texture. The one foreign sound speaks here, once or twice."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Pluck at twice its speed."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Drums and bass."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. All five, each with its busiest rhythm. No new sound."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Voices leave one by one, texture last."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      2,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "1 Bass",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "2 Stab",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "3 Lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "4 Pluck",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "5 Texture",
+     "on": [
+      3,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      3,
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Foreign sound",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A bare drop that carries a theme",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: kick, bass, faint effects and a spoken line are enough for a drop people remember. Bars are ours.",
+   "sections": [
+    {
+     "name": "Theme sign",
+     "bars": 4,
+     "energy": 3,
+     "does": "A sound everybody links with the subject, alone."
+    },
+    {
+     "name": "Line",
+     "bars": 3,
+     "energy": 4,
+     "does": "One spoken sentence, kick filtered."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 2,
+     "does": "Silence but for a tail."
+    },
+    {
+     "name": "Bare drop",
+     "bars": 16,
+     "energy": 7,
+     "does": "Kick, bass, faint effects. The line again in bar 8, shortened."
+    },
+    {
+     "name": "First voice",
+     "bars": 16,
+     "energy": 8,
+     "does": "One lead made from the same line or sign."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Theme sign",
+     "on": [
+      3,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Spoken line",
+     "on": [
+      0,
+      3,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      1,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Faint effects",
+     "on": [
+      2,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Lead from the sign",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a subject in one to three words, and the style.",
+  "Pick one family: instruments of one kind (all blown wood, for example), one region, or one machine from one period. What counts is what the sound calls up, not where it comes from.",
+  "Fix the cast: drums, bass and four or five voices. Save it as a template (see templates).",
+  "Make bass, plucks and atmosphere out of the two or three oddest recordings, not only a decoration on top.",
+  "Write 3 or 4 rhythms for every voice: sparse, main, busy, and one for breaks. Do this before you look for another sound.",
+  "Lay the voices over the plan. Each keeps the stage for at least 32 bars in some form.",
+  "For every new idea ask first: can one of the voices play it?",
+  "Then mute, move, take out and double the speed of single parts, and compare two or three orders.",
+  "Choose one foreign sound and give it one place. Everything else stays inside the family."
+ ],
+ "settings": [
+  {
+   "name": "Voices beside drums and bass",
+   "sweet": "4 or 5",
+   "range": "2 to 10",
+   "below": "needs strong writing",
+   "above": "nobody is remembered",
+   "moves": "fewer in goa and minimal, more in glitchy styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Rhythms per voice",
+   "sweet": "3 or 4",
+   "range": "2 to 8",
+   "below": "a loop",
+   "above": "no longer known",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time one voice stays",
+   "sweet": "32 to 64 bars (54 to 108 s at 142), with changes",
+   "range": "8 bars to the whole track",
+   "below": "passing event",
+   "above": "tires if nothing in it moves",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Families of instruments",
+   "sweet": "1 kind or region",
+   "range": "1 to 3",
+   "below": "one single instrument, which needs strong writing",
+   "above": "a sample shelf",
+   "moves": "a sound from outside may stay if it fits",
+   "basis": "several"
+  },
+  {
+   "name": "Foreign sounds",
+   "sweet": "1, of the opposite material",
+   "range": "0 to 3",
+   "below": "may be too even",
+   "above": "contrast wears off",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Themes",
+   "sweet": "1, nameable in a few words",
+   "range": "1 to 2",
+   "below": "polished but could be anybody's",
+   "above": "nothing sticks",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Jobs taken from the odd recordings",
+   "sweet": "3: bass, plucks, atmosphere",
+   "range": "1 to all",
+   "below": "they vanish in the drop",
+   "above": "power may be missing: keep a plain kick",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Sounds used only once",
+   "sweet": "1 per 32 bars",
+   "range": "0 to 1 per 4 bars",
+   "below": "very strict, fine in goa",
+   "above": "events without development",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can name the cast from memory.",
+  "A stranger can say in a few words what the track is about.",
+  "Any two sections played one after the other seem to be from one place.",
+  "The final part has no sound that was not heard before."
+ ],
+ "faults": [
+  {
+   "hear": "Many events, little development",
+   "cause": "a new preset for each stab",
+   "fix": "give the stab to a voice of the cast"
+  },
+  {
+   "hear": "Loud and clean, but faceless",
+   "cause": "a few odd sounds laid over a ready kit",
+   "fix": "build the main parts from the odd sounds"
+  },
+  {
+   "hear": "Nobody hears the theme",
+   "cause": "the sources were processed beyond knowing",
+   "fix": "play the plain sound once early, process less"
+  },
+  {
+   "hear": "The track stands still",
+   "cause": "few voices and fixed notes",
+   "fix": "let notes and rhythms evolve every 8 or 16 bars, see variation-over-bars"
+  },
+  {
+   "hear": "All natural sounds blend to one colour",
+   "cause": "no contrast of material",
+   "fix": "one plainly digital sound. In a digital track one played instrument"
+  }
+ ],
+ "variants": [
+  {
+   "name": "A small old studio",
+   "change": "A template with the few synths a 1990s producer could own, the sequencer for patterns and slow control moves only, no audio cuts, no one-off effects. The notes must do the work. Good practice when your tracks live from effects."
+  },
+  {
+   "name": "All from two samples",
+   "change": "Every lead from two voice recordings. Strong only if the voice can still be made out."
+  },
+  {
+   "name": "Plain signs",
+   "change": "Sounds everybody links with the subject, a siren and a counter for radiation. Obvious is good here."
+  },
+  {
+   "name": "Power or character",
+   "change": "A proven kit gives level and punch fast. Own sources give a face. Decide before you start. A mix: plain kick and bass, everything above from own sources."
+  }
+ ],
+ "notes": [
+  "To use one of the voices in several jobs see one-sound-many-roles. To arrange by leaving out see taking-away.",
+  "Clever links that need explaining do not count. The listener follows the ear."
+ ],
+ "related": [
+  "one-sound-many-roles",
+  "repetition-and-expectation",
+  "goa-trance",
+  "templates",
+  "voices-and-samples",
+  "contrast",
+  "variation-over-bars",
+  "hooks-and-themes"
+ ],
+ "terms": [
+  "palette",
+  "cast",
+  "instruments",
+  "theme",
+  "concept",
+  "family",
+  "identity",
+  "coherence"
+ ]
+}

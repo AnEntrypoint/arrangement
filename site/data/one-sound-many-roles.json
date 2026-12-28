@@ -1,0 +1,417 @@
+{
+ "slug": "one-sound-many-roles",
+ "title": "One sound in many roles",
+ "section": "parts",
+ "summary": "Take one strong sound or phrase and let it be lead, pad, transition, answer and effect in turn. The track gains new colours and keeps one character.",
+ "choose": "When a sketch has one sound you love and the rest feels random, or when each section needs something new. Not when all sections already sound alike: then bring a contrast, see contrast. For the choice of the whole set of sounds see one-palette, for two forms of one line two-versions-of-a-part.",
+ "why": "The ear knows the sound from before, so a change of its use is heard as development. A new sound in every section is heard as another track.",
+ "layouts": [
+  {
+   "name": "One voice pad through a whole track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the pad opens the track, returns at the drop, lends its reverb tail to sweeps and comes back chopped near the end. The other roles and the bars are ours. Same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Role 1, pad: the full chord, far away. The theme of the track."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "The pad thins out through a high-pass."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Silent. The ear may forget it."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Role 2, answer: three short cuts every 4 bars with long echo."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. The tail of one chord, printed alone, is the bed. Reversed, it rises in bars 117 to 120."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. One short hit on the first beat of bar 121, no more."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Role 3, chopped to the rhythm of the bass, low in level."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. Role 1 again, near and full, now with the main lead."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Role 4, sweep: the tail with a rising filter."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. One hit on bar 209."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Role 5, glitch: the chopped version cut again, repeats and stops at bar ends."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "The pad as in the intro, fading."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Full pad",
+     "on": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Short cuts",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Tail and sweeps",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Chopped version",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Four parts from one patch",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: bass, chops, end of bar lift and pad from one patch make a full section. Bars are ours.",
+   "sections": [
+    {
+     "name": "Pad",
+     "bars": 8,
+     "energy": 3,
+     "does": "Long notes, slow filter by hand."
+    },
+    {
+     "name": "Bass joins",
+     "bars": 8,
+     "energy": 5,
+     "does": "Same patch, short notes, no effects, two octaves down."
+    },
+    {
+     "name": "Chops",
+     "bars": 7,
+     "energy": 7,
+     "does": "Cut pieces of the pad on the offbeats."
+    },
+    {
+     "name": "Lift",
+     "bars": 1,
+     "energy": 6,
+     "does": "The loop of the chops played through in order, a little quicker each beat."
+    },
+    {
+     "name": "All",
+     "bars": 8,
+     "energy": 8,
+     "does": "Pad softer behind bass and chops."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Pad",
+     "on": [
+      3,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      3,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Chops",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Lift",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one sound or phrase that people would know again, and the plan of the track in blocks (see blank-blocks-and-markers).",
+  "Print it as audio in its plain form, then once each: tail only, reversed, chopped, an octave up, an octave down.",
+  "Change one thing per pass, for example only the octave or only the bend. Give all passes one colour and the same echo.",
+  "Make the answer: copy the patch, remove the extra oscillators, shorten the notes, thin to 2 or 3 hits a bar.",
+  "Make the background: the same riff with only three hits in a longer bar and much more echo feedback.",
+  "Make the joins from it before you arrange: reversed tail, one sliced fill, one long echo, one low hit.",
+  "Fill the plan with these only. Two neighbouring sections never use the same role.",
+  "Show the plain form in the intro or the first 32 bars, and again in the main break. The strange forms come between and after.",
+  "Only when the plan is full, listen for a place that needs a new sound, and add one."
+ ],
+ "settings": [
+  {
+   "name": "Roles for one sound",
+   "sweet": "3 or 4",
+   "range": "2 to 6",
+   "below": "just a repeat",
+   "above": "nothing else has a say",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Hits when a riff becomes background",
+   "sweet": "3 in a longer bar, more echo feedback",
+   "range": "1 to 5",
+   "below": "forgotten",
+   "above": "still a riff",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Changes per printed pass",
+   "sweet": "1, octave or bend",
+   "range": "1 to 3",
+   "below": "copies",
+   "above": "no longer related",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Octave between two roles at once",
+   "sweet": "1 octave",
+   "range": "1 to 3 octaves",
+   "below": "they mask each other",
+   "above": "relation is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Pause before it returns in a new role",
+   "sweet": "16 to 32 bars (27 to 54 s at 142)",
+   "range": "0 to 64 bars",
+   "below": "change is heard as a mistake",
+   "above": "the listener has forgotten it",
+   "moves": "none if both roles answer each other",
+   "basis": "estimate"
+  },
+  {
+   "name": "Own effects ready before arranging",
+   "sweet": "5 to 10",
+   "range": "3 to 20",
+   "below": "changes with nothing to announce them",
+   "above": "unrelated noise",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Players made from one riff",
+   "sweet": "3: left, centre, right",
+   "range": "2 to 5",
+   "below": "one player",
+   "above": "a cloud",
+   "moves": "small random differences in level and time",
+   "basis": "once"
+  },
+  {
+   "name": "Chance inside a lift made from the loop",
+   "sweet": "10 to 20% of the steps",
+   "range": "0 to 40%",
+   "below": "the same each time",
+   "above": "not known again",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "New sounds after the plan is filled",
+   "sweet": "1 to 3 in the whole track",
+   "range": "0 to one per section",
+   "below": "may lack a surprise",
+   "above": "a row of events without a thread",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Someone who heard only the intro would know the sound in the final part.",
+  "At least one role still has the first pitch shape or start of the sound.",
+  "Muting that sound everywhere breaks the track."
+ ],
+ "faults": [
+  {
+   "hear": "The link is not heard",
+   "cause": "too much processing in every role",
+   "fix": "keep one trait in each: pitch shape, start or vowel, and show the plain form early"
+  },
+  {
+   "hear": "All sections alike",
+   "cause": "same role, only other filter",
+   "fix": "change rhythm and note length too"
+  },
+  {
+   "hear": "A stepped filter line stays mere texture",
+   "cause": "all notes equally long",
+   "fix": "mix long joined notes with short separate ones"
+  },
+  {
+   "hear": "The return is no event",
+   "cause": "the sound never left",
+   "fix": "rest it for at least 16 bars"
+  },
+  {
+   "hear": "Printed piece sits off the groove",
+   "cause": "rhythm still that of the old section",
+   "fix": "cut it to the hits of the new one"
+  }
+ ],
+ "variants": [
+  {
+   "name": "One patch, three hands",
+   "change": "Keep the sound fixed and change what moves its filter: the force of written notes for a riff, a random value every sixteenth for a restless machine line, a hand on the control over held notes for sweeps and builds."
+  },
+  {
+   "name": "Riff handed to other instruments",
+   "change": "The notes of a riff from the first part return on three plucked instruments. Theme old, colour new."
+  },
+  {
+   "name": "Bed from its own chords",
+   "change": "One hit of each chord into a huge reverb, print only the reverb, cut at the changes and shift until it flows. The first instrument can then be muted. Good for an intro or a break."
+  },
+  {
+   "name": "Impact from the own kick",
+   "change": "Print the kick, shorten it, take off the click with a low-pass and send it into a very wet long reverb. The break opens as if the kick rang out. See impacts-and-crashes."
+  },
+  {
+   "name": "Long and short",
+   "change": "Held notes are the pad. Short single notes with one odd high note are the riff. Same patch, two tracks."
+  },
+  {
+   "name": "Pieces that answer",
+   "change": "Take bits from two passes that differ in octave and set them in turn, bar by bar."
+  }
+ ],
+ "notes": [
+  "Printing to audio lets you cut the rhythm to fit each section.",
+  "Relatives fit together with little mixing, because they share their tone.",
+  "For a longer list of forms see bank-of-variations and effect-sequences. For the theme behind the sound see hooks-and-themes."
+ ],
+ "related": [
+  "one-palette",
+  "two-versions-of-a-part",
+  "bank-of-variations",
+  "print-and-cut",
+  "layering-parts",
+  "hooks-and-themes",
+  "effect-sequences",
+  "reverse-lead-ins"
+ ],
+ "terms": [
+  "reuse",
+  "variation",
+  "resample",
+  "print",
+  "same patch",
+  "role",
+  "theme sound",
+  "answer"
+ ]
+}

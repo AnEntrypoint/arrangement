@@ -1,0 +1,2017 @@
+{
+ "basis": {
+  "several": "taught in several lessons",
+  "once": "taught once",
+  "estimate": "our estimate"
+ },
+ "pages": [
+  {
+   "slug": "track-form",
+   "title": "The form of a whole track",
+   "section": "form",
+   "page": "form/track-form.html",
+   "data": "data/track-form.json",
+   "summary": "The plan of a track from first bar to last: which sections there are, what each one is for, how long it usually lasts and which page tells how to make it. Start here.",
+   "layouts": 2,
+   "terms": [
+    "form",
+    "structure",
+    "track plan",
+    "sections",
+    "whole track",
+    "layout",
+    "song structure",
+    "sections and their jobs",
+    "journey"
+   ]
+  },
+  {
+   "slug": "section-lengths",
+   "title": "How long sections should be",
+   "section": "form",
+   "page": "form/section-lengths.html",
+   "data": "data/section-lengths.json",
+   "summary": "Lengths in bars and in seconds for each kind of section, how to turn one into the other, and where to cut when a track drags. Shrinking blocks make a track feel faster while the tempo stays the same.",
+   "layouts": 2,
+   "terms": [
+    "length",
+    "bars to seconds",
+    "bars to minutes",
+    "duration",
+    "how many bars",
+    "cutting time",
+    "shorten a track",
+    "timing",
+    "tempo table"
+   ]
+  },
+  {
+   "slug": "energy-curve",
+   "title": "How energy moves over a track",
+   "section": "form",
+   "page": "form/energy-curve.html",
+   "data": "data/energy-curve.json",
+   "summary": "How full, loud, fast and bright each part of a track feels, drawn as a line from 1 to 10. It should rise over the whole track, but by going down several times on the way.",
+   "layouts": 3,
+   "terms": [
+    "energy",
+    "intensity",
+    "dynamics",
+    "tension curve",
+    "energy lanes",
+    "peak",
+    "rise and fall",
+    "climax",
+    "momentum"
+   ]
+  },
+  {
+   "slug": "build-from-the-peak",
+   "title": "Build backwards from the peak",
+   "section": "form",
+   "page": "form/build-from-the-peak.html",
+   "data": "data/build-from-the-peak.json",
+   "summary": "Write the fullest section first, put it where the peak belongs, and make everything before it from copies with parts taken out. The question changes from what comes next to what is missing here.",
+   "layouts": 2,
+   "terms": [
+    "build backwards",
+    "start with the drop",
+    "main part first",
+    "subtractive arranging",
+    "reverse arranging",
+    "peak first",
+    "copy to the left",
+    "strip back"
+   ]
+  },
+  {
+   "slug": "taking-away",
+   "title": "Taking parts away",
+   "section": "form",
+   "page": "form/taking-away.html",
+   "data": "data/taking-away.json",
+   "summary": "Muting, thinning and cutting as the main tool of arranging. A part that leaves is heard as an event, makes room for the others, and can be given back as a reward.",
+   "layouts": 3,
+   "terms": [
+    "mute",
+    "remove",
+    "subtract",
+    "thin out",
+    "strip",
+    "less is more",
+    "drop out",
+    "space",
+    "delete parts"
+   ]
+  },
+  {
+   "slug": "contrast",
+   "title": "Contrast between sections",
+   "section": "form",
+   "page": "form/contrast.html",
+   "data": "data/contrast.json",
+   "summary": "Each part of a track is felt against the part before it. Contrast means choosing the next section by what the last one was not: tune after rhythm, still after moving, clean after rough, almost nothing before the loudest moment.",
+   "layouts": 2,
+   "terms": [
+    "contrast",
+    "opposites",
+    "A and B part",
+    "static bass",
+    "chaos and melody",
+    "dynamics between sections",
+    "drop to less"
+   ]
+  },
+  {
+   "slug": "repetition-and-expectation",
+   "title": "Repetition and expectation",
+   "section": "form",
+   "page": "form/repetition-and-expectation.html",
+   "data": "data/repetition-and-expectation.json",
+   "summary": "How often to repeat before something changes, and how to use what the listener has learned to expect: meet it, delay it, or break it. Repetition builds the guess, and the guess makes the surprise.",
+   "layouts": 3,
+   "terms": [
+    "repetition",
+    "expectation",
+    "surprise",
+    "pattern",
+    "promise",
+    "false arrival",
+    "extended build",
+    "four-bar habit"
+   ]
+  },
+  {
+   "slug": "how-many-layers",
+   "title": "How many layers at once",
+   "section": "form",
+   "page": "form/how-many-layers.html",
+   "data": "data/how-many-layers.json",
+   "summary": "How many parts a section and a whole track need, how to tell that a section is full, and what to do with a good part that no longer fits. Most tracks sound larger with fewer parts that each have a job.",
+   "layouts": 2,
+   "terms": [
+    "layers",
+    "arrangement density",
+    "number of tracks",
+    "less is more",
+    "staircase",
+    "main element",
+    "crowded mix",
+    "minimal"
+   ]
+  },
+  {
+   "slug": "second-half",
+   "title": "The second half of the track",
+   "section": "form",
+   "page": "form/second-half.html",
+   "data": "data/second-half.json",
+   "summary": "How to make the part after the first drop more than a repeat: hold things back early, bring them back in a denser or different form, and keep the rests shorter as the end comes near.",
+   "layouts": 2,
+   "terms": [
+    "second half",
+    "second drop",
+    "second breakdown",
+    "return",
+    "reprise",
+    "variation of the main part",
+    "middle of the track"
+   ]
+  },
+  {
+   "slug": "intro-for-the-listener",
+   "title": "The intro, for the listener",
+   "section": "sections",
+   "page": "sections/intro-for-the-listener.html",
+   "data": "data/intro-for-the-listener.json",
+   "summary": "The first 40 to 60 seconds as somebody hears them who starts the track at bar 1. It has to show a place and a mood, make the listener wait for something, and end at a point that makes the first beat land.",
+   "layouts": 2,
+   "terms": [
+    "intro",
+    "opening",
+    "first bars",
+    "beatless intro",
+    "first impression",
+    "pre-drop",
+    "fake drop in the intro",
+    "start of a track",
+    "mood"
+   ]
+  },
+  {
+   "slug": "intro-for-the-dj",
+   "title": "The intro, for the DJ",
+   "section": "sections",
+   "page": "sections/intro-for-the-dj.html",
+   "data": "data/intro-for-the-dj.json",
+   "summary": "The stretch of plain, thin kick near the start over which a DJ (someone who blends one track into another) matches the beat and fades the other track out. Done well, it also raises tension for a listener.",
+   "layouts": 2,
+   "terms": [
+    "DJ intro",
+    "mix in",
+    "plain kick",
+    "filtered kick",
+    "four to the floor",
+    "loopable intro",
+    "cue point",
+    "beat matching",
+    "high-pass intro"
+   ]
+  },
+  {
+   "slug": "intro-material",
+   "title": "What an intro is made of",
+   "section": "sections",
+   "page": "sections/intro-material.html",
+   "data": "data/intro-material.json",
+   "summary": "Where the sounds of an intro come from and how to lay them: pieces of the finished track, one bed, one low note, a big first hit, one theme sound, noise, a filtered beat.",
+   "layouts": 2,
+   "terms": [
+    "intro sounds",
+    "atmosphere",
+    "drone",
+    "foley",
+    "reverb kick",
+    "sub impact",
+    "noise riser",
+    "filtered loop",
+    "theme sound",
+    "cinematic intro"
+   ]
+  },
+  {
+   "slug": "first-groove",
+   "title": "The first groove",
+   "section": "sections",
+   "page": "sections/first-groove.html",
+   "data": "data/first-groove.json",
+   "summary": "The stretch from the first clean beat to the first large break, often two blocks of 32 bars. It gets the body moving with very little, then adds percussion and one rhythmic line while the main idea is held back.",
+   "layouts": 2,
+   "terms": [
+    "first beat",
+    "groove section",
+    "kick and bass section",
+    "early groove",
+    "second groove",
+    "first drop of the beat",
+    "rolling section",
+    "warm-up part"
+   ]
+  },
+  {
+   "slug": "main-section",
+   "title": "The main part",
+   "section": "sections",
+   "page": "sections/main-section.html",
+   "data": "data/main-section.json",
+   "summary": "The section people dance to and remember: full groove, the hook, one leading voice at a time. How long it runs, how to divide it, what changes from pass to pass and when to stop adding.",
+   "layouts": 2,
+   "terms": [
+    "main part",
+    "main groove",
+    "drop section",
+    "A part",
+    "B part",
+    "peak section",
+    "chorus",
+    "main loop",
+    "full section"
+   ]
+  },
+  {
+   "slug": "breakdowns",
+   "title": "Breakdowns",
+   "section": "sections",
+   "page": "sections/breakdowns.html",
+   "data": "data/breakdowns.json",
+   "summary": "The long rest in a track: kick and bass leave, harmony and atmosphere take over, and the way back into the beat begins. How to enter it, what to put in it, how long it may last and how to make it lead somewhere.",
+   "layouts": 2,
+   "terms": [
+    "break",
+    "breakdown",
+    "rest",
+    "calm part",
+    "first breakdown",
+    "main break",
+    "kick and bass out",
+    "melodic break"
+   ]
+  },
+  {
+   "slug": "short-breaks",
+   "title": "Short breaks and resets",
+   "section": "sections",
+   "page": "sections/short-breaks.html",
+   "data": "data/short-breaks.json",
+   "summary": "A stop of one beat up to about eight bars inside or between sections. It breaks the run of a loop, clears the ear for the next idea and marks a border, without spending the big breakdown.",
+   "layouts": 3,
+   "terms": [
+    "short break",
+    "mini break",
+    "micro break",
+    "reset",
+    "stop",
+    "drop-out",
+    "bridge",
+    "bass out"
+   ]
+  },
+  {
+   "slug": "build-ups",
+   "title": "Build-ups",
+   "section": "sections",
+   "page": "sections/build-ups.html",
+   "data": "data/build-ups.json",
+   "summary": "The climb from a rest or a thin groove to the drop: hits get denser, sounds brighter and higher, the low end goes missing, a known idea is shown in pieces. How long, what to raise, what to take away, and in which order.",
+   "layouts": 3,
+   "terms": [
+    "build",
+    "buildup",
+    "build-up",
+    "climb",
+    "rise",
+    "tension before the drop",
+    "pre-drop",
+    "snare roll build"
+   ]
+  },
+  {
+   "slug": "false-drops",
+   "title": "False drops and late drops",
+   "section": "sections",
+   "page": "sections/false-drops.html",
+   "data": "data/false-drops.json",
+   "summary": "The build reaches the bar where kick and bass must come in, and they do not. Everything falls away, a second climb starts, and the real drop lands later and harder. Also: drops that seem early, and drops into less.",
+   "layouts": 3,
+   "terms": [
+    "false drop",
+    "fake drop",
+    "late drop",
+    "delayed drop",
+    "double build",
+    "fakeout",
+    "early drop",
+    "anti-drop"
+   ]
+  },
+  {
+   "slug": "gap-before-the-drop",
+   "title": "The gap before the drop",
+   "section": "sections",
+   "page": "sections/gap-before-the-drop.html",
+   "data": "data/gap-before-the-drop.json",
+   "summary": "The last bar or beats before kick and bass return: silence, near silence, or one short sound alone. What separates the climb from the downbeat, how long it lasts, what may stand in it and what must not.",
+   "layouts": 3,
+   "terms": [
+    "pre-drop",
+    "silence before the drop",
+    "gap",
+    "stop",
+    "cut",
+    "empty bar",
+    "breath",
+    "pause"
+   ]
+  },
+  {
+   "slug": "drops",
+   "title": "Drops",
+   "section": "sections",
+   "page": "sections/drops.html",
+   "data": "data/drops.json",
+   "summary": "The moment when kick and bass return in full. What sounds on the first beat, what waits, how large the first drop may be against the second, and what makes the same kick and bass hit harder.",
+   "layouts": 3,
+   "terms": [
+    "drop",
+    "first drop",
+    "main drop",
+    "bare drop",
+    "impact",
+    "downbeat",
+    "kick and bass return",
+    "second drop"
+   ]
+  },
+  {
+   "slug": "after-the-drop",
+   "title": "After the drop",
+   "section": "sections",
+   "page": "sections/after-the-drop.html",
+   "data": "data/after-the-drop.json",
+   "summary": "The first 16 to 48 bars after kick and bass have returned: how long they stay alone, in which order the rest comes back, and how to go down a little so that the section can still grow.",
+   "layouts": 3,
+   "terms": [
+    "after the drop",
+    "first bars of the drop",
+    "bring the lead back",
+    "groove after the drop",
+    "energy after the peak"
+   ]
+  },
+  {
+   "slug": "switch-up",
+   "title": "Switch-up and B section",
+   "section": "sections",
+   "page": "sections/switch-up.html",
+   "data": "data/switch-up.json",
+   "summary": "A section in which the track turns: other notes, another groove, or a guest style, usually past the middle. It needs a way in, a way out, and something that stays.",
+   "layouts": 3,
+   "terms": [
+    "switch-up",
+    "B section",
+    "turn",
+    "guest style",
+    "style change",
+    "groove change",
+    "middle part",
+    "bridge"
+   ]
+  },
+  {
+   "slug": "final-section",
+   "title": "The final section",
+   "section": "sections",
+   "page": "sections/final-section.html",
+   "data": "data/final-section.json",
+   "summary": "The last full part before the outro. It answers everything before it: the largest and plainest tune, or all known parts in new roles, over the groove the listener already trusts.",
+   "layouts": 2,
+   "terms": [
+    "final part",
+    "finale",
+    "last drop",
+    "climax",
+    "peak melody",
+    "ending",
+    "role swap",
+    "C section"
+   ]
+  },
+  {
+   "slug": "outros",
+   "title": "Outros",
+   "section": "sections",
+   "page": "sections/outros.html",
+   "data": "data/outros.json",
+   "summary": "The last bars: how the track lets go of its parts, what a DJ (someone who blends tracks) can still use, and how it ends for a listener at home.",
+   "layouts": 2,
+   "terms": [
+    "outro",
+    "ending",
+    "lead-out",
+    "fade",
+    "wind-down",
+    "mix-out",
+    "last bars"
+   ]
+  },
+  {
+   "slug": "transition-size",
+   "title": "How big a transition should be",
+   "section": "joins",
+   "page": "joins/transition-size.html",
+   "data": "data/transition-size.json",
+   "summary": "How much happens at the join between two sections, measured against how much changes there. Small joins get one short gesture, the join into a new idea gets a visible one, and going down needs a transition as much as going up.",
+   "layouts": 2,
+   "terms": [
+    "transition",
+    "size of a transition",
+    "join",
+    "seam",
+    "section change",
+    "busy to bare",
+    "going down"
+   ]
+  },
+  {
+   "slug": "announcing-a-change",
+   "title": "Announcing a change",
+   "section": "joins",
+   "page": "joins/announcing-a-change.html",
+   "data": "data/announcing-a-change.json",
+   "summary": "Telling the listener in the last bars of a section that something else is coming, and roughly what. Mostly by taking a little away, by a sound that only appears at joins, or by an existing part that starts to behave differently.",
+   "layouts": 2,
+   "terms": [
+    "marker sound",
+    "announcement",
+    "sign",
+    "cue",
+    "warning before a break",
+    "groove change"
+   ]
+  },
+  {
+   "slug": "fills",
+   "title": "Fills",
+   "section": "joins",
+   "page": "joins/fills.html",
+   "data": "data/fills.json",
+   "summary": "A short break in the pattern at the end of a phrase, one beat to two bars long, that closes one round and pushes into the next. It can build on, break off or only turn a corner.",
+   "layouts": 3,
+   "terms": [
+    "fill",
+    "drum fill",
+    "kick fill",
+    "tom fill",
+    "stutter",
+    "glitch",
+    "chop",
+    "turnaround",
+    "gallop",
+    "break-off fill"
+   ]
+  },
+  {
+   "slug": "drum-rolls",
+   "title": "Drum rolls",
+   "section": "joins",
+   "page": "joins/drum-rolls.html",
+   "data": "data/drum-rolls.json",
+   "summary": "A row of repeated hits that gets denser, louder or higher and leads to a beat 1. From one bar that lets percussion in, to a whole build in which kicks melt into a tone.",
+   "layouts": 3,
+   "terms": [
+    "snare roll",
+    "kick roll",
+    "drum roll",
+    "accelerating kick",
+    "ratchet",
+    "retrigger",
+    "velocity ramp"
+   ]
+  },
+  {
+   "slug": "risers",
+   "title": "Risers",
+   "section": "joins",
+   "page": "joins/risers.html",
+   "data": "data/risers.json",
+   "summary": "A riser is a sound that climbs in pitch, brightness, level or speed and ends on the first beat of the next section. How long it should be, what to make it from, how it should end, and how to keep a track from using the same one twice.",
+   "layouts": 2,
+   "terms": [
+    "riser",
+    "uplifter",
+    "sweep",
+    "noise sweep",
+    "build-up effect",
+    "swell",
+    "squelch"
+   ]
+  },
+  {
+   "slug": "falling-effects",
+   "title": "Falling effects",
+   "section": "joins",
+   "page": "joins/falling-effects.html",
+   "data": "data/falling-effects.json",
+   "summary": "A sound that drops in pitch, brightness or speed. It says that things calm down, marks the start of a break, or slides the bass into the next bar. Also called a downlifter.",
+   "layouts": 3,
+   "terms": [
+    "downlifter",
+    "fall",
+    "laser",
+    "bass drop",
+    "bass slide",
+    "tape stop",
+    "brake",
+    "zap",
+    "glide"
+   ]
+  },
+  {
+   "slug": "impacts-and-crashes",
+   "title": "Impacts and crashes",
+   "section": "joins",
+   "page": "joins/impacts-and-crashes.html",
+   "data": "data/impacts-and-crashes.json",
+   "summary": "One hit with a long tail on the first beat of a new part. It covers a hard cut, names the place as bar one, and gives an empty bar something to stand on. Few of them, made from the track's own drums, work better than a cymbal at every corner.",
+   "layouts": 2,
+   "terms": [
+    "impact",
+    "crash",
+    "boom",
+    "splash",
+    "hit",
+    "gong",
+    "reverb kick",
+    "marker",
+    "cymbal"
+   ]
+  },
+  {
+   "slug": "reverse-lead-ins",
+   "title": "Reversed lead-ins",
+   "section": "joins",
+   "page": "joins/reverse-lead-ins.html",
+   "data": "data/reverse-lead-ins.json",
+   "summary": "A sound with a long tail, rendered and turned round, so that it swells into the next hit. The cheapest way to pull the ear over a bar line, and always in key when it is made from the thing it announces.",
+   "layouts": 3,
+   "terms": [
+    "reverse",
+    "reversed reverb",
+    "reversed cymbal",
+    "reverse kick",
+    "swell",
+    "suck",
+    "pre-hit",
+    "lead-in",
+    "pickup"
+   ]
+  },
+  {
+   "slug": "filter-transitions",
+   "title": "Filter transitions",
+   "section": "joins",
+   "page": "joins/filter-transitions.html",
+   "data": "data/filter-transitions.json",
+   "summary": "One filter over kick, bass, percussion or a lead takes a part away or brings it back without new notes. Which direction says what, how far to go, and how to be sure that the filter is really off afterwards.",
+   "layouts": 3,
+   "terms": [
+    "filter sweep",
+    "high-pass",
+    "low-pass",
+    "band-pass",
+    "cutoff",
+    "thin out",
+    "filter build",
+    "bypass",
+    "low cut"
+   ]
+  },
+  {
+   "slug": "echo-and-reverb-tails",
+   "title": "Echo and reverb tails as joins",
+   "section": "joins",
+   "page": "joins/echo-and-reverb-tails.html",
+   "data": "data/echo-and-reverb-tails.json",
+   "summary": "The last sound of one part rings over the border into the next. It joins two parts that do not fit, gives a lead a graceful exit, and leads out of a break without any foreign sound.",
+   "layouts": 2,
+   "terms": [
+    "echo",
+    "delay",
+    "delay throw",
+    "reverb tail",
+    "wash",
+    "echo out",
+    "feedback",
+    "send",
+    "dub delay",
+    "ring out"
+   ]
+  },
+  {
+   "slug": "crossing-the-edge",
+   "title": "Carrying something over the edge",
+   "section": "joins",
+   "page": "joins/crossing-the-edge.html",
+   "data": "data/crossing-the-edge.json",
+   "summary": "Joining two sections by letting something from one live on in the other: a tail, a few hits, a rhythm, a chord or a sound that turns into the next one.",
+   "layouts": 3,
+   "terms": [
+    "bridge",
+    "morph",
+    "crossfade",
+    "wash",
+    "carry over",
+    "overlap",
+    "glue between sections",
+    "bridge chord",
+    "hard cut"
+   ]
+  },
+  {
+   "slug": "phrase-ends",
+   "title": "Ends of phrases",
+   "section": "joins",
+   "page": "joins/phrase-ends.html",
+   "data": "data/phrase-ends.json",
+   "summary": "What the last beats of a 2, 4 or 8 bar round do so that it closes and the next one begins: a moved note, a run, a slide, a tense note that is solved on beat 1, or silence.",
+   "layouts": 2,
+   "terms": [
+    "phrase end",
+    "turnaround",
+    "last bar",
+    "cadence",
+    "resolution",
+    "bar end",
+    "slide"
+   ]
+  },
+  {
+   "slug": "kick-and-bass-over-a-track",
+   "title": "Kick and bass over the whole track",
+   "section": "parts",
+   "page": "parts/kick-and-bass-over-a-track.html",
+   "data": "data/kick-and-bass-over-a-track.json",
+   "summary": "When the kick and the bass enter, stop, thin out and come back from the first bar to the last. No other part moves the energy as much when it leaves or returns.",
+   "layouts": 2,
+   "terms": [
+    "kick",
+    "bass",
+    "sub",
+    "low end",
+    "kick roll",
+    "kick fill",
+    "rolling bass",
+    "sidechain",
+    "bass drop-out"
+   ]
+  },
+  {
+   "slug": "bass-line-development",
+   "title": "How the bass line develops",
+   "section": "parts",
+   "page": "parts/bass-line-development.html",
+   "data": "data/bass-line-development.json",
+   "summary": "How one bass goes from a simple pattern to its richest form over a track, and how to vary it inside a phrase without losing the drive.",
+   "layouts": 3,
+   "terms": [
+    "bass line",
+    "offbeat bass",
+    "gallop",
+    "rolling bass",
+    "root",
+    "bass variation",
+    "glide",
+    "slide",
+    "octave",
+    "sub"
+   ]
+  },
+  {
+   "slug": "percussion-over-a-track",
+   "title": "Percussion over the whole track",
+   "section": "parts",
+   "page": "parts/percussion-over-a-track.html",
+   "data": "data/percussion-over-a-track.json",
+   "summary": "When hats, clap, loops and odd percussion enter, thin out and return. A small constant group carries the pulse, one or two moving layers keep it alive, and the open hat is saved for the main part.",
+   "layouts": 2,
+   "terms": [
+    "percussion",
+    "hi-hat",
+    "open hat",
+    "closed hat",
+    "clap",
+    "snare",
+    "ghost notes",
+    "swing",
+    "drum loop",
+    "shaker",
+    "hand drums"
+   ]
+  },
+  {
+   "slug": "leads-over-a-track",
+   "title": "Leads over the whole track",
+   "section": "parts",
+   "page": "parts/leads-over-a-track.html",
+   "data": "data/leads-over-a-track.json",
+   "summary": "When a lead (the line the listener follows) is hinted at, enters, changes, shares the space and leaves. A few leads that take turns carry a track further than many that pile up.",
+   "layouts": 2,
+   "terms": [
+    "lead",
+    "melody",
+    "main lead",
+    "acid line",
+    "answering lead",
+    "echo",
+    "lead entry",
+    "gate",
+    "flute"
+   ]
+  },
+  {
+   "slug": "pads-and-atmospheres",
+   "title": "Pads and atmospheres",
+   "section": "parts",
+   "page": "parts/pads-and-atmospheres.html",
+   "data": "data/pads-and-atmospheres.json",
+   "summary": "Long sounds behind the music: pads (held chords or notes), drones (one endless note) and textures. They fill the intro and the breaks, step back when kick and bass work, and make the calm places of a track belong together.",
+   "layouts": 2,
+   "terms": [
+    "pad",
+    "drone",
+    "atmosphere",
+    "texture",
+    "bed",
+    "ambience",
+    "choir",
+    "gated pad",
+    "background"
+   ]
+  },
+  {
+   "slug": "one-shots-and-ear-candy",
+   "title": "One-shots and ear candy",
+   "section": "parts",
+   "page": "parts/one-shots-and-ear-candy.html",
+   "data": "data/one-shots-and-ear-candy.json",
+   "summary": "One-shots are single sounds played once: a zap, a squelch, a stab (short hard chord or note), a bleep. They work like punctuation between the main parts, mark places in the form and hide the loop.",
+   "layouts": 2,
+   "terms": [
+    "one-shot",
+    "ear candy",
+    "zap",
+    "squelch",
+    "stab",
+    "bleep",
+    "twinkle",
+    "effect hit",
+    "grid of sounds"
+   ]
+  },
+  {
+   "slug": "voices-and-samples",
+   "title": "Voices and samples",
+   "section": "parts",
+   "page": "parts/voices-and-samples.html",
+   "data": "data/voices-and-samples.json",
+   "summary": "Where speech, singing, chants and other recognisable samples go in a track, how much of them to use, and how to turn them into hooks, answers and transitions.",
+   "layouts": 2,
+   "terms": [
+    "vocal",
+    "voice",
+    "speech",
+    "chant",
+    "vocal chop",
+    "sample",
+    "phrase",
+    "spoken word",
+    "choir",
+    "syllable"
+   ]
+  },
+  {
+   "slug": "call-and-response",
+   "title": "Call and response",
+   "section": "parts",
+   "page": "parts/call-and-response.html",
+   "data": "data/call-and-response.json",
+   "summary": "Two or three sounds that take turns: one asks, one answers, and the echo fills the rest. It gives a section movement without adding layers.",
+   "layouts": 2,
+   "terms": [
+    "call and response",
+    "question and answer",
+    "dialogue",
+    "taking turns",
+    "juggling",
+    "answer",
+    "counter melody"
+   ]
+  },
+  {
+   "slug": "interlocking-parts",
+   "title": "Interlocking parts",
+   "section": "parts",
+   "page": "parts/interlocking-parts.html",
+   "data": "data/interlocking-parts.json",
+   "summary": "Parts whose hits fall into each other's gaps, or on the same accents, so that several simple patterns are heard as one lively phrase. The unit is the step inside a bar, not the bar.",
+   "layouts": 2,
+   "terms": [
+    "interlocking",
+    "hocket",
+    "juggling",
+    "grid",
+    "gaps",
+    "canon",
+    "even spread rhythm",
+    "complementary rhythm",
+    "shared rhythm"
+   ]
+  },
+  {
+   "slug": "free-register",
+   "title": "A free register for every part",
+   "section": "parts",
+   "page": "parts/free-register.html",
+   "data": "data/free-register.json",
+   "summary": "Register means how high or low a part lies. Give every part an octave, a tone colour and a place in the bar that nobody else is using, before you touch level or equaliser.",
+   "layouts": 2,
+   "terms": [
+    "register",
+    "octave",
+    "mud",
+    "frequency range",
+    "free space",
+    "transpose",
+    "masking",
+    "low cut"
+   ]
+  },
+  {
+   "slug": "layering-parts",
+   "title": "Layering parts",
+   "section": "parts",
+   "page": "parts/layering-parts.html",
+   "data": "data/layering-parts.json",
+   "summary": "Several sounds that act as one part, or several simple parts that act as one section. Each layer gets a job, enters by itself and can be left out by itself.",
+   "layouts": 2,
+   "terms": [
+    "layer",
+    "doubling",
+    "stack",
+    "filler",
+    "attack layer",
+    "group",
+    "unison",
+    "body",
+    "choir"
+   ]
+  },
+  {
+   "slug": "space-and-tails",
+   "title": "Space and tails as part of the line",
+   "section": "parts",
+   "page": "parts/space-and-tails.html",
+   "data": "data/space-and-tails.json",
+   "summary": "Echo and reverb used as material: they fill the gaps of a sparse part, answer it and tie sections together. The gap is written first, the tail second.",
+   "layouts": 2,
+   "terms": [
+    "space",
+    "delay",
+    "echo",
+    "reverb",
+    "tail",
+    "send",
+    "throw",
+    "wet",
+    "dry",
+    "gap",
+    "dotted eighth",
+    "ducking"
+   ]
+  },
+  {
+   "slug": "one-sound-many-roles",
+   "title": "One sound in many roles",
+   "section": "parts",
+   "page": "parts/one-sound-many-roles.html",
+   "data": "data/one-sound-many-roles.json",
+   "summary": "Take one strong sound or phrase and let it be lead, pad, transition, answer and effect in turn. The track gains new colours and keeps one character.",
+   "layouts": 2,
+   "terms": [
+    "reuse",
+    "variation",
+    "resample",
+    "print",
+    "same patch",
+    "role",
+    "theme sound",
+    "answer"
+   ]
+  },
+  {
+   "slug": "one-palette",
+   "title": "One palette for the whole track",
+   "section": "parts",
+   "page": "parts/one-palette.html",
+   "data": "data/one-palette.json",
+   "summary": "A small fixed cast of sounds that belong together and stay from start to end. What changes is their rhythm, notes and order, not their number.",
+   "layouts": 2,
+   "terms": [
+    "palette",
+    "cast",
+    "instruments",
+    "theme",
+    "concept",
+    "family",
+    "identity",
+    "coherence"
+   ]
+  },
+  {
+   "slug": "variation-over-bars",
+   "title": "Variation over 2, 4 and 8 bars",
+   "section": "motion",
+   "page": "motion/variation-over-bars.html",
+   "data": "data/variation-over-bars.json",
+   "summary": "How to keep a loop going for a minute or more without it sounding like a loop: repeat enough to be known, then change one small thing at a place the ear can count.",
+   "layouts": 2,
+   "terms": [
+    "variation",
+    "loop",
+    "boring loop",
+    "repetitive",
+    "AAAB",
+    "every four bars",
+    "velocity",
+    "accent",
+    "ghost notes",
+    "humanise",
+    "probability",
+    "rotate pattern",
+    "loop fatigue",
+    "evolving sequence",
+    "16 bars"
+   ]
+  },
+  {
+   "slug": "two-versions-of-a-part",
+   "title": "Two versions of a part",
+   "section": "motion",
+   "page": "motion/two-versions-of-a-part.html",
+   "data": "data/two-versions-of-a-part.json",
+   "summary": "One thin or calm form and one full or wild form of the same part, made from the same material and placed in different sections. It gives a track development without new sounds.",
+   "layouts": 2,
+   "terms": [
+    "A and B section",
+    "sparse version",
+    "full version",
+    "second version",
+    "B part",
+    "thin out",
+    "copy and mute",
+    "reverse phrase",
+    "calm take",
+    "same material",
+    "development",
+    "roles swapped"
+   ]
+  },
+  {
+   "slug": "density-and-note-length",
+   "title": "Density and note length",
+   "section": "motion",
+   "page": "motion/density-and-note-length.html",
+   "data": "data/density-and-note-length.json",
+   "summary": "How many notes sound in a bar and how long each one lasts. Together they are the quickest energy control there is, and need no new part and no extra volume.",
+   "layouts": 2,
+   "terms": [
+    "density",
+    "note length",
+    "gate length",
+    "gaps",
+    "sparse",
+    "busy",
+    "thin out",
+    "mute notes",
+    "sixteenths",
+    "probability",
+    "energy without volume",
+    "machine gun",
+    "decay",
+    "rests"
+   ]
+  },
+  {
+   "slug": "automation-over-sections",
+   "title": "Automation over sections",
+   "section": "motion",
+   "page": "motion/automation-over-sections.html",
+   "data": "data/automation-over-sections.json",
+   "summary": "Automation is a control that moves by itself along the timeline. Slow moves over 1 bar, 8 bars, a section or the whole track let few sounds carry a long form.",
+   "layouts": 2,
+   "terms": [
+    "automation",
+    "filter sweep",
+    "slow sweep",
+    "macro",
+    "LFO",
+    "modulation depth",
+    "movement",
+    "evolving",
+    "reverb as distance",
+    "hand played filter",
+    "static lead",
+    "pattern switch",
+    "sidechain in the break"
+   ]
+  },
+  {
+   "slug": "odd-lengths",
+   "title": "Loops of odd length",
+   "section": "motion",
+   "page": "motion/odd-lengths.html",
+   "data": "data/odd-lengths.json",
+   "summary": "A short pattern whose length does not fit the bar starts at another place on every pass. A riff of a few notes then lasts for minutes, and stays on the grid the whole time.",
+   "layouts": 2,
+   "terms": [
+    "polymeter",
+    "polyrhythm",
+    "odd loop length",
+    "uneven loop",
+    "six against four",
+    "drift",
+    "gate length",
+    "arpeggio",
+    "step count",
+    "shifting accents"
+   ]
+  },
+  {
+   "slug": "random-to-phrases",
+   "title": "From random to phrases",
+   "section": "motion",
+   "page": "motion/random-to-phrases.html",
+   "data": "data/random-to-phrases.json",
+   "summary": "How to use chance as a source of ideas and turn what it gives into fixed phrases, fills and layers.",
+   "layouts": 2,
+   "terms": [
+    "random",
+    "chance",
+    "probability",
+    "generative",
+    "sample and hold",
+    "scale quantiser",
+    "happy accident",
+    "freeze",
+    "record and cut",
+    "glitch percussion",
+    "random arpeggio"
+   ]
+  },
+  {
+   "slug": "effect-sequences",
+   "title": "Effect sequences",
+   "section": "motion",
+   "page": "motion/effect-sequences.html",
+   "data": "data/effect-sequences.json",
+   "summary": "Effects switched on and off in rhythm, step by step, so that one plain sound or loop turns into a phrase, a fill or a glitch break.",
+   "layouts": 3,
+   "terms": [
+    "glitch",
+    "stutter",
+    "beat repeat",
+    "effect per step",
+    "multi effect",
+    "gate",
+    "trance gate",
+    "tape stop",
+    "glitch break",
+    "sliced loop",
+    "one-shot grid",
+    "retrigger",
+    "chopped"
+   ]
+  },
+  {
+   "slug": "tension-tools",
+   "title": "Tools for tension",
+   "section": "motion",
+   "page": "motion/tension-tools.html",
+   "data": "data/tension-tools.json",
+   "summary": "Ways to make the listener lean forward without a new section: climbing notes, spreading detune, bends, endless rises, cut drums, a thin sound or plain silence. Which tool gives which feeling, how long, and when to let go.",
+   "layouts": 2,
+   "terms": [
+    "tension",
+    "release",
+    "endless riser",
+    "rising line",
+    "crescendo",
+    "detune",
+    "pitch bend",
+    "siren",
+    "suspense",
+    "drum cuts",
+    "high-pass"
+   ]
+  },
+  {
+   "slug": "syncopation-and-surprise",
+   "title": "Syncopation and surprise",
+   "section": "motion",
+   "page": "motion/syncopation-and-surprise.html",
+   "data": "data/syncopation-and-surprise.json",
+   "summary": "Placing hits, notes and whole changes beside the spot where they are expected. It gives a stiff groove life and a predictable track an event, without a new sound.",
+   "layouts": 2,
+   "terms": [
+    "syncopation",
+    "offbeat",
+    "surprise",
+    "euclidean rhythm",
+    "rotation",
+    "accents",
+    "swing",
+    "groove",
+    "early change",
+    "off the grid",
+    "displacement"
+   ]
+  },
+  {
+   "slug": "triplets-and-other-metres",
+   "title": "Triplets and other metres",
+   "section": "motion",
+   "page": "motion/triplets-and-other-metres.html",
+   "data": "data/triplets-and-other-metres.json",
+   "summary": "Three equal parts in a beat, or three beats in a bar, as a change of feel inside or between sections. How to get in and out without breaking the flow.",
+   "layouts": 2,
+   "terms": [
+    "triplet",
+    "three four",
+    "3/4",
+    "time signature",
+    "metre",
+    "odd meter",
+    "triplet drop",
+    "triplet bass",
+    "waltz",
+    "polyrhythm",
+    "bridge"
+   ]
+  },
+  {
+   "slug": "hooks-and-themes",
+   "title": "Hooks and themes",
+   "section": "harmony",
+   "page": "harmony/hooks-and-themes.html",
+   "data": "data/hooks-and-themes.json",
+   "summary": "How to choose the one thing a listener remembers, turn it into a hook, and use it in different roles from the first bar to the last. A theme is the idea or sound that marks the track; a hook is the short phrase that sticks.",
+   "layouts": 2,
+   "terms": [
+    "hook",
+    "theme",
+    "motif",
+    "identity",
+    "memorable",
+    "earworm",
+    "concept",
+    "signature sound"
+   ]
+  },
+  {
+   "slug": "hinting-at-the-hook",
+   "title": "Hinting at the hook",
+   "section": "harmony",
+   "page": "harmony/hinting-at-the-hook.html",
+   "data": "data/hinting-at-the-hook.json",
+   "summary": "How to let small traces of the main sounds and phrases appear before their real entry, so that the ear knows them and still finds them new. Covers intro, breakdown, build and the last drop.",
+   "layouts": 3,
+   "terms": [
+    "hint",
+    "tease",
+    "teaser",
+    "foreshadow",
+    "preview",
+    "reveal",
+    "promise",
+    "filtered lead"
+   ]
+  },
+  {
+   "slug": "melody-development",
+   "title": "Developing a melody",
+   "section": "harmony",
+   "page": "harmony/melody-development.html",
+   "data": "data/melody-development.json",
+   "summary": "How to get a line out of few notes and let it grow over bars, phrases and the whole track without writing a new one each time.",
+   "layouts": 2,
+   "terms": [
+    "melody",
+    "motif",
+    "arpeggio",
+    "riff",
+    "phrase",
+    "acid",
+    "step sequencer",
+    "glide",
+    "accent",
+    "pentatonic"
+   ]
+  },
+  {
+   "slug": "key-and-root-over-a-track",
+   "title": "Key and root over the track",
+   "section": "harmony",
+   "page": "harmony/key-and-root-over-a-track.html",
+   "data": "data/key-and-root-over-a-track.json",
+   "summary": "How to choose the root (the key note that kick and bass stand on), how long to stay on it, where a change of root is safe, and how to keep every part in the same key.",
+   "layouts": 2,
+   "terms": [
+    "key",
+    "root",
+    "tonic",
+    "transpose",
+    "key change",
+    "scale",
+    "phrygian",
+    "minor",
+    "drone",
+    "modal"
+   ]
+  },
+  {
+   "slug": "chords-over-a-track",
+   "title": "Chords over the whole track",
+   "section": "harmony",
+   "page": "harmony/chords-over-a-track.html",
+   "data": "data/chords-over-a-track.json",
+   "summary": "Where chords move, where they stand still, how fast they change, and how to lead from a flat section into a moving one. A chord is three or more notes sounding together, a progression is a series of chords.",
+   "layouts": 3,
+   "terms": [
+    "chord progression",
+    "harmony",
+    "triad",
+    "voicing",
+    "inversion",
+    "chord change",
+    "bridge chord",
+    "harmonic rhythm",
+    "pad chords",
+    "stab"
+   ]
+  },
+  {
+   "slug": "mode-changes",
+   "title": "Changing the scale over a held root",
+   "section": "harmony",
+   "page": "harmony/mode-changes.html",
+   "data": "data/mode-changes.json",
+   "summary": "Kick, bass and held sounds stay on one root (the key note) and one or two notes of the scale change. The mood turns without a new chord or sound. A mode is a scale seen from its root, with its own pattern of steps.",
+   "layouts": 3,
+   "terms": [
+    "mode",
+    "scale change",
+    "phrygian",
+    "harmonic minor",
+    "natural minor",
+    "eastern scale",
+    "flat second",
+    "raised seventh",
+    "microtones",
+    "drone"
+   ]
+  },
+  {
+   "slug": "tension-notes",
+   "title": "Tension notes and their release",
+   "section": "harmony",
+   "page": "harmony/tension-notes.html",
+   "data": "data/tension-notes.json",
+   "summary": "Which notes rub against the root, where in the phrase to put them, and where to let them go. With an unchanged kick and bass below, one such note alone can build toward the next bar.",
+   "layouts": 3,
+   "terms": [
+    "dissonance",
+    "tension",
+    "release",
+    "resolution",
+    "minor sixth",
+    "flat second",
+    "phrygian",
+    "pitch bend",
+    "clash",
+    "horror"
+   ]
+  },
+  {
+   "slug": "full-on-psytrance",
+   "title": "Full-on psytrance",
+   "section": "styles",
+   "page": "styles/full-on-psytrance.html",
+   "data": "data/full-on-psytrance.json",
+   "summary": "Fast, bright psytrance with a rolling bass on a straight grid. A plain bass and few hints for about three minutes, then the full bass, the main hook and shorter and shorter blocks up to a last peak.",
+   "layouts": 2,
+   "terms": [
+    "full-on",
+    "psytrance",
+    "fullon",
+    "psytrance structure",
+    "rolling bass",
+    "gallop bass",
+    "main hook at 3 minutes",
+    "psytrance track layout"
+   ]
+  },
+  {
+   "slug": "progressive-psytrance",
+   "title": "Progressive psytrance",
+   "section": "styles",
+   "page": "styles/progressive-psytrance.html",
+   "data": "data/progressive-psytrance.json",
+   "summary": "Psytrance with long bass notes between the kicks, few parts and slow change. Sections are longer, parts come in by filter, and natural sounds such as flutes and voices give it warmth.",
+   "layouts": 2,
+   "terms": [
+    "progressive",
+    "prog psy",
+    "progressive psytrance",
+    "offbeat bass",
+    "long bass notes",
+    "warm-up",
+    "psyprog"
+   ]
+  },
+  {
+   "slug": "forest-and-night-psytrance",
+   "title": "Forest and night-time psytrance",
+   "section": "styles",
+   "page": "styles/forest-and-night-psytrance.html",
+   "data": "data/forest-and-night-psytrance.json",
+   "summary": "Dark psytrance for the hours after midnight. Little or no tune, rhythm made of moving sound, scenes that change by texture, and few full stops.",
+   "layouts": 2,
+   "terms": [
+    "forest",
+    "dark psytrance",
+    "darkpsy",
+    "night full-on",
+    "twilight",
+    "hi-tech",
+    "dark forest",
+    "night-time psytrance"
+   ]
+  },
+  {
+   "slug": "goa-trance",
+   "title": "Goa trance",
+   "section": "styles",
+   "page": "styles/goa-trance.html",
+   "data": "data/goa-trance.json",
+   "summary": "Psychedelic trance in the manner of the 1990s: a few synth voices for the whole track, a droning bass, and melodies that gain notes and layers for minutes on end. It moves by notes, not by cuts and effects.",
+   "layouts": 2,
+   "terms": [
+    "goa",
+    "goa trance",
+    "90s psytrance",
+    "acid line",
+    "evolving melody",
+    "never-ending build",
+    "old school psytrance"
+   ]
+  },
+  {
+   "slug": "uplifting-trance",
+   "title": "Uplifting trance",
+   "section": "styles",
+   "page": "styles/uplifting-trance.html",
+   "data": "data/uplifting-trance.json",
+   "summary": "Trance built around one long breakdown with chords and a melody, a climb, and an anthem in which the same melody returns over the full beat.",
+   "layouts": 3,
+   "terms": [
+    "uplifting",
+    "trance",
+    "epic trance",
+    "anthem",
+    "breakdown with chords",
+    "supersaw lead",
+    "melodic trance"
+   ]
+  },
+  {
+   "slug": "techno",
+   "title": "Techno",
+   "section": "styles",
+   "page": "styles/techno.html",
+   "data": "data/techno.json",
+   "summary": "A track built on one bass note, one rhythm and slow change of tone. Parts come and go every 16 or 32 bars, the groove itself is the hook, and one or two short falls are enough.",
+   "layouts": 2,
+   "terms": [
+    "techno",
+    "warehouse",
+    "hypnotic",
+    "dark techno",
+    "rumble kick",
+    "one note bass",
+    "peak time"
+   ]
+  },
+  {
+   "slug": "psytech-and-minimal",
+   "title": "Psytech, minimal and sparse house",
+   "section": "styles",
+   "page": "styles/psytech-and-minimal.html",
+   "data": "data/psytech-and-minimal.json",
+   "summary": "Tracks from four to seven parts, where one bass sound, one pair of contrasting sounds or one spoken line is the whole attraction. Covers the dry border between psytrance and techno, and house built on bass and voice.",
+   "layouts": 2,
+   "terms": [
+    "psytech",
+    "minimal",
+    "minimal psytrance",
+    "sparse house",
+    "bass house",
+    "south african house",
+    "brazilian bass",
+    "few elements",
+    "two sounds"
+   ]
+  },
+  {
+   "slug": "psydub-and-psybient",
+   "title": "Psydub and psybient",
+   "section": "styles",
+   "page": "styles/psydub-and-psybient.html",
+   "data": "data/psydub-and-psybient.json",
+   "summary": "Slow psychedelic music between dub, ambient and world instruments. A bass full of holes, long echoes, and two states of one key, one that stands still and one that moves.",
+   "layouts": 3,
+   "terms": [
+    "psydub",
+    "psybient",
+    "psychill",
+    "dub",
+    "chillout",
+    "downtempo",
+    "slow track",
+    "flat and moving",
+    "world music",
+    "organic"
+   ]
+  },
+  {
+   "slug": "ambient",
+   "title": "Ambient",
+   "section": "styles",
+   "page": "styles/ambient.html",
+   "data": "data/ambient.json",
+   "summary": "Music with no beat, or almost none, in which a few long sounds change slowly. Form comes from fades, harmony, density and register instead of drums.",
+   "layouts": 3,
+   "terms": [
+    "ambient",
+    "drone",
+    "beatless",
+    "no drums",
+    "generative",
+    "soundscape",
+    "atmosphere",
+    "meditation",
+    "chance"
+   ]
+  },
+  {
+   "slug": "breakbeat-and-jungle",
+   "title": "Breakbeat, jungle and drum and bass",
+   "section": "styles",
+   "page": "styles/breakbeat-and-jungle.html",
+   "data": "data/breakbeat-and-jungle.json",
+   "summary": "Music led by a syncopated drum break (a short recorded drum performance, cut up and replayed). The drums are the lead, the bass is slow and strong, and large parts of the form are drums plus bass alone.",
+   "layouts": 3,
+   "terms": [
+    "breakbeat",
+    "jungle",
+    "drum and bass",
+    "dnb",
+    "garage",
+    "chopped break",
+    "break slices",
+    "old school break",
+    "syncopated drums"
+   ]
+  },
+  {
+   "slug": "glitch-hop-and-bass-music",
+   "title": "Glitch hop and bass music",
+   "section": "styles",
+   "page": "styles/glitch-hop-and-bass-music.html",
+   "data": "data/glitch-hop-and-bass-music.json",
+   "summary": "Slow, heavy beats in which the bass is the singer. It changes its sound every half beat, one voice at a time, held together by a plain heavy hit every two bars.",
+   "layouts": 4,
+   "terms": [
+    "glitch hop",
+    "bass music",
+    "dubstep",
+    "colour bass",
+    "color bass",
+    "halftime",
+    "mid bass",
+    "wobble",
+    "chopped bass"
+   ]
+  },
+  {
+   "slug": "lo-fi-beat",
+   "title": "Lo-fi and hip-hop beats",
+   "section": "styles",
+   "page": "styles/lo-fi-beat.html",
+   "data": "data/lo-fi-beat.json",
+   "summary": "Short, slow pieces built on one loop of 4 or 8 bars with a worn, warm sound. The form is made by who is missing, small gaps and uneven playing, not by breaks and drops.",
+   "layouts": 2,
+   "terms": [
+    "lo-fi",
+    "lofi",
+    "hip-hop",
+    "hip hop",
+    "boom bap",
+    "chill beat",
+    "beat tape",
+    "sample based",
+    "study music"
+   ]
+  },
+  {
+   "slug": "synthwave",
+   "title": "Synthwave",
+   "section": "styles",
+   "page": "styles/synthwave.html",
+   "data": "data/synthwave.json",
+   "summary": "Mid-tempo instrumental or song music with the colours of 1980s machines: steady drums with a big snare, a pulsing bass, wide chords and a singing lead. Its form is close to a pop song.",
+   "layouts": 2,
+   "terms": [
+    "synthwave",
+    "retrowave",
+    "outrun",
+    "80s",
+    "eighties",
+    "retro synth",
+    "darksynth",
+    "synth pop"
+   ]
+  },
+  {
+   "slug": "trailer-and-score",
+   "title": "Trailer and score",
+   "section": "styles",
+   "page": "styles/trailer-and-score.html",
+   "data": "data/trailer-and-score.json",
+   "summary": "Music to a picture, a game scene or a fixed time. The clock and the brief come first, the bars are fitted to them, and size comes from accents, silence and rising notes instead of a dance groove.",
+   "layouts": 3,
+   "terms": [
+    "trailer",
+    "film score",
+    "cinematic",
+    "soundtrack",
+    "score",
+    "epic",
+    "horror",
+    "commissioned music",
+    "music to picture"
+   ]
+  },
+  {
+   "slug": "orchestral-writing",
+   "title": "Orchestral writing",
+   "section": "styles",
+   "page": "styles/orchestral-writing.html",
+   "data": "data/orchestral-writing.json",
+   "summary": "How to write for strings, brass, choir and drums, real or sampled, so that size comes from the notes: spread chords, lines that take turns, shared accents, swelling phrases and a top line that climbs.",
+   "layouts": 3,
+   "terms": [
+    "orchestra",
+    "strings",
+    "brass",
+    "choir",
+    "cinematic",
+    "orchestration",
+    "voicing",
+    "counterpoint",
+    "string run",
+    "film music"
+   ]
+  },
+  {
+   "slug": "game-music",
+   "title": "Game music",
+   "section": "styles",
+   "page": "styles/game-music.html",
+   "data": "data/game-music.json",
+   "summary": "Music without a fixed length. Loops run as long as the player needs them, and layers come and go with one value that says how dangerous, fast or far the moment is.",
+   "layouts": 3,
+   "terms": [
+    "game music",
+    "adaptive music",
+    "interactive",
+    "dynamic music",
+    "layers",
+    "intensity",
+    "loop",
+    "level music",
+    "chiptune",
+    "boss fight",
+    "menu"
+   ]
+  },
+  {
+   "slug": "order-of-work",
+   "title": "Order of work",
+   "section": "work",
+   "page": "work/order-of-work.html",
+   "data": "data/order-of-work.json",
+   "summary": "Which job comes when, from the first idea to the mix, and how to split the hours. Make sounds, arrange and mix as three separate stages, and write the fullest section before the intro.",
+   "layouts": 0,
+   "terms": [
+    "workflow",
+    "order",
+    "stages",
+    "sound design session",
+    "placeholder",
+    "stand-in",
+    "brief",
+    "mood board"
+   ]
+  },
+  {
+   "slug": "loop-to-track",
+   "title": "From an 8 bar loop to a full track",
+   "section": "work",
+   "page": "work/loop-to-track.html",
+   "data": "data/loop-to-track.json",
+   "summary": "The complete path from one good loop to a track of 6 to 8 minutes: make a second loop, move the full section to about 3 minutes, copy it backwards with parts taken out, then cut the breaks, the joins and the ending.",
+   "layouts": 2,
+   "terms": [
+    "loop",
+    "8 bar loop",
+    "arrangement",
+    "start arranging",
+    "copy backwards",
+    "finish a track",
+    "A and B"
+   ]
+  },
+  {
+   "slug": "first-sketch",
+   "title": "The first sketch",
+   "section": "work",
+   "page": "work/first-sketch.html",
+   "data": "data/first-sketch.json",
+   "summary": "How to get from an idea to something you can judge within an hour, with borrowed and stand-in parts, before any sound is polished.",
+   "layouts": 1,
+   "terms": [
+    "sketch",
+    "draft",
+    "idea",
+    "placeholder",
+    "stand-in",
+    "jam",
+    "melody idea",
+    "collaboration"
+   ]
+  },
+  {
+   "slug": "templates",
+   "title": "Templates",
+   "section": "work",
+   "page": "work/templates.html",
+   "data": "data/templates.json",
+   "summary": "A prepared project with groups, ready sounds, stand-in parts and one plain main loop at minute 2 to 3, so that an idea can be written at once and laid out from the middle.",
+   "layouts": 1,
+   "terms": [
+    "template",
+    "project setup",
+    "starting project",
+    "groups",
+    "placeholder",
+    "macro",
+    "routing"
+   ]
+  },
+  {
+   "slug": "blank-blocks-and-markers",
+   "title": "Blank blocks and markers",
+   "section": "work",
+   "page": "work/blank-blocks-and-markers.html",
+   "data": "data/blank-blocks-and-markers.json",
+   "summary": "Draw the whole track with empty coloured blocks before any real part is placed, check it against the clock, then fill it. Markers later show what is missing.",
+   "layouts": 2,
+   "terms": [
+    "blank clips",
+    "empty blocks",
+    "markers",
+    "cue points",
+    "sketch the form",
+    "timeline",
+    "outline",
+    "time ruler"
+   ]
+  },
+  {
+   "slug": "reference-tracks",
+   "title": "Reference tracks",
+   "section": "work",
+   "page": "work/reference-tracks.html",
+   "data": "data/reference-tracks.json",
+   "summary": "Lay a finished track beside yours to learn its form, entries and tricks, and to judge your sections against sections of the same kind.",
+   "layouts": 1,
+   "terms": [
+    "reference",
+    "outline",
+    "copy the structure",
+    "comparison",
+    "style study",
+    "tuning 432",
+    "analyse a track"
+   ]
+  },
+  {
+   "slug": "bank-of-variations",
+   "title": "A bank of variations",
+   "section": "work",
+   "page": "work/bank-of-variations.html",
+   "data": "data/bank-of-variations.json",
+   "summary": "Make and print several versions of each important part before laying out the track, then arrange by choosing. Sounds from one source stay related, so variety does not cost unity.",
+   "layouts": 2,
+   "terms": [
+    "variations",
+    "versions",
+    "takes",
+    "bounce",
+    "resample",
+    "library",
+    "alternate",
+    "print"
+   ]
+  },
+  {
+   "slug": "print-and-cut",
+   "title": "Print and cut",
+   "section": "work",
+   "page": "work/print-and-cut.html",
+   "data": "data/print-and-cut.json",
+   "summary": "Print means to render a part to audio. Play or let run a long take, keep a few good moments, cut them and place them by hand. Choosing is the composing.",
+   "layouts": 2,
+   "terms": [
+    "print",
+    "render",
+    "bounce",
+    "resample",
+    "chop",
+    "slice",
+    "audio",
+    "take",
+    "freeze",
+    "random"
+   ]
+  },
+  {
+   "slug": "linked-copies",
+   "title": "Linked copies and moving sections",
+   "section": "work",
+   "page": "work/linked-copies.html",
+   "data": "data/linked-copies.json",
+   "summary": "A linked copy is a repeat that changes with its original. A true copy is free. Link what must stay equal across the track, free what should develop, and move whole sections with everything that belongs to them.",
+   "layouts": 2,
+   "terms": [
+    "linked copy",
+    "shared clip",
+    "true copy",
+    "duplicate",
+    "move a section",
+    "automation block",
+    "group",
+    "colour",
+    "clone"
+   ]
+  },
+  {
+   "slug": "versions-and-deleting",
+   "title": "Versions and deleting",
+   "section": "work",
+   "page": "work/versions-and-deleting.html",
+   "data": "data/versions-and-deleting.json",
+   "summary": "Make more than is needed, keep a safe copy, then take away until every part has a reason to be there. Most of the last work on a track is removing.",
+   "layouts": 1,
+   "terms": [
+    "version",
+    "delete",
+    "mute",
+    "backup",
+    "trash folder",
+    "thin out",
+    "ghost notes",
+    "filler",
+    "compare"
+   ]
+  },
+  {
+   "slug": "getting-unstuck",
+   "title": "Getting unstuck",
+   "section": "work",
+   "page": "work/getting-unstuck.html",
+   "data": "data/getting-unstuck.json",
+   "summary": "What to do when a loop is good but leads nowhere, when every idea sounds alike, or when nothing comes at all. Break the loop, shrink the choice, or walk away for a while.",
+   "layouts": 2,
+   "terms": [
+    "stuck",
+    "writer's block",
+    "no ideas",
+    "loop goes nowhere",
+    "boring",
+    "limits",
+    "creative block",
+    "break",
+    "second loop"
+   ]
+  },
+  {
+   "slug": "listening-pass",
+   "title": "The listening pass",
+   "section": "work",
+   "page": "work/listening-pass.html",
+   "data": "data/listening-pass.json",
+   "summary": "Play the whole track without touching it, mark what is wrong or missing, then fix only the marks. The quickest way to find dragging parts, empty places and missing fills.",
+   "layouts": 2,
+   "terms": [
+    "listen through",
+    "notes",
+    "markers",
+    "shortening",
+    "drags",
+    "too long",
+    "boring",
+    "fault list",
+    "headphones"
+   ]
+  },
+  {
+   "slug": "finishing",
+   "title": "Finishing",
+   "section": "work",
+   "page": "work/finishing.html",
+   "data": "data/finishing.json",
+   "summary": "How to get from nearly there to done: small goals, a clock on each job, decisions that stay decided, and a clear point at which to stop.",
+   "layouts": 0,
+   "terms": [
+    "finish",
+    "done",
+    "deadline",
+    "goals",
+    "unfinished projects",
+    "time",
+    "clock",
+    "stop rule",
+    "good enough"
+   ]
+  },
+  {
+   "slug": "dj-friendly-tracks",
+   "title": "Tracks a DJ can use",
+   "section": "live",
+   "page": "live/dj-friendly-tracks.html",
+   "data": "data/dj-friendly-tracks.json",
+   "summary": "How to lay out a whole track so that a DJ can get in, let its best moment play untouched, and get out again. It needs plain stretches of beat in the right places, and clear marks where parts change.",
+   "layouts": 2,
+   "terms": [
+    "DJ intro",
+    "DJ outro",
+    "mix in",
+    "mix out",
+    "entry point",
+    "cue point",
+    "extended version",
+    "plain beat"
+   ]
+  },
+  {
+   "slug": "mixing-by-phrase",
+   "title": "Mixing two tracks by phrase",
+   "section": "live",
+   "page": "live/mixing-by-phrase.html",
+   "data": "data/mixing-by-phrase.json",
+   "summary": "How to change from one finished track to another, or lay a part of one over the other, so that their sections line up and only one low end sounds at a time.",
+   "layouts": 3,
+   "terms": [
+    "blend",
+    "bass swap",
+    "crossfade",
+    "beat matching",
+    "cue point",
+    "phrase matching",
+    "sync",
+    "DJ transition"
+   ]
+  },
+  {
+   "slug": "live-set-from-loops",
+   "title": "A live set from loops",
+   "section": "live",
+   "page": "live/live-set-from-loops.html",
+   "data": "data/live-set-from-loops.json",
+   "summary": "How to cut finished tracks into stems and loops so that they play by themselves and still let you stretch, thin and join them on stage. A stem is one audio file per group of parts.",
+   "layouts": 2,
+   "terms": [
+    "live set",
+    "stems",
+    "loops",
+    "clips",
+    "scenes",
+    "rows",
+    "stage",
+    "controller",
+    "hybrid set"
+   ]
+  },
+  {
+   "slug": "energy-of-a-set",
+   "title": "Energy over a whole set",
+   "section": "live",
+   "page": "live/energy-of-a-set.html",
+   "data": "data/energy-of-a-set.json",
+   "summary": "How to order tracks, tempo, key and mood over an hour or more, and how to react when the floor wants something else.",
+   "layouts": 3,
+   "terms": [
+    "set order",
+    "DJ set",
+    "peak time",
+    "sunrise set",
+    "warm-up",
+    "tempo change",
+    "track order",
+    "album order"
+   ]
+  },
+  {
+   "slug": "playing-an-arrangement",
+   "title": "Playing an arrangement by hand",
+   "section": "live",
+   "page": "live/playing-an-arrangement.html",
+   "data": "data/playing-an-arrangement.json",
+   "summary": "Mutes, faders and a few knobs moved while the music runs, on stage or into a recording. One loop becomes a form, and entries come out uneven and human.",
+   "layouts": 2,
+   "terms": [
+    "jam",
+    "improvise",
+    "performance",
+    "mutes",
+    "macro",
+    "dub mix",
+    "fader",
+    "live",
+    "knob",
+    "hand played"
+   ]
+  }
+ ]
+}

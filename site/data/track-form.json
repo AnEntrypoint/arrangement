@@ -1,0 +1,541 @@
+{
+ "slug": "track-form",
+ "title": "The form of a whole track",
+ "section": "form",
+ "summary": "The plan of a track from first bar to last: which sections there are, what each one is for, how long it usually lasts and which page tells how to make it. Start here.",
+ "choose": "Read this first, for any track longer than about 3 minutes made for listening right through or for a dance floor. For a short piece use the short form on loop-to-track. For a set time, a film scene or a trailer start from the clock instead: section-lengths and trailer-and-score. Then open the page of your style, because order and lengths differ there.",
+ "why": "A listener hears a section against the one before it. Going from bare to full, falling back, and then reaching something fuller gives a direction that a loop cannot have. A plan made from the goal also keeps you from adding one sound after another until the time is filled, which is heard as a flat line.",
+ "layouts": [
+  {
+   "name": "Whole psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The shared example of this guide. Taught: the order, a full beat within the first minute, the first break shortly before minute 3, the main hook (the short idea people remember) a little after it, a bare first drop and a full second one. The bar counts are ours. A drop is the moment when kick and bass come back in full after a break. Each entry gives the job, the usual length at 142 beats a minute, and where to read how.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Job: place, mood and key, before any beat. Usual: 8 to 32 bars (14 to 54 s). How: intro-for-the-listener, intro-material."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Job: the pulse, thin or filtered, and a place for a DJ to start mixing. Usual: 8 to 32 bars (14 to 54 s). How: intro-for-the-dj."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Job: kick and plain bass get the body moving. Usual: 16 to 48 bars (27 s to 1:21). How: first-groove."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Job: percussion and one rhythmic line raise expectation, the main idea is still held back. Usual: 16 to 48 bars (27 s to 1:21). How: first-groove, percussion-over-a-track."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Job: rest and a hint of the hook (16 bars), then a climb (8 bars). Usual: 16 to 32 bars (27 to 54 s). How: the page on breakdowns, build-ups, hinting-at-the-hook, gap-before-the-drop."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Job: kick and bass hit with room around them. Usual: 4 to 16 bars (7 to 27 s). How: the page on drops, after-the-drop."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Job: the main hook, played twice or more with small changes. Usual: 32 to 64 bars (54 s to 1:48). How: main-section, variation-over-bars, switch-up."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Job: the calmest and most melodic place, everything can be reset. Usual: 16 to 40 bars (27 s to 1:08). How: the page on breakdowns, short-breaks for the small kind."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Job: the long climb. Usual: 8 to 32 bars (14 to 54 s). How: build-ups, false-drops, risers and drum-rolls."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Job: impact again, with one new detail. Usual: 4 to 16 bars (7 to 27 s). How: the page on drops, two-versions-of-a-part."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Job: the peak. Everything the track has shown, plus the largest melody. Usual: 32 to 64 bars (54 s to 1:48). How: final-section, second-half."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Job: take the parts out and leave a beat to mix over. Usual: 16 to 32 bars (27 to 54 s). How: the page on outros, dj-friendly-tracks."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Main hook",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      2,
+      1,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Second idea",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pads and atmosphere",
+     "on": [
+      2,
+      1,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      2,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "From one style into another",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a progressive first half with long bass notes and few leads, a full-on second half with rolling bass, chaos and melody in turns, the simplest and largest tune last. Bars and tempo are ours. The second half is of another kind, not only louder.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 24,
+     "energy": 2,
+     "does": "Later sounds reversed, stretched and filtered, foley (recorded everyday noises), voices."
+    },
+    {
+     "name": "First build",
+     "bars": 8,
+     "energy": 4,
+     "does": "Filtered roll of kick and synth, then near silence with one atmosphere."
+    },
+    {
+     "name": "Progressive half",
+     "bars": 48,
+     "energy": 6,
+     "does": "Long bass notes, voices, few leads. A fast roll of printed bass notes ends it."
+    },
+    {
+     "name": "Crossing",
+     "bars": 16,
+     "energy": 5,
+     "does": "An acid line dissolves in its own echo. Kick, bass and percussion pass one filter."
+    },
+    {
+     "name": "Full-on half",
+     "bars": 40,
+     "energy": 8,
+     "does": "Rolling sixteenth bass (four short steps a beat, the kick on the first), tuneful running lead: dry, filtered away, then echoing."
+    },
+    {
+     "name": "Chaos",
+     "bars": 16,
+     "energy": 8,
+     "does": "Many short sounds and tunes against each other."
+    },
+    {
+     "name": "Driving",
+     "bars": 16,
+     "energy": 7,
+     "does": "Rhythm only. The long pad is cut to the groove."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 24,
+     "energy": 3,
+     "does": "Effects and a new plucked lead. Its last slice speeds up into a riser (a sound that climbs into the next section)."
+    },
+    {
+     "name": "Next drop",
+     "bars": 32,
+     "energy": 9,
+     "does": "The lead that was chopped before is now played whole."
+    },
+    {
+     "name": "Build",
+     "bars": 16,
+     "energy": 6,
+     "does": "Everything is drawn into one swell."
+    },
+    {
+     "name": "Last main part",
+     "bars": 32,
+     "energy": 10,
+     "does": "One large plain melody, the peak."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Beat and voices."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      0,
+      3,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Long bass",
+     "on": [
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Rolling bass",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      3,
+      0,
+      3,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Psychedelic leads",
+     "on": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      0,
+      1,
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Large melody",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: one loop of 8 bars that is worth hearing for two minutes, with kick, bass, percussion and a hook. If you don't have it, go to order-of-work or first-sketch first.",
+  "Say in one line where the track goes: its strongest moment, and what must be different by then (fuller, more tuneful, another style, another bass).",
+  "Set the frame in empty blocks (blank-blocks-and-markers) with a ruler in minutes: beat at 0:40 to 1:00, first break shortly before 3:00, main part right after it, second break at about 4:45, last main part from about 6:00, end between 7:00 and 7:45. At 142 that is the first plan on this page.",
+  "Write over each block one job in two or three words, such as place, pulse, move, rest, climb, hit, tune, peak, leave. Two blocks in a row with the same job: join them or change one.",
+  "Give each block a number from 1 to 10 for energy and check the line against energy-curve. No two neighbours should be equal for long, and only one block gets a 10.",
+  "Fill the main part first, at its place. Then work to the left by copying and taking out, see build-from-the-peak. Work to the right after that: break, second drop, final part. Outro, and the intro last of all.",
+  "Let each main part run twice. In the second pass change something small: one answer, one hat, one filter.",
+  "Put a sign at every border (transition-size), and let break and build overlap by 2 to 4 bars so that the climb grows out of the rest.",
+  "Play it through. Mark each block that fails at its job or outstays it, then go to section-lengths."
+ ],
+ "settings": [
+  {
+   "name": "Whole length",
+   "sweet": "about 7 minutes (248 bars at 142)",
+   "range": "3 to 10 minutes",
+   "below": "no journey, sections cannot settle",
+   "above": "long-winded unless a third idea or a change of style carries it",
+   "moves": "shorter for songs and downloads, longer for ambient and long DJ versions",
+   "basis": "several"
+  },
+  {
+   "name": "Start of the first large main part",
+   "sweet": "about 3 minutes (bar 97 to 121 at 142)",
+   "range": "2:00 to 4:00",
+   "below": "little road before it, the peak is spent early",
+   "above": "the listener waits for the point",
+   "moves": "under 1 minute in short pieces. Some tracks open with full force on purpose",
+   "basis": "several"
+  },
+  {
+   "name": "Large breakdowns",
+   "sweet": "2",
+   "range": "1 to 4",
+   "below": "one straight climb",
+   "above": "the floor keeps stopping",
+   "moves": "short breaks don't count, see short-breaks",
+   "basis": "several"
+  },
+  {
+   "name": "Main ideas",
+   "sweet": "2 (A and B), plus one odd sound",
+   "range": "1 to 4",
+   "below": "needs strong change of rhythm, layers or filter",
+   "above": "a medley",
+   "moves": "1 in hypnotic styles",
+   "basis": "several"
+  },
+  {
+   "name": "Passes of a main part",
+   "sweet": "2, the second with small changes",
+   "range": "1 to 4",
+   "below": "gone before anyone has danced to it",
+   "above": "waiting",
+   "moves": "more in minimal styles",
+   "basis": "once"
+  },
+  {
+   "name": "Sections, drops counted apart",
+   "sweet": "10 to 12",
+   "range": "5 to 16",
+   "below": "large flat areas",
+   "above": "no section settles",
+   "moves": "4 to 8 in slow styles",
+   "basis": "estimate"
+  },
+  {
+   "name": "Calm against wild",
+   "sweet": "the wildest version for 10 to 20% of the time",
+   "range": "5 to 40%",
+   "below": "nothing stands out",
+   "above": "chaos becomes normal and stops being an event",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Share of the time with a beat",
+   "sweet": "75 to 85%",
+   "range": "50 to 100%",
+   "below": "not usable on a floor",
+   "above": "no rest, nothing to come back from",
+   "moves": "0 to 60% in ambient and scores",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can say in a few words what each section is for, and no two in a row have the same answer.",
+  "The last main part is the strongest place of the track and holds the largest tune.",
+  "The first main part sounds known although it is new, because its parts were hinted at."
+ ],
+ "faults": [
+  {
+   "hear": "One long line, sound after sound added",
+   "cause": "begun at the intro with no goal",
+   "fix": "write the main part first and build the way to it from its pieces"
+  },
+  {
+   "hear": "The peak comes at minute 2 and then nothing larger",
+   "cause": "all parts shown in the first drop",
+   "fix": "make the first drop bare, move the second idea and the full bass to the final part, see energy-curve"
+  },
+  {
+   "hear": "Seven minutes that feel like one loop",
+   "cause": "each section uses the same version",
+   "fix": "give each lead 3 or 4 versions and let them follow each other, see bank-of-variations"
+  },
+  {
+   "hear": "Two good halves that don't belong together",
+   "cause": "only one thing changes at the crossing",
+   "fix": "change bass movement and kind of sounds together over 16 bars, and carry one sound across"
+  },
+  {
+   "hear": "The intro does not fit in front",
+   "cause": "main part placed too early",
+   "fix": "move everything right by whole blocks of 8 bars"
+  }
+ ],
+ "variants": [
+  {
+   "name": "A, B and an odd sound",
+   "change": "Intro 16 bars, A twice (2 x 16), B twice (2 x 16), an odd sound that belongs to neither 16, breakdown 16, long build 24, drop with a new main lead 32, a shorter build 16, drop again 32, B once more as wind-down 24: 240 bars, 6:46 at 142. Let the riser start in the last 2 to 4 bars of the breakdown. Wins when you have two good loops. The order is taught, the bars are ours."
+  },
+  {
+   "name": "Voice as carrier",
+   "change": "A track at 140 with spoken words: intro of about 1 minute with short pieces of the phrase, first beat part with a plucked figure, break of about 1 minute at about minute 3 with the whole phrase, then the same voice stretched and cut to the beat as hook of the drop. A melodic part, a rhythmic random line, a small second break, a last lead in two runs (first down, then up, ending high), the voice again, and the first arpeggio alone as exit. Wins when the voice is the identity."
+  },
+  {
+   "name": "Two states",
+   "change": "Only two parts over one key: one stands on a flat root, one has moving bass and chords. Enough for a slow track of 5 to 8 minutes at 80 to 110. All the work goes into the join, because cut straight together they sound wrong. See crossing-the-edge."
+  },
+  {
+   "name": "Same instruments throughout",
+   "change": "No new sounds after the first two minutes. The rhythm each one plays and the kind of join keep changing. Groups grow from inside: a few strings, more, all, then the break."
+  },
+  {
+   "name": "One long filter curve",
+   "change": "A 16-step saw line with its cutoff (the point above which the filter removes sound) drawn slowly over the whole length, with echo and reverb, can carry a piece by itself. Wins for hypnotic and live work. See automation-over-sections."
+  },
+  {
+   "name": "Late reward",
+   "change": "First break kept short. The time saved goes to a long break with chords near the end, then the main drop with a new lead, while the old lead now serves as fill. Wins when the best tune is a slow one."
+  },
+  {
+   "name": "End from known parts",
+   "change": "A, B, A, B, then both at once: rhythm and bass stay, the rhythmic synth takes over the lead's tune, some of its sixteenths are muted and filled with hits of the former lead. Put a build in front, else it comes too suddenly. See two-versions-of-a-part."
+  },
+  {
+   "name": "Very short piece",
+   "change": "One printed loop with bass, pads and texture plus a beat up to the drop. At the drop it splits: bass, pads and tune become separate parts and the beat changes."
+  }
+ ],
+ "notes": [
+  "With one key note from start to end, interest must come from the large form: when the scale changes, how many layers and notes play, small fills in the bass. Think along time and less in stacked layers. See key-and-root-over-a-track.",
+  "After a stretch look at what it was and give the opposite: after chaos a large tune, after a tune pure rhythm. See contrast.",
+  "One sound of the intro should return several times, for example a deep slow hit. A theme may come back in small pieces first and whole later, and not on the first beat of the drop.",
+  "A lead can wait until the second pass after a drop. A version that lost as main lead can be the way into it, or a visitor now and then.",
+  "A pulse in the intro that speeds up and slows down can lock to the beat between the kicks and so become the groove.",
+  "The 3 minute mark is a habit that helps a first track sound intended. It is no law. For other tempos see section-lengths."
+ ],
+ "related": [
+  "breakdowns",
+  "drops",
+  "outros",
+  "section-lengths",
+  "energy-curve",
+  "build-from-the-peak",
+  "loop-to-track",
+  "second-half"
+ ],
+ "terms": [
+  "form",
+  "structure",
+  "track plan",
+  "sections",
+  "whole track",
+  "layout",
+  "song structure",
+  "sections and their jobs",
+  "journey"
+ ]
+}

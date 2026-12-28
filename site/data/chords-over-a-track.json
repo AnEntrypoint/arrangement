@@ -1,0 +1,526 @@
+{
+ "slug": "chords-over-a-track",
+ "title": "Chords over the whole track",
+ "section": "harmony",
+ "summary": "Where chords move, where they stand still, how fast they change, and how to lead from a flat section into a moving one. A chord is three or more notes sounding together, a progression is a series of chords.",
+ "choose": "When a break, intro or whole track should tell a story, sound warm or lift. In hypnotic tracks keep the bass on one root (key note) and use chords only in the breaks. If you want colour without any change of chord, take mode-changes or tension-notes. With chords under everything, each section must be checked again for power, hook and mood, which takes far longer than a track on one note.",
+ "why": "A chord change is an event without any new sound. After minutes on one root the first moving chords open the space, and after moving chords the return to one root sounds hard and heavy. So harmony works as contrast between sections more than as decoration inside one.",
+ "layouts": [
+  {
+   "name": "Chords in the breaks, one note in the grooves",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the full sequence in intro and breakdown, only the root chord when the bass drops, a last pass of chords alone at the end. Bar counts are ours, the same 272 bars as on key-and-root-over-a-track and leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 32,
+     "energy": 2,
+     "does": "Bars 1 to 16: the whole progression, thin, as strummed piano or one soft pad with echo, 2 bars a chord. Bars 17 to 32: only the root chord (the chord on the key note), fading under the kick."
+    },
+    {
+     "name": "Groove",
+     "bars": 64,
+     "energy": 6,
+     "does": "Bars 33 to 96. Bass, stabs and noises on the root. At most the root chord as one stab every 4 bars."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 112: chords again, wider. Build, bars 113 to 120: root chord, filtered."
+    },
+    {
+     "name": "First main part",
+     "bars": 48,
+     "energy": 8,
+     "does": "Bars 121 to 128 no chord, the root in the bass is the news. Bars 129 to 168 the root chord as gated layer or stab, the lead makes the melody."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. Full progression, three rounds of 8 bars: one voice, two voices, all with the last chord changed."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Only the root chord, high-pass rises (lows go)."
+    },
+    {
+     "name": "Final part",
+     "bars": 48,
+     "energy": 10,
+     "does": "Bars 209 to 216 no chord. Bars 217 to 256 root chord fuller, or two chords above the still bass."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 264 bass and drums leave. Bars 265 to 272 one last pass of the chords alone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Moving chords",
+     "on": [
+      2,
+      0,
+      2,
+      0,
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Root chord",
+     "on": [
+      1,
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Bass on the root",
+     "on": [
+      0,
+      2,
+      1,
+      3,
+      0,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Lead",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A break that rises by chord notes alone",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: one progression, voices added one after another, and a changed ending when the listener expects the return home. Example in C minor: C minor, G# major, D# major, A# major. Rounds and bars are ours. For a short lift add a voice every bar.",
+   "sections": [
+    {
+     "name": "One voice",
+     "bars": 8,
+     "energy": 2,
+     "does": "2 bars a chord. Only the root of each chord, sung or on a pad."
+    },
+    {
+     "name": "Two voices",
+     "bars": 8,
+     "energy": 3,
+     "does": "The third (3 or 4 semitones above) joins."
+    },
+    {
+     "name": "Full chords",
+     "bars": 8,
+     "energy": 4,
+     "does": "The fifth joins, 7 semitones above the root. Upper notes an octave higher."
+    },
+    {
+     "name": "Broken promise",
+     "bars": 8,
+     "energy": 6,
+     "does": "First three chords as before. In the last 2 bars G major replaces A# major. Its B pulls to C."
+    },
+    {
+     "name": "Root only",
+     "bars": 8,
+     "energy": 9,
+     "does": "Drop: C in the bass, no chord."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Roots of the chords",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Third",
+     "on": [
+      0,
+      2,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Fifth and octave notes",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Moving to flat and back over a bridge",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: from moving to flat works with a short break between, from flat to moving needs a linking chord or a change of key. Bar counts are ours, example in G phrygian (minor with a lowered second note).",
+   "sections": [
+    {
+     "name": "Moving",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bass follows the chords, 2 bars each."
+    },
+    {
+     "name": "Short break",
+     "bars": 4,
+     "energy": 3,
+     "does": "Last chord rings, drums thin."
+    },
+    {
+     "name": "Flat",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bass on G. Room for odd synths and experiments."
+    },
+    {
+     "name": "Bridge",
+     "bars": 4,
+     "energy": 4,
+     "does": "Bass out. One chord of the scale that leads on, for example C minor or F minor, slides out of the old chord."
+    },
+    {
+     "name": "Moving again",
+     "bars": 16,
+     "energy": 8,
+     "does": "Progression returns, fuller."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Moving chords",
+     "on": [
+      3,
+      1,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      3,
+      0,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bridge chord",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Odd synths",
+     "on": [
+      0,
+      1,
+      3,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      3,
+      1,
+      3,
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the key, a bass and, if there is one, the main tune. Decide first which sections move and which stand still, see key-and-root-over-a-track.",
+  "List the chords the scale allows. In C minor: C minor, D diminished, D# major, F minor, G minor, G# major, A# major. Any other chord fits too if all its notes are in the scale.",
+  "Take a sequence that surely works as a frame, four chords of 2 bars, for example C minor, G# major, D# major, A# major. Write it on a plain piano, not on a finished pad.",
+  "Change it by ear: swap the one chord you like least, try the order backwards so that it ends on the root chord, let the first chord last twice as long. Compare whole sequences, not single chords.",
+  "Smooth the voices: move notes that jump up an octave down, so that each voice travels as little as possible. If a moved note lands a semitone beside another, put it back.",
+  "Spread the chord over two or three octaves: root low, fifth or octave above it, third on top.",
+  "Loop the running track and play the chords over it. Drop any variant with a note that rubs against the root, even if it is in the scale.",
+  "Place the full progression in intro and break. For groove and drop keep only the root chord.",
+  "Play every seam in both directions. If flat into moving grates, put 2 to 4 bars with a bridge chord there. Try the chords of the scale one after another on the piano between the two parts.",
+  "Only now share the notes among pads, choir, arpeggio and lead. Let all follow one chord list, so that a later change reaches everything."
+ ],
+ "settings": [
+  {
+   "name": "Time per chord",
+   "sweet": "1 or 2 bars (1.7 or 3.4 s at 142), steady",
+   "range": "half a bar to 4 bars",
+   "below": "restless, sounds like a song",
+   "above": "each chord becomes a section",
+   "moves": "8 bars and more in ambient",
+   "basis": "once"
+  },
+  {
+   "name": "Chords in a progression",
+   "sweet": "4",
+   "range": "2 to 8",
+   "below": "a swing between two, good over a drone",
+   "above": "nobody remembers it",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Where chords move in a groove track",
+   "sweet": "breaks, intro, last bars",
+   "range": "nowhere to everywhere",
+   "below": "one colour, no depth, but strong drive",
+   "above": "tips into trance or song",
+   "moves": "everywhere for uplifting-trance",
+   "basis": "several"
+  },
+  {
+   "name": "Chords in the drop",
+   "sweet": "the root chord or only the root note",
+   "range": "none to two chords over a still bass",
+   "below": "no fault, one note is enough",
+   "above": "bass loses its weight",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Rounds before a change in the sequence",
+   "sweet": "3 the same, the fourth ends differently",
+   "range": "1 to 7 the same",
+   "below": "no expectation to break",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes in a chord",
+   "sweet": "3",
+   "range": "2 to 5",
+   "below": "root and fifth only: neither sad nor glad, fits over every scale note",
+   "above": "muddy, or jazz",
+   "moves": "4 (with the seventh) for warm voices and psydub-and-psybient",
+   "basis": "estimate"
+  },
+  {
+   "name": "Spread of a chord",
+   "sweet": "2 or 3 octaves",
+   "range": "1 to 4 octaves",
+   "below": "small, piano-like, muddy when low",
+   "above": "falls apart into single lines",
+   "moves": "close in stabs",
+   "basis": "several"
+  },
+  {
+   "name": "Step of one voice at a change",
+   "sweet": "0 to 2 semitones",
+   "range": "0 to 7",
+   "below": "if no voice moves the chord hasn't changed",
+   "above": "chords jump up and down",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bridge from flat to moving",
+   "sweet": "4 bars (6.8 s at 142)",
+   "range": "1 to 16 bars",
+   "below": "change sounds like a mistake",
+   "above": "reads as a break of its own",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes that random or wild parts may use",
+   "sweet": "the 3 notes of the chord",
+   "range": "2 to 5 notes",
+   "below": "an octave game",
+   "above": "passing notes make chaos",
+   "moves": "change the three with each chord",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "Without drums and bass the chords alone carry the break for 16 bars.",
+  "When the drop falls back to one note, it sounds heavier, not emptier.",
+  "No voice in the chord draws attention by a jump.",
+  "Kick and bass stay as strong as in a track without chords."
+ ],
+ "faults": [
+  {
+   "hear": "Track turns into trance though you didn't want it",
+   "cause": "kick and bass follow the progression",
+   "fix": "bass back to one root, chords only in breaks"
+  },
+  {
+   "hear": "Second section with chords enters like a mistake",
+   "cause": "flat into moving without preparation",
+   "fix": "bridge chord, key change or a short break"
+  },
+  {
+   "hear": "Chord in key, still sour",
+   "cause": "one of its notes rubs with the held root",
+   "fix": "change that note or leave the chord out"
+  },
+  {
+   "hear": "Chords sound small",
+   "cause": "all notes inside one octave",
+   "fix": "spread them before adding voices or reverb"
+  },
+  {
+   "hear": "Chord part lurches",
+   "cause": "every chord written in its basic shape",
+   "fix": "move single notes by an octave, see the steps"
+  },
+  {
+   "hear": "Sounds like an exercise",
+   "cause": "equal lengths, scale order, always starting on the root",
+   "fix": "step 4"
+  },
+  {
+   "hear": "Break without drums is dull",
+   "cause": "pads hold one note",
+   "fix": "real chords, one voice moving in each"
+  },
+  {
+   "hear": "Chords from a sampled phrase clash",
+   "cause": "the melody inside the sample is shifted with every key",
+   "fix": "only root and fifth, or a sample of one note. For dark, atonal parts leave it"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Move one note only",
+   "change": "Repeat a minor triad (chord of three notes) and raise its fifth by a semitone in one block. The arpeggio keeps its shape, the harmony moves. Wins over a held bass."
+  },
+  {
+   "name": "Gliding chord",
+   "change": "Four voices, each with its own slightly different glide time, old and new chord overlapping. The chord melts into the next. Plainer: glide only the notes that differ, in semitones, so one pad seems to change by itself. Replaces a riser or fill in slow, dubby music. Add reverb."
+  },
+  {
+   "name": "Slide under the attack",
+   "change": "Pad whose glide is a little shorter than its fade-in. Move only the top note: change is felt, no slide is heard."
+  },
+  {
+   "name": "Guest note",
+   "change": "Keep the triad and let a fourth scale note in now and then, every 4 or 8 bars."
+  },
+  {
+   "name": "Drone and two chords",
+   "change": "Over a G drone swing between G minor and G# major. Small triads in different positions give two or three parts from the same two chords."
+  },
+  {
+   "name": "One sampled chord shifted",
+   "change": "Move a whole recorded chord up and down as one. All voices jump by the same interval. The sound of early breakbeat-and-jungle, and quick to do."
+  },
+  {
+   "name": "One print, many places",
+   "change": "Record one large chord through several pads. Use copies with long echo, with big reverb and reversed all over the track. One tone colour holds it together, see one-palette."
+  },
+  {
+   "name": "One key plays all",
+   "change": "Tune the voices of a synth to root, third and fifth. Good for stabs. Root, fifth and octave fit every scale note, a fixed minor or major shape only root and perhaps fifth."
+  },
+  {
+   "name": "Chords as rhythm",
+   "change": "Hold chords for 2 bars and cut them with a 32-step gate (opens and closes the sound in a pattern), blocks of three steps against short ones, some tied. With one voice add a glide of about 120 ms. Reverb before the gate leaves room in every slice."
+  },
+  {
+   "name": "Picked notes",
+   "change": "Lead and random lines use two or three notes, then another two or three: chord changes without chords."
+  },
+  {
+   "name": "Dark stab",
+   "change": "One chord on the first beat of a phrase and nowhere else. Put its top note at the bottom for a darker colour."
+  }
+ ],
+ "notes": [
+  "Tune first: choose chords from its scale or let a chord finder suggest some, then remove one or two and test the order. Chords first: transpose the tune to their key.",
+  "A minor key contains major chords. The name of a chord says only how its notes are spaced.",
+  "Draw arpeggios as a shape (low, high, middle) and let the held chord fill it. The riff stays itself through long progressions.",
+  "A short figure in an odd length above the chords, for example 3 beats, keeps a slow progression alive, see odd-lengths.",
+  "Echoes of notes from the scale pile up into chords and hint at notes to come. Notes outside the scale clash in the tail.",
+  "For the break, take the chords that the arpeggio of the groove already uses, so that the break belongs to the track. Move pads by filter, see pads-and-atmospheres.",
+  "The same chords with notes in other octaves are enough for a second version of a break.",
+  "Strummed piano, chord notes 20 to 40 ms apart, with a dub-like echo suits an intro when long strings are too much.",
+  "Textured drones hold one note, plain pads need moving notes. Both at once gets muddled.",
+  "A choir pad through several voices wants chords with the seventh, a robot lead wants one voice, or overlaps smear into chords.",
+  "Balance the level of each chord note, small changes help a dull chord. Vary velocity by 10 to 20% between repeats.",
+  "Random-order sixteenths over a held chord, filter stepped every eighth: some notes vanish, so phrases come and go. Slowly walking filter slices do the same to a pad.",
+  "Put a named chord on each key, write progressions as single notes, save the set, shift it to any key. Or let a filter drop all notes outside the scale.",
+  "Let the last chord hang for suspense. For ambient stretch the whole series to twice or four times its length."
+ ],
+ "related": [
+  "key-and-root-over-a-track",
+  "mode-changes",
+  "tension-notes",
+  "hooks-and-themes",
+  "breakdowns",
+  "pads-and-atmospheres",
+  "contrast",
+  "uplifting-trance"
+ ],
+ "terms": [
+  "chord progression",
+  "harmony",
+  "triad",
+  "voicing",
+  "inversion",
+  "chord change",
+  "bridge chord",
+  "harmonic rhythm",
+  "pad chords",
+  "stab"
+ ]
+}

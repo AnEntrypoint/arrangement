@@ -1,0 +1,623 @@
+{
+ "slug": "full-on-psytrance",
+ "title": "Full-on psytrance",
+ "section": "styles",
+ "summary": "Fast, bright psytrance with a rolling bass on a straight grid. A plain bass and few hints for about three minutes, then the full bass, the main hook and shorter and shorter blocks up to a last peak.",
+ "choose": "For a dance floor at its busiest hour, at 140 to 150 beats a minute, when drive and a clear hook matter more than harmony. If you want long bass notes and more air, take progressive-psytrance. If you want no tune and a darker floor, take forest-and-night-psytrance. If one melody shall grow without stopping, take goa-trance. If chords carry the piece, take uplifting-trance.",
+ "why": "The bass stays plain and exact, so the body locks on and every other sound can be strange. Because the first minutes use a lighter bass, the full one is felt as a gain in power although the tempo never changes. Shorter blocks near the end feel like speeding up.",
+ "layouts": [
+  {
+   "name": "Shared plan, 272 bars",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "The plan that this guide uses on many pages, here with what full-on puts in it. Taught: beat within the first minute, a light bass for about the first two minutes, break shortly before minute 3, a nearly bare drop, a fuller second one. Bar counts are ours. Drop means the moment when kick and bass come back in full.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 1 to 16. One kick with a very long reverb, atmosphere in key, a voice or flute, reversed bits of the hook."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 17 to 32. Kick with its lows cut, opening slowly. Offbeat closed hat from bar 25."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Light bass: one long note between kicks, or two short ones at the end of the beat, a small change every 4 bars. Single stabs cut out of the hook."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Clap on beats 2 and 4, percussion filtered in, one line on the key note. A 2 bar break at bars 79 and 80. No open hat yet."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. Kick with a long tail on beat 1, pad, first part of the voice phrase. From bar 113 kick roll, snare roll and risers (sounds that climb). Bass out in the last 2 bars, everything out for the last 2 to 4 beats."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. Kick, open hat and for the first time the full roll: three bass notes between the kicks. Leads wait."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. Hook from bar 129. A grinding running line, now and then one acid stab or one vowel-like stab as answer. Second idea from bar 145."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. No beat. Slower melody or chords are welcome here, they make the return sound wilder."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Theme with few notes, kick with cut lows, roll and risers."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. As the first, plus one new detail, such as the first change of bass notes."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Both ideas at once. The lead's tune moves to the rhythmic synth, the old lead fills holes. A break of 1 or 2 bars after every 8 bars."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 272. Hats, leads and bass leave in turn, kick and one arpeggio stay."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Light bass",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Full rolling bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0,
+      0,
+      3,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Hats and clap",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      2,
+      3,
+      0,
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Percussion loops",
+     "on": [
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Main hook",
+     "on": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      3,
+      2,
+      1,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Second idea",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Pads and voice",
+     "on": [
+      2,
+      1,
+      0,
+      1,
+      3,
+      0,
+      1,
+      3,
+      2,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Two themes, blocks that shrink",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a raw stretch of kick and bass, percussion entering slowly, main hook near 3 minutes, a second theme, an odd sound that closes the first half, a build longer than first planned, and breaks about every 8 bars near the peak. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 1 to 24. Atmosphere, woodwind or voice, pieces of theme A under a filter."
+    },
+    {
+     "name": "Kick and bass",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 25 to 48. Raw, few small hints of the main synths. First place to mix."
+    },
+    {
+     "name": "Percussion enters",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 49 to 80. Percussion of the main part without open hat, filtered in. Second place to mix."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 81 to 96. Long kick tail on beat 1, pads, one synth starts to come in."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Bars 97 to 104. Roll, risers, then 2 beats of silence."
+    },
+    {
+     "name": "Theme A",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 105 to 136. Layered hook over a running lead, all percussion with open hat."
+    },
+    {
+     "name": "Theme B",
+     "bars": 24,
+     "energy": 8,
+     "does": "Bars 137 to 160. Same synths juggled so that no two play together, notes lower, some muted."
+    },
+    {
+     "name": "Odd sound",
+     "bars": 16,
+     "energy": 7,
+     "does": "Bars 161 to 176. A robot-like or spacey sound that belongs to neither theme."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 177 to 192. Rest with a slow version of B."
+    },
+    {
+     "name": "Long build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. Starts inside the rest. Doubling kicks, bass out for the last 2 bars."
+    },
+    {
+     "name": "A, changed",
+     "bars": 16,
+     "energy": 9,
+     "does": "Bars 209 to 224. Second version of A, no preparation needed."
+    },
+    {
+     "name": "Quick breaks",
+     "bars": 24,
+     "energy": 9,
+     "does": "Bars 225 to 248. Three blocks of 8 bars: 7 bars of groove, 1 bar of break, each with another filling."
+    },
+    {
+     "name": "A plus B",
+     "bars": 24,
+     "energy": 10,
+     "does": "Bars 249 to 272. Both themes at once over the same drums and bass."
+    },
+    {
+     "name": "Wind-down",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 273 to 288. Theme B alone, then kick, bass and one line."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      0,
+      2,
+      2,
+      0,
+      1,
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      0,
+      0,
+      2,
+      0,
+      1,
+      3,
+      3,
+      2,
+      0,
+      2,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Theme A",
+     "on": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      1,
+      3,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Theme B",
+     "on": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0,
+      2,
+      0,
+      0,
+      2,
+      3,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready, at 142 to 145 and in a minor or phrygian key (minor with the second note a semitone above the root): an 8 bar loop with a rolling bass (kick, then three sixteenth notes, each ending inside its step), clap or snare on 2 and 4, open hat on the offbeat, closed hat on all sixteenths, one hook, one odd sound, one pad.",
+  "Put that loop at bar 121 of the first plan (3:23 at 142), or at bar 97 (2:42) for a quicker start. Mark the bars of all other sections with empty blocks.",
+  "Make the light bass: a copy with one long note between the kicks, or only the last two sixteenths. It plays from bar 33 until the first break. Keep the full roll for the drop.",
+  "Copy the loop backwards and take away: open hat first, then the hook, then loops, then clap. Leave cut-out single stabs of the hook in the first groove, so that the tone of the track is told early.",
+  "Build the first break in bars 97 to 120. Long kick tail on beat 1, pad, half of the voice phrase. From bar 113 let kick and snare rolls double their speed. Take the bass out for the last 2 bars and leave 2 to 4 beats empty.",
+  "Drop at bar 121 with kick, bass and open hat only. The hook comes on the second pass, at bar 129. Then make one change every 8 bars.",
+  "In the main part let three characters take turns: the running line all the time, one acid stab, one vowel-like stab. One hit of each per phrase is enough.",
+  "Main break at bar 169: allow melody, chords, even sweetness. Go back to dry groove at once after the build.",
+  "Final part: both themes over the same drums and bass, blocks of 8 bars with 1 or 2 bar breaks between them. Then the way out.",
+  "Play it through and shorten: where a pass only waits for the next event, go there now. Three passes in place of four, 24 bars in place of 32."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "142 to 148",
+   "range": "138 to 150",
+   "below": "heard as progressive",
+   "above": "bass notes blur, moves to night styles",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Beat enters",
+   "sweet": "0:40 to 1:00 (bar 25 to 36 at 142)",
+   "range": "0:00 to 1:45",
+   "below": "no place or mood set",
+   "above": "the floor waits",
+   "moves": "later in listening versions",
+   "basis": "several"
+  },
+  {
+   "name": "Main hook in full",
+   "sweet": "about 3:00 (bar 97 to 129 at 142 to 145)",
+   "range": "0:30 to 4:00",
+   "below": "peak spent early, though some tracks open with it on purpose",
+   "above": "listener stops waiting",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Light bass before the full roll",
+   "sweet": "about the first 2 minutes, up to the first large break",
+   "range": "1:00 to 4:00",
+   "below": "the drop has no more low end to give",
+   "above": "sounds like another style",
+   "moves": "",
+   "basis": "several"
+  },
+  {
+   "name": "Passes of a loop",
+   "sweet": "3, then the change (24 bars, 41 s at 142)",
+   "range": "2 to 5",
+   "below": "ideas fly past",
+   "above": "fourth pass only waits for the drop",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Distance between breaks near the last peak",
+   "sweet": "about 8 bars (13.5 s at 142)",
+   "range": "4 to 16 bars",
+   "below": "the groove never settles",
+   "above": "no feeling of speeding up",
+   "moves": "early in the track 24 to 32 bars",
+   "basis": "once"
+  },
+  {
+   "name": "Bare groove after a drop",
+   "sweet": "8 bars",
+   "range": "4 to 16 bars",
+   "below": "hook hides the hit",
+   "above": "a hole",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Lead characters taking turns",
+   "sweet": "3: one running, two single stabs",
+   "range": "2 to 4",
+   "below": "one colour",
+   "above": "no one leads",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Root of the bass",
+   "sweet": "F to A sharp, F sharp and G most used",
+   "range": "D to B",
+   "below": "weak on small systems",
+   "above": "kick and bass too thin, B is the top end",
+   "moves": "high roots for bright, tuneful tracks",
+   "basis": "several"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "7 to 8 minutes (248 to 284 bars at 142)",
+   "range": "4:30 to 9:30",
+   "below": "blocks cannot settle",
+   "above": "needs a third idea or a change of style",
+   "moves": "",
+   "basis": "several"
+  }
+ ],
+ "right": [
+  "At bar 121 the drums hardly differ from before, yet the track sounds much larger. That is the bass.",
+  "You can hum the hook after one listen, and you have heard pieces of it before minute 3.",
+  "After minute 5 the breaks come closer together than before minute 3."
+ ],
+ "faults": [
+  {
+   "hear": "The drop feels no stronger than the groove before",
+   "cause": "full roll and open hat were there from the start",
+   "fix": "light bass and closed hat before, full roll and open hat at the drop"
+  },
+  {
+   "hear": "Sounds like trance, not psytrance",
+   "cause": "kick and bass follow the chords all the time",
+   "fix": "one held root under the beat, chords only in breaks, see key-and-root-over-a-track"
+  },
+  {
+   "hear": "Main part of 32 bars drags",
+   "cause": "one lead runs without pause",
+   "fix": "cut it into pieces that answer each other, see call-and-response"
+  },
+  {
+   "hear": "Two good parts with a weak gap between",
+   "cause": "nothing moves on in the middle",
+   "fix": "a stretch with a harder synth and a real progression, or an odd sound, that leads into the second part"
+  },
+  {
+   "hear": "Groove limps",
+   "cause": "swing or loose timing on hats against a short bass on the grid",
+   "fix": "keep all on the grid, let one single sound lean"
+  },
+  {
+   "hear": "New final part comes too suddenly",
+   "cause": "it follows straight on known material",
+   "fix": "put 8 bars of build before it"
+  },
+  {
+   "hear": "The floor finds the tune cheesy",
+   "cause": "melody over the whole track",
+   "fix": "dry groove, a very tuneful build, dry groove again"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Five basses by density",
+   "change": "One long offbeat note; the same with beat 1 of every second bar given to a sliding answer; gallop (last two sixteenths); half roll (first note nearly silent); full roll. Use two or three over a track and set neighbours side by side. Details on bass-line-development."
+  },
+  {
+   "name": "Flat bass at the drop",
+   "change": "A lively moving bass sweeps through the build under a filter. The drop falls back to the plainest bass on the root, and bits of the lively one return until it stands whole. Wins when the lively bass is your best idea."
+  },
+  {
+   "name": "Blocks of 32",
+   "change": "32 bars, break, 32 bars, break and so on. The safest grid for a first track, and bass and drums can be linked copies. Shrink the later blocks if it feels even."
+  },
+  {
+   "name": "A spoken phrase as the thread",
+   "change": "At 140: bits of the phrase in a 32 bar intro, the whole phrase in a break at bar 105 (2:58), the same voice cut to the beat as hook of the drop at bar 137 (3:53). Then a tune, a chance line, an 8 bar break and a last lead that runs down first, then up. The order is taught, the bars are ours. See also voices-and-samples."
+  },
+  {
+   "name": "Late big break",
+   "change": "Keep the first break short and spend the minute saved on a break with chords near 5:30 to 6:00, then the main drop with a new lead. The old lead serves as fill. Wins when the best tune is slow."
+  },
+  {
+   "name": "Theme in two stages",
+   "change": "Before the break the theme with gaps, root held back to the last note. After it the same notes with the gaps filled by low and high roots."
+  },
+  {
+   "name": "Sparse stretch",
+   "change": "Take the running lead out for 16 bars. One or two sliding stabs with long echo, tonal sweeps, two hits of the main lead with much reverb. A rest without losing the beat."
+  }
+ ],
+ "notes": [
+  "More ways, worked out elsewhere: a drop that is due twice before it comes (false-drops), kick and bass left alone behind a moving filter (filter-transitions), a progressive first half (track-form), a theme whose gaps are filled after the break (melody-development), a visit to a slow broken bass style (switch-up).",
+  "Character comes from the bass interval: flat root is pure drive, octaves sound dark, scale notes sound melodic. The busier the leads, the flatter the bass.",
+  "The bass is plain on purpose. Other parts carry the character, but a track without a real bass has no floor.",
+  "Mostly synthetic sounds, with one or two alien, voice-like ones. Acoustic drums only for fills and rolls in breaks.",
+  "Crash only where a new part begins. Accents on the closed hat every 3 beats against a bar of 4 keep a plain loop alive.",
+  "A track on one root can be laid out in a day or two. Moving bass and chords take much longer, because each section has to keep its power. They can pay off if kick and bass stay as hard as before.",
+  "A sequence cut from 8 to 6 steps gives a triplet-like roll over the straight beat, see triplets-and-other-metres.",
+  "Write a theme after the sound-led lines and before the layout. It ties the sections together, see hooks-and-themes."
+ ],
+ "related": [
+  "track-form",
+  "loop-to-track",
+  "bass-line-development",
+  "build-from-the-peak",
+  "section-lengths",
+  "drops",
+  "call-and-response",
+  "progressive-psytrance"
+ ],
+ "terms": [
+  "full-on",
+  "psytrance",
+  "fullon",
+  "psytrance structure",
+  "rolling bass",
+  "gallop bass",
+  "main hook at 3 minutes",
+  "psytrance track layout"
+ ]
+}

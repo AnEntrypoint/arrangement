@@ -1,0 +1,446 @@
+{
+ "slug": "after-the-drop",
+ "title": "After the drop",
+ "section": "sections",
+ "summary": "The first 16 to 48 bars after kick and bass have returned: how long they stay alone, in which order the rest comes back, and how to go down a little so that the section can still grow.",
+ "choose": "After every large drop (the moment when kick and bass return in full) whose section lasts 32 bars or more. If the section is only 8 to 16 bars long, let everything in on beat 1 or by bar 5. For the drop itself read the page on it first. For the full section that follows see main-section and variation-over-bars.",
+ "why": "The drop is the loudest moment in the ear, not the end of the way. If the section starts bare, each return is an event and the growth goes on after the hit. If it starts full, only more layers are left, and a line that only fills up is heard as flat.",
+ "layouts": [
+  {
+   "name": "First 48 bars after the first drop, bars 121 to 168",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "A closer look at bars 121 to 168 of the plan on track-form. Taught: the old lead dies in its echo, kick and bass alone first, the lead on a later pass, synths back little by little, something taken away after a peak before the next thing comes. Bars are ours.",
+   "sections": [
+    {
+     "name": "Echo of the lead",
+     "bars": 2,
+     "energy": 7,
+     "does": "Bars 121 and 122. Lead cut on the first kick, a short piece rings on in a ridden echo above kick and bass."
+    },
+    {
+     "name": "Bare",
+     "bars": 6,
+     "energy": 7,
+     "does": "Bars 123 to 128. Kick, bass, open hat. In bar 128 a taste of the hook inside a small fill."
+    },
+    {
+     "name": "Lead",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 129 to 136. The hook, plain version."
+    },
+    {
+     "name": "Loop joins",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 137 to 144. Percussion loop from beat 3 of bar 137."
+    },
+    {
+     "name": "Answers",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 145 to 152. The second idea replies. Fullest so far."
+    },
+    {
+     "name": "Step down",
+     "bars": 4,
+     "energy": 7,
+     "does": "Bars 153 to 156. Open hat out, hook filtered down and gone."
+    },
+    {
+     "name": "Back again",
+     "bars": 12,
+     "energy": 9,
+     "does": "Bars 157 to 168. Hat on beat 1, hook with one changed note or sound, thinned out in the last 4 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Open hat",
+     "on": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Percussion loop",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Hook",
+     "on": [
+      1,
+      1,
+      3,
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Second idea",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Atmosphere",
+     "on": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Down before up, from one peak to the next part",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: after a peak keep the rhythm, take out the open hat and most synths, let the main synth run on into the next part and filter it away, then bring the next idea or a build. Bars are ours.",
+   "sections": [
+    {
+     "name": "Peak",
+     "bars": 16,
+     "energy": 9,
+     "does": "Everything of idea A."
+    },
+    {
+     "name": "Rhythm and one synth",
+     "bars": 8,
+     "energy": 7,
+     "does": "No open hat, two of three synths out, the main one goes on."
+    },
+    {
+     "name": "Next idea begins",
+     "bars": 8,
+     "energy": 8,
+     "does": "Idea B under the old synth, whose filter closes until it is gone."
+    },
+    {
+     "name": "Next idea full",
+     "bars": 16,
+     "energy": 9,
+     "does": "Open hat back, B alone in front."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Open hat",
+     "on": [
+      3,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Main synth of A",
+     "on": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Other synths of A",
+     "on": [
+      3,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Idea B",
+     "on": [
+      0,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A known theme returns in pieces",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught for a late drop: the known voice is silent at first, then small bits, later the whole phrase. Bars are ours. Fits bars 209 to 248 of the plan.",
+   "sections": [
+    {
+     "name": "Without it",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Kick and bass, the theme is missed."
+    },
+    {
+     "name": "Bits",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 217 to 224. One cut word or two notes every 4 bars."
+    },
+    {
+     "name": "More bits",
+     "bars": 8,
+     "energy": 9,
+     "does": "Bars 225 to 232. Two or three bits a phrase, reversed and echoed copies between."
+    },
+    {
+     "name": "Whole",
+     "bars": 16,
+     "energy": 10,
+     "does": "Bars 233 to 248. The full phrase."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Theme",
+     "on": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Echoed and reversed copies",
+     "on": [
+      0,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      2,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Second idea",
+     "on": [
+      0,
+      2,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the full version of the section (its last 8 bars) and the drop in front of it. Work out the way between them by taking away, not by adding.",
+  "Fill the whole section with copies of the full 8 bars.",
+  "In the first 8 bars mute everything but kick, bass, one hat and one dark atmosphere.",
+  "Let the lead of the break die: cut it on the first kick, put a piece of about 1 beat on a copy with an echo, turn the feedback up until it nearly runs away, then pull it back within 2 bars.",
+  "Write the order of return, one part a time, most important first: lead or hook from bar 9, percussion loop from bar 17, second idea from bar 25. Keep one prepared layer for the second half of the section or the second drop.",
+  "Break the raster: move one of these entries to beat 3, one a bar later, and let one passage of 8 bars pass with only a change in what plays (a filter, an answer) and nothing new.",
+  "After the fullest 8 bars go down for 4 to 8: open hat and one synth out. Only then the next part or the next build.",
+  "Listen from the drop to the end of the section. Mark the place where you stop waiting for something. There the next thing has to come, or a part has to go."
+ ],
+ "settings": [
+  {
+   "name": "Kick and bass alone",
+   "sweet": "8 bars (13.5 s at 142)",
+   "range": "4 to 16 bars, 32 in minimal styles",
+   "below": "the hit is covered at once",
+   "above": "the drop feels unfinished",
+   "moves": "shorter when the section is short",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time until the section is full",
+   "sweet": "24 bars (41 s at 142)",
+   "range": "8 to 48 bars",
+   "below": "no growth left",
+   "above": "the peak never comes",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Distance between new parts",
+   "sweet": "8 bars, not the same each time",
+   "range": "4 to 16 bars",
+   "below": "a new layer every 4 bars, like a stacked sandwich, no dynamics",
+   "above": "drags",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Parts returning at once",
+   "sweet": "1",
+   "range": "1 to 2",
+   "below": "a pass with none is welcome",
+   "above": "the entry of each is lost",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Step down after a peak",
+   "sweet": "2 parts out for 4 to 8 bars",
+   "range": "1 to 3 parts, 2 to 16 bars",
+   "below": "not felt",
+   "above": "a break",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Echo of the dying lead",
+   "sweet": "feedback just under run-away, then back, several times",
+   "range": "1 to 8 bars",
+   "below": "the lead stops dead",
+   "above": "it covers the first bars",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Taste of a special line before its time",
+   "sweet": "once, inside a fill",
+   "range": "0 to 2 times",
+   "below": "a surprise later, also good",
+   "above": "it is no longer special",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Prepared layers held back",
+   "sweet": "1 or 2",
+   "range": "0 to 3",
+   "below": "the second half has nothing new",
+   "above": "the first half is too thin",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Listeners want more of a part after the drop. That is the effect you are after, and it is answered later.",
+  "The fullest 8 bars lie in the second half of the section.",
+  "Between drop and end the energy goes down at least once.",
+  "No entry can be predicted from the two before it."
+ ],
+ "faults": [
+  {
+   "hear": "Peak on beat 1, then only a longer and longer list of layers",
+   "cause": "nothing was held back and nothing leaves",
+   "fix": "empty the first 8 bars, and take one part out for each that enters"
+  },
+  {
+   "hear": "Each 4 bars something is added and it still feels flat",
+   "cause": "regular adding, no fall",
+   "fix": "bring half of the parts, at uneven distances, with a step down in the middle"
+  },
+  {
+   "hear": "The first bars feel empty in a bad way",
+   "cause": "the lead of the break was cut without a trace",
+   "fix": "let a piece of it die in an echo above the beat"
+  },
+  {
+   "hear": "The groove never settles",
+   "cause": "the lead enters after 1 or 2 bars",
+   "fix": "let kick and bass go round once first"
+  },
+  {
+   "hear": "The known theme returns and nobody cares",
+   "cause": "whole and unchanged at once",
+   "fix": "give bits first, the whole phrase after 16 to 24 bars"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Show, take away, give back",
+   "change": "The full idea for a moment at the drop, then a simpler version, then a climb back to the full one. The arrangement makes the wish, the return is the reward. Layout on taking-away."
+  },
+  {
+   "name": "Everything back at once, once",
+   "change": "Keep the drop with all parts for after the next break."
+  },
+  {
+   "name": "Colours wait in a flat section",
+   "change": "Record riff, large drums and stabs for the whole section, begin only with bells, gongs and held chords. Prepared layers need not play from its start. Wins in slow and orchestral music."
+  }
+ ],
+ "notes": [
+  "If the build ran a lively bass line, start the section with the plain one and let in bits of the lively one until it takes over. See bass-line-development.",
+  "Synths that climbed through the whole break have to leave at the drop, and come back slowly. It feels backwards while you work and right when you listen.",
+  "Energy counts only against what was heard a moment ago. A smaller bar before makes the next one larger without any new sound.",
+  "The first pass after the drop is also the best place for a DJ to have the low end free of leads."
+ ],
+ "related": [
+  "drops",
+  "main-section",
+  "variation-over-bars",
+  "taking-away",
+  "switch-up",
+  "leads-over-a-track",
+  "energy-curve",
+  "final-section"
+ ],
+ "terms": [
+  "after the drop",
+  "first bars of the drop",
+  "bring the lead back",
+  "groove after the drop",
+  "energy after the peak"
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "slug": "triplets-and-other-metres",
+ "title": "Triplets and other metres",
+ "section": "motion",
+ "summary": "Three equal parts in a beat, or three beats in a bar, as a change of feel inside or between sections. How to get in and out without breaking the flow.",
+ "choose": "For one contrasting part, a short accent in a sixteenth-note groove, a tribal break, or a second stage that keeps its sounds but feels new. Not as the usual breakdown, build, triplet drop and back, which is worn out. If only the accents should wander over a straight beat, odd-lengths is simpler and safer.",
+ "why": "The kick stays, so dancers keep their step, but the space between the kicks is divided in another way. Three notes in a beat are slower and rounder than four. The ear needs a moment to count again, and that moment is either a thrill or a stumble.",
+ "layouts": [
+  {
+   "name": "In over a bridge, out unannounced",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a cross-rhythm between the straight and the triplet part as a bridge, and a return to sixteenths without warning while the melody keeps its notes. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Straight groove",
+     "bars": 16,
+     "energy": 6,
+     "does": "Kick, three sixteenth bass notes between kicks, melody."
+    },
+    {
+     "name": "Bridge",
+     "bars": 4,
+     "energy": 6,
+     "does": "Bass thins to the note halfway between kicks. Percussion plays three hits to a beat, quiet at first. Straight hats fade out."
+    },
+    {
+     "name": "Triplet part",
+     "bars": 16,
+     "energy": 8,
+     "does": "Kick on all four beats, two bass notes between kicks. The melody plays the same notes in the new rhythm."
+    },
+    {
+     "name": "Straight again",
+     "bars": 16,
+     "energy": 9,
+     "does": "No build. On beat 1 the bass is back to three notes between kicks, the melody goes on."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Bass, sixteenths",
+     "on": [
+      3,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Bass, triplets",
+     "on": [
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Triplet percussion",
+     "on": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Melody",
+     "on": [
+      2,
+      1,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A voice melts into a triplet drop",
+   "tempo": 145,
+   "basis": "estimate",
+   "text": "Taught: a chant turns into an endless held note, a triplet gate slowly cuts it, and the triplet drop follows. It stands in the silence after a build. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 7,
+     "does": "Straight build, everything stops at its end."
+    },
+    {
+     "name": "Chant alone",
+     "bars": 2,
+     "energy": 2,
+     "does": "The voice phrase, dry in front, short echo behind."
+    },
+    {
+     "name": "Held note",
+     "bars": 2,
+     "energy": 2,
+     "does": "The last vowel is looped and fades in under the end of the phrase."
+    },
+    {
+     "name": "Gate opens",
+     "bars": 3,
+     "energy": 4,
+     "does": "Gate on a grid of 12, its depth rising from nothing to full. The new count is heard for the first time."
+    },
+    {
+     "name": "Gap",
+     "bars": 1,
+     "energy": 2,
+     "does": "Only the echo."
+    },
+    {
+     "name": "Triplet drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Kick with two bass notes between kicks (the drop is where full kick and bass land)."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Voice",
+     "on": [
+      0,
+      3,
+      2,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Triplet gate",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Straight drums",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Kick and triplet bass",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a straight section with kick and bass, and the melody or voice that should survive the change.",
+  "Decide which of the two you want. Triplet feel: still four kicks in a bar and 4/4 in the project, only the note grid is set to 1/8 triplets, 12 in a bar. 3/4: three kicks in a bar, so every loop comes round sooner. Triplet feel is the usual choice in psytrance.",
+  "Write the triplet bass: kick on the beat, then two equal notes (at 145 a beat is 0.41 s, each part 0.14 s). Shorten the notes until the kick is clean.",
+  "Move the melody to the new grid with the same notes in the same order.",
+  "Set every gate, stepped filter and echo in this part to threes: 6 or 12 steps, echo of an eighth or an eighth triplet.",
+  "Make the bridge. For 2 to 4 bars thin the bass and let percussion or a gated held note bring the new count in quietly.",
+  "Hold the triplet part for 8 or 16 bars, no more on the first try.",
+  "Go back on beat 1 without a build and let the melody run through. Check the four bars around each edge in a loop."
+ ],
+ "settings": [
+  {
+   "name": "Length of a triplet part",
+   "sweet": "8 or 16 bars (13 or 26 s at 145)",
+   "range": "4 to 32 bars",
+   "below": "a stumble",
+   "above": "straight parts feel strange afterwards",
+   "moves": "a whole track in triplets loses flow",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bridge into triplets",
+   "sweet": "2 to 4 bars (3.3 to 6.6 s at 145)",
+   "range": "1 beat to 8 bars",
+   "below": "the dance floor trips",
+   "above": "neither one nor the other",
+   "moves": "shorter after a silence",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass notes between kicks",
+   "sweet": "2",
+   "range": "1 or 2",
+   "below": "no triplet heard",
+   "above": "3 is the straight rolling bass again",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Grid for gates and stepped filters",
+   "sweet": "6 or 12 steps",
+   "range": "3 to 24, multiples of three",
+   "below": "slow pulse",
+   "above": "a buzz. 8 or 16 fight the bass",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Triplet end of a straight theme",
+   "sweet": "the last 6 notes (2 beats in eighth triplets, 0.8 s at 145)",
+   "range": "3 to 12 notes",
+   "below": "passes unheard",
+   "above": "theme changes its feel",
+   "moves": "playful themes",
+   "basis": "once"
+  },
+  {
+   "name": "Single fill in 1/16 triplets",
+   "sweet": "1 beat (6 notes)",
+   "range": "half a beat to 2 beats",
+   "below": "a click",
+   "above": "groove is gone",
+   "moves": "thin bass under it",
+   "basis": "estimate"
+  },
+  {
+   "name": "Time for a gate to reach full depth",
+   "sweet": "2 to 4 bars",
+   "range": "1 to 8 bars",
+   "below": "an effect switched on",
+   "above": "listener has settled too soon",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Heavy kick with sub in 3/4",
+   "sweet": "the first beat of every 2nd or 4th bar",
+   "range": "every bar to every 8th",
+   "below": "a waltz",
+   "above": "bar cannot be found",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Hard switches of metre in a track",
+   "sweet": "1 in and 1 out",
+   "range": "0 to 4",
+   "below": "one feel all through, which is normal",
+   "above": "a study, not a dance",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "A foot keeps tapping through both edges.",
+  "In the new part nothing plays on an old sixteenth grid.",
+  "The melody is recognised in both feels."
+ ],
+ "faults": [
+  {
+   "hear": "The floor stumbles at the change",
+   "cause": "hard jump into triplets",
+   "fix": "bridge with a cross-rhythm, or a silence with the new count in it"
+  },
+  {
+   "hear": "Gate or filter fights the bass",
+   "cause": "it still runs on 8 or 16 steps",
+   "fix": "6 or 12 steps"
+  },
+  {
+   "hear": "Energy sinks in the triplet part",
+   "cause": "three notes in a beat instead of four at the same tempo",
+   "fix": "more percussion in thirds, longer bass notes, or keep it shorter"
+  },
+  {
+   "hear": "Sounds dated and predictable",
+   "cause": "breakdown, build, triplet drop, build, back",
+   "fix": "let triplets melt in and out of an odd groove, and return unannounced"
+  },
+  {
+   "hear": "Nobody hears where the 3/4 bar starts",
+   "cause": "all kicks alike",
+   "fix": "sub only on the first kick of some bars and thinner ones between, long bass note on the heavy one"
+  },
+  {
+   "hear": "Fast fill turns to mud",
+   "cause": "bass notes under the triplet hits",
+   "fix": "mute the bass for that beat"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Six steps over a straight beat",
+   "change": "Shorten an 8-step sequence to 6. It rolls like triplets, but all notes stay on sixteenths and the beat never changes. Wins in full-on psytrance and needs no bridge. See odd-lengths."
+  },
+  {
+   "name": "Groups of three on sixteenths",
+   "change": "Change the note after every third hit, sometimes after two or four. Triplet flavour in a straight line. See syncopation-and-surprise."
+  },
+  {
+   "name": "Same sounds, next stage",
+   "change": "Keep the whole palette and move it to another time signature that feels a bit quicker, for a second level of a game or the second half of a long piece. Progress is felt, the theme stays. See game-music."
+  },
+  {
+   "name": "3/4 with one anchor",
+   "change": "Heavy kick, a long bass note on it, then a gliding, bubbling line until the next anchor. Real drums suit it. For psydub and tribal styles."
+  },
+  {
+   "name": "Three against four",
+   "change": "Leave kick and bass straight and give one percussion part three even hits in the bar. Tension without a switch, also a good bridge."
+  }
+ ],
+ "notes": [
+  "A pattern editor with three rows per beat instead of four gives triplets for the whole pattern. A small delay on single steps gives swing, not triplets.",
+  "At the same tempo an eighth triplet is a third longer than a sixteenth: 0.138 against 0.103 s at 145. The part sounds slower although the kick is the same.",
+  "Sixteen bars of 3/4 take the time of 12 bars of 4/4. A block of 4 such bars meets the 4/4 bar again after 3 bars.",
+  "For the held vowel: play the natural start once, then loop inside the steady part with a short crossfade. Raise the attack of the loop so that it slips in under the end of the phrase. Tune it to the bass."
+ ],
+ "related": [
+  "odd-lengths",
+  "syncopation-and-surprise",
+  "switch-up",
+  "kick-and-bass-over-a-track",
+  "fills",
+  "voices-and-samples",
+  "psydub-and-psybient",
+  "game-music"
+ ],
+ "terms": [
+  "triplet",
+  "three four",
+  "3/4",
+  "time signature",
+  "metre",
+  "odd meter",
+  "triplet drop",
+  "triplet bass",
+  "waltz",
+  "polyrhythm",
+  "bridge"
+ ]
+}

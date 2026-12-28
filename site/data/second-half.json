@@ -1,0 +1,404 @@
+{
+ "slug": "second-half",
+ "title": "The second half of the track",
+ "section": "form",
+ "summary": "How to make the part after the first drop more than a repeat: hold things back early, bring them back in a denser or different form, and keep the rests shorter as the end comes near.",
+ "choose": "For tracks of about 5 minutes and more, with two or more drops (the moment the full groove lands). Short pieces and game loops can do with one arc. If the first half does not hold yet, work there first, see main-section. If the second half has only the same loop, start with two-versions-of-a-part.",
+ "why": "The listener already knows the material, so recognition does half of the work and a small change is heard. But the first drop has also set a measure. If it showed everything, nothing later can be bigger.",
+ "layouts": [
+  {
+   "name": "Whole form from a few tried parts",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught, in this order: A, B, an odd sound, breakdown, long build, drop with a second main lead, build, drop, B again to wind down, with main parts running twice and break and build overlapping a little. The intro and all bar counts are ours. 256 bars are 7:13.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "Atmosphere and one hint."
+    },
+    {
+     "name": "A",
+     "bars": 32,
+     "energy": 6,
+     "does": "16 bars twice, small changes the second time."
+    },
+    {
+     "name": "B",
+     "bars": 32,
+     "energy": 7,
+     "does": "Same key, second idea. Also 16 bars twice."
+    },
+    {
+     "name": "Odd sound",
+     "bars": 16,
+     "energy": 6,
+     "does": "Groove with one strange sound in front. The line between the halves."
+    },
+    {
+     "name": "Breakdown",
+     "bars": 24,
+     "energy": 2,
+     "does": "Beat out. Calm, with a hint of the second lead."
+    },
+    {
+     "name": "Long build",
+     "bars": 24,
+     "energy": 5,
+     "does": "Starts under the last 2 to 4 bars of the break."
+    },
+    {
+     "name": "Drop, second lead",
+     "bars": 32,
+     "energy": 9,
+     "does": "A main lead not heard in full before."
+    },
+    {
+     "name": "Short build",
+     "bars": 8,
+     "energy": 6,
+     "does": "Reset. No full break any more."
+    },
+    {
+     "name": "Last drop",
+     "bars": 40,
+     "energy": 10,
+     "does": "Both leads in turns, busiest version."
+    },
+    {
+     "name": "B winds down",
+     "bars": 32,
+     "energy": 5,
+     "does": "B from the start of the track, losing one part every 8 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead A",
+     "on": [
+      1,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Part B",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Second main lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      3,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Odd sound",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      1,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Small drop first, large drop second",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a long build, a bare drop of kick and bass that lasts a while, a second slow build, then the larger drop with synths and percussion. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Long build",
+     "bars": 24,
+     "energy": 5,
+     "does": "Ends on 2 to 4 empty beats."
+    },
+    {
+     "name": "Bare drop",
+     "bars": 16,
+     "energy": 7,
+     "does": "Kick and bass, one hat. It is a rest and the measure for what comes."
+    },
+    {
+     "name": "Second slow build",
+     "bars": 16,
+     "energy": 6,
+     "does": "Kick thins, one new part creeps in."
+    },
+    {
+     "name": "Large drop",
+     "bars": 32,
+     "energy": 10,
+     "does": "Synths and percussion on the same kick and bass."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      1,
+      3,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Percussion",
+     "on": [
+      1,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Synths",
+     "on": [
+      1,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a first half up to the end of the first drop, with its bar numbers and a list of what it already showed.",
+  "Decide what the first drop keeps back: at least one of second lead, full percussion, full vocal phrase, widest sound. Remove it there.",
+  "Make 3 or 4 versions of the main line from its own notes: whole phrase, a loop of 2 beats, a loop of 1 beat, a denser one. Place simple early, busy late.",
+  "Mark the middle. Between the halves put 8 to 16 bars of something odd or a turn into other material, see switch-up.",
+  "Choose the main break of the second half. If intro and first break together already take 2 minutes, use a reset of 4 to 8 bars instead of a full break.",
+  "Bring a known theme back in pieces: 8 bars without it, then single bits here and there, then the whole phrase.",
+  "Run each main part twice, with small changes in the second pass. These are the parts people dance to longest.",
+  "Pay for every added bar: find the same number of surplus bars in the first half and cut them there.",
+  "Set the last drop as the busiest version, then use an early part, thinned, as the way out (see final-section and outros).",
+  "Play from the first drop to the end. Each return must differ from the last one in one thing that you can name."
+ ],
+ "settings": [
+  {
+   "name": "Place of the middle",
+   "sweet": "at 45 to 55% of the track, bar 116 to 141 of 256",
+   "range": "35 to 65%",
+   "below": "long second half drags",
+   "above": "rushed end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bare part at the first drop",
+   "sweet": "16 bars (27 s at 142)",
+   "range": "8 to 32 bars",
+   "below": "no measure for the second",
+   "above": "the drop disappoints",
+   "moves": "8 if the build was short",
+   "basis": "estimate"
+  },
+  {
+   "name": "Passes of a main part",
+   "sweet": "2, the second slightly changed",
+   "range": "1 to 4",
+   "below": "people cannot settle into it",
+   "above": "loop is noticed",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Prepared versions of the main line",
+   "sweet": "3 or 4",
+   "range": "2 to 5",
+   "below": "exact copy at the return",
+   "above": "tune is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Loop cut from the main line",
+   "sweet": "2 beats at one drop, shorter at the next, for example 1 beat",
+   "range": "half a beat to 1 bar",
+   "below": "a stutter",
+   "above": "no gain in drive",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Full breaks in a 7 minute track",
+   "sweet": "2, or 1 and a short reset",
+   "range": "1 to 3",
+   "below": "no rest",
+   "above": "dance floor loses its pulse",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Late reset instead of a break",
+   "sweet": "4 to 8 bars (7 to 13.5 s at 142)",
+   "range": "1 to 16 bars",
+   "below": "ear is not cleared",
+   "above": "a third break",
+   "moves": "shorter the later it comes",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bars found by trimming the first half",
+   "sweet": "36 bars (1 minute at 142), from about 4 places",
+   "range": "8 to 48 bars",
+   "below": "late section has no time",
+   "above": "first half has no room",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Break and build overlap",
+   "sweet": "2 to 4 bars",
+   "range": "0 to 8 bars",
+   "below": "a step between them",
+   "above": "break has no calm end",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Theme held back at a late drop",
+   "sweet": "8 bars silent, 8 bars in bits",
+   "range": "4 to 32 bars in all",
+   "below": "a plain repeat",
+   "above": "people miss the theme",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "The second drop feels larger although its level is the same.",
+  "The theme is known at once, yet nobody could call it a copy.",
+  "Rests get shorter toward the end.",
+  "The track goes somewhere: a listener could tell the first half from the second within 4 bars."
+ ],
+ "faults": [
+  {
+   "hear": "Second drop feels smaller than the first",
+   "cause": "the first one had everything",
+   "fix": "take leads and percussion out of the first for 16 bars"
+  },
+  {
+   "hear": "Second half is a copy",
+   "cause": "same loop, same length, same version",
+   "fix": "use a denser version, a shorter loop of the line, or a second lead"
+  },
+  {
+   "hear": "Track sags after 4 minutes",
+   "cause": "one full break too many",
+   "fix": "replace the last one by a reset of 4 to 8 bars"
+  },
+  {
+   "hear": "At minute 7 only the second break starts",
+   "cause": "surplus bars in many places",
+   "fix": "trim about four places, spend the time won on the late break"
+  },
+  {
+   "hear": "The middle has two good halves and a weak gap",
+   "cause": "nothing leads from one to the other",
+   "fix": "give the gap its own idea with a chord movement, running into the build"
+  },
+  {
+   "hear": "Late vocal floods the low end",
+   "cause": "echoes of a sample with lows",
+   "fix": "cut its lows before the echo"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Longer second break",
+   "change": "Shorten the first break and several loops, and spend the time on a longer second one with chords near the end. Wins in melodic tracks. The opposite choice, a short reset, wins when the intro and first break were long."
+  },
+  {
+   "name": "One phrase over two drops",
+   "change": "Only the first piece of a vocal phrase in the early break, the whole phrase or the rest in the late one. Links two places, and the later is bigger."
+  },
+  {
+   "name": "Travel to another style",
+   "change": "Go from a slower rolling style to a harder one over the whole track. Change two things together: the bass (long notes to rolling sixteenths, four per beat) and the kind of sounds (chants and pads to psychedelic leads). Changing only one is half a change. Gives a long track a direction."
+  },
+  {
+   "name": "Flourishes later",
+   "change": "Use the plain version of a random part as the main one. Keep the complicated one for small extras in the second half. Print both without echo and reverb, choose bars, then put the effects back."
+  },
+  {
+   "name": "Theme in bits",
+   "change": "Print the returning voice, cut it, choose which bits go where, and fill between with delayed and reversed copies."
+  }
+ ],
+ "notes": [
+  "Simple first, dense later works with the same notes. More energy and still recognisable.",
+  "A track that climbs only by adding ends up flat, see energy-curve. The plain stretch after the first drop does as much for the second as the extra parts.",
+  "Collect the parts first and lay out the form afterwards. An odd sound with no other place is often the right middle."
+ ],
+ "related": [
+  "switch-up",
+  "final-section",
+  "two-versions-of-a-part",
+  "track-form",
+  "breakdowns",
+  "drops",
+  "taking-away",
+  "listening-pass"
+ ],
+ "terms": [
+  "second half",
+  "second drop",
+  "second breakdown",
+  "return",
+  "reprise",
+  "variation of the main part",
+  "middle of the track"
+ ]
+}

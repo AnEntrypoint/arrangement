@@ -1,0 +1,482 @@
+{
+ "slug": "voices-and-samples",
+ "title": "Voices and samples",
+ "section": "parts",
+ "summary": "Where speech, singing, chants and other recognisable samples go in a track, how much of them to use, and how to turn them into hooks, answers and transitions.",
+ "choose": "Use a voice when the track needs a face, a scene or a hook, and there is a stretch where little else plays. Leave it out when a lead already has the attention, or use it there only as rhythm without readable words. If a break has no place for a voice, a synth can carry it, see leads-over-a-track. Use only material you may use.",
+ "why": "People listen to a voice before anything else, so a few words weigh more than a new synth. A part of a phrase that comes back complete later feels like an answer. Chopped so far that no word is left, speech still keeps its lively rhythm.",
+ "layouts": [
+  {
+   "name": "One voice through a psytrance track",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: a few clear words in the intro, single vowels before the drop (the return of the full groove), a first part of a phrase in one break and the rest in a later one, chops as answers. Bar counts are ours. Same 272 bars as on leads-over-a-track.",
+   "sections": [
+    {
+     "name": "Intro",
+     "bars": 16,
+     "energy": 2,
+     "does": "One short readable phrase in bars 9 to 12, its last word into a long echo."
+    },
+    {
+     "name": "Kick in",
+     "bars": 16,
+     "energy": 3,
+     "does": "None."
+    },
+    {
+     "name": "First groove",
+     "bars": 32,
+     "energy": 5,
+     "does": "None."
+    },
+    {
+     "name": "Second groove",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. From bar 81 single vowels of the later chant, one every 2 to 4 bars."
+    },
+    {
+     "name": "Break and build",
+     "bars": 24,
+     "energy": 4,
+     "does": "Bars 97 to 120. The first half of the main phrase in bar 105, then only its echo, shaped by hand. Echo pulled back by bar 119."
+    },
+    {
+     "name": "First drop, bare",
+     "bars": 8,
+     "energy": 7,
+     "does": "Bars 121 to 128. None."
+    },
+    {
+     "name": "Main part",
+     "bars": 40,
+     "energy": 8,
+     "does": "Bars 129 to 168. From bar 145 chopped syllables answer the bass."
+    },
+    {
+     "name": "Main break",
+     "bars": 24,
+     "energy": 2,
+     "does": "Bars 169 to 192. The voice stretched into a long line, no words."
+    },
+    {
+     "name": "Main build",
+     "bars": 16,
+     "energy": 5,
+     "does": "Bars 193 to 208. The whole phrase in bars 201 to 204. In bar 207 one word on the root alone."
+    },
+    {
+     "name": "Second drop, bare",
+     "bars": 8,
+     "energy": 8,
+     "does": "Bars 209 to 216. Echo of the word for 2 beats."
+    },
+    {
+     "name": "Final part",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 217 to 256. Chops again, now with other syllables. One scrambled phrase in bars 239 and 240."
+    },
+    {
+     "name": "Outro",
+     "bars": 16,
+     "energy": 4,
+     "does": "Bars 257 to 272. None, or one word in bar 257."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Readable words",
+     "on": [
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Chops and vowels",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Stretched voice",
+     "on": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Main lead",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Word and instrument before the drop",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the space before the drop split into a tuned word and one organic instrument, whose echo runs into the first beats of the drop. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 6,
+     "does": "Drums rise. Voice only as short stutters that get faster."
+    },
+    {
+     "name": "Falling stretch",
+     "bars": 4,
+     "energy": 5,
+     "does": "Drums end. A stretched phrase slows down while the low drone falls, both by the same curve."
+    },
+    {
+     "name": "Word",
+     "bars": 1,
+     "energy": 3,
+     "does": "One word on the root, one pass, nothing else."
+    },
+    {
+     "name": "Instrument",
+     "bars": 1,
+     "energy": 3,
+     "does": "A flute or string note with echo in dotted quarter notes (one and a half beats). Kick and bass wait."
+    },
+    {
+     "name": "Drop",
+     "bars": 2,
+     "energy": 9,
+     "does": "Full kick and bass. The echo of the instrument is heard for 2 to 4 beats."
+    },
+    {
+     "name": "Groove",
+     "bars": 6,
+     "energy": 8,
+     "does": "No voice. Chops may start 8 bars later."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Voice",
+     "on": [
+      1,
+      3,
+      3,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Flute or string",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Low drone",
+     "on": [
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      3,
+      0,
+      0,
+      0,
+      3,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: the groove, the key, and an emptied place for the voice. Let your loop play while you search samples, so that you hear key and mood at once.",
+  "Tune it. Find the note that most of the phrase hovers around and shift the whole phrase so that this note becomes the root (the key note of the track). Then lower or raise only the notes that clash, for example the third and seventh of a major phrase in a minor track.",
+  "Set the tempo by tapping it, stretch to yours, and line up word starts with the beat. Leave a few syllables loose.",
+  "Cut the lows, and cut the phrase into words. Choose the 2 to 6 words that carry the mood.",
+  "Place the readable version in the intro or break. Mute the synth that would enter there. Send only the last word to a long echo.",
+  "Make chops while the bass phrase loops. Put each consonant on a sixteenth (a quarter of a beat), then mute sixteenths one by one until the rhythm answers the bass. Shuffle syllables so that no word is read.",
+  "Save half of the phrase for the later, bigger break.",
+  "In the 8 to 16 bars before the chant arrives, place single vowels of it, one every 2 to 4 bars.",
+  "Print the good takes and stop editing when the dialogue with the bass works."
+ ],
+ "settings": [
+  {
+   "name": "Readable words in an intro",
+   "sweet": "one phrase, 2 to 6 words",
+   "range": "1 word to 4 phrases",
+   "below": "only a sound",
+   "above": "a story, the music waits",
+   "moves": "more in cinematic intros",
+   "basis": "estimate"
+  },
+  {
+   "name": "Space after a single chop",
+   "sweet": "3 bars (5 s at 142)",
+   "range": "1 to 7 bars",
+   "below": "turns into a pattern",
+   "above": "the thread is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Echo on the last word",
+   "sweet": "mix about 50%, feedback 80 to 95%",
+   "range": "30 to 70% mix, 60 to 98% feedback",
+   "below": "a gap opens behind the word",
+   "above": "never ends and builds up at 100%",
+   "moves": "less in a full groove",
+   "basis": "once"
+  },
+  {
+   "name": "Echo time on a voice",
+   "sweet": "dotted eighth (3 sixteenths, 0.32 s at 142)",
+   "range": "one eighth to a dotted quarter",
+   "below": "only thickens",
+   "above": "words overlap",
+   "moves": "dotted quarter just before a drop",
+   "basis": "several"
+  },
+  {
+   "name": "Shift in pitch while it stays natural",
+   "sweet": "1 semitone or none",
+   "range": "up to 3 semitones",
+   "below": "no harm",
+   "above": "other size of throat, artefacts",
+   "moves": "as an effect up to 24",
+   "basis": "several"
+  },
+  {
+   "name": "Pieces of one phrase over the track",
+   "sweet": "2: first part early, the rest later",
+   "range": "1 to 4",
+   "below": "no link between places",
+   "above": "the phrase falls apart",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Hints before a chant",
+   "sweet": "1 vowel per 2 to 4 bars, for 8 to 16 bars",
+   "range": "1 vowel to 32 bars",
+   "below": "the entry comes as a surprise",
+   "above": "the entry is not new",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Gate pattern (chopped level) on a held voice",
+   "sweet": "16 steps in 1 bar, long, short and half lengths",
+   "range": "8 to 32 steps",
+   "below": "plain pulse",
+   "above": "no groove",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of a stage cleared for a voice effect",
+   "sweet": "4 to 8 bars (7 to 13.5 s at 142)",
+   "range": "2 to 16 bars",
+   "below": "not recognised as a voice",
+   "above": "energy falls",
+   "moves": "longer in the main break",
+   "basis": "estimate"
+  },
+  {
+   "name": "Feedback ridden by hand",
+   "sweet": "just over 100%, then back before it runs away",
+   "range": "90 to 105%",
+   "below": "the throw is tame",
+   "above": "overload",
+   "moves": "limit it at -6 dB",
+   "basis": "once"
+  }
+ ],
+ "right": [
+  "A listener could repeat the phrase, or could not name a single word. Nothing in between.",
+  "The voice sounds in tune when only voice and bass play.",
+  "The later break is felt as the complete version of the first.",
+  "The echo is gone, or thin, when the kick lands."
+ ],
+ "faults": [
+  {
+   "hear": "The voice seems slightly off",
+   "cause": "it is in another key than the bass",
+   "fix": "check the key before changing the sound, then transpose"
+  },
+  {
+   "hear": "Chops miss the groove",
+   "cause": "a gate cuts at fixed times, consonants fall between",
+   "fix": "cut by hand and put each consonant on the grid"
+  },
+  {
+   "hear": "Repeats sound like a machine gun",
+   "cause": "same syllable, same spacing",
+   "fix": "give each repeat another syllable, bend some spacings"
+  },
+  {
+   "hear": "Nobody hears that it is a voice",
+   "cause": "the full track plays over it",
+   "fix": "empty the section, or accept it as a synth effect"
+  },
+  {
+   "hear": "The lows of the drop are blurred",
+   "cause": "the echo of the voice carries lows",
+   "fix": "cut the lows before the echo, pull feedback back 1 or 2 bars before the drop"
+  },
+  {
+   "hear": "Robot line turns to chords",
+   "cause": "overlapping notes with many voices",
+   "fix": "one voice with a little glide. Many voices only for held harmony"
+  },
+  {
+   "hear": "Stutters are full of holes",
+   "cause": "repeats catch the pauses between words",
+   "fix": "join phrases without gaps and align word starts first"
+  },
+  {
+   "hear": "A tuned vocal sounds stiff",
+   "cause": "each note forced to pitch",
+   "fix": "shift the whole phrase, correct only what clashes"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Voice speaks through the lead",
+   "change": "Let speech shape the level of the track's own lead group. It is always in key. Wins when the lead is known already. Keep it plain for the main phrase, and swap or shift its bands for a drop, a fill or a build, where only the rhythm of speech is left."
+  },
+  {
+   "name": "New word on each note",
+   "change": "Load cut words as a set and let every note play the next: forward, back or at random. One phrase gives a changing riff."
+  },
+  {
+   "name": "Frozen vowel as a lead",
+   "change": "Hold one vowel, play it with one voice and glide, chop it with a gate and put the echo after the gate. The echo adds a second rhythm."
+  },
+  {
+   "name": "Stutter played by hand",
+   "change": "Hold one key on a grain player (it repeats tiny pieces) and move position, length and direction. Keep the best of several takes, throw single words into the echo. First readable, then frozen."
+  },
+  {
+   "name": "Percussion turns into voice",
+   "change": "Cut a chant to the rhythm of a hand drum loop and bring it in with one filter sweep over most of the track, then back. Both together in the main build."
+  },
+  {
+   "name": "Speech as notes",
+   "change": "Repeat tiny slices so fast that they have a pitch. Low octaves stutter, high ones sing. Use the fifth of the bass root through several octaves."
+  },
+  {
+   "name": "Mouth sounds as a rhythm layer",
+   "change": "Record nonsense syllables, clicks and pops over your drums, keep only the best hits, and build a loop from them. Tune them to the root with a resonator (a short tuned echo). Leave a hit slightly late where it should swing. The loop can enter in any section, because it has no key of its own. Bring it in with a reversed long mouth sound, then a filter that opens slowly behind the echo."
+  },
+  {
+   "name": "Choir from one chant",
+   "change": "Copy the phrase a fifth higher, correct notes against the key, and give the copy another throat size (formant)."
+  },
+  {
+   "name": "Rising stutter",
+   "change": "One held grain voice with a ramp on its pitch that repeats faster and faster over 8 to 16 bars. See build-ups."
+  },
+  {
+   "name": "Pitch jump on the voice",
+   "change": "A sudden jump of the talking voice can be the drop itself. A slow version of the chops suits the drop, the wildest one the bars before it."
+  },
+  {
+   "name": "One choir in four roles",
+   "change": "It opens the track, returns at the drop, gives its reverb tail for sweeps and comes back glitched near the end. See one-sound-many-roles."
+  }
+ ],
+ "notes": [
+  "Fix the key before you choose phrases. A sample with one pitch, such as a didgeridoo, must match the bass note and cannot follow chord changes.",
+  "Treatment tells the style: pitched down reads as techno, in grains as psychedelic. Choose it for the scene, not only for the words.",
+  "Smooth travel through a voice sound is heard as speech, steps as groove, random as variation. Hits with vowel sounds can echo the rhythm of the vocal phrase elsewhere in the track. Judge it with kick and bass running.",
+  "Synthetic speech is good enough behind a heavy effect. Spread one word per third of a slow curve and the phrase fits any length.",
+  "One held note can speak a phrase: one curve of 1 bar on the vowel, one of 2 bars on the filter.",
+  "Slow movement of the throat size is a sweep that keeps the level.",
+  "For chops that are always in key use a sampler that flattens pitch, and choose the syllable by the force of the note. Write the hook in that lane.",
+  "Seldom keep the whole chopped sequence. A whispered repeat or a two-beat stutter is a hint. Place bits first and the whole phrase later, with some reversed.",
+  "Bend the pitch only at the end of a phrase and end it together with the sweep.",
+  "A sound whose movement is turned to zero can sit behind a vocal, turned up it stands alone in a break.",
+  "Moving a few notes of a phrase gives a second ending. Sing chants in long lines, they can still be chopped later. Voice as a drone is on pads-and-atmospheres."
+ ],
+ "related": [
+  "call-and-response",
+  "hooks-and-themes",
+  "gap-before-the-drop",
+  "echo-and-reverb-tails",
+  "intro-material",
+  "pads-and-atmospheres",
+  "hinting-at-the-hook",
+  "one-sound-many-roles"
+ ],
+ "terms": [
+  "vocal",
+  "voice",
+  "speech",
+  "chant",
+  "vocal chop",
+  "sample",
+  "phrase",
+  "spoken word",
+  "choir",
+  "syllable"
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "slug": "techno",
+ "title": "Techno",
+ "section": "styles",
+ "summary": "A track built on one bass note, one rhythm and slow change of tone. Parts come and go every 16 or 32 bars, the groove itself is the hook, and one or two short falls are enough.",
+ "choose": "When a loop already pulls you in after two minutes and you would rather bend it than add to it. If the tune needs a big stage, take uplifting-trance. If the floor should roll in sixteenths at 142, take full-on-psytrance. For fewer parts and a lighter kick see psytech-and-minimal.",
+ "why": "Hearing the same bar a hundred times, the ear starts to notice very small changes. A moved accent or a filter opening over a minute becomes a story. So the plan is mostly a list of what leaves, what returns and which knob moves.",
+ "layouts": [
+  {
+   "name": "Dark and atmospheric, drop placed first",
+   "tempo": 125,
+   "basis": "estimate",
+   "text": "Taught at about 125: the loop is finished first, the full drop is laid down far to the right, then the track is written towards the start. Early part with a much simpler melody, build with the fuller melody played to its end, a gap of silence, then all sounds at once. Bar counts are ours.",
+   "sections": [
+    {
+     "name": "Kick and room",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 1 to 32. Kick, sub drone low in level, the long reverb of the shaker. No melody. For mixing."
+    },
+    {
+     "name": "Bass and short melody",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 33 to 64. Two bass layers on one note, the upper one shorter and with swing. Melody in its simplest form, every second bar."
+    },
+    {
+     "name": "Clap and percussion",
+     "bars": 32,
+     "energy": 6,
+     "does": "Bars 65 to 96. Clap with printed echo, low growling synth hits, offbeat hat from bar 81."
+    },
+    {
+     "name": "Fuller melody",
+     "bars": 15,
+     "energy": 7,
+     "does": "Bars 97 to 111. Bass thins, the longer melody plays to its end. No long roll needed."
+    },
+    {
+     "name": "Silence",
+     "bars": 1,
+     "energy": 1,
+     "does": "Bars 112 to 112. One bar, only the reverb."
+    },
+    {
+     "name": "Main drop",
+     "bars": 48,
+     "energy": 9,
+     "does": "Bars 113 to 160. Everything: kick, both basses, claps, percussion, growls, offbeat hat, shaker, lead. Filter opens over 32 bars."
+    },
+    {
+     "name": "Stripped",
+     "bars": 24,
+     "energy": 6,
+     "does": "Bars 161 to 184. Lead and claps out, growls answer each other."
+    },
+    {
+     "name": "Down to the room",
+     "bars": 16,
+     "energy": 2,
+     "does": "Bars 185 to 200. Nothing but reverb and one tone."
+    },
+    {
+     "name": "Melody at once",
+     "bars": 40,
+     "energy": 10,
+     "does": "Bars 201 to 240. Main melody and full beat enter together, with no build before."
+    },
+    {
+     "name": "Way out",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 241 to 272. Lead, growls, hat and clap leave every 8 bars."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      1,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Sub and mid bass",
+     "on": [
+      1,
+      3,
+      3,
+      1,
+      0,
+      3,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Clap and percussion",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      3,
+      2,
+      1,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Offbeat hat and shaker",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      3,
+      2,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Growl hits",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Melody",
+     "on": [
+      0,
+      1,
+      1,
+      2,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Reverb layer",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hypnotic, no real break",
+   "tempo": 134,
+   "basis": "estimate",
+   "text": "Taught as single pieces: kick with a reverb copy as warehouse tail, pinging percussion on two notes, an offbeat noise hat, a sequence whose step count changes while it runs, a slow filter over a whole section. Form, bars and tempo are ours. Wins for long sets, since a DJ can enter or leave nearly anywhere.",
+   "sections": [
+    {
+     "name": "Kick and tail",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bars 1 to 16. Kick on every beat with its own long, low reverb under it."
+    },
+    {
+     "name": "Ping",
+     "bars": 32,
+     "energy": 4,
+     "does": "Bars 17 to 48. Percussion that goes up and down between two notes. Sub on one note."
+    },
+    {
+     "name": "Hat",
+     "bars": 32,
+     "energy": 5,
+     "does": "Bars 49 to 80. Offbeat hat at bar 49. Ping moved one step at bar 65."
+    },
+    {
+     "name": "Sequence opens",
+     "bars": 32,
+     "energy": 7,
+     "does": "Bars 81 to 112. A saw line of 16 steps, almost closed at first, opens over all 32 bars."
+    },
+    {
+     "name": "Kick out",
+     "bars": 8,
+     "energy": 4,
+     "does": "Bars 113 to 120. Sequence and tail only, cut to 15 steps. Lows out for the last 4 bars."
+    },
+    {
+     "name": "Full",
+     "bars": 48,
+     "energy": 9,
+     "does": "Bars 121 to 168. Kick, clap, sequence with 16 steps again, open."
+    },
+    {
+     "name": "Shifted",
+     "bars": 32,
+     "energy": 8,
+     "does": "Bars 169 to 200. The sequence loses 2 steps, so its accents walk round the bar. Clap out."
+    },
+    {
+     "name": "Hole",
+     "bars": 4,
+     "energy": 3,
+     "does": "Bars 201 to 204. Kick out, one hit with a long tail."
+    },
+    {
+     "name": "Peak",
+     "bars": 36,
+     "energy": 10,
+     "does": "Bars 205 to 240. All parts, ride or noise layer on top. The odd 36 brings the grid back to blocks of 8."
+    },
+    {
+     "name": "Way out",
+     "bars": 32,
+     "energy": 3,
+     "does": "Bars 241 to 272. Sequence closes over 16 bars, then hat and ping leave."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Kick tail or rumble",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Sub",
+     "on": [
+      0,
+      2,
+      2,
+      3,
+      0,
+      3,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Two-note ping",
+     "on": [
+      0,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "Hat",
+     "on": [
+      0,
+      0,
+      2,
+      2,
+      1,
+      3,
+      3,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Clap or ride",
+     "on": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sequence",
+     "on": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      3,
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready, at 125 to 138: a loop of 1 to 4 bars with kick, sub on one note, a second bass layer or a rumble, 2 or 3 percussion sounds, hat, one synth line or hit. Let it run for two minutes. If it tires, change the loop, not the plan.",
+  "Settle kick, sub and mid bass now, since they stay the same for the whole track. Only the upper bass layer may swing.",
+  "Write the melody or line in two versions: a long full one and a short one with a third of the notes.",
+  "Lay the full state at about bar 113 (3:35 at 125, 3:21 at 134) for 48 bars.",
+  "Copy it backwards in blocks of 32 and take out one thing per 16 bars: lead first, then hat, clap, growls. The short melody stays.",
+  "Cut the front to kick and room for 16 to 32 bars.",
+  "Before the full state choose one: longer melody to its end and a bar of silence, or 8 bars without kick.",
+  "After it strip for 24 to 32 bars. Go down to reverb and little else for 8 to 16 bars, and enter with the main melody and the beat at once.",
+  "Draw one slow curve per block (filter, echo or decay). Shift or shorten one pattern by a step when a new block needs life and you don't want a new sound.",
+  "End with 32 bars that a DJ can use."
+ ],
+ "settings": [
+  {
+   "name": "Tempo",
+   "sweet": "125 to 138",
+   "range": "118 to 150",
+   "below": "sounds like house",
+   "above": "turns into hard dance styles",
+   "moves": "lower for deep and atmospheric, higher for hard",
+   "basis": "estimate"
+  },
+  {
+   "name": "Block length",
+   "sweet": "32 bars (61 s at 125, 57 s at 134)",
+   "range": "16 to 64 bars",
+   "below": "restless",
+   "above": "needs strong movement inside",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bars between entries",
+   "sweet": "16 (31 s at 125)",
+   "range": "8 to 32 bars",
+   "below": "fills up too fast",
+   "above": "flat",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bass notes in the track",
+   "sweet": "1, with one rhythm",
+   "range": "1 to 3",
+   "below": "1 is already the least",
+   "above": "turns tuneful",
+   "moves": "change comes from filter and layers",
+   "basis": "once"
+  },
+  {
+   "name": "Versions of the melody",
+   "sweet": "2: long for the build, simple for the rest",
+   "range": "1 to 4",
+   "below": "no growth",
+   "above": "nothing sticks",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Silence before the drop",
+   "sweet": "a few beats to 1 bar (2 s at 125)",
+   "range": "0 to 2 bars",
+   "below": "the drop comes unannounced, needs a melody that ends clearly",
+   "above": "floor falls out of step",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Steps added or taken from a running line",
+   "sweet": "1 or 2",
+   "range": "1 to 5",
+   "below": "pattern stays locked to the bar",
+   "above": "groove is lost",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Chance on automation points",
+   "sweet": "1 to 3% of the range, new each pass",
+   "range": "0 to 10%",
+   "below": "sounds copied when heard 100 times",
+   "above": "pattern is no longer the same",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Large falls",
+   "sweet": "1 or 2 of 8 to 16 bars",
+   "range": "0 to 3, 4 to 32 bars",
+   "below": "one long line, fine in hypnotic tracks",
+   "above": "becomes trance",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "6:30 to 8:30 (204 to 266 bars at 125)",
+   "range": "5 to 11 minutes",
+   "below": "hypnosis has no time",
+   "above": "needs a second line",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "You can drop in at any bar and the head nods within two seconds.",
+  "Close your eyes: you can't say when the filter opened, only that it is open.",
+  "No block needs a big riser to make sense."
+ ],
+ "faults": [
+  {
+   "hear": "Boring although it is a good loop",
+   "cause": "nothing moves inside the block",
+   "fix": "one slow curve, 1 to 3% chance on repeats, one line shifted by a step"
+  },
+  {
+   "hear": "Busy, but no pull",
+   "cause": "new sounds every 8 bars",
+   "fix": "blocks of 32, one entry per 16, take sounds out"
+  },
+  {
+   "hear": "Stiff groove",
+   "cause": "all hits on strong steps",
+   "fix": "rotate a pattern by one or more steps in place of adding hits"
+  },
+  {
+   "hear": "The break leads nowhere",
+   "cause": "melody made up afterwards",
+   "fix": "write the melody first, then the way down to it"
+  },
+  {
+   "hear": "Sounds from different rooms",
+   "cause": "each sample brings its own space",
+   "fix": "one reverb return on the shaker through the whole track, see space-and-tails"
+  },
+  {
+   "hear": "The middle is thin with only sub and kick",
+   "cause": "synths cut too high",
+   "fix": "let synths reach down to about 100 Hz when there is no mid bass. With a full bass keep them above about 250 Hz"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Low end from kick and sub only",
+   "change": "No mid bass at all, synths fill the middle. Darker and grittier. Wins with strong synth hits."
+  },
+  {
+   "name": "Detuned pumping saw",
+   "change": "One root repeated, now and then a high note, everything ducks with the kick, one filter opens over the whole section. A single part that carries 32 to 64 bars. See automation-over-sections."
+  },
+  {
+   "name": "Step count as build",
+   "change": "In place of a roll shorten or lengthen the sequence by a step every 4 bars, with a slow filter. See odd-lengths."
+  },
+  {
+   "name": "Hat as motor",
+   "change": "Keep the offbeat hat out until the track should gain speed. After it a shaker, ducked by the kick so that it bounces."
+  },
+  {
+   "name": "Tool for DJs",
+   "change": "240 bars without any fall, 5 parts, three changes. Wins only in the mix, see dj-friendly-tracks."
+  }
+ ],
+ "notes": [
+  "Order for stacking the loop: sub drone, mid bass on the same notes, kick, ducking, clap with printed echo, more percussion, growl hits in several printed versions, offbeat hat, shaker, one reverb over all, melody last, simple and long. For a barer kind: melody line as guide, kick, kick reverb, ping, hat.",
+  "The reverb layer keeps the background alive when parts drop out.",
+  "Swing belongs here on single layers. The kick and sub stay straight.",
+  "At 134 one bar lasts 1.8 s, so 32 bars are just under a minute. Think in minutes and set one event per half minute."
+ ],
+ "related": [
+  "psytech-and-minimal",
+  "automation-over-sections",
+  "odd-lengths",
+  "dj-friendly-tracks",
+  "build-from-the-peak",
+  "variation-over-bars",
+  "taking-away",
+  "two-versions-of-a-part"
+ ],
+ "terms": [
+  "techno",
+  "warehouse",
+  "hypnotic",
+  "dark techno",
+  "rumble kick",
+  "one note bass",
+  "peak time"
+ ]
+}

@@ -88,7 +88,7 @@ def basis(b): return f'<span class="b {b}" title="{BASIS[b]}">{b}</span>'
 def chart(l):
     sec, tempo, at, starts = l['sections'], l['tempo'], 0, []
     for s in sec: starts.append(at); at += s['bars']
-    low = at / 22
+    low = at / 15
     cols = ' '.join(f'{max(s["bars"], low):.2f}fr' for s in sec)
     out = [f'<figure class="lay"><figcaption><b>{e(l["name"])}</b> {basis(l["basis"])}<br>{t(l["text"])} <span class="dim">{at:g} bars at {tempo:g} beats a minute, {clock(at, tempo)}.</span></figcaption>']
     out.append(f'<div class="wide"><table class="time" style="--cols:{cols}"><thead><tr><th scope="col">Part</th>' + ''.join(f'<th scope="col"><b>{e(s["name"])}</b><span>{s["bars"]:g} bars</span><span>{clock(a, tempo)}</span></th>' for s, a in zip(sec, starts)) + '</tr></thead><tbody>')

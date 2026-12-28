@@ -558,6 +558,10 @@
   {
    "name": "Held note, cut by a gate",
    "change": "For the darker night styles the lead need not be a tune. Hold one long note on the root of the bass and let a volume gate make the rhythm: start with a sixteenth grid at a slow rate and every second step left out. The gate opens and closes fully, so real gaps remain. The ear follows rhythm and colour. More on leads-over-a-track and random-to-phrases."
+  },
+  {
+   "name": "Chance and sweep on two controls",
+   "change": "One control sets how likely each step of the line is to sound: low for a sparse line, high for a dense one, so the same part grows over a block. The other is the filter. At rest it jumps by chance on every hit, turned up it follows one long sweep by hand. This mix is typical of dark and very fast styles."
   }
  ],
  "notes": [

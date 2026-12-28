@@ -401,7 +401,7 @@
  "variants": [
   {
    "name": "One held note",
-   "change": "A patch with several slow layers (falling tail, wind, low part, texture) carries 16 to 32 bars from one root note. Keep a folder of them and try five on the root of each unfinished track. Wins when a track lacks only its intro."
+   "change": "A patch with several slow layers (falling tail, wind, low part, texture) carries 16 to 32 bars from one root note. Keep a folder of them and try five on the root of each unfinished track. Wins when a track lacks only its intro. Put 32 empty bars in front, go through the folder until one suits the mood of the track, and count on about ten minutes for each intro. If one key sounds static, the patch is too simple for this job."
   },
   {
    "name": "Portable scene",
@@ -441,7 +441,7 @@
   }
  ],
  "notes": [
-  "Other first hits: layered gongs with a very large reverb plus small bright bells, a distorted boom whose reverb is turned up until it becomes a pad, a low horn stab with falling pitch and its octave on top.",
+  "Other first hits: any single effect of your own with a long reverb, layered gongs with a very large reverb plus small bright bells, a distorted boom whose reverb is turned up until it becomes a pad, a low horn stab with falling pitch and its octave on top.",
   "Percussion or noise through resonators set to the chord of the track is always in key.",
   "A little hiss or motor noise makes clean electronic beds pleasant. With reverb it can be an intro texture by itself.",
   "Use the same atmosphere in the breaks. It ties the calm places together. One that grows can serve as riser.",
@@ -450,7 +450,9 @@
   "Keep fast movement inside the sound fixed and do the slow opening and closing with an extra filter on the channel.",
   "If a lead idea comes now, build a quick main part at an empty place first, then return and quote from it.",
   "Or copy the main part and remove: percussion and bass first, then lead notes. See taking-away.",
-  "One tone rendered out of a synth session can open the track. Make it low and an octave up, and try each alone and both together."
+  "One tone rendered out of a synth session can open the track. Make it low and an octave up, and try each alone and both together.",
+  "While you choose sounds for the main part, mark what suits the intro and go on listening. One round then feeds several sections.",
+  "Two sounds for the first 2 bars over a bare loop: a plain tone with slow, slightly squelchy movement, or one falling note that dissolves (falling-effects)."
  ],
  "related": [
   "intro-for-the-listener",

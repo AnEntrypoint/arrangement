@@ -431,6 +431,10 @@
   {
    "name": "Wild effect behind a gate",
    "change": "A sound effect with a very random pattern gets a rhythmic gate behind it. Its content stays chaotic, its on and off follows the beat, so it can run longer."
+  },
+  {
+   "name": "Switch between two loops",
+   "change": "Two printed loops at the tempo of the track run in time together, and one switch, moved by hand or by chance, chooses which one is heard. A break changes its character without losing its place in the bar."
   }
  ],
  "notes": [

@@ -333,6 +333,11 @@
    "hear": "The track is thrown away because nothing can be changed",
    "cause": "everything was printed too early",
    "fix": "keep the notes and instruments switched off in a hidden folder, or save the whole channel. Then a print can be taken back"
+  },
+  {
+   "hear": "A printed part comes in late against the grid",
+   "cause": "some devices leave 30 to 40 ms of nothing before the sound",
+   "fix": "look at the start of every print and trim it"
   }
  ],
  "variants": [
@@ -430,7 +435,7 @@
   }
  ],
  "notes": [
-  "Print the whole kick and bass before placing fills: the groove is always there to fall back on and piecing the track together is easier.",
+  "Print kick and bass as soon as key and sound stand, one clip each: the project gets lighter and the phase between them stays fixed. The percussion loop comes next. After that the key can no longer move freely. Do it before placing fills: the groove is always there to fall back on and piecing the track together is easier.",
   "Print kick into a sampler once it is right. Every hit is the same and repeats are easy. Print impacts at once: one hit gives intro hit, break hit, reversed lead-in.",
   "Send the live part and its cut copy to one group with the same echo, reverb and width. The switch between them is not heard. One rough equaliser on the group is enough, too much cleaning removes the raw charm. All chops of one sound in one group also keep the timeline free of channels with one tiny clip each.",
   "Small effect sounds: print dry, bring to the same peak level, low cut, own echo for each. Take the lows out of growls so that they can sit anywhere over the bass.",

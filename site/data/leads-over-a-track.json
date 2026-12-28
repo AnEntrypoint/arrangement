@@ -336,7 +336,7 @@
   }
  ],
  "steps": [
-  "Have ready: a kick and bass loop, percussion, and the key. Listen to the section and name what is missing: tune or rhythm, high or middle, front or back. Then choose the sound.",
+  "Have ready: a kick and bass loop, percussion, and the key. Listen to the section and name what is missing: tune or rhythm, high or middle, front or back. Then choose the sound. Fix role, rhythm and height in words. If your own sound is not there after about 20 minutes, a ready one that fits the words does the job.",
   "No idea for a line? Copy the bass notes one or two octaves up, delete those on the kick (or move some onto it, if the bass leaves it free), level the velocities (how hard a note is played), change a few notes. Or use only the root and its octave, with the interest in rhythm and filter: it clashes with nothing and can stay through several sections.",
   "Write one phrase of 1 or 2 bars. Play it three times the same and change the fourth: a run, a jump, one or two notes not heard before. Cycle 2 or 4 bars beside the part it must lock with and move or mute notes there. A busy section leaves room for fewer.",
   "Give it holes. Leave about as many bars of echo as of phrase, and place the answering lead there.",
@@ -450,7 +450,8 @@
  "right": [
   "The main lead's first full entry feels known because of the hint.",
   "After the lead stops, kick and bass still hold for 8 bars.",
-  "No two copies of a 4-bar phrase are quite the same."
+  "No two copies of a 4-bar phrase are quite the same.",
+  "Played in mono on a phone, the lead that carries the track is still there."
  ],
  "faults": [
   {
@@ -583,12 +584,24 @@
   {
    "name": "Loop shorter than the bar",
    "change": "Three quarters of a bar, or an odd number of steps: a short acid line starts elsewhere each time and stretches over a section. See odd-lengths."
+  },
+  {
+   "name": "Echo written as notes",
+   "change": "In a plain line that leaves too much room repeat chosen notes 3 sixteenths later as real notes, softer. You decide where a repeat falls and where it stays silent, and the real echo can go down or out."
+  },
+  {
+   "name": "One held note, bent",
+   "change": "Hold one note and move its pitch by hand, snapped to the scale. A gliding line over programmed parts stands out by itself and gives calm music a strange touch with no distortion and no big beat. Record every take."
+  },
+  {
+   "name": "Single plucks off the beat",
+   "change": "In progressive styles one short hit between the kicks, or a few, can stand in for a melody. It takes little room, so it can stay for a long part. See progressive-psytrance."
   }
  ],
  "notes": [
   "Empty bar: decide which is missing, a lead with character or a small effect that steps into the next bar.",
   "Leave the fast movement inside the sound fixed and do the long sweeps with a second filter. A slow movement that starts anywhere at each note makes every return differ without drawing.",
-  "Keep a lead in the centre and throw only a few hits left and right.",
+  "Keep a lead in the centre and throw only a few hits left and right. When kick, bass and snare fill the middle and the drop turns muddy, do the opposite and spread the lead to the sides. Not hard to one side: in a club each half of the floor then hears another track.",
   "A quiet unfiltered attack layer keeps the rhythm during a sweep.",
   "Brightness that rises with pitch makes the top note the climax.",
   "A line that is weak on a held sound may work on a pluck. Busy rhythms want a plain sound, rich sounds want few notes, metallic ones a single note or a gate.",

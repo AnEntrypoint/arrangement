@@ -372,6 +372,14 @@
   {
    "name": "Echo as the filler",
    "change": "Print a loop, put an echo on it, cut it up and spread the pieces. The echo fills the holes, so sparse placing still hangs together: whole for a dense passage, spread for a sparse one."
+  },
+  {
+   "name": "Two moved copies",
+   "change": "Double the channel twice. Move one copy by a quarter note and pan it left, move the other by another time and pan it right. Each has its own filter, so it can be swept, thinned or stopped for each section like any part. For a lead as well as a voice."
+  },
+  {
+   "name": "Word here, tail there",
+   "change": "Print the echo of a word, then mute the word. The two are now separate pieces: dry in one place, only the tail in another, on either side of a border."
   }
  ],
  "notes": [

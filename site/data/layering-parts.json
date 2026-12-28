@@ -462,6 +462,18 @@
   {
    "name": "Two shots, one gesture",
    "change": "Fade the first out while the second fades in, or hand over by filter. Echo and reverb only on the second: the first is the run-up, the second the event. Try both orders. A shot with a strong bend at its start blends badly."
+  },
+  {
+   "name": "Top and sub apart",
+   "change": "A melody sound that needs something below: do not double it, since the copy repeats the upper octave too. Let a second copy play only the lows and the first only the top. One role, two heights, and each can enter or leave alone."
+  },
+  {
+   "name": "One held note under several sequences",
+   "change": "Copy the single long note of the first sequence to a second and third synced sequence. All stay on one root and start together, each with its own rhythm. New layers then cost no writing. See random-to-phrases."
+  },
+  {
+   "name": "Swinging stack",
+   "change": "Lay a few long sounds that fit under each other on the timeline, print them, sort the prints into about three groups and let the level of each group drift slowly at random. The stack swings between its colours, so one held chord carries a long passage."
   }
  ],
  "notes": [
@@ -473,7 +485,7 @@
   "Useful material: one random row through several tones with noise hits on the same steps, one voice through several filters, one gated growl over another at twice the speed with an octave drop now and then. Foley (everyday noises) on several tracks with other tone and room, between the beats, gives a complex groove.",
   "Fade a rough copy of a sound in over the last 4 to 8 bars before a wild section. Prepared layers may wait: strong colours need not start with their section.",
   "One control for note length on the group changes the character while the rhythm stays.",
-  "Print a complex sound as a sum and as single layers, best on all twelve notes. Then a disturbing layer can go later. See print-and-cut.",
+  "Print a complex sound as a sum and as single layers, best on all twelve notes. Then a disturbing layer can go later, and layers of two sounds can be crossed into a third. See print-and-cut.",
   "Four live voices with one job each are enough for a stage: singing squelch, metallic rhythm, quick hits, vowel sounds.",
   "Judge a new layer only with the section playing. What pleases alone often fails there. For a last melodic layer one stab of a loop serves better than the whole loop.",
   "Decide with everything playing whether a layer stays. A one-note line sounds empty alone and grooves against the beat. Solo only to find a fault.",

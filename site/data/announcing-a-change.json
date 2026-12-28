@@ -185,7 +185,7 @@
   "Choose the sign by direction. Down into a break: falling effect, splash, melody that ends on the root. Up into a drop: rising effect, thickening rhythm.",
   "If the low end will change a lot, put 2 to 4 bars of filtered kick and bass before the join, so that the change is led in and is no hole.",
   "Put the last sign on the last bar and let it end exactly on the bar line. Place falling hits on beat 1 of the new section.",
-  "Mute all signs once, then bring them back one at a time. Keep those whose absence you notice."
+  "Mute all signs once, then bring them back one at a time. Keep those whose absence you notice. Then play over the seam once more. If the ear is still surprised without being told, put in one short event that belongs to neither part."
  ],
  "settings": [
   {
@@ -375,6 +375,14 @@
   {
    "name": "Bass held back until an event",
    "change": "Keep the bass on one note through the first stretch. At a stop with percussion and a drum roll it returns with its small run of notes. One small change tied to an event is felt as the next stage, the same change from bar 1 is only the pattern. The early part also stays easy to mix in key."
+  },
+  {
+   "name": "Chant between two parts",
+   "change": "For a seam that comes too fast: a chant-like voice in the key of the track, played long and cut later with a gate. A softer fade does not cure such a seam, a small event of its own does."
+  },
+  {
+   "name": "Softer than a crash",
+   "change": "A snare or kick in a long reverb marks a change without shouting that a new bar begins. One marker for each change, see impacts-and-crashes."
   }
  ],
  "notes": [

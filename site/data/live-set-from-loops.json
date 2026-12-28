@@ -366,7 +366,7 @@
   },
   {
    "name": "Half ready, half live",
-   "change": "Kick and bass from samples or simple fixed machines, since they hardly change over a whole set. Synthesise only bass line or melody live, let the rest come from a sampler, and let one sequencer run all."
+   "change": "Kick and bass from samples or simple fixed machines, since they hardly change over a whole set. Synthesise only bass line or melody live, let the rest come from a sampler, and let one sequencer run all. The live sounds must suit the running track and be mixed as you go. Squeaks laid over a finished file make a set lifeless."
   },
   {
    "name": "Notes beside the stems",
@@ -395,6 +395,18 @@
   {
    "name": "Played track beside a file",
    "change": "One side holds the prepared note patterns of a track for your synths, the other a finished file, and you blend them like two records. The whole original project with all its instruments is too much for a stage."
+  },
+  {
+   "name": "Shots over kick and bass",
+   "change": "Keep only kick and bass running for a stretch and trigger squelches and zaps by hand now and then. The groove is the place for small shots, the break for one large action that people can see, such as played drums."
+  },
+  {
+   "name": "Beat prepared, calm part played",
+   "change": "Prepare the fast parts of the set and play the beatless ones by hand. A dense dance track is too much to build live, while music without a beat can fill the room by itself. It sounds a little simple at first and gets fuller with practice."
+  },
+  {
+   "name": "Same sequence, new key",
+   "change": "Send the step sequence through a scale lock. For the next track choose its scale there, and the tune fits without new notes. For a variation copy the sequence to a spare slot, change it while only you hear it, then switch over."
   }
  ],
  "notes": [

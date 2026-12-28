@@ -376,6 +376,10 @@
   {
    "name": "New state on every note",
    "change": "A random value per note picks one of up to 16 effect settings or another sound. Now and then magical, about half usable. For effect sounds and leads: record a long run and keep the best phrases, since the order does not come back."
+  },
+  {
+   "name": "Three shapes in pairs",
+   "change": "Draw three slow shapes. The first and second together give the pitch, the first and third decide if a note sounds, the second and third move the filter. Each pair shares a source, so the result keeps a sense of rhythm and centre that free chance lacks. Lock the pitch to the scale. New shapes give a new line, so record several."
   }
  ],
  "notes": [

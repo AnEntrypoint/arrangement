@@ -225,7 +225,7 @@
   "Have ready: the finished part after the break, the hook and its chords, one atmosphere from the intro.",
   "Find the place. Play from bar 1 and mark where you feel that something has to change. For the first large break that is shortly before minute 3 (bar 97 in the shared plan), for the second bar 169. If nothing raises expectation there, work on the section before it.",
   "Decide the job. One climb to the drop: 16 to 24 bars. Calm and then a climb: 32 to 40. Write the last bars first (how does it reach the drop), then fill forward to them.",
-  "Announce it in the last 4 bars of the groove: open hat out, percussion thinner, a falling effect, more echo on the lead, a phrase that comes to rest. A little of several is best. A riser is the wrong sign, it promises a peak. See announcing-a-change.",
+  "Announce it in the last 4 bars of the groove: open hat out, percussion thinner, a falling effect, more echo on the lead, a phrase that comes to rest. A little of several is best. A riser is the wrong sign, it promises a peak. See announcing-a-change. Or make the whole last block a way in: one main sound, and one more far behind it that only pushes.",
   "Set beat 1: one kick or low impact with a long tail (impacts-and-crashes). Take kick, bass and drums out, and stop every volume curve that ducks to the kick. Nothing else for the first one or two beats.",
   "Bring in the pad from bar 3. Use the chords the arpeggio or hook already plays, with single notes moved to other octaves: a new voicing, the same harmony. Add chorus and reverb, and keep a filter moving on it.",
   "Put one event at a time in the holes, a beat or two after the bar line rather than on it: a short flute or string phrase drowned in echo, a slice of a recorded glitch, one word. Tune every sampled phrase to the key.",
@@ -435,6 +435,10 @@
   {
    "name": "Out and back into the same loop",
    "change": "Three moves drawn apart: how the loop is filtered away, what the effect does in between, how it is filtered back in. A low-pass with distortion suits it. A small break without a new part, see filter-transitions."
+  },
+  {
+   "name": "No voice fits",
+   "change": "A break planned round a voice that never came: take the space for the voice out of your head and listen. Single metallic hits, treated copies of them, reversed echoes as lead-ins and one long falling note can carry it. A break needs an event in front, and that need not be a voice."
   }
  ],
  "notes": [
@@ -449,7 +453,9 @@
   "After the first section give a short release, then the real break with its build. That cures a track that runs from one full section into the next, and gives a DJ two places to mix.",
   "If a voice speaks over the climb, shift it so that its last word ends with the riser.",
   "Large single hits belong here, where kick and percussion leave them room. A drum loop cut in 16 gives both: the running loop for the groove, its big hits for the break.",
-  "A chord part that is good but disturbs the main groove, for example with an older or softer colour, may live only in the breaks. There the difference is contrast."
+  "A chord part that is good but disturbs the main groove, for example with an older or softer colour, may live only in the breaks. There the difference is contrast.",
+  "New texture is heard best where the rest has just left, so the hollow after a build is the place to try it, for example a sample scrubbed slowly by hand in single, sparse grains.",
+  "One long event for a break is a clear note in the key that falls and dissolves into a slowing wobble, see falling-effects."
  ],
  "related": [
   "build-ups",

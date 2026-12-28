@@ -475,7 +475,7 @@
   },
   {
    "name": "Too much on purpose",
-   "change": "Pile up sounds freely, then find the theme by removing. Accidents often beat the laboured part. Keep notes and muted parts in the folder."
+   "change": "Pile up sounds freely, then find the theme by removing. Accidents often beat the laboured part. Keep notes and muted parts in the folder. If one chance sound carries more than the rest, clear all else away and build the track around it."
   },
   {
    "name": "One family out, one in",
@@ -512,6 +512,10 @@
   {
    "name": "Glitches out",
    "change": "Make the rich version first, with double hits and chops, copy it in another colour and take the decoration out for a more minimal section. Same tune, less detail, a minute of work. From full to bare is easier than the reverse."
+  },
+  {
+   "name": "Move before you add",
+   "change": "A thin section that seems static: first change something that already sounds, by filter, space, chance of notes or pitch bend. Add a part only where a job is really empty, such as a sweep into a change or a missing low layer. Wins in ambient and minimal styles."
   }
  ],
  "notes": [

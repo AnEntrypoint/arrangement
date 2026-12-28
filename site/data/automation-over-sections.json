@@ -343,7 +343,7 @@
   },
   {
    "name": "One curve for the whole gesture",
-   "change": "Let one curve of the exact length of the build drive filter, reverb, echo mix and pitch, each in its own shape. Change the curve and all follows, for any length."
+   "change": "Let one curve of the exact length of the build drive filter, reverb, echo mix and pitch, each in its own shape. Change the curve and all follows, for any length. Move its one input by hand first and draw it later. Nothing has to be built again."
   },
   {
    "name": "High-pass on long leads",
@@ -420,6 +420,10 @@
   {
    "name": "Hard steps, then gliding steps",
    "change": "Smooth the steps of a stepped arpeggio in the next section, with only a touch on its volume shape. A variation without new notes."
+  },
+  {
+   "name": "Open where it leads",
+   "change": "One high cut on a long sound, drawn over the whole track: full range where that sound is the main character, the top pulled away where others play beside it. The same notes are foreground in one section and background in the next."
   }
  ],
  "notes": [

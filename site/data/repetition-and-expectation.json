@@ -394,13 +394,28 @@
   {
    "name": "One step back before the full form",
    "change": "Reveal in four passes: a hint (3 notes), one more (4), back to 3, then everything. The step back makes the last jump larger than a straight climb would."
+  },
+  {
+   "name": "Chance that can come back",
+   "change": "Draw a pattern of steps and let a second, slow movement or your hand choose which place in it is read. It seems random, yet you have chosen every value, and the same stretch can return later in the track."
+  },
+  {
+   "name": "Stuck on purpose",
+   "change": "Copy a short piece plainly two to four times, like a player that is stuck, and leave it. Good for a moment of 1 or 2 bars, not for a section. The counts are ours."
+  },
+  {
+   "name": "Long, short, long, short",
+   "change": "A stab with a huge reverb rings out once, the next one is cut off sharply. After the first the ear expects the length again and gets less. Two states in turn keep a repeated stab interesting. Works with any trait that can be guessed: length, pitch, filter."
   }
  ],
  "notes": [
   "Chance is a way to find a phrase. Repetition makes it music. Stop the machine when something pleases, then shape it by range, length and reversing. See random-to-phrases.",
   "Steady sameness has a use of its own: it brings on the trance. Many sounds may be alike from track to track if one thing stands out.",
   "The strict beat goes on in the mind through an empty bar. This works again and again, even on people who know that it is coming, but only if the beat was steady before.",
-  "The moment of recognising a pattern is an event in itself. Place an entry there, not before."
+  "The moment of recognising a pattern is an event in itself. Place an entry there, not before.",
+  "Every plain sign for bar one, a crash above all, makes people count, and then they notice the same bars going round. In a long track use few of them, see impacts-and-crashes.",
+  "Most listeners follow the main idea, makers of music listen for the unusual. Serve both: an idea simple enough to stand beside the plainest tracks, with the detail in small changes beneath it.",
+  "When a style has gone round its own ideas, an element from a neighbour style is heard as new and reaches more people. The price: its most faithful listeners may find the character gone, too happy or too hard."
  ],
  "related": [
   "variation-over-bars",

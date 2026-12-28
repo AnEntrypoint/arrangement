@@ -405,7 +405,7 @@
   },
   {
    "name": "One stutter control",
-   "change": "Rest position plays normally, the first turn switches looping on, more turn shortens the loop from slow repeats to a buzz. Each slice must loop from its own start. Use it at phrase ends and return it. A riff whose loop start and end move on 16 steps does the same and stays on the grid."
+   "change": "Rest position plays normally, the first turn switches looping on, more turn shortens the loop from slow repeats to a buzz. Each slice must loop from its own start. Use it at phrase ends and return it. A riff whose loop start and end move on 16 steps does the same and stays on the grid. Tie pitch pattern and gate pattern to the same two points, so that both shrink together."
   },
   {
    "name": "Stutter from a second gate",
@@ -458,6 +458,14 @@
   {
    "name": "Double hit before a note",
    "change": "On the dry print cut a tiny slice right before an important note and repeat it. The note is reached by a stutter, the tune is untouched. Echo and reverb go on after the cuts."
+  },
+  {
+   "name": "Tiny delay on a loop",
+   "change": "Send a running loop through a delay set in milliseconds, find the shortest time that still works, and let a stepped movement push it up from there. The loop stutters in changing pitches, in time with the steps, and stays unedited. For the last bar of a phrase."
+  },
+  {
+   "name": "Played drum fill",
+   "change": "A ready acoustic fill for the turn or the break only, while the steady hats and clap stay electronic. Try it in its place in the track: many good fills do not fit at all."
   }
  ],
  "notes": [

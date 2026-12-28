@@ -310,6 +310,155 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Fourteen minutes grown to the right",
+   "tempo": 71,
+   "basis": "estimate",
+   "text": "Taught: each new idea goes after the last one and not on top, blocks are copied in 32s, a tiny beat of hat slices stands in for drums, a place builds, falls away and returns, a single ping marks beat 1 late in the piece, and about 14 minutes is right for it. Order as taught, the bars and the ending are ours. The chords run through so that it stays one piece. A bar lasts 3.4 seconds.",
+   "sections": [
+    {
+     "name": "Chords and tune",
+     "bars": 48,
+     "energy": 3,
+     "does": "plain chords, a simple tune made alive by one effect"
+    },
+    {
+     "name": "Low layer joins",
+     "bars": 32,
+     "energy": 4,
+     "does": "a soft sweep leads in, a second copy of the tune plays only the lows"
+    },
+    {
+     "name": "Tiny beat",
+     "bars": 48,
+     "energy": 5,
+     "does": "slices of hats so short that they are no longer hats"
+    },
+    {
+     "name": "Dark sound alone",
+     "bars": 32,
+     "energy": 4,
+     "does": "a long restful sound with its top open while it stands alone"
+    },
+    {
+     "name": "Climb",
+     "bars": 24,
+     "energy": 6,
+     "does": "others join it, its top closes"
+    },
+    {
+     "name": "Hollow",
+     "bars": 16,
+     "energy": 2,
+     "does": "nearly a breakdown, grains of a sample, hits at half chance"
+    },
+    {
+     "name": "Return with ping",
+     "bars": 32,
+     "energy": 5,
+     "does": "one quiet ping on beat 1, all else thin"
+    },
+    {
+     "name": "Leaving",
+     "bars": 16,
+     "energy": 2,
+     "does": "chords only, long tails"
+    }
+   ],
+   "parts": [
+    {
+     "name": "Chords",
+     "on": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "name": "Tune",
+     "on": [
+      2,
+      2,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Low layer",
+     "on": [
+      0,
+      2,
+      2,
+      1,
+      2,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Tiny beat",
+     "on": [
+      0,
+      0,
+      2,
+      1,
+      2,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Dark long sound",
+     "on": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Grains",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Ping on beat 1",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+     ]
+    }
+   ]
   }
  ],
  "steps": [
@@ -344,12 +493,12 @@
   },
   {
    "name": "Whole length",
-   "sweet": "5 to 10 minutes",
+   "sweet": "12 to 14 minutes for a full piece, 5 to 10 for a short one",
    "range": "2 to 60 minutes",
    "below": "an intro without a track",
    "above": "only as a background, or with more chance",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Time per chord",
@@ -476,6 +625,18 @@
   {
    "name": "Tune over full chords",
    "change": "A piece of 2 to 3 minutes from two things: a tune found by ear in one minor key, some passages looped, and pads with real chords under it. If the chords end up in another key, move the tune as a whole, for example 2 semitones down. Without drums the harmony has to move the piece on, so the work goes into notes, not into layers."
+  },
+  {
+   "name": "Micro-beat",
+   "change": "Where a beat keeps asking to come in, allow only a tiny one: hat samples cut so short that they are no longer heard as hats, one slice in the place of the kick, another in that of the snare. Pulse without drums and without a drop."
+  },
+  {
+   "name": "Self-playing piece on one note",
+   "change": "Fix the scale. Build a chord from three voices whose levels drift each by itself, then let voices jump an octave. Add a random lead held to the scale, and a copy of it two octaves lower without its swells as bass. Reverb on the upper range only. One control slows all movement, and moving the single held note fits the whole to another track."
+  },
+  {
+   "name": "Grown from one take",
+   "change": "Record a pad take of about two minutes. Its chords feed an arpeggio on a pluck, a frozen piece of the print becomes a cloud behind it. Then print all of it, turn it round and use that as the second half: loud places swell and are drawn inward."
   }
  ],
  "notes": [
@@ -483,7 +644,8 @@
   "A self-playing voice needs four things: a clock whose speed wanders, a pulse at the end of each round, a random value taken on the pulse, and a level curve tied to the same round.",
   "To multiply a voice, copy it and change one thing in each copy: direction, speed, octave, place left to right, decay or chance. Don't write new sequences.",
   "Set a time limit for one stubborn sound, for example 45 minutes, and then leave it out.",
-  "More on beds and drones on pads-and-atmospheres, on tails on space-and-tails, on slow moves on automation-over-sections."
+  "More on beds and drones on pads-and-atmospheres, on tails on space-and-tails, on slow moves on automation-over-sections.",
+  "One soft ping on beat 1 is enough to give the ear a hold in music without drums. Nothing louder is needed."
  ],
  "related": [
   "psydub-and-psybient",

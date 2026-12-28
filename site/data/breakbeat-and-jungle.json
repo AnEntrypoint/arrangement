@@ -520,6 +520,130 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Calm break piece without a big drop",
+   "tempo": 80,
+   "basis": "estimate",
+   "text": "Taught: full chords first, then the harmony falls back to the root while the tune gets the room, a calm part changes places with a busy one that came too soon, everything goes silent under one evolving sound in place of a riser, and the chords alone lead out. About three and a half minutes. Bars and tempo are ours. 72 bars at 80 last 3:36.",
+   "sections": [
+    {
+     "name": "Pad and piano",
+     "bars": 8,
+     "energy": 2,
+     "does": "chords in one scale, one foreign pluck on beat 1 of every second bar"
+    },
+    {
+     "name": "Beat, full chords",
+     "bars": 16,
+     "energy": 5,
+     "does": "kick, snare and cymbals, arpeggio out of the chords"
+    },
+    {
+     "name": "Calm part",
+     "bars": 8,
+     "energy": 3,
+     "does": "fewer hits, moved here from further on"
+    },
+    {
+     "name": "Root and tune",
+     "bars": 16,
+     "energy": 6,
+     "does": "sub on the root only, a gliding lead over it"
+    },
+    {
+     "name": "Silence, one sound",
+     "bars": 4,
+     "energy": 1,
+     "does": "one long evolving sound rises alone"
+    },
+    {
+     "name": "Root and tune again",
+     "bars": 12,
+     "energy": 7,
+     "does": "busy drums, the lead at its freest"
+    },
+    {
+     "name": "Chords alone",
+     "bars": 8,
+     "energy": 2,
+     "does": "the chords come back once and end"
+    }
+   ],
+   "parts": [
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      2,
+      1,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Sub",
+     "on": [
+      0,
+      2,
+      1,
+      2,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Chords",
+     "on": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Piano",
+     "on": [
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Gliding lead",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Evolving sound",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    }
+   ]
   }
  ],
  "steps": [
@@ -698,6 +822,10 @@
   {
    "name": "Soft chords in front",
    "change": "A hard, technical track with hardly any music in it: leave the main part alone and put chords in front, strummed on a piano with echo, all colours of the root chord the bass stands on (minor, suspended, with a seventh). No tune needed. The bass then enters with more force."
+  },
+  {
+   "name": "Own main hits, sampled colour",
+   "change": "Keep your own kick and snare as the main hits all through the track, and let sampled cymbals, toms and small fills play around them. The anchors stay solid, the variation comes from the rest. Shorten the toms to their attack, or they crowd the sub."
   }
  ],
  "notes": [

@@ -295,6 +295,96 @@
      ]
     }
    ]
+  },
+  {
+   "name": "A hard seam repaired with a small break",
+   "tempo": 142,
+   "basis": "estimate",
+   "text": "Taught: the last sound of the old part alone feeds a reverb, a stab that used to start on beat 1 moves into the break so that only its tail sounds over beat 1, and the fill is shifted until its last hit falls where the groove has its accent. The groove then starts clean. Bars and tempo are ours.",
+   "sections": [
+    {
+     "name": "Old part",
+     "bars": 7,
+     "energy": 7,
+     "does": "full, one short high pattern fills its thin spot"
+    },
+    {
+     "name": "Last piece into reverb",
+     "bars": 1,
+     "energy": 5,
+     "does": "only the closing sound goes into the reverb"
+    },
+    {
+     "name": "Small break",
+     "bars": 1,
+     "energy": 3,
+     "does": "the stab speaks here, kick and bass are out"
+    },
+    {
+     "name": "Fill",
+     "bars": 1,
+     "energy": 4,
+     "does": "last hit on the offbeat, where the pluck of the groove will be"
+    },
+    {
+     "name": "New part",
+     "bars": 8,
+     "energy": 8,
+     "does": "kick and bass from beat 1, no lead starts there, the tail of the stab fades"
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick and bass",
+     "on": [
+      2,
+      2,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Stab",
+     "on": [
+      2,
+      0,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Reverb tail",
+     "on": [
+      0,
+      2,
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "name": "Fill",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Pluck on the offbeat",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ]
+    }
+   ]
   }
  ],
  "steps": [
@@ -437,7 +527,7 @@
  "variants": [
   {
    "name": "Scrambled loops",
-   "change": "Feed a kick and bass loop, a percussion loop and the main synth into a tool that jumps between slices at random, three voices at once. Record while turning its controls, keep the best 1 or 2 bars, take the percussion out below. Full bars of stutter over a kick roll give more versions. It stays related because it is cut from the track itself."
+   "change": "Feed a kick and bass loop, a percussion loop and the main synth into a tool that jumps between slices at random, three voices at once. Record while turning its controls, keep the best 1 or 2 bars, take the percussion out below. Full bars of stutter over a kick roll give more versions. It stays related because it is cut from the track itself. Printed single hits work too: step them through a chain whose slots switch at random, with a filter that moves slower than the steps."
   },
   {
    "name": "Tom and hand drum fill",
@@ -478,6 +568,14 @@
   {
    "name": "Hole that announces a variant",
    "change": "Let the main line play about four bars, leave a break, bring it back with another rhythm or filter movement, same sound and root, break again. The hole announces each new version. Four bars is a loose start value."
+  },
+  {
+   "name": "Tape stop in time",
+   "change": "A tape stop on the whole groove slows it down and lets it die, set so that it ends exactly on a beat. One or two beats long, or one bar into a longer break. Quick and simple, and only for going down, never over a part that is speeding up. The lengths are ours."
+  },
+  {
+   "name": "Soft line in the hollow",
+   "change": "Where it is empty before a busy part, lay slow, held notes through two echoes in a row, the first with a moving filter, the second plain, and let them fade into the music that follows. Use it in one small stretch only. On a quick lead the same echoes give no atmosphere."
   }
  ],
  "notes": [

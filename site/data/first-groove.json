@@ -445,6 +445,10 @@
   {
    "name": "Tuneful loop as early part",
    "change": "If your loop has an open, song-like lead, it may be this part or a build and not the main one. Write a denser, more rhythmic one for the drop. See main-section."
+  },
+  {
+   "name": "Even spread first",
+   "change": "Choose the rhythm from patterns in which a number of hits is spread as evenly as possible over a number of steps, for example 5 hits over 16. Many rhythms that people like turn out to be of this kind, so the chance is high that it moves at once. Then shift or drop single hits. The example numbers are ours. See interlocking-parts."
   }
  ],
  "notes": [

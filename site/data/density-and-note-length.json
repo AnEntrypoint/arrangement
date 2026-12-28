@@ -337,7 +337,7 @@
   },
   {
    "name": "Chance as thinning",
-   "change": "A probability on each step, so that no bar is alike. The useful zone between silence and buzz is small, so turn slowly. Freeze a good pass. Wins for noise, drops and squelch textures."
+   "change": "A probability on each step, so that no bar is alike. The useful zone between silence and buzz is small, so turn slowly. Freeze a good pass. Wins for noise, drops and squelch textures. Keep the level of the hits equal and let chance decide their length too: long hits bright, short ones dark."
   },
   {
    "name": "A part that rewrites itself",
@@ -390,6 +390,10 @@
   {
    "name": "Steps that glide",
    "change": "The same stepped arpeggio with a slide between its steps: hard in one section, smooth in the next."
+  },
+  {
+   "name": "Anchors and ghosts in an arpeggio",
+   "change": "Six notes at one loudness are flat, random loudness on all is only random. Keep one or two of them, the highest or the lowest, loud and fixed in each round, pull the others far down and let only those vary. The loud ones form a figure that rings in the echo, stronger still when the echo swings left and right."
   }
  ],
  "notes": [

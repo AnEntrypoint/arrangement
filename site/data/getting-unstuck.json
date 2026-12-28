@@ -207,7 +207,7 @@
   "No line comes: write a rhythm on one pitch, move a few notes by one or two steps, play it three times the same and change the fourth. Or turn the order round: notes first gives tunes, rhythm first gives driving acid-like lines.",
   "Too full: copy only the strongest tracks, often kick, bass and percussion, as whole tracks with their settings, into an empty project and write on them. Hearing these alone brings ideas. In a small project muting is as quick. Bring the new parts back as section two, or go on there and drop the old one.",
   "Still nothing: mute all but the drums, print the rest, throw it through stutter and reverse effects, keep what you like as new material, see print-and-cut.",
-  "Then stop. Render what you have, listen away from the program, and come back another day to write the contrasting part."
+  "Then stop. Render what you have, listen away from the program, and come back another day to write the contrasting part. Or let the piece run from the top during a short break, ask where it is going, and take the next open mark instead of adding something."
  ],
  "settings": [
   {
@@ -356,6 +356,11 @@
    "hear": "A good part bores you after a week",
    "cause": "you have heard it too often, the sound has no fault",
    "fix": "fix it as audio and go on with the track, whether it excites you today or not"
+  },
+  {
+   "hear": "Work stops right after the intro",
+   "cause": "the drop needs a kick and bass, and looking for ideas elsewhere eats the evening",
+   "fix": "keep a stand-in pair ready, and know what comes next before the section you are in is done"
   }
  ],
  "variants": [
@@ -365,7 +370,7 @@
   },
   {
    "name": "One rule before the start",
-   "change": "For example: ambient, no kick, no beat. The hours that a kick would take go into the music."
+   "change": "For example: ambient, no kick, no beat. The hours that a kick would take go into the music. Or ban one tool for the session: no filter, so that brightness has to come from the sound itself or from distortion, or no delay, or no frequency modulation."
   },
   {
    "name": "Watch and listen only",

@@ -350,6 +350,10 @@
   {
    "name": "Long soft tone",
    "change": "A huge, slow tonal hit, for example from a flute recording, as the first moment of a track."
+  },
+  {
+   "name": "Nearly a crash",
+   "change": "For the changes between the few crashes: a snare, a kick or another hit in a long reverb. It marks the change and fills the air but does not shout that bar one is here. One marker to a change, and only where something large changes."
   }
  ],
  "notes": [

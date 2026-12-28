@@ -248,6 +248,10 @@
   {
    "name": "Two kinds of session",
    "change": "If you design sounds for ages and never string them together: one session only for a stock of sounds, the next only for throwing them into a track."
+  },
+  {
+   "name": "Free hour, then craft",
+   "change": "Write alone for an hour with nothing technical, then do mix and technical work, if you like with somebody watching. If you drift off at the loop stage, turn it round: an onlooker or a set time gives the push that a running loop takes away."
   }
  ],
  "notes": [
@@ -271,7 +275,9 @@
   "Short gaps of 10 or 20 minutes and dull days are for sorting samples, removing unused devices, setting up controls. The first hour of the morning, before phone and work, is for writing.",
   "Working for someone, send a short piece for the mood first and make the whole after the reply.",
   "A rough mastering chain while producing keeps the mood up. It is a reference only, see finishing.",
-  "Tiny fades of about a millisecond on all cut pieces come once, when nothing moves any more."
+  "Tiny fades of about a millisecond on all cut pieces come once, when nothing moves any more.",
+  "In the middle of writing take an instrument that does one kind of sound well, make that sound, place it and go on. A tool that can do everything invites endless turning of knobs there.",
+  "Choose a sound for what it can become in this track with the tools you have, not for how it is raw."
  ],
  "related": [
   "loop-to-track",

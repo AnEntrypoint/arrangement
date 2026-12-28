@@ -447,6 +447,14 @@
   {
    "name": "Rhythms in slots",
    "change": "One plain gate pattern, copied to five more slots, a few steps raised or dropped in each. All share a base, so you can jump between them at any time. The same with a control in four zones: no movement, then three different filter rhythms. The set also works on another sound and gives the second lead."
+  },
+  {
+   "name": "Copy of the copy",
+   "change": "Instead of four bars and one curve that repeat through the drop: copy the four bars, change notes and automation a little, copy that copy, change again, and so on. A casual listener hears one idea, a close one keeps finding differences. Only slight changes, or the idea is lost."
+  },
+  {
+   "name": "Copy, vary, mirror",
+   "change": "For a line of stabs: copy it, vary the copy, then turn the order of the hits round for the third, and bend a few notes. Hold one or two hits longer so that something breathes. Three that belong together out of one."
   }
  ],
  "notes": [

@@ -557,7 +557,7 @@
   },
   {
    "name": "Picked notes",
-   "change": "Lead and random lines use two or three notes, then another two or three: chord changes without chords."
+   "change": "Lead and random lines use two or three notes, then another two or three: chord changes without chords. For example C, G, G# and then D, D#, G in C minor, while the same sequence runs on. You can rewrite the sequence as you like, and which notes may sound in which part stays."
   },
   {
    "name": "Dark stab",
@@ -574,6 +574,10 @@
   {
    "name": "One chord, four forms",
    "change": "If a section must stay on one root, change the form of its chord: minor, suspended second, suspended fourth, minor seventh. Drop any form that rubs with the bass."
+  },
+  {
+   "name": "Arpeggio out of the pad",
+   "change": "Copy the held chords of the pad to a second track with an arpeggiator and a small random velocity. It always uses the notes that sound, follows every chord change by itself and adds motion over a still layer."
   }
  ],
  "notes": [
@@ -591,7 +595,9 @@
   "Random-order sixteenths over a held chord, filter stepped every eighth: some notes vanish, so phrases come and go. Slowly walking filter slices do the same to a pad.",
   "Put a named chord on each key, write progressions as single notes, save the set, shift it to any key. Or let a filter drop all notes outside the scale.",
   "Let the last chord hang for suspense. For ambient set the proportions first, then stretch the whole series to twice or four times its length. For a scene choose the job first (arriving, waiting, ending), see trailer-and-score.",
-  "In a groove built on stabs let the low notes take the same root and steps as the stab, so both are one idea. How long each bass note is held, and where it stops for the drums, matters as much as its place."
+  "In a groove built on stabs let the low notes take the same root and steps as the stab, so both are one idea. How long each bass note is held, and where it stops for the drums, matters as much as its place.",
+  "If a finished track feels flat although its sound is good, look at the harmony before you add layers. Music on one note without any chord change can be a picture in three colours.",
+  "Allow time: a track on one note can come together in one or two days. With chords, moving roots and words go through power, hook, mood and quality section by section, and change until each is right."
  ],
  "related": [
   "key-and-root-over-a-track",

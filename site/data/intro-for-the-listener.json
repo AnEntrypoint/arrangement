@@ -407,12 +407,17 @@
   {
    "hear": "It sounds like an afterthought",
    "cause": "made when you were tired of the track",
-   "fix": "rest a day, then build it backwards from the first beat"
+   "fix": "rest a day, then build it backwards from the first beat. A folder of intro sounds kept ready turns the job into choosing, see intro-material"
   },
   {
    "hear": "You wait for the beat in a bad way",
    "cause": "the last pass of a loop adds nothing",
    "fix": "drop that pass, or let the next thing start one bar earlier"
+  },
+  {
+   "hear": "The first bars are a bare loop and nobody follows",
+   "cause": "percussion runs alone from bar 1",
+   "fix": "one or two single effects over it within the first 2 bars, or a slowly moving tone"
   }
  ],
  "variants": [

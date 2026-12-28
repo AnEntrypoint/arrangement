@@ -417,7 +417,7 @@
   },
   {
    "name": "Four small patterns, long form",
-   "change": "Four related one-bar patterns and one slow selector: for example 64 bars as pattern 1 for 16, 2 for 8, 3 for 8, 1 an octave up for 8, 4 for 16, 1 an octave down for 8. Wins for arpeggios that run for minutes."
+   "change": "Four related one-bar patterns and one slow selector: for example 64 bars as pattern 1 for 16, 2 for 8, 3 for 8, 1 an octave up for 8, 4 for 16, 1 an octave down for 8. Wins for arpeggios that run for minutes. Write all four from nearly the same notes, or they sound like different tunes. Draw the selector by hand and the changes fall where you want them."
   },
   {
    "name": "Random, then lock",
@@ -499,7 +499,8 @@
   "Over moving chords the lead must turn to other notes at nearly every change. A clash can pass in a quick run, not in a held note. A short tune of an odd length can run over the whole chord row if all stay in one scale, see odd-lengths.",
   "A plain sound will do if no two stretches have quite the same notes. One good line repeated is not yet a finished track.",
   "Same tune from other starting points: keys choose where the sequence begins, pitch unchanged. Jam with it over the track and record. More human than drawing, and you can stay on one part of the phrase for a while. See playing-an-arrangement.",
-  "A pattern of three notes that takes its root from the held note works as an arpeggio you steer by chord roots. Shift the last note of a gliding phrase a hair off the grid for another ending."
+  "A pattern of three notes that takes its root from the held note works as an arpeggio you steer by chord roots. Shift the last note of a gliding phrase a hair off the grid for another ending.",
+  "To write arpeggios by hand print those of an arpeggiator, stretch them and look which note falls on which sixteenth, until you can draw such figures from memory. Keep yours so simple that it could still pass for the device."
  ],
  "related": [
   "hooks-and-themes",

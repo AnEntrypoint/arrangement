@@ -293,7 +293,7 @@
   "Choose the job of each drop. First: bare, short. Second: larger, with new material. Write the larger one first.",
   "On beat 1 leave kick, bass, open hat and at most one or two atmospheres. Mute all synths of the build, though they have just climbed.",
   "Cut the lead on the first kick. A short piece of it may ring on in an echo as air above the beat.",
-  "Clean the edge: no tail with lows, no reversed kick, no crash louder than the kick. The first kick is the only attack at the seam: whatever leads in loses its bright end, is faded and stops just before the line. An atmosphere that enters here starts dark and opens later.",
+  "Clean the edge: no tail with lows, no reversed kick, no crash louder than the kick. The first kick is the only attack at the seam: whatever leads in loses its bright end, is faded and stops just before the line. An atmosphere that enters here starts dark and opens later. Try it first with no crash at all: a little quieter on top, and kick and bass become the event.",
   "Let kick and bass run once through their 8 bars. Then bring the lead in, whole, where only a piece was shown before.",
   "Check its first note. If it starts low, begin higher or cut the lows below about 250 Hz. It may go down later.",
   "Put the next entries off the obvious place: beat 3, or a few beats into the phrase.",
@@ -454,6 +454,10 @@
   {
    "name": "Mangled own beat",
    "change": "Random pitch in octaves on the drum loop feels like half and double speed. Record long, keep the best half bar. Constant mangling is noise, a chosen piece is a drop."
+  },
+  {
+   "name": "Only a voice over the groove",
+   "change": "For one stretch leave kick, bass and very faint effects, and over them a spoken line that says what the track is about. Words stay in the memory better than a sound. Use it for about 8 bars and not for the whole drop, since a floor may lose its push. The length is ours. See voices-and-samples."
   }
  ],
  "notes": [

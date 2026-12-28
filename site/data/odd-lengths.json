@@ -362,6 +362,10 @@
   {
    "name": "Free sweep, strict gate",
    "change": "A slow movement on the pitch, tied neither to the tempo nor to the note start, under a gate on the grid. Each opening catches another pitch: irregular and still rhythmical. Only one of the two may be loose, or the pulse goes."
+  },
+  {
+   "name": "Octaves on a slower clock",
+   "change": "Above patterns that alternate lay one very long row, 32 bars for example, that says only octave up, same, or octave down. The register changes at other times than the pattern, so simple material hardly seems to repeat."
   }
  ],
  "notes": [

@@ -485,6 +485,14 @@
   {
    "name": "Sweep inside the pad",
    "change": "A pad with a separate sweep layer: automate only the level of that layer, and the pad already in the arrangement becomes the riser or the falling wash. No new track for the join."
+  },
+  {
+   "name": "Chord that breathes",
+   "change": "Build a chord from three separate voices and let the level of each rise and fall slowly by itself, then let single voices jump an octave. New voicings all the time, the harmony stays. Or give each note its own filter curve or tremolo: two plain chords, such as C and G, are then enough for a long section. Speed is the main control, slower than you first think."
+  },
+  {
+   "name": "Cloud of your own recording",
+   "change": "Freeze a printed passage in a grain player and lay it under or after the original: a background that fits by nature. If the passage changes chords, keep to a stretch without the change. Check which key plays it at its own pitch."
   }
  ],
  "notes": [
@@ -498,7 +506,8 @@
   "A high cut drawn over the entire track, open where the pad leads, makes room without changing level. See automation-over-sections.",
   "Keep textures as the sum and as separate layers, so one can be dropped. Shifting a bed by one semitone does no harm, more is heard. The same take twice in a row is heard at once as a repeat.",
   "For a dark scene make some recordings drones, leave others as clear events on top.",
-  "Give drone and lead separate swells, or they are heard as one chord."
+  "Give drone and lead separate swells, or they are heard as one chord.",
+  "A live long reverb starts empty at every cut and stop, so the atmosphere is missing there. Print the bed loud and draw its fades: it then begins full from any point and moves like a sample."
  ],
  "related": [
   "breakdowns",

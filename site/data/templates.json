@@ -232,6 +232,11 @@
    "hear": "The groove stays the one from the template",
    "cause": "you never went back",
    "fix": "after the hook, change two hits of the bass pattern and one hat"
+  },
+  {
+   "hear": "An old project no longer sounds as it did, and the wish to finish it is gone",
+   "cause": "several add-on devices do not load any more",
+   "fix": "use the effects that belong to the program for the important jobs, and print or freeze the rest before you close the project"
   }
  ],
  "variants": [

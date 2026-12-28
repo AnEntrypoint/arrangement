@@ -250,12 +250,12 @@
  "steps": [
   "Have ready: a section that loops, with every part on its own track.",
   "Name the job of each part: beat, low end, rhythm above it, held harmony, main line, small effects. Two parts with the same job at the same time: one goes.",
-  "Mark the one main element of the block. Mute everything else, then bring parts back one at a time. Keep a part only if you miss it when it is muted again.",
+  "Mark the one main element of the block. Mute everything else, then bring parts back one at a time. Keep a part only if you miss it when it is muted again. For the next block choose another main element. That moves the track on, piling up does not.",
   "Look for an empty job before you add. Ask: is low end there, middle, height, width, rhythm, harmony, a line that tells something? Add only for the job that is missing. Say it in plain words first, such as an arpeggio, pure tone, high register, and look for the sound after that.",
   "If all are there, do not add. Change what plays: gate rhythm, filter, send to echo or reverb, a rest, a cut.",
   "Make room first. Fade, mute or thin one running part before a new one comes in.",
   "If the last addition must go into a full loop, find the hole first. Write one or two notes for that hole, in a register (height) where nothing plays (a deep line can vanish where the same notes an octave up are heard at once), for example on the last sixteenth (a quarter of a beat) of the bar.",
-  "If a good new part does not fit, put it after: 16 bars with the melody, then 16 bars with the new sequence in its place.",
+  "If a good new part does not fit, put it after: 16 bars with the melody, then 16 bars with the new sequence in its place. For a loop that gets fuller and never longer do this with every new idea, and let the chords or one long sound run through so that it stays one piece.",
   "Before the new part, try the old ones in another octave, or give a part that is free now the new line, such as the choir that held the chords. Keep muted versions in their group as a store. More muted than sounding tracks is normal while you work, see versions-and-deleting.",
   "When the section tells its story and nothing is missing, close it with a short effect. The next idea, for example a new lead, opens the next section."
  ],
@@ -274,7 +274,7 @@
    "sweet": "20 to 30, about 10 of them live synths",
    "range": "4 to 60",
    "below": "little change over 7 minutes",
-   "above": "you lose track of what sounds",
+   "above": "you lose track of what sounds, finishing gets harder and the music no better",
    "moves": "many extra lanes hold one hit each",
    "basis": "once"
   },
@@ -349,6 +349,15 @@
    "above": "wide parts clash at the sides",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Channels that carry a block",
+   "sweet": "about 3: the main sound, one far behind it that only pushes, a few hats",
+   "range": "1 to 5",
+   "below": "a bare mood, fine for an opening",
+   "above": "no sound is the main one",
+   "moves": "small sounds at the seams are not counted",
+   "basis": "once"
   }
  ],
  "right": [
@@ -397,7 +406,7 @@
  "variants": [
   {
    "name": "One sound that fills the drop",
-   "change": "A complex lead with kick, bass and percussion and nothing behind it. Harder than hiding squelches under it, and stronger. When you find such a sound, delete the rest and build the track round it."
+   "change": "A complex lead with kick, bass and percussion and nothing behind it. Harder than hiding squelches under it, and stronger. When you find such a sound, delete the rest and build the track round it. Ask if it could carry the whole drop alone. If not, work on the lead before you add layers."
   },
   {
    "name": "One big instrument",
@@ -442,6 +451,10 @@
   {
    "name": "Strong base, changing top",
    "change": "When kick, sub and groove stand, almost anything works above them. Keep these the same and swap the parts on top from section to section."
+  },
+  {
+   "name": "Full sounds, placed",
+   "change": "With finished sounds that each fill their own range, kick and bass, one or two synths and perhaps an atmosphere are enough and nothing needs stacking. The work goes into where each one stands. A whole draft can take about an hour this way."
   }
  ],
  "notes": [

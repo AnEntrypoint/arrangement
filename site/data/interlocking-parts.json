@@ -392,7 +392,7 @@
   },
   {
    "name": "Borrowed groove",
-   "change": "Let the level of a grooving part control level and filter of a part that is only colour. Its source may be silent."
+   "change": "Let the level of a grooving part control level and filter of a part that is only colour. Its source may be silent. Or let each kick and snare start a drawn dip of the pad, about half deep, or pick another echo time for it. The pad follows also an uneven drum pattern, and changes when the drums change."
   },
   {
    "name": "Low parts take turns",
@@ -429,6 +429,10 @@
   {
    "name": "Tail under the next phrase",
    "change": "Put every second repeat of a synth phrase on a second lane and lengthen each, so that one tail runs on under the next. Closes an unwanted hole without a new part."
+  },
+  {
+   "name": "One tune, two rhythms",
+   "change": "Two voices take the same row of notes, the second one step late, and each has its own pattern of when it sounds. Two melodies that juggle and still belong together."
   }
  ],
  "notes": [

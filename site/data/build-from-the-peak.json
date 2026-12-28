@@ -305,7 +305,7 @@
   "Thin the tune the same way: full, then without its passing notes, then three or four notes, then one. Do it with the bass too: replace a changed beat by the plain note, one more in each copy.",
   "Fill the empty block: let one synth of the copy run over the border, print kick, bass and percussion as one clip, close a low-pass over it on the way in and open it on the way out. Leave the last beats to 1 bar free for one lead or silence.",
   "Hold the drop back 1 or 2 bars longer than expected with a small piece of the bass, if the build can bear it. Then move everything from the theme on by the same number of bars.",
-  "Make the intro last, from printed and filtered pieces of the peak, and leave 1 spare bar in front for a fade-in. Outro: copy early sections to the end and take out first percussion and bass, then most lead notes, so that the last pattern fades."
+  "From the peak you can go to the end of the track first and to the beginning after that. Make the intro last, from printed and filtered pieces of the peak, and leave 1 spare bar in front for a fade-in. Outro: copy early sections to the end and take out first percussion and bass, then most lead notes, so that the last pattern fades."
  ],
  "settings": [
   {
@@ -460,6 +460,14 @@
   {
    "name": "Lead-up out of the full groove",
    "change": "Finish the full bass groove as part B, copy it to the place before and take groove out there. Each changed beat that is left is already a piece of the later line, so the lead-up points to it. Working forward you have to invent more each time."
+  },
+  {
+   "name": "Stacking the main part from one note",
+   "change": "An order for filling the peak loop: a sequence or pad on one long held root as backbone and theme; kick at a rough level, then bass; key chosen by moving all notes together (key-and-root-over-a-track); kick and bass printed; a second sequence with gaps on the same held note; one hat and snare loop; more sequences tried one after another; pads last. Wins when no tune exists yet, because every synced sequence on that note fits the others."
+  },
+  {
+   "name": "Build around a find",
+   "change": "A chance sound may beat weeks of careful work. Take everything else out, make this the subject of the track, and write a new peak around it."
   }
  ],
  "notes": [
@@ -469,7 +477,8 @@
   "Mute the stabs (short chords) on the beat where two leads answer each other.",
   "An effect, a fill or a gap can only be fitted to a drop that exists. That is why bass and percussion come first even if they don't sound in the intro.",
   "Repeat one early pattern near the end, it closes the circle.",
-  "If you fill an intro and feel that the drop lacks a lead, stop. Copy the parts you have to an empty place further right, in the shape of a main part, and write the lead there. A hint of it can be written only when it exists."
+  "If you fill an intro and feel that the drop lacks a lead, stop. Copy the parts you have to an empty place further right, in the shape of a main part, and write the lead there. A hint of it can be written only when it exists.",
+  "Starting at the peak is a habit and no law. Some begin with the intro or with the breaks and get there too."
  ],
  "related": [
   "loop-to-track",

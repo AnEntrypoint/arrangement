@@ -240,7 +240,7 @@
  "steps": [
   "Have ready: a kick, a bass, one theme or lead, even if it is one long note, all as notes and not as audio. The bass often shows only when it is played that the key does not suit, so stay with notes until then.",
   "Write in one key you know, C minor (C D D# F G G# A#) or C phrygian (C C# D# F G G# A#).",
-  "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best.",
+  "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best. Move the kick last and not too exactly. Tuned down it may lose its click, so give it some attack back.",
   "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips, except by an octave. Then clips of a bank can swap at any time and a move of root is one control. Set audio samples by hand, since they don't follow.",
   "Tune the kick to the root, or try its fifth (7 semitones up). Then tune hits, impacts and resonating percussion to the root or fifth in different octaves.",
   "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers. Pads and other held parts may go up or down by whole octaves without any harm to the harmony.",
@@ -443,7 +443,8 @@
   "Random or keyless passages are allowed in parts of the track as long as there is a root to return to.",
   "When speed and pitch are tied, as on a record player, a new tempo also moves the key. With live melodic parts play each track at the tempo it was written in.",
   "Lowest and highest root for a psytrance bass: about D (36.7 Hz) and the D an octave above (73.4 Hz), the middle near A (55 Hz) is comfortable. Every later chord or key move of the bass has to fit in that octave too. Octave numbers differ between programs, so go by Hz.",
-  "To find bass notes, loop the root pattern and move single notes along the scale until it grooves, see bass-line-development."
+  "To find bass notes, loop the root pattern and move single notes along the scale until it grooves, see bass-line-development.",
+  "When a melody or moving roots come in, leave kick, bass and rhythm exactly as strong as before and put the feeling into what lies above. Then even a very sweet tune sounds grown-up. The usual fault is a drive that goes soft with the chords."
  ],
  "related": [
   "mode-changes",

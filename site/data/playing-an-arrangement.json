@@ -401,6 +401,10 @@
   {
    "name": "Bed that is played",
    "change": "A generated line loops into a synth with effects. Four settings on one touch field, moved by hand while it runs and recorded. Written beds repeat fixed lines, this one keeps changing. All on one named track."
+  },
+  {
+   "name": "One control for the groove",
+   "change": "Spread the kick hits evenly over 16 steps and let the bass play every step without a kick. One control for the number of hits then changes kick and bass line together, and the two never strike at once. See kick-and-bass-over-a-track."
   }
  ],
  "notes": [

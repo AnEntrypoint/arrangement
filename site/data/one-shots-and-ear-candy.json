@@ -256,7 +256,7 @@
  ],
  "steps": [
   "Have ready: a section with kick, bass and main parts in place, and the root (the key note). Listen through once and mark every bar that feels empty. Make sounds for those places only.",
-  "Decide per place what is missing. A melody or character belongs to the leads, a step into the next bar is a small effect.",
+  "Decide per place what is missing. A melody or character belongs to the leads, a step into the next bar is a small effect. Is it movement over a longer time, take a sweep. Is it small rhythm, take a quiet run of sixteenths on a plain tone, high up and out of the way.",
   "Lay out the pattern with one plain sound first. Try it on the beat, on the off-beat (halfway between beats) and in the last beat. Fix how long it lasts, then shape filter or pitch to fill just that length: a sweep longer than its note never arrives, a much shorter one leaves a dead end. If the place is wrong, a better sound will not save it.",
   "Tune every sound so that the same key gives the root. Then any shot can take the place of another.",
   "Render the shots dry and at equal peak level, turn the channel down, cut the lows and put an echo on the channel.",
@@ -393,7 +393,7 @@
   {
    "hear": "Crowded and restless",
    "cause": "a new hit in each bar with long echoes",
-   "fix": "halve or quarter the number of hits and let the echo work"
+   "fix": "halve or quarter the number of hits and let the echo work. Shots that follow each other closely turn into another lead line"
   },
   {
    "hear": "Effects sound pasted on",
@@ -503,6 +503,10 @@
   {
    "name": "Slight hint",
    "change": "From a long printed sequence, a voice for instance, use only a fragment such as one repeated whisper. The whole busy loop runs only when it has the main role."
+  },
+  {
+   "name": "String of hits first, places later",
+   "change": "Record single hits in the key of the track, one every half note, print them and cut the file at the half notes into a drum sampler. Each has its own filter, pan and reverb. Then place them like percussion. Sound and place, thought of apart, go faster."
   }
  ],
  "notes": [

@@ -501,6 +501,18 @@
   {
    "name": "Ghosts from an echo",
    "change": "A filtered echo with little feedback, bouncing left and right and mixed in until it is barely heard, puts ghost notes between the hits. Raise it a little for a denser section without writing a note."
+  },
+  {
+   "name": "Samples that take turns",
+   "change": "Put four samples of the same kind, hand drums for instance, behind one switch that moves on with every new hit and never in the middle of one. Repeated hits, fast ones too, no longer sound like copies."
+  },
+  {
+   "name": "Turn the pattern round",
+   "change": "Take a hit pattern that works and shift all of it by some steps against the kick, so that not everything sits on the full beat. Small later shifts change a section without one new note."
+  },
+  {
+   "name": "One loop, three controls",
+   "change": "A loop with one control for the amount of hats, one for the snares and one that shifts the start of its rhythms in steps. Turn up the first two over a section, use the third for a changed bar or a fill. Saves a search through many samples."
   }
  ],
  "notes": [
@@ -509,8 +521,8 @@
   "In fast straight styles pull only the main hits of a loop to the grid.",
   "Chance: 4 bars, record, change, record again. Lay about four results in a row as one phrase. Snap wild hits to thirty-seconds with a little looseness and judge them with the kick. Swap clap for clap, or let chance choose between two drums, not between a hit and silence.",
   "Played takes get busier toward the end: move some accents to the start.",
-  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick lets hat loops breathe, so a late layer moves with the groove from its first bar.",
-  "Finished loops are good sketches. Mute their kick and bass at once, replace snare and main hats later, since separate hits can be thinned and a loop cannot.",
+  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick, a little different from hat to hat, lets hat loops breathe, so a late layer moves with the groove from its first bar.",
+  "Finished loops are good sketches. Loops that every producer knows by heart mark a track at once. Mute their kick and bass, replace snare and main hats later, since separate hits can be thinned and a loop cannot.",
   "In psytrance acoustic kits fit fills and breaks. The main groove needs only open hat, closed hat and clap.",
   "The fuller the arrangement, the plainer the drums. With a kick on every beat nobody hears the attack of a punchy snare: a simple one or a burst of noise leaves room.",
   "The percussion alone can show the energy of a first part: empty intro, first percussion, more, more, the main hats last as the peak, then all falls away into the break. One step per 16-bar block.",

@@ -122,7 +122,8 @@
   "The last drop exists and is the best one.",
   "The last three changes were removals or level moves.",
   "You can say why each part is there.",
-  "A new listener asks nothing about missing bars or sudden stops."
+  "A new listener asks nothing about missing bars or sudden stops.",
+  "Every step on the list is done, and nothing is left that you could raise or change without making it worse."
  ],
  "faults": [
   {
@@ -199,6 +200,10 @@
   {
    "name": "Closed stages",
    "change": "Decide that the track gets nailed down. Mix only when sounds and form please you, take the steps in order, and do not go back to one that is ticked off. Wins when a track has lain around because you keep asking whether it is good."
+  },
+  {
+   "name": "Week by week with an ear from outside",
+   "change": "Make a whole track alone, ask somebody for a few named points to fix, and come back a week later with the changed version. Brings more than watching someone work."
   }
  ],
  "notes": [
@@ -212,7 +217,9 @@
   "The start of a session is the real hurdle: promise 5 minutes, see getting-unstuck.",
   "Printing forces a decision. As long as every part is still notes and devices the tweaking never stops. See print-and-cut.",
   "Check width and mono on pieces from as many sections as you can, not only the drop: one section says nothing about the others.",
-  "Save a copy under a new name before every drastic step and listen again after some hours or the next morning. A bad choice then costs nothing, see versions-and-deleting."
+  "Save a copy under a new name before every drastic step and listen again after some hours or the next morning. A bad choice then costs nothing, see versions-and-deleting.",
+  "A gig every week gets tracks done and leaves no time to make them better. Use both: a date to finish, and a stretch without dates to raise the level.",
+  "Do not announce a track before it is done. Talk raises expectation, expectation brings doubt, and it is put off again and again."
  ],
  "related": [
   "listening-pass",

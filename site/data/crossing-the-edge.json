@@ -463,6 +463,10 @@
   {
    "name": "Off-time echoes on a short leash",
    "change": "Cut a hit whose echoes ignore the tempo so that the hit is exactly on the beat, and let its tail run free around it for a few beats. The anchored hit makes it sound meant, a long stretch sounds wrong."
+  },
+  {
+   "name": "Nobody knows where the bar begins",
+   "change": "In a floating intro or break let no filter, level or pattern start again on beat 1, since each restart gives a small jerk. The listener loses the count, and the first beat then sets it. The opposite of a groove, where beat 1 has to be plain. See ambient."
   }
  ],
  "notes": [

@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 112 pad, percussion loop and a hint of the hook, no kick, no bass. Bars 113 to 120 build: thin kick and thin bass return, roll and riser grow. Bass out in bars 119 and 120."
+     "does": "Bars 97 to 112 pad, percussion loop and a hint of the hook, no kick, no bass. Bars 113 to 120 build: thin kick and thin bass return, roll and riser grow. Bass out in bar 119, bar 120 empty but for one short sound."
     },
     {
      "name": "First drop, bare",
@@ -64,7 +64,7 @@
      "name": "Main build",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 193 to 208. Simple copy of the groove, lows cut, roll and riser grow. Bass out in bars 207 and 208, kick out for the last beat."
+     "does": "Bars 193 to 208. Simple copy of the groove, lows cut, roll and riser grow. Bass out in bar 207, bar 208 empty but for one short sound."
     },
     {
      "name": "Second drop, bare",
@@ -345,7 +345,7 @@
   "Main part first. Copy A five times in a row, bars 129 to 168. Change one small thing per pass (variation-over-bars), for example: bars 129 to 136 without the percussion loop, 137 all in, 145 parts of B answer in the gaps of the hook, 153 the last beat of every second bar of the bass changes, 161 the filter of the hook opens a little further. The pad only hints here: turn it down until you hear it only when you mute it.",
   "The bare drop in front of it. Copy bars 137 to 144 to bar 121 and mute all but kick, bass and open hat. The clap returns at bar 125.",
   "Copy backwards and take away. Bars 65 to 96: four copies of A without open hat and hook, a closed hat takes the place of the open one, from bar 73 a short sound repeats the bass rhythm on the key note, the percussion loop waits until bar 81. Bars 33 to 64: also without clap, loop, pad and that line, bass reduced to one note between two kicks. Bars 17 to 32: no bass, kick with its lows cut below about 120 Hz, closed hat from bar 25. Bars 1 to 16: only the pad through a low-pass (highs taken away), one echoed note of the hook every 4 bars, odd percussion. See taking-away and intro-material.",
-  "Make the two breaks. Copy A to bars 97 to 112 and 169 to 192 and mute kick, bass, hats and clap. In the first keep pad, percussion loop and two or three notes of the hook with echo. In the second the hook plays alone over the pad. Then the builds, bars 113 to 120 and 193 to 208: kick and bass come back with their lows cut, a snare (the clap will do) plays one hit a beat, then two, then four, and a riser (a sound that climbs, noise with an opening filter will do) fills the last 8 bars. Bass out in the last 2 bars, kick out for the last beat before bar 209. See breakdowns and build-ups.",
+  "Make the two breaks. Copy A to bars 97 to 112 and 169 to 192 and mute kick, bass, hats and clap. In the first keep pad, percussion loop and two or three notes of the hook with echo. In the second the hook plays alone over the pad. Then the builds, bars 113 to 120 and 193 to 208: kick and bass come back with their lows cut, a snare (the clap will do) plays one hit a beat, then two, then four, and a riser (a sound that climbs, noise with an opening filter will do) fills the last 8 bars up to there. Bass out in the last 2 bars, kick and roll out in the last one, so that bars 120 and 208 are empty but for one short sound (see gap-before-the-drop). See breakdowns and build-ups.",
   "Copy forward. Bars 209 to 216 repeat the bare drop with one new detail. Bars 217 to 256 are A plus B with the second version of the hook. Bars 257 to 264 kick, plain bass, hat and clap, bars 265 to 272 kick and hat. See final-section and outros.",
   "Join the sections, one sign before each change. Bars 32, 64, 80, 144, 232 and 248: a fill in the last 2 beats (bass silent, three kicks or snares in eighths, then two in sixteenths). Bars 93 to 96 and 165 to 168: one part leaves and an echo or a 4 bar riser leads over. Before bars 121 and 209 the builds do it. A crash or deep hit on beat 1 of bars 33, 129 and 217. transition-size tells which size fits where.",
   "Listen from bar 1 to the end without stopping. Write notes on the timeline where you get bored, where a hit is missing, where a section is too long. Then fix from note to note, see listening-pass.",

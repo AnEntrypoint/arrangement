@@ -264,7 +264,7 @@
   {
    "hear": "A corrected note is still wrong after the break",
    "cause": "the loop fell apart into separate copies",
-   "fix": "delete the later copies and link them again on both sides of the break"
+   "fix": "delete the later copies and link them again on both sides of the break. Some programs can link all identical clips of an old project in one go"
   },
   {
    "hear": "All sections became lively at once",
@@ -308,6 +308,10 @@
   {
    "name": "Drag the pair",
    "change": "Move or duplicate only the kick and bass group to try a longer or shorter main section in seconds."
+  },
+  {
+   "name": "One glitch clip, shifted each time",
+   "change": "Pack the chosen cuts into one clip, copy it, open the copy and move a few pieces. Every return differs a little and stays in the family."
   }
  ],
  "notes": [

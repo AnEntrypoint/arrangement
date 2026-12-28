@@ -484,7 +484,7 @@
   },
   {
    "name": "Mini break with one hit",
-   "change": "Just before the main drop 1 to 4 bars of deep hit, atmosphere, solo instrument and one hit of the lead. Wins when the build has already run long. See short-breaks."
+   "change": "Just before the main drop 1 to 4 bars of deep hit, atmosphere, solo instrument and one hit of the lead. Wins when the build has already run long. See short-breaks. Reuse the hit, air and instrument of the intro. Let them speak one after another, lead hit first, solo phrase when it has died away: overlapped they spoil each other."
   },
   {
    "name": "Slowly blurred lead",
@@ -497,11 +497,19 @@
   {
    "name": "Backwards from the full loop",
    "change": "Copy the full loop to the place before the drop and simplify: closed hat on the offbeat instead of open ones, no lead or one under an opening filter, atmosphere instead. See build-from-the-peak."
+  },
+  {
+   "name": "Copy of the whole lead group",
+   "change": "Copy the group with sound and effects to an earlier place, mute all but a couple of hits and raise the echo. Quicker than printing. Wins while the lead may still change."
+  },
+  {
+   "name": "Break tune at the front",
+   "change": "If the track has no intro, copy the melodic material of the break to its start. The tune is heard twice with the rhythm parts between. This shows the phrase early, so use it for a break tune and keep the lead of the drop back."
   }
  ],
  "notes": [
   "Two ways at the drop: release the filtered lead exactly on beat 1 (an arrival, best for tuneful tracks), or hold it back for 8 bars (best when kick and bass are the event).",
-  "Hints can also be notes: small fills that use the motifs of the main part prepare it without its sound.",
+  "Hints can also be notes: small fills that use the motifs of the main part prepare it without its sound. Decide which feature is the surprise, such as an arpeggio at the end of the lead, and leave exactly that out of every hint. Its rhythm or its tone may be shown.",
   "For the most energy play percussion and lead in the same rhythm together just before the drop.",
   "A deep hit is a good first sound; the traces come after it.",
   "The way a hint is thinned matters: reverb with little direct sound puts it far away, a low-pass puts it behind a wall."

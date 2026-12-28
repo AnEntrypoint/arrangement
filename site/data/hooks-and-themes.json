@@ -416,15 +416,40 @@
   {
    "name": "Rhythm and pitch from one source",
    "change": "Derive the notes and the gate (which steps sound) from the same slow movements. Phrase and rhythm then change together and seem meant."
+  },
+  {
+   "name": "One word",
+   "change": "One spoken word repeated through the track gives it a subject and perhaps its title. If it sounds off key, let a vocoder (a voice shaped onto played notes) carry it with notes of the track, at a setting where the word stays clear. A short line that people already talk about can carry a sparse track alone, but it ages and stays local."
+  },
+  {
+   "name": "Phrase cut on its consonants",
+   "change": "Stretch a held spoken phrase, cut it by hand so that the consonants fall on the beat, keep the good pieces and set them freely on the grid. A plain gate misses the consonants, which carry the rhythm. Whole phrase in the break, chopped in the drop."
+  },
+  {
+   "name": "One played note",
+   "change": "Record a single note of a real, breathy instrument, such as a reed. It does the job of a voice in intros and breaks and gives a mark that synth layers do not."
+  },
+  {
+   "name": "Two hits and a reply",
+   "change": "Take a busy bass phrase, keep its two strongest hits and one small answer after them, mute the rest. Enough for a whole slow loop, with air for drums and voice."
+  },
+  {
+   "name": "Two notes",
+   "change": "Root and the note a semitone above, nothing else. Rhythm and sound tell the story and nothing fights with a voice."
+  },
+  {
+   "name": "Same riff, new players",
+   "change": "Give the notes of the riff to three plucked sounds, left, centre and right, with small differences in level and timing. The theme returns in a new colour."
   }
  ],
  "notes": [
   "Two ways to a track: power by a proven frame, or character by its source. Decide early which one you want.",
   "One-note sequences with elaborate sounds are remembered less than a small tune. Using both reaches both kinds of listeners.",
-  "Sounds may be alike from track to track, as guitar and drums are in a band. Only the one marked thing must be new.",
+  "Sounds may be alike from track to track, as guitar and drums are in a band. Only the one marked thing must be new. Do not judge the character of a track by its bare layout, before that one thing is in.",
   "When you take a pattern of your own into a new track, vary it and keep the versions to compare.",
   "Writing one piece with bare waves is good practice, because tune, harmony and form have to do the work.",
-  "A theme can also be a gate or filter gesture: a gated (chopped) sound that grows into held notes by raising sustain, or a filter that is always in motion."
+  "A theme can also be a gate or filter gesture: a gated (chopped) sound that grows into held notes by raising sustain, or a filter that is always in motion.",
+  "When to write it: after the one-note sequences and the bed stand, before the layout. Play several free passes over the running loop and keep one."
  ],
  "related": [
   "hinting-at-the-hook",

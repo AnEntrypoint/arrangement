@@ -384,6 +384,11 @@
    "hear": "A drop feels sloppy",
    "cause": "messy edge",
    "fix": "tidy the cut and filter the kick on the way in, do not add sounds"
+  },
+  {
+   "hear": "An atmosphere brought in ahead of the drop still feels sudden",
+   "cause": "its fade is too short, or it starts on the same line as kick and bass",
+   "fix": "start it some bars earlier and make the fade longer, not the layer louder"
   }
  ],
  "variants": [
@@ -409,7 +414,7 @@
   },
   {
    "name": "Slide into the root",
-   "change": "A copy of the bass, one voice, held, slides to the root exactly on the bar line. No second bass below. For the way from a part without bass to one with it. Drawing the bend is more exact than setting a glide time. Let it stay near the target for a moment, so the root is heard before kick and bass return."
+   "change": "A copy of the bass, one voice, held, slides to the root exactly on the bar line. No second bass below. For the way from a part without bass to one with it. Drawing the bend is more exact than setting a glide time. Let it stay near the target for a moment, so the root is heard before kick and bass return. Fall fast at first, slow at the end: a straight ramp touches the root only in its last moment. Pluck only the first note, and give it enough sustain or the end goes dark."
   },
   {
    "name": "Echo that turns into rhythm",
@@ -430,13 +435,31 @@
   {
    "name": "Pull without a click",
    "change": "Last beat before the drop: reversed bass note or reversed kick with its attack removed, ending on beat 1, see reverse-lead-ins."
+  },
+  {
+   "name": "Same movement, next sound",
+   "change": "Copy the filter or level curve of the sound that stops onto the track of the one that starts, moved on in time. The ear follows one line that changes its material. For single sequences and the last bar before a new lead."
+  },
+  {
+   "name": "Enter while the other goes dark",
+   "change": "The new sound starts at the phrase end, just as the old lead sinks under a closing filter and before it comes back in full. No hole, and room for both."
+  },
+  {
+   "name": "Melody or sequence that crosses the line",
+   "change": "The running line of the break goes on into the first bars of the groove, or a sequence of the main part runs into the break while the lead filters keep moving over the line. The section dissolves, and no riser has to do the work alone."
+  },
+  {
+   "name": "Change one, hold one",
+   "change": "With two leads, put the dissolving effect on one of them and leave the other untouched. The same with a mangling effect: on the glitches, not on the pads."
   }
  ],
  "notes": [
   "Chords cut each other's tails when the pad has a single voice. Give each new chord its own voice so releases overlap.",
   "A tail from part A over part B and one from B over A glue two parts that seem not to belong together. No foreign sound is needed.",
   "An odd figure should come round at least twice before you build on it.",
-  "Changing a whole section one bar early is on syncopation-and-surprise. Going from busy to bare with a band-pass is on transition-size."
+  "Changing a whole section one bar early is on syncopation-and-surprise. Going from busy to bare with a band-pass is on transition-size.",
+  "Let the build start a little before the breakdown is over, so the change is a slope. Keep hard edges for drops.",
+  "To shorten a section that ends in lead-ins, cut from its middle and pull the later half to the left. Then play over the seam and mute what sounds twice."
  ],
  "related": [
   "echo-and-reverb-tails",

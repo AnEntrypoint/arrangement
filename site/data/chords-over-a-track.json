@@ -483,23 +483,28 @@
   {
    "name": "Dark stab",
    "change": "One chord on the first beat of a phrase and nowhere else. Put its top note at the bottom for a darker colour."
+  },
+  {
+   "name": "Chords that share the root",
+   "change": "Take only chords that contain the root of the track, in C minor for example C minor, G# major and F minor. The bass stays on its one note and is never out of key. The handy way to a progression where the bass must not move."
   }
  ],
  "notes": [
-  "Tune first: choose chords from its scale or let a chord finder suggest some, then remove one or two and test the order. Chords first: transpose the tune to their key.",
+  "Tune first: choose chords from its scale or let a chord finder suggest some, then remove one or two and test the order. Chords first: transpose the tune to their key. If the end of a tune does not come, lay chords under what exists: they show which notes the end can use.",
   "A minor key contains major chords. The name of a chord says only how its notes are spaced.",
   "Draw arpeggios as a shape (low, high, middle) and let the held chord fill it. The riff stays itself through long progressions.",
   "A short figure in an odd length above the chords, for example 3 beats, keeps a slow progression alive, see odd-lengths.",
   "Echoes of notes from the scale pile up into chords and hint at notes to come. Notes outside the scale clash in the tail.",
   "For the break, take the chords that the arpeggio of the groove already uses, so that the break belongs to the track. Move pads by filter, see pads-and-atmospheres.",
-  "The same chords with notes in other octaves are enough for a second version of a break.",
+  "The chords of the drop are enough for the break too: keep all note names, change the octave of single notes and give them to a soft pad in place of the hard sound. Clearly the same track, yet open.",
   "Strummed piano, chord notes 20 to 40 ms apart, with a dub-like echo suits an intro when long strings are too much.",
   "Textured drones hold one note, plain pads need moving notes. Both at once gets muddled.",
   "A choir pad through several voices wants chords with the seventh, a robot lead wants one voice, or overlaps smear into chords.",
   "Balance the level of each chord note, small changes help a dull chord. Vary velocity by 10 to 20% between repeats.",
   "Random-order sixteenths over a held chord, filter stepped every eighth: some notes vanish, so phrases come and go. Slowly walking filter slices do the same to a pad.",
   "Put a named chord on each key, write progressions as single notes, save the set, shift it to any key. Or let a filter drop all notes outside the scale.",
-  "Let the last chord hang for suspense. For ambient stretch the whole series to twice or four times its length."
+  "Let the last chord hang for suspense. For ambient stretch the whole series to twice or four times its length.",
+  "In a groove built on stabs let the low notes take the same root and steps as the stab, so both are one idea. How long each bass note is held, and where it stops for the drums, matters as much as its place."
  ],
  "related": [
   "key-and-root-over-a-track",

@@ -202,7 +202,7 @@
    "below": "polite tail",
    "above": "runs away, needs a limiter (here at -6 dB)",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Mix of a voice throw",
@@ -315,7 +315,7 @@
   },
   {
    "name": "Fake echo by loop",
-   "change": "Full one-bar phrase, then only 6 sixteenths of it in a loop while a filter closes. Another sound answers in the hole, then the full lead returns."
+   "change": "Full one-bar phrase, then only 6 sixteenths of it in a loop while a filter closes. Another sound answers in the hole, then the full lead returns. Take the loop length from the echo in use: 6 sixteenths for a dotted quarter, 3 for a dotted eighth. Then the played notes pass for a dying echo."
   },
   {
    "name": "Echo that speeds up",
@@ -348,6 +348,14 @@
   {
    "name": "Wash out and back",
    "change": "A transition may return to the same loop: reverb or low-pass with dirt takes it away and brings it back. A bridge without new material."
+  },
+  {
+   "name": "Echo turns into a new synth",
+   "change": "Write the repeats of the dotted echo as notes, one every 3 sixteenths, loop them on a new synth and bring it up out of the real echo. For a left and right echo write two figures, one on each side."
+  },
+  {
+   "name": "Late entry",
+   "change": "At the start let one echo ring alone for 2 to 4 bars, then place the entry a few beats after the bar line instead of on it. The listener settles, and the entry is not foreseen. The number of bars is ours."
   }
  ],
  "notes": [
@@ -360,7 +368,7 @@
   "Record lines dry, cut out the good phrases, then put the echo back. Cuts are clean and echoes run over the gaps.",
   "When you mute a synth stop its notes and not its output, so the tail survives and it returns in time.",
   "Reverb as a row of small, medium and large rooms with a gain in front of each acts like a send and is still part of a render.",
-  "The hats can feed the same reverb now and then for a splash. A drum-only break gains a thread from a melody fragment that echoes across it.",
+  "The hats can feed the same reverb now and then for a splash. A drum-only break gains a thread from a melody fragment that echoes across it. Put a few melody notes right before such a break. With a dotted quarter the repeats fall off the beat and make their own rhythm against the drums.",
   "A long echo can hand over to a second synth that plays its pattern, see leads-over-a-track. A high-passed lead that echoes out is the cleanest exit of all."
  ],
  "related": [

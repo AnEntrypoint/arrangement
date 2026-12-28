@@ -270,12 +270,12 @@
   },
   {
    "name": "Room before beat 1 of the track",
-   "sweet": "8 bars",
+   "sweet": "1 bar for a swell or a reversed splash, 8 bars for a riser",
    "range": "1 to 16 bars",
    "below": "all has to be shifted for one riser",
    "above": "only empty screen",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Shades of colour",
@@ -354,6 +354,10 @@
   {
    "name": "Sort samples into blocks",
    "change": "While you listen through a pack put each sound at once in the block it suits: splash for the start of the main part, background for the scene. Remove the unused before going on."
+  },
+  {
+   "name": "Rough notes as a reminder",
+   "change": "Before a break put a few quick notes with any rough sound into the coming section, only to remember what was meant there. Some turn out good enough to stay. Decide that when you come back, not now."
   }
  ],
  "notes": [
@@ -361,7 +365,8 @@
   "Intros go well in units of 8, breakdowns and the lead-in to a drop in units of 2.",
   "Written notes on the timeline, such as softer or needs answer, keep small repairs from stopping the flow.",
   "Marks for hats, breaks, drops and good places to mix are also what a DJ needs, see dj-friendly-tracks.",
-  "The plan is only blocks. Change it as soon as the music says otherwise."
+  "The plan is only blocks. Change it as soon as the music says otherwise. Save each large change of it as a new project.",
+  "Put on one lane what comes and goes together, first of all kick and bass. A break is then one block to remove."
  ],
  "related": [
   "loop-to-track",

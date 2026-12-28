@@ -320,6 +320,16 @@
    "hear": "Too sudden even with a sweep",
    "cause": "the two parts share nothing",
    "fix": "write a small event between, for example a chopped voice, or carry a sound over, see crossing-the-edge"
+  },
+  {
+   "hear": "Two changes sound alike although the second brings a wholly new idea",
+   "cause": "the usual fill stands at both",
+   "fix": "keep the small one for returns of known material, take a filter move on the bass line or something larger for the new idea"
+  },
+  {
+   "hear": "Every section seems to lack top, so more sweeps are added",
+   "cause": "the first sweep is too loud",
+   "fix": "lower it until the section after it sounds full"
   }
  ],
  "variants": [

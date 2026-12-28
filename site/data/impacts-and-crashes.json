@@ -297,6 +297,16 @@
    "hear": "Sour first bar of the break",
    "cause": "the hit's tail is off the bass note",
    "fix": "tune the hit before the reverb and render it again"
+  },
+  {
+   "hear": "Emptiness after a phrase that builds up, though the parts are right",
+   "cause": "nothing falls on the beat 1 it points to",
+   "fix": "one short sound there: a hit, a splash, a squelch or one hit of the new synth. Check every rising phrase end"
+  },
+  {
+   "hear": "Hit is too grand for the place",
+   "cause": "a huge score drum in a small break",
+   "fix": "choose the size by the weight of the section, keep the huge one for the main break"
   }
  ],
  "variants": [
@@ -322,7 +332,7 @@
   },
   {
    "name": "Pattern with one large hit",
-   "change": "Copy the running drum pattern to the start of the section and replace one hit by a big drum with more echo and reverb. No new sound and still a mark."
+   "change": "Copy the running drum pattern to the start of the section and replace one hit by a big drum with more echo and reverb. No new sound and still a mark. Keep this version of the pattern ready and use it only where a section must be announced."
   },
   {
    "name": "Mute the first hat",
@@ -331,6 +341,10 @@
   {
    "name": "Noise splash in a gap",
    "change": "Short burst through a moving filter in a hole of the phrase. Good in small doses only."
+  },
+  {
+   "name": "Long soft tone",
+   "change": "A huge, slow tonal hit, for example from a flute recording, as the first moment of a track."
   }
  ],
  "notes": [
@@ -341,7 +355,7 @@
   "A tail cut short sounds cheap. Render more than you need and trim by ear.",
   "Do not polish an opening hit for long. A muffled kick in a large room is good enough to go on with.",
   "Render at once. One file gives the opening, the break hit, the lead-in and the stray effect.",
-  "A made hit lets you choose between a hard click at the front and a pure low boom. Before a quiet break the boom is safer."
+  "A made hit lets you choose between a hard click at the front and a pure low boom. Before a quiet break the boom is safer. Mixed with a falling effect a splash marks each new thing in an intro, see announcing-a-change."
  ],
  "related": [
   "reverse-lead-ins",

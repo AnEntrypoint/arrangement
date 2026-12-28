@@ -374,12 +374,28 @@
   {
    "name": "Split a loop",
    "change": "Separate an own loop into drums, bass and rest. Drum part for small edits, bass part as texture, dub echo on the rest, new drums under it."
+  },
+  {
+   "name": "Signature lick, changed a few times",
+   "change": "Print several passes of a known short lick. In a few of its returns cut out single notes, turn one backwards so that it still lands on its place, or treat another. A few times in the entire track is enough, not at each return: the lick stays recognised."
+  },
+  {
+   "name": "Slices as notes",
+   "change": "Cut the printed chaos to an exact bar first, or the slices sit slightly off. Slice it in eighths into a sampler and lay the slices out as notes: mute, move, loop. Chance becomes a written pattern. If it is already this busy add no more effects."
+  },
+  {
+   "name": "Relay of sounds",
+   "change": "Print the same bass notes with 4 or 5 sounds, slice all at every half beat, mute until one piece sounds at a time. Then leave the recorded order and keep the best moments of each. Enough for an entire drop."
+  },
+  {
+   "name": "Many passes of one random hit",
+   "change": "A single hit with chance in it differs at each play. Print several, keep the one that fits this place, use a reversed one as a small riser elsewhere."
   }
  ],
  "notes": [
   "Print the whole kick and bass before placing fills: the groove is always there to fall back on and piecing the track together is easier.",
   "Print kick into a sampler once it is right. Every hit is the same and repeats are easy. Print impacts at once: one hit gives intro hit, break hit, reversed lead-in.",
-  "Send the live part and its cut copy to one group with the same echo, reverb and width. The switch between them is not heard. One rough equaliser on the group is enough, too much cleaning removes the raw charm.",
+  "Send the live part and its cut copy to one group with the same echo, reverb and width. The switch between them is not heard. One rough equaliser on the group is enough, too much cleaning removes the raw charm. All chops of one sound in one group also keep the timeline free of channels with one tiny clip each.",
   "Small effect sounds: print dry, bring to the same peak level, low cut, own echo for each. Take the lows out of growls so that they can sit anywhere over the bass.",
   "A slice can stop at its end (tight), play on into the rest of the recording (natural break) or loop (ratchet, a fast repeat).",
   "For a quick sweep use one single ramp up or down on several filters. A sweep on the root note with the lows cut fits anywhere. Stretching a printed sweep wrongly on purpose gives grain before a change.",
@@ -389,7 +405,8 @@
   "Two devices, or even one drum voice, can supply nearly everything but kick, bass and hat, see one-palette.",
   "To give parts to someone else, hand over dry and wet versions. For call-and-response record two instruments in one pass.",
   "Record hardware ideas as audio in the session at once. The project then opens later without the cables.",
-  "Gather all parts as audio before arranging in detail if two sections are already clearly different."
+  "Gather all parts as audio before arranging in detail if two sections are already clearly different.",
+  "Print a synth that plays a single stab in a whole section and switch the synth off. An audio hit is quicker to move, repeat and shift against the bar."
  ],
  "related": [
   "bank-of-variations",

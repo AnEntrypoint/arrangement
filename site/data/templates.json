@@ -107,7 +107,7 @@
   "Put one sweep control on the kick and bass group (high-pass, some reverb, mix). At zero it must change nothing: compare with it bypassed.",
   "Write one plain 8 bar loop and put it at bar 97. Add a simple stand-in for each job: something runs, something sweeps, something speaks.",
   "Loop it a few times. Stop when it is roughly right. Save.",
-  "At each new track change the key and two or three settings first, then write the hook, then loop-to-track."
+  "At each new track change the key and two or three settings first, then write the hook, then loop-to-track. Write in C if that is the key you know, with one transposer for all parts, and keep a note with key and tempo in the project."
  ],
  "settings": [
   {

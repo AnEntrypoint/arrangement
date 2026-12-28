@@ -251,7 +251,7 @@
   "Move single notes by one or two scale steps. To pull upward go in pairs, root pair then higher pair: 0 0 7 7, 0 0 8 8, 0 0 10 10, 12 (an eighth) 8 5. Passing fifth, sixth and seventh before the octave makes the ear wait for the top.",
   "Set the joins: accents by lowering all other notes, one or two octave jumps, and slides on 1 to 3 chosen notes by overlapping them in mono legato (one voice, no new start of the sound).",
   "Make a phrase: three equal passes, the fourth changed. End the 4 bars downward the first time and upward the second time, so that two passes are question and answer.",
-  "Over a chord change copy the bar, shift it so that it starts on the root of the new bar, then correct notes that left the scale. Move the highest part an octave up at the end of the phrase.",
+  "Over a chord change copy the bar, shift it so that it starts on the root of the new bar, then correct notes that left the scale. Move the highest part an octave up at the end of the phrase. For a section with moving chords make one more copy with the same figure and only the notes that must change moved.",
   "Make versions from the full line: thin (root plus two notes), plain, airy (about 80% deleted), and one with the top notes in reversed order. Keep each as a real copy.",
   "Lay them along the track: thin first, full after the first drop, airy in the main break, reversed or higher in the final part."
  ],
@@ -371,7 +371,7 @@
   {
    "hear": "Random melody wanders",
    "cause": "all notes are equally likely",
-   "fix": "open only 2 to 4 notes, make root and one colour tone more likely, play some beats on the root between"
+   "fix": "open only 2 to 4 notes, make root and one colour tone more likely, play some beats on the root between. Set the limits first (scale, number of notes), chance after"
   },
   {
    "hear": "Notes land between the scale",
@@ -401,7 +401,7 @@
   },
   {
    "name": "Counting game",
-   "change": "Note on every fifth sixteenth (steps 1, 6, 11, 16), 7 semitones up or the nearest scale note. Fill the gaps with the root or its octave. Copy the bar and change only some top notes. Try other numbers."
+   "change": "Note on every fifth sixteenth (steps 1, 6, 11, 16), 7 semitones up or the nearest scale note. Fill the gaps with the root or its octave. Copy the bar and change only some top notes. Try other numbers. Shift the whole line a sixteenth or two so that it starts off the beat, shorten the low notes, lengthen the high ones, add glide."
   },
   {
    "name": "Acid",
@@ -442,6 +442,30 @@
   {
    "name": "Order of keys",
    "change": "Let the arpeggiator play in the order you press the notes: that order is the tune. Or draw a contour (low, high, middle) and let each new chord fill it."
+  },
+  {
+   "name": "In instalments",
+   "change": "A few notes, 2 to 4 hits with long tails, then other things happen, then the line returns with slightly different notes. A thread through a long section although hardly anything plays. Shift the hits in the bar by ear. The number of hits is ours."
+  },
+  {
+   "name": "Mirrored half",
+   "change": "Copy the finished phrase and turn it upside down or backwards for the second half: one half falls, the next rises and ends on the high notes. Put the notes back on the grid after reversing, since unequal lengths shift them."
+  },
+  {
+   "name": "Whole for the break, half for the groove",
+   "change": "A phrase that travels far is a break tune. For the groove repeat only its first half."
+  },
+  {
+   "name": "Plain, then running",
+   "change": "Before the break the plain theme with the root held back until its last note. After it the same notes with every gap filled by a pair of root notes, low, then an octave up. That version can run long under a moving filter."
+  },
+  {
+   "name": "Same notes, second voice",
+   "change": "Print the finished tune, give its notes to another sound and use that for the stretch before the build. A new section without new material."
+  },
+  {
+   "name": "By elimination",
+   "change": "Lay out all notes of the scale and try them until a pattern sounds good, under one condition: the root comes only at the end. A short dark theme without theory."
   }
  ],
  "notes": [

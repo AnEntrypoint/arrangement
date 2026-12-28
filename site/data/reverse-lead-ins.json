@@ -362,7 +362,7 @@
  "variants": [
   {
    "name": "Dry note reversed",
-   "change": "No reverb at all: one held piano, flute or string note of the track, turned round to end on the bar. Often better than a stock riser, since key and tone fit."
+   "change": "No reverb at all: one held piano, flute or string note of the track, turned round to end on the bar. Often better than a stock riser, since key and tone fit. A printed variation of the track's own pluck does the same into a drop."
   },
   {
    "name": "Echo in place of reverb",
@@ -386,7 +386,7 @@
   },
   {
    "name": "Atmosphere cut off",
-   "change": "Cut the fade-out of an atmosphere, or take its reversed tail, and put it in front of a hit."
+   "change": "Cut the fade-out of an atmosphere, or take its reversed tail, and put it in front of a hit. Or do not cut at all: slide the clip so that its quiet stretch or its tail lies in the bar before the new part, and draw a smooth rise in level over it. No separate riser is needed at that join."
   },
   {
    "name": "Reversed hats",

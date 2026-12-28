@@ -88,7 +88,7 @@
   }
  ],
  "steps": [
-  "Have ready: a section of 16 or 32 bars with all its parts. Save the project under a new number.",
+  "Have ready: a section of 16 or 32 bars with all its parts. Save the project under a new number, and again at every large change.",
   "Park the full version of what you will cut in an empty stretch behind the end of the track, muted. Now you can cut without checking.",
   "Loop 2 or 4 bars with the whole track running. Never judge a line alone.",
   "For a doubtful part make 4 or 5 versions. Duplicate, change one group of things (notes, or filter type, or movement), finish it, go on.",
@@ -97,7 +97,7 @@
   "Look for pairs that do the same job, like two transition moves at one seam. Keep the stronger.",
   "Ask of each part: does it fit, yes or no. Keep what is completely right or nearly so. What merely works goes.",
   "Render this version. Another day, play old and new against each other: what got better, what got lost. Take the best of both into the next number.",
-  "Hide the switched-off tracks inside their groups. Do not erase them until the track is out."
+  "Hide the switched-off tracks inside their groups. Do not erase them until the track is out. Name them first, hidden nameless tracks confuse later. All versions of one sound stand in one group beside the original."
  ],
  "settings": [
   {
@@ -265,7 +265,8 @@
   "The role of a sound is found late: if it does not stand out it is background, if it does it is a lead.",
   "A single atmospheric hit that one hardly notices may stay. It adds air. A loop that one hardly notices usually may not.",
   "Several written hooks in a track are fine. When you copy a pattern from another track, change it and keep both to compare.",
-  "Before printing a part save its preset or channel, see print-and-cut."
+  "Before printing a part save its preset or channel, see print-and-cut.",
+  "A part may be good and still not work here. A simpler one in its place often helps the track more, because it fights with less."
  ],
  "related": [
   "taking-away",

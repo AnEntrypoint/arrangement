@@ -119,7 +119,7 @@
   "Find its main drop and set your own loop at the same bar. Now follow the reference backwards from there.",
   "Lay an empty block on a lane beside it wherever something changes, stronger colour for more energy, for low end, percussion, and synths and effects apart (blank-blocks-and-markers).",
   "Write one line per block: length in bars, what enters, what leaves, which sign announces the change.",
-  "Mark every oddity: phrases that are not 8 bars, a drop off the expected beat, an early or missing break. Ask what each does to you.",
+  "Mark every oddity: phrases that are not 8 bars, a drop off the expected beat, an early or missing break. Ask what each does to you. For instance 10 beats where 8 or 16 are due. By ear alone one misses these.",
   "Listen again for one element only, for example the bass movement, from start to end. Then the hats, then the voices.",
   "Compare with the outlines of the other two tracks. What all three share is the style. What one does alone is a trick you may borrow.",
   "Silence the reference. Use the outline for your own parts. Change melody, key, rhythm of the bass and details, and move at least two borders.",
@@ -260,6 +260,14 @@
   {
    "name": "Study of another style",
    "change": "Take one skill home, for example heavy talking filter movement from bass music into trance. Time away from your style pays off when you return."
+  },
+  {
+   "name": "Two own tracks at once",
+   "change": "Work on two tracks in turn. Going back to the other one shows at once what differs, for example one far brighter, and both get adjusted. Wins when no finished track fits the comparison."
+  },
+  {
+   "name": "Study on the floor",
+   "change": "At a party watch how people react to single sounds and to the way tracks are built. Judge your own track there against those played before and after it, since every system is tuned differently."
   }
  ],
  "notes": [
@@ -267,7 +275,8 @@
   "Study a strange track by family of instrument and region, rebuild the rhythm and the entries, then ask what is odd in it.",
   "Copying a sound: keep its structure, change glide, wave or second filter. The identity changes, and the same kind of sound serves dark and bright styles.",
   "A short piece of each section with short averaging gives a clearer curve than a long one.",
-  "Two styles done well are plenty. Ten half-learned ones weaken all."
+  "Two styles done well are plenty. Ten half-learned ones weaken all.",
+  "When you borrow a stab or lick, borrow its place too. A hit just before the first kick of bar two works because of that place, on the kick it is another idea."
  ],
  "related": [
   "blank-blocks-and-markers",

@@ -254,6 +254,15 @@
    "basis": "estimate"
   },
   {
+   "name": "Peak when a gap follows",
+   "sweet": "about 1 bar before the drop, then falling, then silence",
+   "range": "1 beat to 2 bars before",
+   "below": "sweep fills the gap and the silence is lost",
+   "above": "the pull is over too early",
+   "moves": "at 0 when no gap is planned, the peak is then on the bar line",
+   "basis": "once"
+  },
+  {
    "name": "Peak level",
    "sweet": "about 6 dB under the kick of the next section",
    "range": "3 to 15 dB under",
@@ -286,7 +295,7 @@
    "range": "0 to 97 percent",
    "below": "plain hiss",
    "above": "at 100 it runs away",
-   "moves": "",
+   "moves": "speed should rise along with it, one of the two effects is enough",
    "basis": "estimate"
   }
  ],
@@ -331,6 +340,11 @@
    "hear": "Abrupt start of a loop riser",
    "cause": "the loop begins at full level",
    "fix": "fade it in over 1 bar. A bare kick loop needs no fade, it should start like the groove"
+  },
+  {
+   "hear": "Riser breaks into digital noise near the top",
+   "cause": "the sped-up loop runs out of range",
+   "fix": "make the curve longer than the bars you use, lower the climb, or keep it as the last bit of madness"
   }
  ],
  "variants": [
@@ -381,6 +395,18 @@
   {
    "name": "Growl or root note",
    "change": "Take the bass growl or one low held root note, slow its filter to a single opening, cut the lows, add much reverb. A join in the same family of tone."
+  },
+  {
+   "name": "Climb out of hearing",
+   "change": "One ramp over 8 bars raises pitch and at the same time shifts all partials by a fixed number of Hz, with a high-pass behind. It climbs almost beyond hearing with a metallic colour."
+  },
+  {
+   "name": "Slow move of a part that plays",
+   "change": "Move one parameter of a running synth over the entire section, or let the loop of a held tone get longer until the pitch falls into single clicks. Or blend a rising copy of a part in quietly under the untouched original. The section moves without a separate riser."
+  },
+  {
+   "name": "Sweep in place of random notes",
+   "change": "In a quiet or rising part jumping random notes are busy but point nowhere. One long upward sweep gives direction and can turn into a sequence at its end, see announcing-a-change."
   }
  ],
  "notes": [
@@ -392,7 +418,8 @@
   "Steps in place of a smooth climb: move the pitch of a loop in jumps on the grid, the speed follows and the stutter stays in rhythm.",
   "Do not judge a riser by starting playback in its middle. Many instruments start its curve from the beginning there. Start before it, or render it.",
   "Audio is easier to stretch, cut and reverse than notes. Keep a few empty audio tracks with echo and reverb ready. Store sounds without a sweep, one sample then gives many.",
-  "A long recorded note of the track with a rising pitch shift is the quickest riser of all."
+  "A long recorded note of the track with a rising pitch shift is the quickest riser of all.",
+  "Test a set of risers inside the track, not alone, where each is only noise. The same one used twice often goes unnoticed, a bland one does not."
  ],
  "related": [
   "build-ups",

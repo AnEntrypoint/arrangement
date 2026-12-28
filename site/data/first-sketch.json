@@ -112,7 +112,7 @@
   "Have ready: a tempo, a key, a ready drum pattern and bass that match, and the stock of effects or a template (templates). Open the project and play at once. Names and folders come later, saving does not.",
   "Catch the idea first. Hum it several times or record it on a phone before you open the program, then enter it and compare with the recording.",
   "No idea yet? Loop kick and bass and play over them. Lock the notes to the scale and hit keys freely, or tap one key (the bass note) with input snapped to sixteenths, double taps included, and clean the result by hand.",
-  "Lay down 8 bars of ready kick, bass and percussion. With a tune in mind load a finished beat, don't build one.",
+  "Lay down 8 bars of ready kick, bass and percussion. With a tune in mind load a finished beat, don't build one. Kick and bass need only hold together here, their fine tuning waits until other sounds stand around them, even if the snare is a stand-in.",
   "Write the hook over it with the nearest sound you have. Too fast to play? Drop the tempo to about 60 percent, for example 75 instead of 130, play it in one go, then set the tempo back.",
   "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory. Snap them to the grid afterwards.",
   "Put stand-ins for all the rest: one pad, any riser over 16 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on.",
@@ -222,7 +222,7 @@
   {
    "hear": "You can't let the stand-in sound go",
    "cause": "you got used to it",
-   "fix": "duplicate the part, start the copy from an empty sound, compare both over the track"
+   "fix": "duplicate the part, start the copy from an empty sound, compare both over the track, the old one muted"
   },
   {
    "hear": "Mistakes as soon as recording runs",
@@ -243,6 +243,11 @@
    "hear": "The bass copies the lead",
    "cause": "both still read the same notes",
    "fix": "split them and give the bass a simpler part"
+  },
+  {
+   "hear": "A polished bass that does not hit when it enters",
+   "cause": "nothing leads up to it, detail came before proportion",
+   "fix": "rough form first, then detail. The other way fails too: keep time for detail, set both before the week begins"
   }
  ],
  "variants": [
@@ -281,6 +286,14 @@
   {
    "name": "Step grid instead of note editor",
    "change": "A plain row of equal steps, in an octave where you don't know the notes by sight, breaks habits. Save the good loop before you change it."
+  },
+  {
+   "name": "Whole track from one loop",
+   "change": "Clone, mute and reorder the loop into a full sequence in a few minutes, without writing anything. It shows whether the loop carries a track and which parts need work, usually the main lead. Curves, joins and new material come after. Order see loop-to-track."
+  },
+  {
+   "name": "Pitch first, lengths later",
+   "change": "While you look for a pattern give all notes one short length and think only of which note and where. Then set each: very short, held, or bent into the next. The lengths alone give a second version of the groove. Deleting and placing single notes in a running loop finds more involved grooves than playing them in."
   }
  ],
  "notes": [

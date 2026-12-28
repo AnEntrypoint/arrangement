@@ -9,13 +9,13 @@
   "Have ready: the track from first to last bar, a list of faults, and a saved version.",
   "Write one goal for the week and two or three for the day. Not \"finish the track\", but \"bass of the last drop\", \"fill at bar 96\".",
   "Put a clock on each job, 30 minutes for most. When it rings, the best version so far is the version.",
-  "Fix the form first: missing last drop, missing turn, dragging parts. Then transitions. Then sounds. Then the mix.",
+  "Fix the form first: missing last drop, missing turn, dragging parts. Then transitions. Then sounds. Then the mix. Give every drop a pass of its own: what hangs over the line, tails, loops or curves, is cut.",
   "Print each part when it feels right, one at a time. Keep its source muted.",
   "Give each remaining sound one yes or no: does it fit. Remove more than you add, see versions-and-deleting.",
   "Judge sounds in the full track. One that is nearly there goes in now. With echo and equaliser around it nobody hears the last bit.",
   "Expect a few sessions on transitions, on different days.",
   "Render each arrangement as a file. Compare it with the one before.",
-  "Do the listening pass again. If its list is empty or holds only wishes, take off any test chain from the output and go to the mix."
+  "Do the listening pass again. If its list is empty or holds only wishes, take off any test chain from the output and go to the mix. Start the mix only when the flow from first to last bar needs no more change."
  ],
  "settings": [
   {
@@ -70,6 +70,15 @@
    "below": "a sketch",
    "above": "you no longer hear it",
    "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Half-done track to closed form, in one sitting",
+   "sweet": "3.5 hours: melodic breaks, an intro, simpler parts, flow, small marks",
+   "range": "2 to 6 hours",
+   "below": "joins stay rough",
+   "above": "ears tire, choices get random",
+   "moves": "with walks of 10 to 15 minutes while the track runs",
    "basis": "once"
   },
   {
@@ -136,6 +145,16 @@
    "hear": "Hours went, nothing changed",
    "cause": "loop was running while you did other things",
    "fix": "no loop without hands on it, no screen beside it, fixed time to leave"
+  },
+  {
+   "hear": "A part is good alone and still disturbs",
+   "cause": "you judge the part and not what the track gains",
+   "fix": "put a simpler one in its place. In a full track the simple part often wins"
+  },
+  {
+   "hear": "Full, well mixed and still not a track",
+   "cause": "no turn in the middle: one good main part and nothing that leads elsewhere",
+   "fix": "one more progression that moves into something different, then the main material again, then the winding down"
   }
  ],
  "variants": [
@@ -164,7 +183,10 @@
   "Many tracks are made and never released. Trying and failing teaches more than watching how others do it.",
   "Good enough follows the time that is left. That is why a clock works.",
   "For your own live set a master with more dynamics can hit harder than a flat one, if the sound engineer knows. For tracks that others play stay near the usual level, see dj-friendly-tracks.",
-  "An imitated instrument needs to convince in the full mix, not alone."
+  "An imitated instrument needs to convince in the full mix, not alone.",
+  "Judge three things apart: are the sounds liked, does the mix stand, do the parts lead into one another. The third comes last and takes longest.",
+  "Order of a polishing pass that works: the very first sound, rises that land on nothing, spots for a fill, main line in full at the end of the phrase, simple version at the drop, a short echo-like figure as the way out, return of the full line, a fresh drum loop for the bare parts.",
+  "The sense for form comes from doing it often. Finish many arrangements, also of modest loops, and rebuild a known track once as a way in."
  ],
  "related": [
   "listening-pass",

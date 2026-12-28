@@ -229,7 +229,7 @@
  ],
  "steps": [
   "Have ready: a groove that runs, the kick printed as a one-shot (a sound played once per trigger), and a marker at the change. Print kick and bass as audio and put fills on their own track, so that the groove is always there to fall back on.",
-  "Compare the parts before and after. Next one stronger: a fill that builds on, even and denser. Weaker: one that breaks off, uneven accents. Same: a small turn.",
+  "Compare the parts before and after. Next one stronger: a fill that builds on, even and denser. Weaker: one that breaks off, uneven accents. Same: a small turn. If the hole asks only for a joint, take the simplest sound that fits and do not write a lead for it.",
   "Clear space first. Cut the bass from the first extra kick to the bar line, with a few milliseconds of fade at each cut. Never lay an extra kick over the running kick and bass.",
   "Write the usual kick fill: in the last 2 beats of the bar three hits in eighths, then two in sixteenths. Leave the first one whole, take the lows out of the others.",
   "For a drum fill keep the rhythm that is there and change only which drum plays it: ghost snare (a very quiet one) to hat, then to a high and a middle tom. No more than two sounds at once beside the kick.",
@@ -312,6 +312,15 @@
    "basis": "once"
   },
   {
+   "name": "Strong odd sound (metallic feedback, wild squelch)",
+   "sweet": "4 beats of the best moment (1.7 s at 145)",
+   "range": "1 beat to 1 bar",
+   "below": "a click, its character is missed",
+   "above": "it wears out and pulls attention from the lead",
+   "moves": "",
+   "basis": "once"
+  },
+  {
    "name": "High-pass over the riff for a fill",
    "sweet": "last bar, switched on and off, not faded",
    "range": "2 beats to 2 bars",
@@ -359,12 +368,12 @@
   {
    "hear": "Machine-like stutter",
    "cause": "all repeats equal in length and level",
-   "fix": "vary lengths and velocities a little"
+   "fix": "vary lengths and velocities a little, let the gaps bunch toward one end of the note"
   },
   {
    "hear": "Random fills tire",
    "cause": "chance left running live",
-   "fix": "record a long pass, keep the best pieces, mute the source"
+   "fix": "record a long pass, keep the best pieces, mute the source. Expect to throw half of it away, put the most nervous piece last, right before the next part"
   },
   {
    "hear": "Track swishes everywhere and the next part seems dull",
@@ -388,7 +397,7 @@
   },
   {
    "name": "Glide instead of drums",
-   "change": "One held bass note of a beat sliding to the root, from an octave above or from 7 semitones above, glide about 175 ms, no volume ducking on it. See phrase-ends."
+   "change": "One held bass note sliding to the root, 1 to 2 beats long, a full bar drags. Use a copy of the running bass patch made plain: one steady wave, no filter pluck, no noise, no ducking. Let the first fill last 1 beat and the next one 2 beats with the kick out as well. Start each slide on another note (fifth, octave, another scale note), all land on the root. Glide about 175 ms, set it anew when the rhythm changes. Curve and rest on the target are on falling-effects."
   },
   {
    "name": "Slice and reorder",
@@ -416,7 +425,7 @@
   },
   {
    "name": "Fill from your own bass",
-   "change": "Run only the middle layer of the bass through step effects, record, put the few good pieces into holes of the riff. Leave the sub (the lowest layer) alone."
+   "change": "Run only the middle layer of the bass through step effects, record, put the few good pieces into holes of the riff. Leave the sub (the lowest layer) alone. It belongs to the groove it interrupts."
   },
   {
    "name": "Scrambled groove for a wild break",
@@ -433,6 +442,18 @@
   {
    "name": "Quiet fills inside the loop",
    "change": "Find steps where no kick, hat, snare or main percussion plays and put one soft sample with a blunt start there. Panned offbeat snares between the kicks may keep their attack."
+  },
+  {
+   "name": "Two halves",
+   "change": "Bar of two jobs. First half: a squelch or sweep, dry, faded in, that falls or climbs to the root. Second half: the tone stays on the root, a filter moves, and only here the echo send opens. Print it and split the audio, that is quicker than automating one patch."
+  },
+  {
+   "name": "First six steps again and again",
+   "change": "Paste the first 6 sixteenths of the running pattern one after another to the end of the bar, then remove some parts. Six against sixteen shifts the accents, and the next bar puts them right."
+  },
+  {
+   "name": "Micro break",
+   "change": "Between two stretches of kick and bass a very short stop with a splash at its start, filled with pieces of glitch loops: one swept up, one down, next time changed. It breaks the run without spending the main breakdown."
   }
  ],
  "notes": [
@@ -442,12 +463,13 @@
   "When chance picks repeat lengths, weight the musical ones high and the very fast ones low. Keep a dry kick, bass and snare beside it and leave open hats out.",
   "In organic styles hits of a fill may sit off the grid. Only the last one has to be exact.",
   "For chopped speech line up word starts with the beat first, or the repeats catch gaps.",
-  "Let small fills use notes of the later main part, see hinting-at-the-hook. A drum loop from a sparse section, used again as a transition, sounds planned.",
+  "Let small fills use notes of the later main part, see hinting-at-the-hook. A drum loop from a sparse section, used again as a transition, sounds planned. An early one may show the rhythm or the tone of what is to come, never the feature that is the surprise.",
   "An empty gap between two phrases takes a high plain tone on random sixteenth pitches, a phrase with long delay, or one drum from another place. A plucked sound that falls in pitch is a good single mark at the end of a bar.",
   "A few hits in sixteenth triplets make an accent, not a habit. Effect samples kept without printed sweeps give many fills each.",
   "Quick relatives of a sound: copy a hit and move its start point, give each note a random pitch, or let one kick repeat very fast inside its step (as a fill, not on the main pulse). A rhythmic one-note line turns with two stepped notes at its end.",
   "The riff thinned by a high-pass for a fill also serves as an intro.",
-  "Strong effects need not wait for the main break. Short ones also suit small breaks and running sections."
+  "Strong effects need not wait for the main break. Short ones also suit small breaks and running sections.",
+  "Fills come last, when lengths and phrases are fixed, since every cut would move or break them. Keep a store of printed ones and make short versions by muting the first two notes. Then go along the track and replace only the weakest."
  ],
  "related": [
   "drum-rolls",

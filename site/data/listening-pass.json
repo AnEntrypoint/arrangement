@@ -168,12 +168,12 @@
  "steps": [
   "Have ready: the track from first to last bar, saved under a new number. Render it.",
   "Open the file elsewhere: empty project, phone on a walk, or with the screen covered.",
-  "Play it once on speakers without a stop. Note time and one word per fault: drags, loop, empty, fill, harsh.",
+  "Play it once on speakers without a stop. Note time and one word per fault: drags, loop, empty, fill, harsh. Go along with the groove like a dancer, hands off and no eyes on meters. The moment at which you drop out of it is the mark.",
   "Play it again on headphones, on another day if you can. Add to the list.",
   "Put the list into the project as markers or empty clips. Change nothing yet.",
-  "Shorten first: where a mark says drags or loop, cut whole blocks of 4 or 8 bars, trim tails, slide all later tracks and automation left. Play over each cut from 4 bars before.",
+  "Shorten first: where a mark says drags or loop, cut whole blocks of 4 or 8 bars, trim tails, slide all later tracks and automation left. Play over each cut from 4 bars before. A break can also be too short to slide into. Then lengthen it, and judge it from well before its first bar.",
   "Then fill: go from mark to mark and make sounds for those places only. A phrase that rises makes one expect something on the next beat 1, so put a hit there.",
-  "Check each chopped part alone, since percussion hides bad timing. Check doubtful sounds in place, since an ugly one can be right when short, reversed or late in the bar.",
+  "Check each chopped part alone, since percussion hides bad timing. Check doubtful sounds in place, since an ugly one can be right when short, reversed or late in the bar. Alone a new line may please and in the section it does not.",
   "Test the music: mute all one-off effects and listen whether the patterns still move forward.",
   "Render and listen once more. If the list is done, the track is done. Do not start a new wish list."
  ],
@@ -197,6 +197,15 @@
    "basis": "estimate"
   },
   {
+   "name": "Short absence while the whole track plays",
+   "sweet": "a few minutes, up to a quarter of an hour, at every pause",
+   "range": "5 to 30 minutes",
+   "below": "you are still inside the detail",
+   "above": "no fault",
+   "moves": "play it once in full before you stop for the day too",
+   "basis": "several"
+  },
+  {
    "name": "Taken out in a shortening pass",
    "sweet": "about 1 minute, 36 bars at 142",
    "range": "10 seconds to 2 minutes",
@@ -216,12 +225,12 @@
   },
   {
    "name": "Marks per pass",
-   "sweet": "10 to 25",
+   "sweet": "about 10 late in the work, up to 25 in a first pass",
    "range": "5 to 40",
    "below": "you are not listening closely, or it is done",
    "above": "fix the form first, not the details",
-   "moves": "",
-   "basis": "estimate"
+   "moves": "one repair often clears several, since a sound returns in several sections",
+   "basis": "once"
   },
   {
    "name": "Words for marks",
@@ -292,6 +301,11 @@
    "hear": "Days of looping, no progress",
    "cause": "listening was taken for work",
    "fix": "render, close the project, listen elsewhere"
+  },
+  {
+   "hear": "One hit comes back too often",
+   "cause": "the same sound stands at every place",
+   "fix": "leave it at the first place, give the second another sound, or let the hit on the beat and the one off the beat trade places"
   }
  ],
  "variants": [
@@ -315,7 +329,9 @@
  "notes": [
   "Cuts and effects can hide a weak idea. If the muted test fails, work on the patterns, not on more effects.",
   "Sounds and mix can be nearly done while the transitions still do not work. That is normal and takes a few sessions, see finishing.",
-  "Set playback to jump back to its start on stop. Play two bars, change, play the same two bars."
+  "Set playback to jump back to its start on stop. Play two bars, change, play the same two bars.",
+  "Keep kinds of session apart: free ones where all ideas go in without judging, and sessions that only tighten. While a new sound is being added you listen to it and not to the length of the section.",
+  "Go through the fills last, when lengths are settled, and replace only the one that never convinced you."
  ],
  "related": [
   "finishing",

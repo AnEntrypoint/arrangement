@@ -338,7 +338,7 @@
   }
  ],
  "steps": [
-  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing.",
+  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing. Ask which role it has: an open, tuneful lead may belong to the build, a dense rhythmic one to the drop. If so, the main part is still to be written.",
   "Make loop B in an empty place to the right: 8 bars, same key and tempo, new hook or bass pattern, nothing copied. Keep kick and hats if time is short. Then let A and B borrow one part from each other. Print 3 or 4 versions of the hook (thin, normal, busy, only echo), see bank-of-variations.",
   "Decide the form in a few minutes with empty blocks (blank-blocks-and-markers) or take the plan above. Move all old material far to the right as a store. Put A at bar 121 (3:23 at 142) and call it the main drop.",
   "Lay out the peak. Bars 121 to 128: kick, bass and open hat alone. Bars 129 to 168: A in full, five passes of 8 bars, with one small change per pass (variation-over-bars), parts of B as answers from bar 145.",
@@ -406,12 +406,12 @@
   },
   {
    "name": "Time for the first whole draft",
-   "sweet": "1 to 2 hours, joins still rough",
-   "range": "20 minutes to 1 day",
-   "below": "form not thought about",
+   "sweet": "about 3 minutes if every block was tried before and is only copied, muted and ordered. Then 1 hour or more for joins, break and build",
+   "range": "2 minutes to 1 day",
+   "below": "no form, only a row",
    "above": "details eat the overview",
    "moves": "",
-   "basis": "estimate"
+   "basis": "several"
   },
   {
    "name": "Sounds not in A or B",
@@ -515,7 +515,8 @@
   "From a melodic loop you may need only one or two hits. Mute the rest, repeat those, and lay the same cut pattern over other loops to find the best source.",
   "A cheap fill for the fourth pass: take the first six sixteenths of the pattern and repeat them.",
   "If all patterns follow one clock, a new tempo alone takes the material into another style. Try it before writing more.",
-  "Work from a messy sketch in the same way: look for the best rhythms, put one hook in the main place, replace weak sounds on the same notes."
+  "Work from a messy sketch in the same way: look for the best rhythms, put one hook in the main place, replace weak sounds on the same notes.",
+  "Old loops on the disk often lack only surroundings: drop one late on the timeline, open one group for the intro, throw ideas in at about -10 dB and balance them last."
  ],
  "related": [
   "build-from-the-peak",

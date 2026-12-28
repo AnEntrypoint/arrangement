@@ -385,6 +385,10 @@
   {
    "name": "Prepared pairs",
    "change": "For DJs: practise fixed pairs, the drop of one with a part of another, a favourite effect, a filter move. Match all tempos before the start so that hands are free."
+  },
+  {
+   "name": "Fixed form, played sounds",
+   "change": "Write the whole song in the sequencer, send its parts to instruments and play only their knobs while it runs. The arrangement is safe, the live part is the movement of the sounds."
   }
  ],
  "notes": [

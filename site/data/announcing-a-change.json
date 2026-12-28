@@ -319,6 +319,11 @@
    "hear": "Effect chain is wild but never usable",
    "cause": "it is left on",
    "fix": "set it fully wet, then open its mix for one bar and close it again"
+  },
+  {
+   "hear": "The new lead enters and nobody looks up",
+   "cause": "its sound was already used as a fill at the end of the old phrase",
+   "fix": "give the last slot of the old phrase to one short effect, such as a zap, and keep the new melodic sound back until beat 1"
   }
  ],
  "variants": [
@@ -361,12 +366,17 @@
   {
    "name": "Dive into a pulse",
    "change": "A detuned bass falls at the phrase end until its beating becomes single hits, see crossing-the-edge."
+  },
+  {
+   "name": "Bass held back until an event",
+   "change": "Keep the bass on one note through the first stretch. At a stop with percussion and a drum roll it returns with its small run of notes. One small change tied to an event is felt as the next stage, the same change from bar 1 is only the pattern. The early part also stays easy to mix in key."
   }
  ],
  "notes": [
   "A useful order for a drop: a sparse block, small hats added, a long strong rise, a block with few parts again, a small sound that announces, the drop, then a block that already prepares the break. The rise makes the drop, not the number of parts after it.",
   "Falling effects have three places: beat 1 of a bar or phrase, just before a break, and over a passage without kick and bass. A zapping one whose zaps slow down as they fall suits all three. See falling-effects.",
-  "An early change works only when three things hold: the markers were always on the join before, all of them move together, and the thinning has already begun."
+  "An early change works only when three things hold: the markers were always on the join before, all of them move together, and the thinning has already begun.",
+  "A splash marks, the content delivers. Wherever one stands, change something real on the same beat: a new atmosphere, or the first bars of a filtered loop. Never a rising sweep before a break, it promises a peak."
  ],
  "related": [
   "transition-size",

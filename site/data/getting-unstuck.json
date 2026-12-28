@@ -201,7 +201,7 @@
   "Save the project under a new number. Say what kind of stuck it is: no idea, too full, too long in one loop, or tired.",
   "No start: promise yourself 5 minutes. Most times it becomes 30 to 60.",
   "Loop leads nowhere: build the way out first. Put a transition effect (long filter move, echo, stutter) on its last 2 bars and listen where it wants to go. Write that next bar.",
-  "Go through the roles: percussion, low end, harmony, tune, effects. Add the role that is empty, not the next nice sound.",
+  "Go through the roles: percussion, low end, harmony, tune, effects. Add the role that is empty, not the next nice sound. Write beside each section whether it is rhythmic or melodic. If all are of one kind, the other kind is the job: wild rhythmic parts stand out only against a melodic break or intro.",
   "Lay one strange lead with any old note pattern over 16 bars. If it fits at once, the section has room to grow. If not, thin the section first.",
   "Change the bass line and keep the drums. This alone can feel like another track.",
   "No line comes: write a rhythm on one pitch, move a few notes by one or two steps, play it three times the same and change the fourth. Or turn the order round: notes first gives tunes, rhythm first gives driving acid-like lines.",
@@ -235,6 +235,15 @@
    "below": "hard to get a full drop",
    "above": "choice returns",
    "moves": "4 tracks also work if you print as you go",
+   "basis": "once"
+  },
+  {
+   "name": "Favourites per type of effect",
+   "sweet": "5 in a small folder",
+   "range": "3 to 15",
+   "below": "every track gets the same one",
+   "above": "choosing takes the time",
+   "moves": "clear out what stays unused once a year or two",
    "basis": "once"
   },
   {
@@ -327,6 +336,21 @@
    "hear": "Forced ideas are fine but always the same",
    "cause": "old habits",
    "fix": "another way to write: pattern shapes, moving curves in place of the note grid, much recorded, little kept"
+  },
+  {
+   "hear": "The intro grows bar by bar and leads to nothing",
+   "cause": "there is no main part yet, so effects, fills and hints have nothing to point to",
+   "fix": "copy the parts you have to an empty place further right, build a quick main part there with bass, percussion and lead, then come back to the intro"
+  },
+  {
+   "hear": "An hour goes into a small hole",
+   "cause": "you write a lead where a joint is asked for",
+   "fix": "ask before each new sound: main part or joint? For a joint take the simplest sound in the instrument you are quickest with"
+  },
+  {
+   "hear": "Building sequencers and odd patches while a track is open",
+   "cause": "tool making feels like progress",
+   "fix": "give it sessions of its own. When a sound drifts from its job, stop, name what was wanted, start again"
   }
  ],
  "variants": [

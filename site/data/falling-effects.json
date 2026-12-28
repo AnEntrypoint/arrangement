@@ -269,12 +269,12 @@
   },
   {
    "name": "Length of a bass slide",
-   "sweet": "about 1 beat (0.41 s at 145)",
+   "sweet": "1 to 2 beats (0.41 to 0.83 s at 145)",
    "range": "half a beat to 1 bar",
    "below": "heard as an accent only",
-   "above": "the groove has stopped",
-   "moves": "",
-   "basis": "once"
+   "above": "a full bar hangs, the groove has stopped",
+   "moves": "1 beat in a running groove, 2 beats where the kick is out too",
+   "basis": "several"
   },
   {
    "name": "Glide time",
@@ -282,12 +282,12 @@
    "range": "60 to 400 ms",
    "below": "two notes and no slide",
    "above": "never reaches the root",
-   "moves": "slower when several notes follow each other",
+   "moves": "slower when several notes follow each other, set it again after every change of the rhythm",
    "basis": "once"
   },
   {
    "name": "Distance of a bass slide",
-   "sweet": "7 or 12 semitones down to the root",
+   "sweet": "7 or 12 semitones down to the root, 24 for a big one",
    "range": "3 to 24",
    "below": "too small to notice",
    "above": "comic",
@@ -365,7 +365,7 @@
   {
    "hear": "The drive collapses",
    "cause": "a tape stop (slowing playback) over a running rhythm",
-   "fix": "save it for a break, or put it on the lead alone in its last bar"
+   "fix": "save it for a break, or put it on the lead alone in its last bar. Ask first whether something rhythmic carries the join, if so take an effect that keeps the pulse"
   }
  ],
  "variants": [
@@ -383,7 +383,7 @@
   },
   {
    "name": "Glide or repeated bend",
-   "change": "Glide between real notes when the slides should differ and form a melody, for example fifth to root. A fixed bend curve when one gesture comes back unchanged."
+   "change": "Glide between real notes when the slides should differ and form a melody, for example fifth to root. A fixed bend curve when one gesture comes back unchanged. A curve locked to the tempo keeps its length when the tempo changes later, so take it while the tempo is still open."
   },
   {
    "name": "Intro from a single note",
@@ -396,6 +396,14 @@
   {
    "name": "Tape stop on a lead",
    "change": "Slow the last bar of a lead down to a halt. Wins into a break without drums."
+  },
+  {
+   "name": "Two falls as one",
+   "change": "Take two of similar length and stretch one of them. The first splashes and passes into the longer one. For a large break, where one alone ends too soon."
+  },
+  {
+   "name": "Sinking copy under the original",
+   "change": "Blend a falling or rising copy of the running part in at low level while the original plays on. The pattern stays and the floor under it moves."
   }
  ],
  "notes": [

@@ -265,8 +265,8 @@
    "range": "2 to 16 bars",
    "below": "no pull",
    "above": "a saw in the ear",
-   "moves": "longer if it starts with one hit per beat",
-   "basis": "estimate"
+   "moves": "longer if it starts with one hit per beat. A single looped kick that rises to a tone also takes about 8 bars (just under 14 s)",
+   "basis": "once"
   },
   {
    "name": "Hit value",
@@ -420,7 +420,7 @@
   },
   {
    "name": "Kick and lead as one hit",
-   "change": "Print one kick with one lead chop as a single sample, loop it in sixteenths and speed it up until it is a tone. Use a filtered version in the first build and the plain one in the main break, so the builds are related."
+   "change": "Print one kick with one lead chop as a single sample, loop it in sixteenths and speed it up until it is a tone. Use a filtered version in the first build and the plain one in the main break, so the builds are related. A looped kick alone does it too: no fade-in and no effects, so that the kick is heard turning into the tone."
   },
   {
    "name": "Score drums",

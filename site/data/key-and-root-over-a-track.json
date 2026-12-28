@@ -238,7 +238,7 @@
   }
  ],
  "steps": [
-  "Have ready: a kick, a bass, one theme or lead, even if it is one long note, all as notes and not as audio.",
+  "Have ready: a kick, a bass, one theme or lead, even if it is one long note, all as notes and not as audio. The bass often shows only when it is played that the key does not suit, so stay with notes until then.",
   "Write in one key you know, C minor (C D D# F G G# A#) or C phrygian (C C# D# F G G# A#).",
   "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best.",
   "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips. Set audio samples by hand, since they don't follow.",
@@ -255,7 +255,7 @@
    "range": "D to B (36.7 to 61.7 Hz)",
    "below": "many speakers can't follow",
    "above": "the low punch goes, it becomes a middle part",
-   "moves": "E to A is common, C is too low or too high",
+   "moves": "E to A is common, G# is still fine, C is too low or too high",
    "basis": "several"
   },
   {
@@ -332,11 +332,11 @@
   },
   {
    "name": "Shift of a finished sample",
-   "sweet": "up to 1 semitone",
+   "sweet": "up to 1 semitone, 2 or 3 for atmospheres and woodwind",
    "range": "0 to 5 semitones, more with a suited stretch method",
    "below": "no fault",
    "above": "audible artefacts",
-   "moves": "short hits take more",
+   "moves": "short hits take more. Look for a sample in the nearest key first, and judge it with everything running, alone it always seems to fit",
    "basis": "once"
   }
  ],
@@ -369,7 +369,7 @@
   {
    "hear": "Lead and bass don't fit",
    "cause": "only the lowest note of the lead was moved",
-   "fix": "move both or neither"
+   "fix": "move both or neither. Or leave the key and make the contrast with a plainer version of the lead"
   },
   {
    "hear": "Overlapping lines rub",
@@ -398,7 +398,7 @@
   },
   {
    "name": "Key by the most stubborn instrument",
-   "change": "If a sitar or another sampled instrument has strings that ring along, try it in several keys first and build the rest around it."
+   "change": "If a sitar or another sampled instrument has strings that ring along, try it in several keys first and build the rest around it. A didgeridoo or another instrument with one pitch cannot follow chords at all: choose its phrases to match the bass note."
   },
   {
    "name": "Key by the lead",
@@ -423,7 +423,7 @@
  ],
  "notes": [
   "With one root the interest must come along time: when a scale changes, how many layers and notes play, small bass fills. See energy-curve and mode-changes.",
-  "Low roots leave room for an octave jump in the bass. From F it still works, from A the upper note already sounds like a lead.",
+  "Low roots leave room for an octave jump in the bass. From F it still works, from A the upper note already sounds like a lead. Below F the bass gets swampy, which suits dark progressive. Octave jumps keep it clean there.",
   "Tracks at 145 to 150 often stand in G, A, F, D or E.",
   "Minor is the safe start for darker styles, phrygian gives the eastern colour, pentatonic minor (0, 3, 5, 7, 10) is hard to get wrong.",
   "Effects and squelches with a fast sweep hardly show their key, so leave them on one note. Arpeggios hold a track together and must stay in the scale.",

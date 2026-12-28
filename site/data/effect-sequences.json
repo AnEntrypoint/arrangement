@@ -225,7 +225,7 @@
   "Loop it with kick and bass. Then split one or two beats into eighths or sixteenths and give those the fast effects.",
   "Put slow phaser or filter movement before echo and stutter, so that the echoes carry the movement on.",
   "Mix the dry sound back in until you recognise the part again.",
-  "Try several orders, print them, and cut out the best bars. For chance-driven glitches record 30 seconds or more while you turn the controls.",
+  "Try several orders, print them, and cut out the best bars. For chance-driven glitches record 30 seconds or more while you turn the controls. How likely 1/16 and 1/32 repeats are sets the character, so choose that before you record.",
   "Place the result: one block per beat for a phrase, fast cuts for the last bar of 4 or 8, the 2-bar glitch where bars 15 and 16 were. On the beat after it the plain groove returns."
  ],
  "settings": [
@@ -455,7 +455,7 @@
   },
   {
    "name": "Row that moves with the notes",
-   "change": "A short row of values, for example 4 pitches held to the scale, goes on by one with every note played and not with the clock. Five notes over four values meet again after four rounds. More rows may drive cutoff or tone. If it gets too wild, narrow the pitch range and shorten the row. The row may also switch parts of the sound: two notes on one source, two on another, the filter off on every fourth note, chorus or phaser on a few only."
+   "change": "A short row of values, for example 4 pitches held to the scale, goes on by one with every note played and not with the clock. Five notes over four values meet again after four rounds. More rows may drive cutoff or tone. If it gets too wild, narrow the pitch range and shorten the row. The row may also switch parts of the sound: two notes on one source, two on another, the filter off on every fourth note, chorus or phaser on a few only. Rows may also step at different speeds: notes in sixteenths, tone in eighths, quarters and halves, each row with its own length and running on through new notes. Every row is short, the whole takes very long to come round."
   },
   {
    "name": "Eight repeats as eight steps",
@@ -491,7 +491,7 @@
   "Do not run the same effect alike in a short break and in the drop. Full in one, small in the other, and something else, such as a sweep of atmosphere, in the place left free.",
   "Try each sweep or slide from the beat and from the offbeat. If a repeating effect line is too busy, halve its rate and let the echo fill the time between.",
   "When a section changes to triplets go through all timed effects: gates on 6 or 12 steps, echoes on an eighth or an eighth triplet. See triplets-and-other-metres.",
-  "Repeats on single break or hat hits: slow ones are heard as glitches, very fast ones as a tone. Use them in few places, plain hits stay the majority.",
+  "Repeats on single break or hat hits: slow ones are heard as glitches, very fast ones as a tone. Use them in few places, plain hits stay the majority. Or give one line three repeaters with different speed curves, spread over the steps so that two never run at once, with other effects in between.",
   "If the settings change by chance, tie the change to 4 or 8 bars and let a new state wait for the bar line. Time stretch gets out of hand first, so allow it only in the faster direction. Hear the chance movements one at a time and keep those that earn their place.",
   "Place the sweeps first, then swap single ones by ear until no two in the phrase are quite alike. Level and effects for each piece belong to this step, not to the making of the sound.",
   "Values that vary per hit (level, filter, loop length) need a base near the middle. From an end position they can move one way only."

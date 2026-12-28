@@ -483,7 +483,7 @@
   {
    "hear": "The voice seems slightly off",
    "cause": "it is in another key than the bass",
-   "fix": "check the key before changing the sound, then transpose"
+   "fix": "check the key by ear and not by the file name, over kick, bass and percussion alone, then transpose"
   },
   {
    "hear": "Chops miss the groove",
@@ -552,7 +552,7 @@
   },
   {
    "name": "Choir from one chant",
-   "change": "Copy the phrase a fifth higher, correct notes against the key, and give the copy another throat size (formant)."
+   "change": "Copy the phrase a fifth or an octave higher, correct notes against the key, and give the copy another throat size (formant)."
   },
   {
    "name": "Rising stutter",

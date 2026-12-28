@@ -494,7 +494,7 @@
   },
   {
    "name": "One control for the groove",
-   "change": "Spread the kick hits evenly over 16 steps and let the bass play every step without a kick. One control for the number of hits then changes kick and bass line together, and the two never strike at once. See kick-and-bass-over-a-track."
+   "change": "Spread the kick hits evenly over 16 steps and let the bass play every step without a kick. One control for the number of hits then changes kick and bass line together, and the two never strike at once. See kick-and-bass-over-a-track. Or split the two, each with its own number of hits: the bass is then no full roll but a line of its own. Turn the count up by hand for a build at the end of a bar, then return to the plain pattern."
   },
   {
    "name": "Fill behind a mute",
@@ -535,7 +535,8 @@
   "Put the part you change most, mostly the bass, on a sequencer of its own. Drop an idea at once when it does not work.",
   "Go in with one free slot, so that the next layer can answer what is sounding. When a state is good leave it for some minutes: a texture that moves inside carries that time, a fixed loop hardly does.",
   "To record a live player strip the loop to beat and root bass. Play to find an idea, draw it to place it.",
-  "Let a random version sound only for a moment at the end of a bar and go straight back to the written one. It must not overwrite the original."
+  "Let a random version sound only for a moment at the end of a bar and go straight back to the written one. It must not overwrite the original.",
+  "One simple synth with a loop recorder can give lead, kick, bass and percussion for a track in about 20 minutes: throw in notes, let them loop, turn the few controls, and when a sound works keep it and play another melody."
  ],
  "related": [
   "live-set-from-loops",

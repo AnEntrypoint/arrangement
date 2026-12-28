@@ -349,7 +349,7 @@
   {
    "hear": "Vocal or loop is a little off",
    "cause": "it is in another key",
-   "fix": "shift it to the root before you blame its sound"
+   "fix": "shift it to the root before you blame its sound, and before you shape its rhythm and tone"
   },
   {
    "hear": "Everything sounds out of tune, but the notes are right",
@@ -410,7 +410,7 @@
   },
   {
    "name": "Foreign vocal",
-   "change": "Find its tempo, stretch it, find the note most phrases hover on and shift the whole so that this note is the root. Major phrase in a minor track: then lower only the clashing notes (third, seventh, sixth) by a semitone. Moving a few notes gives a second ending."
+   "change": "Find its tempo, stretch it, find the note most phrases hover on and shift the whole so that this note is the root. Major phrase in a minor track: then lower only the clashing notes (third, seventh, sixth) by a semitone. Moving a few notes gives a second ending. Do not trust the key in a file name: move the phrase by keyboard while kick, bass and percussion run, stay where it sits, and only then bring the synths in."
   },
   {
    "name": "Off the key on purpose",
@@ -442,7 +442,7 @@
   "Sending sequence, pad and random notes through one shared scale makes them sound composed together. Instruments tuned to one scale, such as hand pan or tongue drum, do the same by themselves.",
   "Noise or drums through narrow filters tuned to root or chord make intros and transitions in key.",
   "Sample all shots so that one key plays the root. Rhythmic stabs live by staying on it: shift one to another note only as an effect. Then they can swap places in the arrangement.",
-  "A scale lock that counts from the held key only fits while you hold the root. For playing over a track use fixed notes, and change the list at every key change. Without one lay the scale notes in the clip before its start, seen but not heard, as a guide. If a generated line turns out to be in the wrong key, change only the list of allowed notes. Rhythm and movement stay.",
+  "A scale lock that counts from the held key only fits while you hold the root. For playing over a track use fixed notes, and change the list at every key change. Without one lay the scale notes in the clip before its start, seen but not heard, as a guide. If a generated line turns out to be in the wrong key, change only the list of allowed notes. Rhythm and movement stay. Or let the editor hide all rows outside the scale, then every note you draw fits.",
   "Colour notes by name: a glance then shows how often root and third return.",
   "Random or keyless passages are allowed in parts of the track as long as there is a root to return to.",
   "When speed and pitch are tied, as on a record player, a new tempo also moves the key. With live melodic parts play each track at the tempo it was written in.",

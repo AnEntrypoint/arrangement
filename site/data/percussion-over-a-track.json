@@ -480,7 +480,7 @@
   },
   {
    "name": "Digital loop over a plain frame",
-   "change": "Snare and open hat stay simple. A second group of about eight short, odd, digital sounds carries the interest, comes, goes and varies. Or one line of synth hits with a new random pitch each time, on arbitrary steps as a backbeat: copied across the loop it does not sound copied. Lay out the main form, then double it and change the second half. Give each sound its own band, and put sounds that answer each other on opposite sides."
+   "change": "Snare and open hat stay simple. A second group of about eight short, odd, digital sounds carries the interest, comes, goes and varies. Or one line of synth hits with a new random pitch each time, on arbitrary steps as a backbeat: copied across the loop it does not sound copied. Lay out the main form, then double it and change the second half. Give each sound its own band, and put sounds that answer each other on opposite sides. Keep hits of one kind apart."
   },
   {
    "name": "Shorter loop, faster gallop",
@@ -496,7 +496,7 @@
   },
   {
    "name": "Second snare track",
-   "change": "Copy the snare track, leave the main hits alone and place soft extra hits on sixteenths between them, seldom on thirty-seconds. Muted main hits in the copy show where the beat is. Switch the track by section. Alone such hits are obvious, in the mix they only push the main ones. One that draws attention is too loud. A reversed snare may lead into some hits."
+   "change": "Copy the snare track, leave the main hits alone and place soft extra hits on sixteenths between them, seldom on thirty-seconds. Muted main hits in the copy show where the beat is. Switch the track by section. Alone they are obvious, in the mix they only push the main hits. One that draws attention is too loud. A reversed snare may lead into some hits."
   },
   {
    "name": "Ghosts from an echo",
@@ -504,7 +504,7 @@
   },
   {
    "name": "Samples that take turns",
-   "change": "Put four samples of the same kind, hand drums for instance, behind one switch that moves on with every new hit and never in the middle of one. Repeated hits, fast ones too, no longer sound like copies."
+   "change": "Put four samples of the same kind, hand drums for instance, behind one switch that moves on with every new hit and never in the middle of one. Repeated hits no longer sound like copies."
   },
   {
    "name": "Turn the pattern round",
@@ -516,7 +516,7 @@
   },
   {
    "name": "Slices of your own loop",
-   "change": "Print the treated percussion, slice it on every sixteenth and play the slices anew, at other pitches too. A new rhythm in the same colours for a fill or a varied repeat. Copy the track first."
+   "change": "Print the treated percussion, slice it on every sixteenth and play the slices anew, at other pitches too. A new rhythm in the same colours. Copy the track first."
   },
   {
    "name": "One roll of the dice",
@@ -532,7 +532,7 @@
   },
   {
    "name": "Few steps glitch, one treatment stays",
-   "change": "On the whole percussion group leave one gentle treatment on all the time and put quick repeats on a few sixteenths only. The loop gets another rhythm without a new drum. See effect-sequences."
+   "change": "On the whole percussion group leave one gentle treatment on all the time and put quick repeats on a few sixteenths only. The loop gets another rhythm without a new drum. See effect-sequences. For random repeats leave the open hat out of the group, record more than you need, and cut the repeats that cover the snare. If the loop is overdone, let the same rhythm play a plain hat at about half mix: it can be read again."
   },
   {
    "name": "Hat in pairs",
@@ -547,10 +547,10 @@
   "Swing the hats, leave kick and snare straight. Fix the swing on the first rhythmic part and give it to every later one. A hat that opens and closes over 1 or 2 bars moves without new notes.",
   "Accents are a few hits near full, all about equal, some off the beat. Start with everything low and lift single notes.",
   "In fast straight styles pull only the main hits of a loop to the grid.",
-  "Chance: 4 bars, record, change, record again. Lay about four results in a row as one phrase. Snap wild hits to thirty-seconds with a little looseness and judge them with the kick. Swap clap for clap, or let chance choose between two drums, not between a hit and silence.",
+  "Chance: 4 bars, record, change, record again. Lay about four results in a row as one phrase. Snap wild hits to thirty-seconds with a little looseness and judge them with the kick. Swap clap for clap, or let chance choose between two drums, not between a hit and silence. A second sound that starts when the first one ends gives answering hits.",
   "Played takes get busier toward the end: move some accents to the start.",
-  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick, a little different from hat to hat, lets hat loops breathe, so a late layer moves with the groove from its first bar.",
-  "Finished loops are good sketches. Loops that every producer knows by heart mark a track at once. Mute their kick and bass, replace snare and main hats later, since separate hits can be thinned and a loop cannot.",
+  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick, a little different from hat to hat, lets hat loops breathe, so a late layer moves with the groove from its first bar. Lifting the quiet tails between the hits, so that they dip at each hit and come back, gives loops one common pulse.",
+  "Finished loops are good sketches. Loops that everyone knows mark a track at once. Mute their kick and bass, replace snare and main hats later: single hits can be thinned, a loop cannot.",
   "In psytrance acoustic kits fit fills and breaks. The main groove needs only open hat, closed hat and clap.",
   "The fuller the arrangement, the plainer the drums. With a kick on every beat nobody hears the attack of a punchy snare: a simple one or a burst of noise leaves room.",
   "The percussion alone can show the energy of a first part: empty intro, first percussion, more, more, the main hats last as the peak, then all falls away into the break. One step per 16-bar block.",

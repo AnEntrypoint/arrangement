@@ -193,9 +193,9 @@
   },
   {
    "name": "Evenly spread hits in 16 steps",
-   "sweet": "3 or 7",
-   "range": "3 to 11",
-   "below": "too sparse to lead",
+   "sweet": "3, 5, 6 or 7",
+   "range": "3 to 13",
+   "below": "2 hits, like 4 and 8, sit evenly and nothing leans",
    "above": "a stream",
    "moves": "lower counts for bass, higher for hats",
    "basis": "once"
@@ -369,7 +369,7 @@
   }
  ],
  "notes": [
-  "In dance styles the kick stays on all four beats and snare, percussion and synths move. Shift the kick itself only in breaks.",
+  "In dance styles the kick stays on all four beats and snare, percussion and synths move. Shift the kick itself only in breaks. As long as kick and snare are solid, odd hits above them are heard as syncopation and not as mistakes. Move a snare off the steps of the kick and both speak.",
   "Try a sound that by plan belongs on the bar line a little earlier, for example a stab just before the first kick of bar 2. If you borrow an idea, copy its place in the bar too.",
   "If a bass turns out a step or two, or a whole beat or two, off after the drums are added, listen before you correct it. It may groove better.",
   "Two different one-shots that take turns do more than one repeated.",

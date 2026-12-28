@@ -229,7 +229,7 @@
    "below": "they seem like mistakes",
    "above": "they are part of the pattern",
    "moves": "give the chance to extras only, never to the notes that carry the groove",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Random against written bars",
@@ -343,7 +343,7 @@
   },
   {
    "name": "Unheard note in the last pass",
-   "change": "Play a lead figure four times. The last pass only climbs or only falls and holds one or two scale notes not heard so far: tension that the repeat resolves. Reverse or flip the whole phrase for the second half, then snap it to the grid again."
+   "change": "Play a lead figure four times. The last pass only climbs or only falls and holds one or two scale notes not heard so far: tension that the repeat resolves. Reverse or flip the whole phrase for the second half, then snap it to the grid again. Or turn round only the notes, or only the rhythm."
   },
   {
    "name": "Same rhythm, other start inside the bar",
@@ -403,7 +403,7 @@
   },
   {
    "name": "Two time scales",
-   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser that takes 8 bars, or a curve of 1 or 2 bars on the dirt. The hits differ along the way though the pattern is the same. For a held sound use three: jumps of tone on quarters or sixteenths, a slower movement that sets how deep they go, and a very slow one, about 4 bars, that changes the speed of the second."
+   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser that takes 8 bars, a curve of 1 or 2 bars on the dirt, or one random value a bar that stretches or shortens how each note rises and falls. The hits differ along the way though the pattern is the same. For a held sound use three: jumps of tone on quarters or sixteenths, a slower movement that sets how deep they go, and a very slow one, about 4 bars, that changes the speed of the second."
   },
   {
    "name": "Heard twice before it renews",
@@ -432,7 +432,8 @@
   "Unwanted variation in the lowest part is a fault: a sub that answers differently on every hit makes bars louder and softer without anyone having decided it. Keep chance for the higher parts, see kick-and-bass-over-a-track.",
   "A stiff hat: keep the rhythm, give every sixteenth a new small value for how loose or short it is, and a little random pan. A rare reversed hit turns a tick into a sweep.",
   "Longer and shorter notes on the same rhythm are a variation if the sound bears length: let a falling pitch end lower, or the long note fades into a thin whistle. See density-and-note-length.",
-  "Turn a few straight steps of a pitch pattern into slopes, some steep, some gentle, and leave the others fixed: same rhythm and notes, clearly another version."
+  "Turn a few straight steps of a pitch pattern into slopes, some steep, some gentle, and leave the others fixed: same rhythm and notes, clearly another version.",
+  "A drum loop that stands still: mix a moving frequency shift very low under it and let that layer dip at each kick and snare. It adds a liquid movement and the attacks stay whole."
  ],
  "related": [
   "two-versions-of-a-part",

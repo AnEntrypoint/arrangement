@@ -388,7 +388,7 @@
   },
   {
    "name": "Re-roll effect steps",
-   "change": "Random steps in an effect sequencer, new roll after new roll. Refine afterwards, not while you search. With notes likewise: renew the random pattern by hand or every bar or so, with its own amount of chance for each lane, until something good turns up. Then write it down as fixed notes and go on with that."
+   "change": "Random steps in an effect sequencer, new roll after new roll. Refine afterwards, not while you search. With notes likewise: renew the random pattern by hand or every bar or so, with its own amount of chance for each lane, until something good turns up. Then write it down as fixed notes and go on with that. A beat that the effects turned into a strange texture can become a groove again at another tempo."
   },
   {
    "name": "Leftovers library",
@@ -420,7 +420,7 @@
   },
   {
    "name": "Dull days for tidying",
-   "change": "Ideas can't be ordered. Use the time without them to sort and name samples and presets and to set up the controls you want each time. When the idea comes nothing stands in its way."
+   "change": "Ideas can't be ordered. Use the time without them to sort and name samples and presets and to set up the controls you want each time. When the idea comes nothing stands in its way. Look for steps you do often that take several clicks (print, reverse, change the grid, fill with sixteenths, random mutes) and give each one button."
   },
   {
    "name": "Morning hour",

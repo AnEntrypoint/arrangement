@@ -547,6 +547,10 @@
   {
    "name": "Growl as a rise",
    "change": "Cut the lows of a growling bass so that only the rough part is left, send it into a large reverb and slow its inner movement down until it is one long rise. Fast it is a stab, slow a riser. See risers."
+  },
+  {
+   "name": "Percussion loop out of plain noise",
+   "change": "Gate high-passed noise on every sixteenth and move the length of the hits. Split the row over two layers, on-beats and offbeats, and set the offbeats some milliseconds late by ear, from about 10, with the rest of the track running. Leave that swing alone. Drive both lengths with the same stepped curve of 8 beats, started at different points. Now and then let a very short echo ring as an accent, and let a third layer with a moving filter take over every second or third hit. Fade from the noise to a synth in key and the same groove becomes a part."
   }
  ],
  "notes": [

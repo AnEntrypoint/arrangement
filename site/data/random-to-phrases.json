@@ -316,11 +316,11 @@
  "variants": [
   {
    "name": "Search, then lock",
-   "change": "A generator that repeats a loop and rewrites each step with a set chance. Chance up to search, zero to lock, 5 to 10 percent (ours) for a loop that slowly evolves. Then try the loop shorter, longer or started later. Change pitch, rhythm and accents each on their own, so that a good rhythm can stay."
+   "change": "A generator that repeats a loop and rewrites each step with a set chance. Chance up to search, zero to lock, 5 to 10 percent (ours) for a loop that slowly evolves. Then try the loop shorter, longer or started later. Change pitch, rhythm and accents each on their own, so that a good rhythm can stay. If the locked loop is too neat, as in dark forest styles, add a little pure chance to its pitch and a separate chance of rests."
   },
   {
    "name": "Straight sixteenths, then dice",
-   "change": "Fill the bar with one note. Roll in turn: velocity, mutes, scale notes, octave jumps. Repeat until a phrase works, then edit. How many to mute stands on density-and-note-length."
+   "change": "Fill the bar with one note. Roll in turn: velocity, mutes, scale notes, octave jumps. Repeat until a phrase works, then edit. How many to mute stands on density-and-note-length. For acid roll pitch twice: each note stays on the root or goes 1 semitone up or 2 down, then some jump 12 or 24 up."
   },
   {
    "name": "Keep a sparse rhythm, rest to the root",
@@ -384,7 +384,7 @@
   },
   {
    "name": "Three shapes in pairs",
-   "change": "Draw three slow shapes. The first and second together give the pitch, the first and third decide if a note sounds, the second and third move the filter. Each pair shares a source, so the result keeps a sense of rhythm and centre that free chance lacks. Lock the pitch to the scale. New shapes give a new line, so record several."
+   "change": "Draw three slow shapes. The first and second together give the pitch, the first and third decide if a note sounds, the second and third move the filter. Each pair shares a source, so the result keeps a sense of rhythm and centre that free chance lacks. Lock the pitch to the scale. New shapes give a new line, so record several. The simplest form is two shapes of 2 bars side by side, one on tone and one on cutoff: one held note becomes a phrase."
   },
   {
    "name": "Generator with a memory",
@@ -416,22 +416,22 @@
   "Open the allowed notes over the track: first octaves, later the fifth and third. A new set moves the harmony, and one held key can shift the whole pattern.",
   "One random melody in several layers with other tone and length, its rhythm also driving noise hits, ties a part together.",
   "If a device renews each row on its own, let kick and snare stay and renew the groove rows least often. Bring in a chance layer by raising its chance from zero.",
-  "Percussion: trigger about 6 similar closed hats in random order (a fixed cycle of 4 can be heard as a pattern), or play random slices of a drum loop in sixteenths, lows cut near 250 Hz. For more order put one rhythm on one slice, mute some notes, move a few to other slices.",
+  "Percussion: trigger about 6 similar closed hats in random order (a fixed cycle of 4 can be heard as a pattern), or play random slices of a drum loop in sixteenths (eighths are calmer), lows cut near 250 Hz. For more order put one rhythm on one slice, mute some notes, move a few to other slices.",
   "Chance works better between two drums than between a drum and nothing.",
   "Loops read from random spots, without slicing, give offbeat grooves nobody would plan. A firm kick and snare must run under them.",
   "Gate a pad after its reverb: steps at 100 percent make the rhythm, others at 20 to 50 add hits. Use fixed steps where a fill or the drop must fall exactly.",
   "Repeaters: give musical lengths a high chance and very fast ones a low one. A little random repeat mixed in under a formless sound, not fully wet, gives it a pulse that seats it in the groove, and the free sound stays audible. A chance on each repeat of a chopped phrase puts the holes elsewhere at every pass.",
-  "As chance thins a line, raise its echo.",
+  "As chance thins a line, raise its echo. Then cut some lows, since the tails pile up there.",
   "Use the simple take as the main version, the complicated one for flourishes later. Two or three good loops, each printed once stepped and once gliding, are enough to alternate through a section, and one can serve as a looped effect.",
   "Acid and psychedelic lines need only a small repeating random loop. Pieces that live on chord changes need a plan, see chords-over-a-track.",
   "Random pitch gives drum fills in bass music and creeping lines in forest styles.",
-  "To plan with wild audio cut it to an exact bar, slice it at eighths and lay the slices out as notes. Then single hits can be muted, moved or looped. If it is already busy, add no more effects.",
+  "To plan with wild audio cut it to an exact bar, slice it at eighths and lay the slices out as notes. Then single hits can be muted, moved or looped. If it is already busy, add no more effects. A gap after every note, left before you print, makes the cuts clean.",
   "Start from a guide rhythm, then leave it: double hits, add some, reverse some. The departures make the row your own.",
-  "Record the whole session while you roll and play, cut afterwards. Glitched and resampled loops are raw material, not finished parts. If one longer moment is good as it stands, leave it whole between the chops. A drone with a moving filter and long echo gives a background from one note.",
+  "Record the whole session while you roll and play, cut afterwards. Resampled loops are raw material, not finished parts. A longer moment that is good stays whole between the chops. A drone with a moving filter and long echo gives a background from one note.",
   "For odd scraping percussion roll the steps once and keep the result fixed. For one free drum voice over the groove set the chance in percent by section.",
   "A random stepped figure tuned to the key can pass into an arpeggio within one part. A rare row of notes on tuned stabs, very wet, gives details behind the groove. For braked voice answers see one-shots-and-ear-candy.",
   "One line for several voices, the bass on every trigger, others late or rare, makes a whole texture, see ambient and interlocking-parts.",
-  "Decide for each clip: fixed values for what people should recognise, new ones at every pass for decoration. For the side from left to right a spread of about 100 percent is enough, 200 is a bit much.",
+  "Decide for each clip, or each step of a row: fixed values for what people should recognise, new ones at every pass for decoration. For the side from left to right a spread of about 100 percent is enough, 200 is a bit much.",
   "A small random amount nudges a pattern and makes a variation, the full amount replaces it. Roll notes, sounds, envelopes and order apart from each other.",
   "A new tone and start pitch on every note can stay in key if the ringing tail is tuned to the root. Let the start pitch jump only upward, and put it on one control, on for some bars and off for others.",
   "Two jobs, two ways. If you don't know what you want, one long note with a moving sequence is there to surprise you. If a bass already sets the rhythm, write the notes, since only then can you lay them against the bass.",

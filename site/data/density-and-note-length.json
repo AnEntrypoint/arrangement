@@ -162,7 +162,7 @@
   "Loop it with kick and bass, never alone.",
   "Mute about half of the notes. Begin with those that land on a kick or on another part. Mute, do not delete: the muted ones are your next variation.",
   "If you mute at random, listen for two or three passes, then bring all notes back before the next try. Otherwise the mutes add up until nothing is left.",
-  "Make two or three of the remaining notes longer, about 2 to 4 sixteenths, and leave the rest short. Decide the length against the kick first, for example a quarter or half a bar, then fit the filter or envelope movement to the same length.",
+  "Make two or three of the remaining notes longer, about 2 to 4 sixteenths, and leave the rest short. For a lead one long note, two short ones and room is a safe figure. Decide the length against the kick first, for example a quarter or half a bar, then fit the filter or envelope movement to the same length.",
   "Make at least one gap of 3 or 4 sixteenths, so an echo, for example one that swings left and right, can answer.",
   "For the next section change one thing by a clear step: about double or half the notes, or mostly short to mostly long. Put the step at a break or build, not in the middle of a section.",
   "Set the echo against the density: more feedback and mix as notes go away, less as they come back.",
@@ -334,11 +334,11 @@
  "variants": [
   {
    "name": "Length instead of level",
-   "change": "On constant sixteenths move only the decay, for hats and bass alike. Decays in the order open, closed, closed, open make a bass breathe while its level stays equal. Random velocity can switch notes between short pluck and full sixteenth. On a line of one root note let chance choose, at each sixteenth, between the closed and a slightly longer decay, with a moving filter. It needs no tune. Wins where the stream must not stop."
+   "change": "On constant sixteenths move only the decay, for hats and bass alike. Decays in the order open, closed, closed, open make a bass breathe while its level stays equal. Random velocity can switch notes between short pluck and full sixteenth. On a line of one root note let chance choose, at each sixteenth, between the closed and a slightly longer decay, with a moving filter. It needs no tune. Wins where the stream must not stop. If the offbeats lie a little late, set that once by ear and leave it. Move the lengths, not the swing."
   },
   {
    "name": "Draw gate lengths",
-   "change": "A one-bar row of 16 lengths, some long, some short, some half, on a held or smeared sound. Length carries the rhythm, not on and off. Begin with 16 or 32 equal ones and alter a few."
+   "change": "A one-bar row of 16 lengths, some long, some short, some half, on a held or smeared sound. Length carries the rhythm, not on and off. Begin with 16 or 32 equal ones and alter a few. Put the gate on early and let it loop while you still shape the tone: you hear at once whether the sound works in its place."
   },
   {
    "name": "Chance as thinning",
@@ -437,7 +437,7 @@
   "Off-grid rolls such as three hits in a space or five in two beats need a thin bass. See triplets-and-other-metres.",
   "After a stretch of very short hits set the sound to hold as long as the key is down, so that one line can mix clipped and held notes.",
   "For a synthetic voice one note bent slowly by a semitone at most may be enough. Shorten its notes by hand where the exact end of the voice matters, a gate gives less control.",
-  "A rich lead that moves by itself wants a simple figure. Keep the busy line for a pluck.",
+  "A rich lead that moves by itself wants a simple figure. Keep the busy line for a pluck. The more happens inside each note, the slower and thinner its pattern may be.",
   "Quickest way to more energy in a gated line: same notes, all gates twice as fast, sixteenths to thirty-seconds. Extra hits in the running pattern are the smaller step of the same kind, see tension-tools.",
   "Ghost notes between the main hits of a squelch: one or two at a time, shorter and softer. Judge them as rhythm first, and only then let their strength move filter or level.",
   "A lead that lives by its rhythm needs clear gaps. Echo and reverb fill them: lower what lies between the hits with an expander, which is softer than a gate."

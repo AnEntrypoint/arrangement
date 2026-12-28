@@ -227,7 +227,7 @@
   {
    "hear": "Your mix seems wrong everywhere",
    "cause": "a full average or a drop was compared with your bare groove",
-   "fix": "compare the same kind of section"
+   "fix": "compare the same kind of section. Then correct single tracks and not the sum: an automatic match of the whole mix is mostly far too strong"
   },
   {
    "hear": "Hours lost on copying a bass sound",

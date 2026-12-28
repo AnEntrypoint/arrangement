@@ -488,6 +488,10 @@
   {
    "name": "Walk through the room",
    "change": "One control moves a sound left and right, a second raises a very large reverb while the sound goes back and takes it out as it comes forward. Slow random movement on both lets a pad travel. Put the amount on a third control, from still to wide."
+  },
+  {
+   "name": "Wild echoes, clean line",
+   "change": "Treat only the echoes and never the dry sound: filter, dirt, frequency shift, a resonator tuned to the key, a second echo in another time and a reverb, one after the other on the wet path. The line keeps its clear tone while the tails smear and move. Wins on effect sounds and chopped voices with gaps after them. On a running lead print the wet part and lay it only at chosen places."
   }
  ],
  "notes": [

@@ -3,7 +3,7 @@
  "title": "Build backwards from the peak",
  "section": "form",
  "summary": "Write the fullest section first, put it where the peak belongs, and make everything before it from copies with parts taken out. The question changes from what comes next to what is missing here.",
- "choose": "The usual way for club tracks, and the cure when you are stuck in an intro: leave it, make bass, percussion and drop, then come back. Not needed for music that drifts without a peak, for a score that follows a scene, or when a tune already has its own form (first-sketch). If you have only one loop, make a second first, else the whole track is one idea with holes: loop-to-track gives the complete path.",
+ "choose": "The usual way for club tracks, and the cure when you are stuck in an intro: leave it, make bass, percussion and drop (the moment kick and bass return in full), then come back. Not needed for music that drifts without a peak, for a score that follows a scene, or when a tune already has its own form (first-sketch). If you have only one loop, make a second first, else the whole track is one idea with holes: loop-to-track gives the complete path.",
  "why": "Early sections can't become fuller than the peak, because they are the peak with things missing. Every part that enters belongs to the goal, so the listener meets the peak as something half known. Tracks begun at the intro often sound like a line of additions without aim.",
  "layouts": [
   {
@@ -16,7 +16,7 @@
      "name": "Printed pieces",
      "bars": 16,
      "energy": 2,
-     "does": "Made last. Atmosphere, one echoed note of the theme."
+     "does": "Made last, from pieces of the peak that were printed (recorded as audio). Atmosphere, one echoed note of the theme."
     },
     {
      "name": "Fourth copy",
@@ -28,7 +28,7 @@
      "name": "Third copy",
      "bars": 16,
      "energy": 5,
-     "does": "Kick, bass with plain beats, closed offbeat hat. Loops and clap out."
+     "does": "Kick, bass with plain beats, closed hat on the offbeat (halfway between two kicks). Loops and clap out."
     },
     {
      "name": "Second copy",
@@ -46,7 +46,7 @@
      "name": "Empty block, break",
      "bars": 8,
      "energy": 3,
-     "does": "Printed drums close through a low-pass. The arpeggio crosses the border and starts its long filter rise. Pad on its chords, two beats of drums thrown into an echo."
+     "does": "Printed drums close through a low-pass (a filter that takes away the highs). The arpeggio (chord played note by note) crosses the border and starts its long filter rise. Pad on its chords, two beats of drums thrown into an echo."
     },
     {
      "name": "Empty block, build",
@@ -192,7 +192,7 @@
      "name": "Intro",
      "bars": 32,
      "energy": 3,
-     "does": "Drop without growl synths, clap and second bass. Simple melody, filtered."
+     "does": "Drop without growl synths (rough, moving bass sounds), clap and second bass. Simple melody, filtered."
     },
     {
      "name": "Early part",
@@ -296,9 +296,9 @@
   }
  ],
  "steps": [
-  "Have ready: a loop of 8 bars with everything the peak needs: kick, bass, percussion, hats, a hook, a second lead or answer, pad, one effect. A rough version is enough, it can be bettered later.",
+  "Have ready: a loop of 8 bars with everything the peak needs: kick, bass, percussion, hats, a hook (the short idea people remember), a second lead or answer, pad, one effect. A rough version is enough, it can be bettered later.",
   "Make the peak as rich as it will ever get. Write the busiest form of the melody and the liveliest form of the bass here. Save the loop as a new version.",
-  "Move it all to the right so that it starts at bar 97 (2:42 at 142). Use bar 121 (3:23) if you want 32 bars more of groove, up to 4:00 for a slow road. Extend it to 32 bars.",
+  "Move it all to the right so that it starts at bar 97 (2:42 at 142) and extend it to 32 bars. Use bar 121 (3:23) if you want 24 bars more of groove, up to 4:00 for a slow road. In the 272 bar plan on track-form there are two peaks: put a version without the second idea at bar 129 and the full loop at bar 217, and work to the left from each.",
   "Leave 16 bars in front of it empty for break and build. Leave two blocks of 16 if you want calm and then a climb.",
   "Copy the loop to the left of the empty block. Take out the open hat and listen. If it still sounds nearly like the theme, take out the main tune and one or two synths as well. Atmosphere takes their place, or the tune stays as a hint behind a slowly opening filter. The step into the theme must be clear in both hats and melody.",
   "Copy this copy to the left again and take two more things out, and so on, 3 or 4 times: loops, clap, bass movement, bass, then lows of the kick. Mute and listen before you delete.",
@@ -333,7 +333,7 @@
    "below": "copies sound alike",
    "above": "jump, early part empty",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "Copies to the left",
@@ -431,7 +431,7 @@
  "variants": [
   {
    "name": "Second loop first",
-   "change": "Polish loop A, go further right and write loop B from nothing in the same key and tempo, join them by a break. Borrow a part when one lacks melody. Makes new material, while copying back spreads what exists. Do this one first when the loop is thin."
+   "change": "Polish loop A, go further right and write loop B from nothing in the same key and tempo, join them by a break. Borrow a part when one lacks melody. Makes new material, while copying back spreads what exists. Do this one first when the loop is thin. Start with 32 bars of A, 8 to 16 bars of break, 32 bars of B (our values)."
   },
   {
    "name": "Mark at 3 to 4 minutes",
@@ -443,7 +443,7 @@
   },
   {
    "name": "Backwards by melody only",
-   "change": "For long Goa stretches with few sounds: write the best and busiest line, copy and strip it three to five times, place the copies in reverse order. The line seems to grow by itself."
+   "change": "For long stretches of Goa (melodic early psytrance) with few sounds: write the best and busiest line, copy and strip it three to five times, place the copies in reverse order. The line seems to grow by itself."
   },
   {
    "name": "Print, then simplify",
@@ -459,11 +459,11 @@
   },
   {
    "name": "Lead-up out of the full groove",
-   "change": "Finish the full bass groove as part B, copy it to the place before and take groove out there. Each changed beat that is left is already a piece of the later line, so the lead-up points to it. Working forward you have to invent more each time."
+   "change": "Finish the full bass groove as part B, copy it to the place before and take groove out there. Each changed beat that is left is already a piece of the later line, so the lead-up points to it. Working forward you have to invent more each time. Take 16 bars for the lead-up and drop one changed beat more for every 4 bars further left (our values)."
   },
   {
    "name": "Stacking the main part from one note",
-   "change": "An order for filling the peak loop: a sequence or pad on one long held root as backbone and theme; kick at a rough level, then bass; key chosen by moving all notes together (key-and-root-over-a-track); kick and bass printed; a second sequence with gaps on the same held note; one hat and snare loop; more sequences tried one after another; pads last. Wins when no tune exists yet, because every synced sequence on that note fits the others."
+   "change": "An order for filling the peak loop: a sequence or pad on one long held root (the key note) as backbone and theme; kick at a rough level, then bass; key chosen by moving all notes together (key-and-root-over-a-track); kick and bass printed; a second sequence with gaps on the same held note; one hat and snare loop; more sequences tried one after another; pads last. Wins when no tune exists yet, because every synced sequence on that note fits the others."
   },
   {
    "name": "Build around a find",
@@ -475,19 +475,19 @@
   },
   {
    "name": "Peak loop for old jungle",
-   "change": "Held sub, sliced break, one retriggered chord stab, a grain layer and a copy of it with other samples, underwater pad played as chops, cuts of one long siren sweep, a ride loop for the highs, an acid line last. Then set a point where adding stops, or the form never gets made."
+   "change": "Held sub (very low bass), sliced break, one retriggered chord stab (short chord hit), a grain layer (made of tiny slices of a sound) and a copy of it with other samples, underwater pad played as chops, cuts of one long siren sweep, a ride loop for the highs, an acid line (squelching synth) last. Then set a point where adding stops, for example eight parts (our value), or the form never gets made."
   }
  ],
  "notes": [
-  "More for the empty block: throw two beats of the printed drums into a dotted quarter echo (one repeat every 3 eighths) at two different spots, and use a clap with a very large reverb as a splash.",
+  "More for the empty block: throw two beats of the printed drums into a dotted quarter echo (one repeat every 3 eighths) at two different spots, and use a clap with a very large reverb as a splash (a short burst of noise).",
   "Copying the loop forward and adding to it is the habit to avoid. The start is then as full as the loop and the rest has nowhere to go.",
   "For a 1990s sound take a few synths and work only with patterns and automation, no audio cutting.",
-  "Mute the stabs (short chords) on the beat where two leads answer each other.",
+  "Mute the stabs on the beat where two leads answer each other.",
   "An effect, a fill or a gap can only be fitted to a drop that exists. The same goes for a break: write the melody it leads to, then the break can borrow its key, notes and sounds. That is why bass and percussion come first even if they don't sound in the intro.",
   "Repeat one early pattern near the end, it closes the circle.",
   "If you fill an intro and feel that the drop lacks a lead, stop. Copy the parts you have to an empty place further right, in the shape of a main part, and write the lead there. A hint of it can be written only when it exists.",
   "Starting at the peak is a habit and no law. Some begin with the intro or with the breaks and get there too.",
-  "Around a played instrument the order can be: drone, bass, hand drums, one low string hit every few bars, rhythmic takes, one synthetic sound, a riser from the instrument, and only then the real melody cut out of the takes."
+  "Around a played instrument the order can be: drone (one held low note), bass, hand drums, one low string hit every few bars, rhythmic takes, one synthetic sound, a riser (rising sound) from the instrument, and only then the real melody cut out of the takes."
  ],
  "related": [
   "loop-to-track",

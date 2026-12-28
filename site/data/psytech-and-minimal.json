@@ -40,7 +40,7 @@
      "name": "Break",
      "bars": 16,
      "energy": 3,
-     "does": "Bars 113 to 128. Kick out for 12 bars. Chord with long reverb, one voice. Rise in the last 4."
+     "does": "Bars 113 to 128. Kick out for 12 bars. Chord with long reverb, a few far bleeps, one voice. Rise with a filtered kick in the last 4."
     },
     {
      "name": "Both, open",
@@ -123,7 +123,7 @@
       3,
       1,
       3,
-      2,
+      1,
       3,
       2
      ]
@@ -154,8 +154,8 @@
       1,
       3,
       0,
-      1,
-      2,
+      3,
+      0,
       3,
       0
      ]
@@ -165,13 +165,13 @@
      "on": [
       0,
       0,
-      1,
+      0,
       0,
       2,
       0,
       0,
-      1,
-      1,
+      0,
+      0,
       1,
       0
      ]
@@ -182,7 +182,7 @@
    "name": "Sparse house on bass and a spoken line",
    "tempo": 120,
    "basis": "estimate",
-   "text": "Taught as a loop: kick and percussion, one bass pattern on the root and the semitone above, a filter that opens and closes once a bar, and a spoken clip of two short sentences on top. All four bands of the bass play the same notes. Form, bars and tempo are ours. South African and Brazilian house of this kind works this way.",
+   "text": "Taught as a loop: kick and percussion, one bass pattern on the root and the semitone above, a filter that opens and closes once a bar, and a spoken clip of two short sentences on top. The bass has four layers, sub, low mids, high mids and a short tick, which all play the same notes. Form, bars and tempo are ours. South African and Brazilian house of this kind works this way.",
    "sections": [
     {
      "name": "Drums",
@@ -261,7 +261,7 @@
       2,
       3,
       3,
-      1,
+      0,
       3,
       2,
       3,

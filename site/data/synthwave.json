@@ -22,7 +22,7 @@
      "name": "Pulse",
      "bars": 16,
      "energy": 4,
-     "does": "Bass in even eighths, kick, then the big snare from bar 9 of this block."
+     "does": "Bass in even eighths, kick, then the big snare from bar 17."
     },
     {
      "name": "Theme A",
@@ -147,7 +147,7 @@
       3,
       0,
       0,
-      1,
+      0,
       3,
       0
      ]
@@ -303,7 +303,7 @@
       3,
       3,
       2,
-      1,
+      0,
       3,
       0
      ]

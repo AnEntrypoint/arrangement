@@ -45,7 +45,7 @@
     {
      "name": "Landing",
      "bars": 4,
-     "energy": 9,
+     "energy": 10,
      "does": "Real kick and bass, dry. Only the reverb tail of the riser, gone within 1 bar."
     }
    ],
@@ -224,7 +224,7 @@
    "below": "large joins feel like small ones",
    "above": "a wall of hiss, nothing leads",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Total climb of a sped-up loop",
@@ -374,7 +374,7 @@
   },
   {
    "name": "Frozen tone into crushed noise",
-   "change": "Bring reverb in on a short sound, freeze it, move a band-pass on every sixteenth, then speed that filter movement up until it is a rough noise. Kick and bass enter on top."
+   "change": "Bring reverb in on a short sound, freeze it, move a band-pass (lets one narrow range through) on every sixteenth, then speed that filter movement up until it is a rough noise. Kick and bass enter on top."
   },
   {
    "name": "Echo that climbs",
@@ -394,7 +394,7 @@
   },
   {
    "name": "Growl or root note",
-   "change": "Take the bass growl or one low held root note, slow its filter to a single opening, cut the lows, add much reverb. A join in the same family of tone."
+   "change": "Take the bass growl or one low held root note (the key note), slow its filter to a single opening, cut the lows, add much reverb. A join in the same family of tone."
   },
   {
    "name": "Climb out of hearing",
@@ -414,7 +414,7 @@
   },
   {
    "name": "Wash turned round",
-   "change": "Print a wash of the track with its reverb, reverse it on a track of its own, and let its loud end meet the downbeat. See reverse-lead-ins."
+   "change": "Record a sound of the track with its long reverb to audio, reverse it on a track of its own, and let its loud end meet beat 1 of the new part. See reverse-lead-ins."
   },
   {
    "name": "Order out of chance",
@@ -426,11 +426,11 @@
   },
   {
    "name": "Voice that becomes the riser",
-   "change": "A held chant, first plain, then chopped on the beat, then broken up by filter and bit reduction until its overtones climb. Filter, crusher, pitch and gate on one control. Let the filter do most, the crusher only a little."
+   "change": "A held chant, first plain, then chopped on the beat, then broken up by filter and bit reduction (digital roughening, a crusher) until its overtones climb. Filter, crusher, pitch and gate (the chopping) on one control. Let the filter do most, the crusher only a little."
   },
   {
    "name": "Slow, then a point",
-   "change": "For a break that should run into one zap: climb slowly and shoot up into a point in the very last moment. Draw it, so that the end sits exactly."
+   "change": "For a break that should run into one zap (a laser-like burst): climb slowly and shoot up into a point in the very last moment. Draw it, so that the end sits exactly."
   }
  ],
  "notes": [

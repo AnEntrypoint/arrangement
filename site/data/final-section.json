@@ -3,14 +3,14 @@
  "title": "The final section",
  "section": "sections",
  "summary": "The last full part before the outro. It answers everything before it: the largest and plainest tune, or all known parts in new roles, over the groove the listener already trusts.",
- "choose": "For every track with more than one drop. In slow and ambient music let the last part be the clearest instead of the fullest. If the track still lacks a turn, put it earlier, see switch-up. Do not start a new groove or a new idea here.",
+ "choose": "For every track with more than one drop (return of kick and bass in full). In slow and ambient music let the last part be the clearest instead of the fullest. If the track still lacks a turn, put it earlier, see switch-up. Do not start a new groove or a new idea here.",
  "why": "People remember the peak and the end. Known material in a new role feels both safe and new. A peak counts only against what came just before it, so the way down first is half of the effect.",
  "layouts": [
   {
    "name": "Last 80 bars of a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: a dense stretch followed by something large and tuneful, a line that first runs down and then answers upward, a peak melody with much air, a last part made from known material. Bar counts are ours and match bars 193 to 272 on leads-over-a-track.",
+   "text": "Taught: a dense stretch followed by something large and tuneful, a line that first runs down and then answers upward, a peak melody with much air, a last part made from known material. Bar counts are ours and match bars 193 to 272 on track-form.",
    "sections": [
     {
      "name": "Main build",
@@ -100,7 +100,7 @@
    "name": "A, B, A, B, then both",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: the row A, B, A, B, C, where C is A plus B, with the same bass and percussion. Without a build C came too suddenly, so the step down and build are part of the plan. Bar counts are ours.",
+   "text": "A and B are the two main ideas. Taught: the row A, B, A, B, C, where C is A plus B, with the same bass and percussion. Without a build C came too suddenly, so the step down and build are part of the plan. Bar counts are ours.",
    "sections": [
     {
      "name": "A",
@@ -331,7 +331,7 @@
  "variants": [
   {
    "name": "Tune last",
-   "change": "Track goes round between chaos and melody. The largest melody is kept for the end. Wins in long, wild tracks."
+   "change": "Track goes round between chaos and melody. The largest melody is kept for the end. Wins in long, wild tracks. In the shared plan it stands at bars 217 to 256."
   },
   {
    "name": "A plus B",
@@ -343,7 +343,7 @@
   },
   {
    "name": "Rhythm-only end",
-   "change": "If the last peak has no tune, gate the pads (chop their level) so that all parts share the rhythm."
+   "change": "If the last peak has no tune, gate the pads (chop their level) so that all parts share the rhythm. Change the rhythm once, half way through the 40 bars (our value)."
   },
   {
    "name": "Bass groove saved for the end",

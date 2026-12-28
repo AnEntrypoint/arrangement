@@ -414,7 +414,7 @@
    "section": "sections",
    "page": "sections/switch-up.html",
    "data": "data/switch-up.json",
-   "summary": "A section in which the track turns: other notes, another groove, or a guest style, usually past the middle. It needs a way in, a way out, and something that stays.",
+   "summary": "A section in which the track turns: other notes, another groove, or a guest style, usually past the middle. It needs a way in, a way out, and something that stays. Where a track has two main ideas, the first is called A and the second B.",
    "layouts": 3,
    "terms": [
     "switch-up",

@@ -22,13 +22,13 @@
      "name": "Colour",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 49 to 64. Same groove. Two or three versions of single hits of the hook: echoed, reversed, an octave down."
+     "does": "Bars 49 to 64. Same groove. Two or three versions of single hits of the hook (the short idea people remember): echoed, reversed, an octave down."
     },
     {
      "name": "Clap in",
      "bars": 8,
      "energy": 6,
-     "does": "Bars 65 to 72. Clap on beats 2 and 4, rolling hats, the bass gets one more note per beat."
+     "does": "Bars 65 to 72. Clap on beats 2 and 4, rolling hats (four a beat), the bass gets one more note per beat."
     },
     {
      "name": "Rhythmic line",
@@ -58,7 +58,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 120. The first large rest, then the climb to the first drop."
+     "does": "Bars 97 to 120. The first large rest, then the climb to the first drop (kick and bass back in full)."
     }
    ],
    "parts": [
@@ -159,7 +159,7 @@
    "name": "Beat, short break, breakdown",
    "tempo": 140,
    "basis": "estimate",
-   "text": "Taught: a beat without percussion, stabs over it, a percussion group that opens by filter and crusher on one control, a short break made of glitch snippets, a melody that is changed and echoes out before the breakdown, and one single echoing note that leads back. All bar counts are ours.",
+   "text": "Taught: a beat without percussion, stabs over it, a percussion group that opens by filter and crusher (an effect that makes sound coarse) on one control, a short break made of glitch snippets (chopped, stuttering bits), a melody that is changed and echoes out before the breakdown, and one single echoing note that leads back. All bar counts are ours.",
    "sections": [
     {
      "name": "Bare beat",
@@ -183,7 +183,7 @@
      "name": "Short break",
      "bars": 1,
      "energy": 4,
-     "does": "Snippets of glitch loops: one swept up, one swept down. Splash on the next line."
+     "does": "Snippets of glitch loops: one swept up, one swept down. A splash (a short burst of noise or cymbal) on the next line."
     },
     {
      "name": "Melody",
@@ -295,8 +295,8 @@
  "steps": [
   "Have ready: the finished main part with kick, bass, all percussion and a hook, an intro that ends in a gap, and a mark at the first large break (bar 97, 2:42 at 142). Set the kick a little higher in peak than the bass, both together at about -12 dB, so that later full sections need no turning down.",
   "Test the ground. Mute everything but kick, bass and one hat for 8 bars. If it doesn't move you, repair it first.",
-  "Put clean kick and bass at bar 33 with no other new part. Take the simplest bass: offbeat notes, or two short notes on the last two sixteenths of each beat (a sixteenth is a quarter of a beat). Save the full roll for later, see bass-line-development.",
-  "Render a few dry hits of the hook, delay and reverb off. Place 1 every 8 bars, from bar 49 2 or 3 in 8 bars, each version a little different. Fade some in and out by filter.",
+  "Put clean kick and bass at bar 33 with no other new part. Take the simplest bass: one note on the offbeat (halfway between two kicks), or two short notes on the last two sixteenths of each beat (a sixteenth is a quarter of a beat). Save the full roll for later, see bass-line-development.",
+  "Print (record as audio) a few dry hits of the hook, delay and reverb off. Place 1 every 8 bars, from bar 49 2 or 3 in 8 bars, each version a little different. Fade some in and out by filter.",
   "Copy the whole percussion group of the main part over bars 65 to 96. Mute by ear before you delete. Open hat out first. Put a closed hat on the same offbeat, on its own channel, until the open one comes.",
   "Decide the pace: clap or snare on 2 and 4 for drive, a hat in that place for a lighter clock.",
   "Let parts enter 8 to 16 bars apart. Start one of them in the middle of a block, and fade one in by filter, so that not all entries fall on the block lines.",
@@ -407,7 +407,7 @@
   {
    "hear": "The hook is boring when it comes",
    "cause": "its phrase ran here",
-   "fix": "only single hits, rendered dry and treated"
+   "fix": "only single hits, printed dry and treated"
   },
   {
    "hear": "Building blocks: each 8 bars one more thing",
@@ -428,7 +428,7 @@
  "variants": [
   {
    "name": "Roll straight into percussion",
-   "change": "No break. Kick and bass run, a snare roll in sixteenths or thirty-seconds grows for 1 to 4 bars, percussion and synths enter together on the next line. Wins in Goa and in fast, short forms."
+   "change": "No break. Kick and bass run, a snare roll in sixteenths or thirty-seconds grows for 1 to 4 bars, percussion and synths enter together on the next line. Wins in Goa (melodic early psytrance) and in fast, short forms."
   },
   {
    "name": "Whole section from the hook",
@@ -436,11 +436,11 @@
   },
   {
    "name": "Same instruments, other rhythms",
-   "change": "Add no new sounds. Change what rhythm each one plays and how sections join. Let a group enter from inside: a few voices, more, all, then the break."
+   "change": "Add no new sounds. Change what rhythm each one plays and how sections join. Let a group enter from inside: a few voices, more, all, then the break. Bring one more in every 4 to 8 bars (our value)."
   },
   {
    "name": "Printed loop first",
-   "change": "Take a finished percussion loop, mute its kick and bass, and replace its clap and hats later. A quick way to a groove you can lay out."
+   "change": "Take a finished percussion loop, mute its kick and bass, and replace its clap and hats later. A quick way to a groove you can lay out. Let it enter at bar 65, replaced sounds by bar 81 (our values)."
   },
   {
    "name": "Tuneful loop as early part",
@@ -456,7 +456,7 @@
   }
  ],
  "notes": [
-  "The delay is partly for the DJ. Since DJs can loop, 16 raw bars are often enough, but the slow start has become part of how dance music sounds.",
+  "Holding things back is partly for the DJ, who blends one track into another here. Since DJs can loop, 16 raw bars are often enough, but the slow start has become part of how dance music sounds.",
   "Place an extra single hit off the beat and where nothing else speaks, for example right after a run of stabs.",
   "Try combinations as clips against each other before you draw the timeline. An hour of this can save many small edits.",
   "The open hat sits halfway between two kicks, on every counted and, and carries most of the drive. Swapping the closed hat for it is heard as more weight and not as a new rhythm. That is why it works as a step up without a new idea.",
@@ -464,7 +464,7 @@
   "Keep the main drums plain: clean kick, clap on 2 and 4, hat on the offbeat. The groove comes from small extra hits that push the main ones now and then. Alone they are obvious, in the mix hardly noticed. One that draws attention is too loud.",
   "A phrase written before there was a beat may feel off once the drums run. Slide it along the grid until it sits, and check that the main hits of a chopped break still fall on 1 and 3, before you stack more on top.",
   "Judge the groove by feel, not by the scale chart. In garage styles a bass note outside the scale or a slightly mistuned lead works because it grooves. Elsewhere take it as an exception, see garage-and-house.",
-  "A loop that hits but does not roll often lacks a plain bass: a low sixteenth line meant as arpeggio takes its place. Short kick with a clear attack on every beat, plain bass, the arpeggio longer and more tuneful, looser hats. In that order."
+  "A loop that hits but does not roll often lacks a plain bass: a low sixteenth line meant as arpeggio (chord played note by note) takes its place. Short kick with a clear attack on every beat, plain bass, the arpeggio longer and more tuneful, looser hats. In that order."
  ],
  "related": [
   "kick-and-bass-over-a-track",

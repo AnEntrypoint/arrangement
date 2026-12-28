@@ -64,7 +64,7 @@
      "name": "Outro",
      "bars": 16,
      "energy": 4,
-     "does": "Melody and bass leave, drums and echo stay."
+     "does": "Melody and bass leave, drums, echo and a few notes of the arpeggio stay."
     }
    ],
    "parts": [
@@ -79,7 +79,7 @@
       3,
       0,
       3,
-      1
+      2
      ]
     },
     {
@@ -119,7 +119,7 @@
       1,
       2,
       1,
-      2,
+      0,
       3,
       1
      ]
@@ -223,7 +223,7 @@
       3,
       3,
       3,
-      0,
+      1,
       1,
       3,
       3,
@@ -353,7 +353,7 @@
       2,
       2,
       2,
-      2,
+      3,
       1
      ]
     },
@@ -655,7 +655,7 @@
   "Listen for the empty steps of the drum loop and put a stab there, 1 or 2 a bar. Repeat it with one note moved up. Cut its lows.",
   "Copy the loop over the whole length and mute backwards: intro without drums and bass, main part full, break without drums, main part full again.",
   "In each main part let 16 bars be drums and bass with one stab. Bring in the second bass, break or voice at bar 17. Change something small every 8 bars, something large every 32.",
-  "Print pads, stabs and atmospheres as audio and lay them last, across the joins."
+  "Print (render to audio) pads, stabs and atmospheres as audio and lay them last, across the joins."
  ],
  "settings": [
   {
@@ -664,17 +664,17 @@
    "range": "115 to 140",
    "below": "hip-hop feel",
    "above": "the hits of the break run into each other",
-   "moves": "",
+   "moves": "harder kinds go up to about 135",
    "basis": "once"
   },
   {
    "name": "Tempo, jungle and drum and bass",
-   "sweet": "160 to 175",
+   "sweet": "jungle 160 to 170, drum and bass 170 to 176",
    "range": "155 to 180",
    "below": "heavy breakbeat",
    "above": "slices lose their body",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "Whole length",

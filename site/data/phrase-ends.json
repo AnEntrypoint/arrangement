@@ -10,7 +10,7 @@
    "name": "Plain groove with a tense ending, solved two ways",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: groove on the root only, a pad with a rubbing note enters just before the bar line, solved on beat 1 to drive on, or solved a little early when the next part is calmer. Bar counts are ours. Notes for C: tense is C with G sharp, solved is C with G.",
+   "text": "Taught: groove on the root (the key note) only, a pad with a rubbing note enters just before the bar line, solved on beat 1 to drive on, or solved a little early when the next part is calmer. Bar counts are ours. Notes for C: tense is C with G sharp, solved is C with G.",
    "sections": [
     {
      "name": "Plain",
@@ -200,7 +200,7 @@
    "name": "Move of the last bass notes",
    "sweet": "one note 1 semitone up, the next 2 down",
    "range": "1 to 2 semitones, or a whole octave",
-   "below": "none",
+   "below": "the ending is hardly noticed",
    "above": "sounds out of key",
    "moves": "",
    "basis": "once"
@@ -233,7 +233,7 @@
    "basis": "estimate"
   },
   {
-   "name": "Swell that beats faster",
+   "name": "Swell that beats faster (a frequency shifter mixed with the dry sound)",
    "sweet": "over 4 bars, shift from 0 to at most 20 Hz",
    "range": "1 to 8 bars",
    "below": "a wobble",
@@ -247,14 +247,14 @@
    "range": "half a beat to 1 bar",
    "below": "heard as a click",
    "above": "floor stops",
-   "moves": "longer before a drop, see gap-before-the-drop",
+   "moves": "longer before a drop (where full kick and bass land), see gap-before-the-drop",
    "basis": "once"
   },
   {
-   "name": "Sub notes in the last bar",
+   "name": "Sub notes (lowest bass layer) in the last bar",
    "sweet": "0 to 2",
    "range": "0 to all",
-   "below": "none",
+   "below": "a clear hole before beat 1, often just right",
    "above": "beat 1 has no extra weight",
    "moves": "",
    "basis": "once"
@@ -289,7 +289,7 @@
   {
    "hear": "Section closes but tension stays high",
    "cause": "the busiest part still plays at the end",
-   "fix": "leave it out in the last bars, also if you like it. Ask at each end whether a lift or a rest follows, and thin out before a rest"
+   "fix": "leave it out in the last 2 to 4 bars, also if you like it. Ask at each end whether a lift or a rest follows, and thin out before a rest"
   },
   {
    "hear": "The stop does not work",
@@ -313,7 +313,7 @@
   },
   {
    "name": "Filter flare",
-   "change": "Low-pass opens more in the last beats while a high-pass rises, so a squelch closes the phrase. Or take over the filter by hand there from a drawn pattern."
+   "change": "Low-pass opens more in the last beats while a high-pass rises, so a squelch (a short whistling sweep) closes the phrase. Or take over the filter by hand there from a drawn pattern."
   },
   {
    "name": "Spreading detune",
@@ -333,7 +333,7 @@
   },
   {
    "name": "Holes fill up",
-   "change": "Toward the end of a section fade in extra stabs in the gaps of a gate pattern (a chopped held sound), and change to another pattern at once at the break."
+   "change": "Toward the end of a section fade in extra stabs (very short chords) in the gaps of a gate pattern (a chopped held sound), and change to another pattern at once at the break."
   },
   {
    "name": "Breath",

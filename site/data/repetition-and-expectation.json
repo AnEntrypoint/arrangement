@@ -10,7 +10,7 @@
    "name": "Two false arrivals before the drop",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: build 4 bars and 4 more, hold on a little past the bar where the drop is due, let it seem due again, hold on once more, then drop. How long each delay is was not said. 2 bars each is ours and brings the drop back on a 4-bar line.",
+   "text": "Taught: build 4 bars and 4 more, hold on a little past the bar where the drop is due, let it seem due again, hold on once more, then drop. The length of each delay is not taught. 2 bars each is ours and brings the drop back on a 4-bar line.",
    "sections": [
     {
      "name": "First four",
@@ -86,7 +86,7 @@
      "name": "Block 1",
      "bars": 8,
      "energy": 6,
-     "does": "Sign in bar 8: rain stick, accent in the drone and a short sweep."
+     "does": "Sign in bar 8: rain stick, accent in the drone (held low note) and a short sweep."
     },
     {
      "name": "Block 2",
@@ -209,7 +209,7 @@
   }
  ],
  "steps": [
-  "Have ready: one short idea (1 or 2 bars) that you like after hearing it 20 times. If it came from a random source, print it first and keep the best 1 to 4 bars.",
+  "Have ready: one short idea (1 or 2 bars) that you like after hearing it 20 times. If it came from a random source, print it (record it as audio) first and keep the best 1 to 4 bars.",
   "Repeat it four times. Leave three passes alone and change only the last beats of the fourth: a shifted accent, one other note, a rest, or a small group of its own notes played twice.",
   "Give the ear one thing that never moves while others do: a decay pattern that repeats every bar, a bend always on the same step, a hit at every eighth bar.",
   "Choose the signs that mark a section end and put them in the same place three times. Now the listener knows them.",
@@ -276,11 +276,11 @@
   },
   {
    "name": "Delays past the due drop",
-   "sweet": "2 delays of 2 bars",
+   "sweet": "1 delay of 2 bars, 2 at the main drop",
    "range": "1 to 3, each 2 beats to 4 bars",
    "below": "build just seems long",
    "above": "audience gives up",
-   "moves": "once per track",
+   "moves": "once per track, see false-drops",
    "basis": "estimate"
   },
   {
@@ -357,7 +357,7 @@
  "variants": [
   {
    "name": "Late change of the chords",
-   "change": "After three rounds of a progression the ear waits for the return to the root chord. Change the last chords of the fourth round there. Pushes into the next part without any effect sound. It works because the row was heard so often, so keep it for section ends, best in a part already taken down from the main energy."
+   "change": "After three rounds of a progression the ear waits for the return to the root chord (the home chord of the key). Change the last chords of the fourth round there. Pushes into the next part without any effect sound. It works because the row was heard so often, so keep it for section ends, best in a part already taken down from the main energy."
   },
   {
    "name": "Tension by a single note",
@@ -373,7 +373,7 @@
   },
   {
    "name": "Half loop, half new",
-   "change": "A sequence that keeps its pattern but swaps a share of its notes holds longer than a fixed one. Raise the amount of change until something grooves, lock it at zero, then raise it only a little. Good for backgrounds. Print the best stretches so that the arrangement stays fixed."
+   "change": "A sequence that keeps its pattern but swaps a share of its notes holds longer than a fixed one. Raise the amount of change until something grooves, lock it at zero, then raise it only a little, to one or two notes in 16 (our value). Good for backgrounds. Print the best stretches so that the arrangement stays fixed."
   },
   {
    "name": "Leave it alone",
@@ -381,11 +381,11 @@
   },
   {
    "name": "Shown, taken, returned",
-   "change": "Play the full figure before the drop, drop into a plain one, build back to the full one. If listeners ask for more notes after the drop, it works. Never shown, the plain drop is only plain. Never returned, the wish stays open. Layout on taking-away."
+   "change": "Play the full figure before the drop, drop into a plain one, build back to the full one. If listeners ask for more notes after the drop, it works. Never shown, the plain drop is only plain. Never returned, the wish stays open. Layout on taking-away. The plain part there lasts 16 bars."
   },
   {
    "name": "Off and back",
-   "change": "Double the loop, move the snare off its place for part of it and let it snap back into the straight beat. The pair is what works: always off, and the reference is lost. Good for snares and other sounds, seldom for the kick in dance music."
+   "change": "Double the loop, move the snare off its place for part of it, for example the last bar of 4 (our value), and let it snap back into the straight beat. The pair is what works: always off, and the reference is lost. Good for snares and other sounds, seldom for the kick in dance music."
   },
   {
    "name": "Three alike, then an answer",
@@ -405,7 +405,7 @@
   },
   {
    "name": "Long, short, long, short",
-   "change": "A stab with a huge reverb rings out once, the next one is cut off sharply. After the first the ear expects the length again and gets less. Two states in turn keep a repeated stab interesting. Works with any trait that can be guessed: length, pitch, filter."
+   "change": "A stab (short chord hit) with a huge reverb rings out once, the next one is cut off sharply. After the first the ear expects the length again and gets less. Two states in turn keep a repeated stab interesting. Works with any trait that can be guessed: length, pitch, filter."
   },
   {
    "name": "Rare state as the event",

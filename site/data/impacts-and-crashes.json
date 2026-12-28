@@ -124,7 +124,7 @@
      "name": "Atmosphere",
      "bars": 4,
      "energy": 2,
-     "does": "Drone or field sounds, first small events."
+     "does": "Drone (a held low sound) or field sounds, first small events."
     }
    ],
    "parts": [
@@ -161,7 +161,7 @@
  "steps": [
   "Have ready: the kick of the track, the note of the bass, and a list of section starts.",
   "Mark the places that change most: the first bar, the start of each long break, one or two arrivals. Leave the others without a hit.",
-  "Make the hit: render one kick with its processing, shorten its tail, take the click off with a low-pass (removes highs), and send it almost fully wet into a very large room or hall.",
+  "Make the hit: render one kick with its processing, shorten its tail, take the click off with a low-pass (removes highs), and send it almost fully wet (nearly only reverb is heard) into a very large room or hall.",
   "Remove what the reverb adds in the low mids, so that a low thump and air stay. Tune the hit to the bass note.",
   "Render it with 2 bars or more of tail, so that there is audio to cut.",
   "Place it on beat 1. A nearly fully wet hit blooms late, so move it earlier until the swell is felt on the line.",
@@ -174,7 +174,7 @@
    "name": "Cymbal crashes in the whole track",
    "sweet": "4, plus 1 at the start",
    "range": "0 to 12",
-   "below": "fine, use softer marks",
+   "below": "changes are marked softly or not at all, which suits hypnotic styles",
    "above": "people count the form and hear the loop",
    "moves": "every section start is also done, with a quiet thin crash",
    "basis": "once"
@@ -301,7 +301,7 @@
   {
    "hear": "Emptiness after a phrase that builds up, though the parts are right",
    "cause": "nothing falls on the beat 1 it points to",
-   "fix": "one short sound there: a hit, a splash, a squelch or one hit of the new synth. Check every rising phrase end"
+   "fix": "one short sound there: a hit, a splash, a squelch (short whistling filter sweep) or one hit of the new synth. Check every rising phrase end"
   },
   {
    "hear": "Hit is too grand for the place",

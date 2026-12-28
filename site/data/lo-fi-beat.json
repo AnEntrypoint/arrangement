@@ -158,7 +158,7 @@
      "name": "Verse one",
      "bars": 16,
      "energy": 5,
-     "does": "Drums, bass, pad. The stab stays out so that the voice has room. Drums drop for the last 2 beats of bars 8 and 16."
+     "does": "Drums, bass, pad. The stab stays out so that the voice has room. Drums stop for the last 2 beats of bars 12 and 20."
     },
     {
      "name": "Hook",
@@ -170,7 +170,7 @@
      "name": "Verse two",
      "bars": 16,
      "energy": 6,
-     "does": "As before, stab once every 4 bars, bass muted for bars 9 and 10."
+     "does": "As before, stab once every 4 bars, bass muted for bars 37 and 38."
     },
     {
      "name": "Hook",

@@ -16,7 +16,7 @@
      "name": "Build",
      "bars": 6,
      "energy": 6,
-     "does": "Bars 113 to 118. A chopped piece of the lead repeats under an opening filter."
+     "does": "Bars 113 to 118. A chopped piece of the lead repeats under an opening filter, with a roll and risers (climbing sounds)."
     },
     {
      "name": "Bass out",
@@ -122,7 +122,7 @@
    "name": "Gallop first, full roll at the main drop",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: a bass with holes (long and short, like a gallop) for about the first 2 minutes, then break and build, then the bass that fills every sixteenth. The change of bass is the drop. Bars and tempo are ours.",
+   "text": "Taught: a bass with holes (long and short, like a gallop) for about the first 2 minutes, then break and build, then the bass that fills every sixteenth (four a beat). The change of bass is the drop. Bars and tempo are ours.",
    "sections": [
     {
      "name": "Intro",
@@ -134,7 +134,7 @@
      "name": "Gallop groove",
      "bars": 56,
      "energy": 6,
-     "does": "To 2:02. Offbeat or galloping bass, few leads."
+     "does": "To 2:02. Offbeat bass (one note halfway between two kicks) or galloping bass, few leads."
     },
     {
      "name": "Break",
@@ -212,7 +212,7 @@
    "name": "One body splits into parts",
    "tempo": 100,
    "basis": "estimate",
-   "text": "Taught: before the drop bass, pads and texture are printed as one gated loop, one sound to the ear. At the drop bass, pads and melody come apart and the drums change. Bars and tempo are ours. For slower, sound-led music.",
+   "text": "Taught: before the drop bass, pads and texture are printed (recorded as audio) as one gated loop, its level chopped in one rhythm, one sound to the ear. At the drop bass, pads and melody come apart and the drums change. Bars and tempo are ours. For slower, sound-led music.",
    "sections": [
     {
      "name": "One loop",
@@ -307,8 +307,8 @@
    "range": "2 beats to 32 bars",
    "below": "the lead takes the impact",
    "above": "the floor waits for the point",
-   "moves": "shorter in songs, longer in hypnotic styles",
-   "basis": "several"
+   "moves": "shorter in songs, longer in hypnotic styles. 8 in the shared plan",
+   "basis": "once"
   },
   {
    "name": "Entry of the main lead",
@@ -317,7 +317,7 @@
    "below": "kick and bass are no longer the centre",
    "above": "the drop feels unfinished",
    "moves": "late at major drops, early when the track should push on. 8 in the shared plan",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Other sounds on beat 1",
@@ -366,11 +366,11 @@
   },
   {
    "name": "Reversed bass note into beat 1",
-   "sweet": "1 beat, up to 2",
+   "sweet": "1 beat (0.4 s at 142)",
    "range": "2 sixteenths to 1 bar",
    "below": "a click",
    "above": "a second riser",
-   "moves": "",
+   "moves": "up to 2 beats when nothing else leads in (our value)",
    "basis": "once"
   },
   {
@@ -397,7 +397,7 @@
   },
   {
    "hear": "The first kick is weak",
-   "cause": "a reversed kick or a close row of kicks used up the ear and the limiter. Kicks close together sound louder at the same peak, so normal kicks after them seem a fall",
+   "cause": "a reversed kick or a close row of kicks used up the ear and the limiter (it holds down the peaks). Kicks close together sound louder at the same peak, so normal kicks after them seem a fall",
    "fix": "leave the place empty, or use a reversed, lengthened bass note, see reverse-lead-ins"
   },
   {
@@ -408,7 +408,7 @@
   {
    "hear": "A cloud lies over the bass",
    "cause": "long tail over a busy part",
-   "fix": "print the tail, lower it, cut lows and low mids, duck it to the kick"
+   "fix": "print the tail, lower it, cut lows and low mids, let its level dip at each kick"
   },
   {
    "hear": "Attention goes to the wrong sound",
@@ -450,11 +450,11 @@
   },
   {
    "name": "One lead, many shapes",
-   "change": "Print the lead and lay out copies: plain, filtered to rise, ending in an echo, sliced into a roll. Each phrase has its own beginning or end, and one lead carries the whole drop."
+   "change": "Print the lead and lay out copies: plain, filtered to rise, ending in an echo, sliced into a roll. Each phrase has its own beginning or end, and one lead carries the whole drop. Change the shape every 4 bars (our value)."
   },
   {
    "name": "The spoken phrase as hook",
-   "change": "The full sentence in the break, at the drop the same voice stretched and cut by hand on its consonants. A regular gate misses them and with them the rhythm. Single words sorted anew on the grid work too."
+   "change": "The hook is the short idea people remember, here a sentence. In full in the break, at the drop the same voice stretched and cut by hand on its consonants. A regular gate misses them and with them the rhythm. Single words sorted anew on the grid work too. Say it in full for 4 to 8 bars, then use bits of half a beat to 2 beats (our values)."
   },
   {
    "name": "Many basses, one at a time",
@@ -470,7 +470,7 @@
   },
   {
    "name": "Shorter loop at each drop",
-   "change": "Each later drop loops a smaller piece of the main bass tune. The pace jumps at the moment it enters, and no new part is needed."
+   "change": "Each later drop loops a smaller piece of the main bass tune. The pace jumps at the moment it enters, and no new part is needed. For example 2 beats, then 1."
   }
  ],
  "notes": [

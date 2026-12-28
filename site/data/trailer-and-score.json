@@ -22,13 +22,13 @@
      "name": "Scene",
      "bars": 8,
      "energy": 4,
-     "does": "A thinner version of the main loop: atmospheres, far sounds. In the second half a pulsing lead enters, a reversed splash leads out."
+     "does": "A thinner version of the main loop: atmospheres, far sounds. In the second half a pulsing lead enters, a reversed splash (a cymbal-like wash) leads out."
     },
     {
      "name": "Intense",
      "bars": 8,
      "energy": 10,
-     "does": "Splash and sub hit on beat 1, all drums, accents together, one long power chord on the first beat, strings climbing one step a bar."
+     "does": "Splash and sub hit (one very low boom) on beat 1, all drums, accents together, one long power chord (root and fifth only) on the first beat, strings climbing one step a bar."
     },
     {
      "name": "Wind-down",
@@ -68,7 +68,7 @@
      "name": "Large drums",
      "on": [
       0,
-      1,
+      0,
       3,
       1,
       0
@@ -348,7 +348,7 @@
    "name": "Time asked, as an example",
    "sweet": "1:15 to 1:30",
    "range": "0:15 to 2:30 for a trailer",
-   "below": "a logo sting",
+   "below": "a short logo sound",
    "above": "needs a second stop and climb",
    "moves": "fixed by the brief",
    "basis": "once"

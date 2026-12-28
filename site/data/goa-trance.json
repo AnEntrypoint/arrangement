@@ -40,7 +40,7 @@
      "name": "Stage 3",
      "bars": 40,
      "energy": 6,
-     "does": "Bars 105 to 144. Bass back. Two more notes, a wider climb, clap. An acid line enters low in level at bar 129."
+     "does": "Bars 105 to 144. Bass back. Two more notes, a wider climb, clap. An acid line (a squelching, resonant synth) enters low in level at bar 129."
     },
     {
      "name": "Bass out",
@@ -58,7 +58,7 @@
      "name": "Long dip",
      "bars": 16,
      "energy": 4,
-     "does": "Bars 193 to 208. Bass and percussion out, kick on. Choir pad again, line high-passed and thin."
+     "does": "Bars 193 to 208. Bass and percussion out, kick on. Choir pad again, line high-passed (its lows taken out) and thin."
     },
     {
      "name": "Full melody",
@@ -170,7 +170,7 @@
       0,
       0,
       0,
-      1,
+      0,
       0,
       3,
       0
@@ -246,7 +246,7 @@
      "name": "Rise",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 177 to 192. Kick with cut lows, the melody's filter opens over all 16 bars."
+     "does": "Bars 177 to 192. Kick with cut lows, the filter of the melody opens over all 16 bars, the second voice stays far back."
     },
     {
      "name": "Third lift",
@@ -296,8 +296,8 @@
      "on": [
       0,
       3,
+      3,
       0,
-      2,
       3,
       3,
       0,
@@ -314,7 +314,7 @@
       0,
       0,
       2,
-      1,
+      0,
       3,
       3,
       0,
@@ -350,10 +350,10 @@
       0,
       0,
       0,
-      1,
-      1,
       2,
-      0,
+      1,
+      1,
+      3,
       2,
       3,
       0
@@ -383,7 +383,7 @@
   "Have ready, at 138 to 146 in a minor key: kick, a bass that plays the root in straight sixteenths and rings on, hats, and 3 or 4 melodic synths. No more. Mute all single effect hits.",
   "Write the full melody first, 2 to 4 bars of sixteenths. A sound pattern: root twice, a higher pair, root pair, the next higher pair, up to the octave, then a short run down at the end. Climb by scale steps, not straight to the octave: in C minor for example G, G sharp, A sharp and only then C, once, as the top. Each step makes the ear wait for it.",
   "Make 4 copies, each with fewer notes than the last. The thinnest holds only root pairs. Number them.",
-  "Lay the copies along the timeline in reverse, thinnest first, 32 to 40 bars each, the full one from about 5 minutes.",
+  "Lay the copies along the timeline in reverse, thinnest first, 32 to 40 bars each, the full one somewhere between minute 5 and 6.",
   "Between the stages take the bass out for 8 bars, once for 16. Leave the kick on. Build the bass and percussion in again.",
   "Join stages with one bar: bass out, extra kicks in eighths, then sixteenths, percussion running on. Or a snare roll that gets louder over kick and bass.",
   "Move each line slowly: filter over 16 to 32 bars, echo amount, decay of the notes. Change the treatment, not the sound.",
@@ -539,7 +539,7 @@
   },
   {
    "name": "Fixed notes, moving colour",
-   "change": "A line such as root, fifth, root, third, root, fifth, second. Notes stay, the filter jumps by chance: chaotic but in tune. Print a version that fades in through a filter, one in echo, and a roll of 16 uneven repeats as a way in."
+   "change": "A line such as root, fifth, root, third, root, fifth, second. Notes stay, the filter jumps by chance: chaotic but in tune. Print (render to audio) a version that fades in through a filter, one in echo, and a roll of 16 uneven repeats as a way in."
   },
   {
    "name": "Played by hand",

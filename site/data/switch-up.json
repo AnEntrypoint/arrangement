@@ -2,7 +2,7 @@
  "slug": "switch-up",
  "title": "Switch-up and B section",
  "section": "sections",
- "summary": "A section in which the track turns: other notes, another groove, or a guest style, usually past the middle. It needs a way in, a way out, and something that stays.",
+ "summary": "A section in which the track turns: other notes, another groove, or a guest style, usually past the middle. It needs a way in, a way out, and something that stays. Where a track has two main ideas, the first is called A and the second B.",
  "choose": "Take it when both halves share one mood and a listener could guess the rest after three minutes. Leave it out in short tracks, in very hypnotic ones, and in the last push, where there is no time to return (see final-section). If only a part should grow, two-versions-of-a-part is enough. For triplets see triplets-and-other-metres.",
  "why": "After several minutes even good material is used up. A turn clears the ear, and the main part sounds new when it comes back. What stays the same tells the listener that it is still one track.",
  "layouts": [
@@ -10,7 +10,7 @@
    "name": "Where the turn goes in a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: main material, a stretch in the middle that moves into something else, back to the main material, winding down. A new sequence takes the place of the melody instead of lying on top. Bar counts are ours, on the same 272 bars as leads-over-a-track: the turn takes the last 16 bars of its main part.",
+   "text": "Taught: main material, a stretch in the middle that moves into something else, back to the main material, winding down. A new sequence takes the place of the melody instead of lying on top. Bar counts are ours, on the same 272 bars as track-form: the turn takes the last 16 bars of its main part.",
    "sections": [
     {
      "name": "Intro and kick",
@@ -140,7 +140,7 @@
    "name": "Guest style as an episode",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught, in this order: a roll made from the first cut of the coming drop, the drop in the other style, a deep bend that turns the bass into clicks, drums on those clicks, percussion back into the straight groove. Bar counts are ours. The guest part can be felt at half speed at the same tempo.",
+   "text": "Taught, in this order: a roll made from the first cut of the coming drop (the moment the full groove lands), the drop in the other style, a deep bend that turns the bass into clicks, drums on those clicks, percussion back into the straight groove. Bar counts are ours. The guest part can be felt at half speed at the same tempo.",
    "sections": [
     {
      "name": "Straight groove",
@@ -250,7 +250,7 @@
    "name": "New bass groove without a break",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: keep the offbeat notes, add the missing sixteenths (four per beat) from very soft to full, and point to the change with a lead chopped on the beat. Bar counts are ours.",
+   "text": "Taught: keep the offbeat notes (halfway between two kicks), add the missing sixteenths (four per beat) from very soft to full, and point to the change with a lead chopped on the beat. Bar counts are ours.",
    "sections": [
     {
      "name": "Offbeat bass",
@@ -268,7 +268,7 @@
      "name": "Lead chopped",
      "bars": 3,
      "energy": 7,
-     "does": "Printed lead with opening high-pass, one beat of it repeated."
+     "does": "Printed (recorded as audio) lead with an opening high-pass (a filter that takes away the lows), one beat of it repeated."
     },
     {
      "name": "Let go",
@@ -393,7 +393,7 @@
   },
   {
    "name": "Bend down that uncovers the rhythm",
-   "sweet": "as far as it goes, up to 75 semitones",
+   "sweet": "as far as it goes, up to 75 semitones (a bit more than 6 octaves)",
    "range": "36 to 75 semitones",
    "below": "still a tone, no clicks",
    "above": "clicks lie too far apart",
@@ -465,7 +465,7 @@
  "variants": [
   {
    "name": "B from the hook",
-   "change": "Same sounds on another chord movement or lower, with rests. Dense A against open B. Works as a transition too, since nothing foreign comes in. Two grooving sounds without a strong tune are better as B than as the main hook."
+   "change": "The hook is the short idea people remember. Same sounds on another chord movement or lower, with rests. Dense A against open B. Works as a transition too, since nothing foreign comes in. Two grooving sounds without a strong tune are better as B than as the main hook."
   },
   {
    "name": "Straight cut to rhythm",
@@ -473,27 +473,27 @@
   },
   {
    "name": "Voice that becomes a rhythm",
-   "change": "In the silence after a build a chant ends on a held vowel. A gate (level chopped in rhythm) opens on it slowly and gives the rhythm of the next part. Worked layout on triplets-and-other-metres."
+   "change": "In the silence after a build a chant ends on a held vowel. A gate (level chopped in rhythm) opens on it slowly and gives the rhythm of the next part. Worked layout on triplets-and-other-metres. Give the gate 2 to 4 bars to open (our value)."
   },
   {
    "name": "Develop the drone instead",
-   "change": "Hold one groove, take many parts out for the next section and let the rest change slowly. Slower to make than a tempo trick, and it tells more."
+   "change": "Hold one groove, take many parts out for the next section and let the rest change slowly. Slower to make than a tempo trick, and it tells more. Start with 32 bars, one change every 8 (our values)."
   },
   {
    "name": "Mood breaker",
-   "change": "After a long soft opening a hard broken beat. Save the soft tune and bring it back later."
+   "change": "After a long soft opening a hard broken beat. Save the soft tune and bring it back later. Start with 32 bars soft and 32 broken (our values)."
   },
   {
    "name": "Change where time is loose",
-   "change": "After a stretch in which the pulses slow down and scatter nobody is counting. Any new groove can start there."
+   "change": "After a stretch in which the pulses slow down and scatter nobody is counting. Any new groove can start there. Such a stretch lasts 4 to 8 bars (our value)."
   },
   {
    "name": "Fewer parts, then a guest",
-   "change": "Take many parts out at once. The change of density makes the section, also with old material. Then bring one or two new voices into the cleared room."
+   "change": "Take many parts out at once, half or more for 8 bars (our values). The change of density makes the section, also with old material. Then bring one or two new voices into the cleared room."
   },
   {
    "name": "Written new on the same sounds",
-   "change": "Lay empty clips on the same tracks and write other notes, rhythms and roles, not a copy with mutes. For example one short, repeated, slightly eerie figure in place of the chords."
+   "change": "Start 16 empty bars on the same tracks and write other notes, rhythms and roles, not a copy with mutes. For example one short, repeated, slightly eerie figure in place of the chords."
   },
   {
    "name": "Sweeps only",
@@ -501,7 +501,7 @@
   },
   {
    "name": "Tune out, groove in",
-   "change": "After the melodic part leave the melody out and let other percussion carry a straight groove."
+   "change": "After the melodic part leave the melody out and let other percussion carry a straight groove. Start with 16 bars (our value)."
   }
  ],
  "notes": [

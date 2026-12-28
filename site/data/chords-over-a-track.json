@@ -22,7 +22,7 @@
      "name": "Groove",
      "bars": 64,
      "energy": 6,
-     "does": "Bars 33 to 96. Bass, stabs and noises on the root. At most the root chord as one stab every 4 bars."
+     "does": "Bars 33 to 96. Bass, stabs (very short chords) and noises on the root. At most the root chord as one stab every 4 bars."
     },
     {
      "name": "Break and build",
@@ -34,7 +34,7 @@
      "name": "First main part",
      "bars": 48,
      "energy": 8,
-     "does": "Bars 121 to 128 no chord, the root in the bass is the news. Bars 129 to 168 the root chord as gated layer or stab, the lead makes the melody."
+     "does": "Bars 121 to 128 no chord, the root in the bass is the news. Bars 129 to 168 the root chord as a chopped (gated) layer or stab, the lead makes the melody."
     },
     {
      "name": "Main break",
@@ -150,7 +150,7 @@
      "name": "Root only",
      "bars": 8,
      "energy": 9,
-     "does": "Drop: C in the bass, no chord."
+     "does": "Drop (full kick and bass return): C in the bass, no chord."
     }
    ],
    "parts": [
@@ -376,7 +376,7 @@
   "Loop the running track and play the chords over it. Drop any variant with a note that rubs against the root, even if it is in the scale.",
   "Place the full progression in intro and break. For groove and drop keep only the root chord.",
   "Play every seam in both directions. If flat into moving grates, put 2 to 4 bars with a bridge chord there. Try the chords of the scale one after another on the piano between the two parts.",
-  "Only now share the notes among pads, choir, arpeggio and lead. Let all follow one chord list, so that a later change reaches everything."
+  "Only now share the notes among pads, choir, arpeggio (chord notes one by one) and lead. Let all follow one chord list, so that a later change reaches everything."
  ],
  "settings": [
   {
@@ -410,10 +410,10 @@
    "name": "Chords in the drop",
    "sweet": "the root chord or only the root note",
    "range": "none to two chords over a still bass",
-   "below": "no fault, one note is enough",
+   "below": "hard and bare, one note is often enough",
    "above": "bass loses its weight",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Rounds before a change in the sequence",
@@ -440,7 +440,7 @@
    "below": "small, piano-like, muddy when low",
    "above": "falls apart into single lines",
    "moves": "close in stabs",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Step of one voice at a change",

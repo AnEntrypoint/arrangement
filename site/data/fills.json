@@ -34,7 +34,7 @@
      "name": "Kick fill",
      "bars": 1,
      "energy": 5,
-     "does": "Bar 8. Beats 1 and 2 as before. Beats 3 and 4: three kicks in eighths, two in sixteenths. Bass silent there, percussion runs on."
+     "does": "Bar 8. Beats 1 and 2 as before. Beats 3 and 4: three kicks in eighths (two to a beat), two in sixteenths (four to a beat). Bass silent there, percussion runs on."
     },
     {
      "name": "Next part",
@@ -188,7 +188,7 @@
      "name": "Drop",
      "bars": 8,
      "energy": 9,
-     "does": "Bars 7 to 14. Kick and bass, the lead enters after one or two bars in the rhythm already heard."
+     "does": "Bars 7 to 14. Kick and bass land in full, the lead enters after one or two bars in the rhythm already heard."
     }
    ],
    "parts": [
@@ -228,7 +228,7 @@
   }
  ],
  "steps": [
-  "Have ready: a groove that runs, the kick printed as a one-shot (a sound played once per trigger), and a marker at the change. Print kick and bass as audio and put fills on their own track, so that the groove is always there to fall back on.",
+  "Have ready: a groove that runs, the kick printed (recorded to audio) as a one-shot (a sound played once per trigger), and a marker at the change. Print kick and bass as audio and put fills on their own track, so that the groove is always there to fall back on.",
   "Compare the parts before and after. Next one stronger: a fill that builds on, even and denser. Weaker: one that breaks off, uneven accents. Same: a small turn. If the hole asks only for a joint, take the simplest sound that fits and do not write a lead for it.",
   "Clear space first. Cut the bass from the first extra kick to the bar line, with a few milliseconds of fade at each cut. Never lay an extra kick over the running kick and bass.",
   "Write the usual kick fill: in the last 2 beats of the bar three hits in eighths, then two in sixteenths. Leave the first one whole, take the lows out of the others.",
@@ -279,8 +279,8 @@
    "name": "Position of the last hit",
    "sweet": "on the beat or on the offbeat eighth",
    "range": "any place where the groove has an accent",
-   "below": "none",
-   "above": "pasted on, or heard as a mistake",
+   "below": "too early: the groove limps before the bar line",
+   "above": "between two accents: pasted on, or heard as a mistake",
    "moves": "",
    "basis": "several"
   },
@@ -297,7 +297,7 @@
    "name": "Level against the groove",
    "sweet": "1 to 3 dB under it",
    "range": "0 to 6 dB under",
-   "below": "fill beats the downbeat",
+   "below": "the fill is stronger than the beat 1 after it",
    "above": "fill is not heard",
    "moves": "",
    "basis": "estimate"
@@ -312,7 +312,7 @@
    "basis": "once"
   },
   {
-   "name": "Strong odd sound (metallic feedback, wild squelch)",
+   "name": "Strong odd sound (metallic feedback, a wild whistling filter)",
    "sweet": "4 beats of the best moment (1.7 s at 145)",
    "range": "1 beat to 1 bar",
    "below": "a click, its character is missed",
@@ -321,13 +321,13 @@
    "basis": "once"
   },
   {
-   "name": "High-pass over the riff for a fill",
+   "name": "High-pass (removes lows) over the riff for a fill",
    "sweet": "last bar, switched on and off, not faded",
    "range": "2 beats to 2 bars",
    "below": "sounds like a dropout",
    "above": "weight is missed",
    "moves": "",
-   "basis": "once"
+   "basis": "estimate"
   },
   {
    "name": "Related fills in a track",
@@ -397,7 +397,7 @@
   },
   {
    "name": "Glide instead of drums",
-   "change": "Let the bass stay on one note and give it only such flourishes, the parts above need it as ground. One held bass note sliding to the root, 1 to 2 beats long, a full bar drags. Use a copy of the running bass patch made plain: one steady wave, no filter pluck, no noise, no ducking. Let the first fill last 1 beat and the next one 2 beats with the kick out as well. Start each slide on another note (fifth, octave, another scale note), all land on the root. Glide about 175 ms, set it anew when the rhythm changes. Curve and rest on the target are on falling-effects."
+   "change": "Let the bass stay on one note and give it only such flourishes, the parts above need it as ground. One held bass note sliding to the root (the key note), 1 to 2 beats long, a full bar drags. Use a copy of the running bass patch made plain: one steady wave, no filter pluck, no noise, no ducking (the dip in level under each kick). Let the first fill last 1 beat and the next one 2 beats with the kick out as well. Start each slide on another note (fifth, octave, another scale note), all land on the root. Glide about 175 ms, set it anew when the rhythm changes. Curve and rest on the target are on falling-effects."
   },
   {
    "name": "Slice and reorder",
@@ -405,11 +405,11 @@
   },
   {
    "name": "One stutter control",
-   "change": "Rest position plays normally, the first turn switches looping on, more turn shortens the loop from slow repeats to a buzz. Each slice must loop from its own start. Use it at phrase ends and return it. A riff whose loop start and end move on 16 steps does the same and stays on the grid. Tie pitch pattern and gate pattern to the same two points, so that both shrink together."
+   "change": "Play the loop as slices and give their repeats one control. At rest all plays normally. The first turn switches the repeats on, turning further shortens them from slow to a buzz. Each slice must loop from its own start. Use it at phrase ends and return it. A riff whose loop start and end move on 16 steps does the same and stays on the grid. Tie the pattern of notes and the pattern of gaps to the same two points, so that both shrink together."
   },
   {
    "name": "Stutter from a second gate",
-   "change": "A gate at double resolution after the first one, its long pattern held open except for fast cuts at the end. An uneven pattern length puts the stutter in a new place each time."
+   "change": "A gate chops a held sound in a rhythm. Put a second one after it at double speed and hold it open for most of its long pattern, except for fast cuts at the end. An uneven pattern length puts the stutter in a new place each time."
   },
   {
    "name": "Tiny pieces before a drop",
@@ -445,7 +445,7 @@
   },
   {
    "name": "Two halves",
-   "change": "Bar of two jobs. First half: a squelch or sweep, dry, faded in, that falls or climbs to the root. Second half: the tone stays on the root, a filter moves, and only here the echo send opens. Print it and split the audio, that is quicker than automating one patch."
+   "change": "Bar of two jobs. First half: a squelch or sweep, dry, faded in, that falls or climbs to the root. Second half: the tone stays on the root, a filter moves, and only here the way into the echo opens. Print it and split the audio, that is quicker than automating one patch."
   },
   {
    "name": "First six steps again and again",
@@ -485,12 +485,12 @@
   },
   {
    "name": "Wild effect for the last beat",
-   "change": "A movement too wild to stay on, such as a frequency shift on a croaky or voice-like lead, gets a control for its depth. The lead is plain for most of the bar and wiggles briefly at its end."
+   "change": "A movement too wild to stay on, such as a frequency shift (a metallic detuning) on a croaky or voice-like lead, gets a control for its depth. The lead is plain for most of the bar and wiggles briefly at its end."
   }
  ],
  "notes": [
   "A drawn movement repeats exactly and is heard as a phrase, a random one only as motion. Fills want the drawn one.",
-  "Keep pitch jumps of zaps and squelches to octaves: they are in key everywhere and leave the harmony to the leads. Random notes can be limited by filtering noise at the notes of a five-note scale.",
+  "Keep pitch jumps of zaps (fast laser-like falls) and squelches (short whistling filter sweeps) to octaves: they are in key everywhere and leave the harmony to the leads. Random notes can be limited by filtering noise at the notes of a five-note scale.",
   "Repeat the note trigger, not a slice of audio, when filter and decay should move during the fill. Before the effects a stutter keeps smooth tails, after them the tails are cut too.",
   "When chance picks repeat lengths, weight the musical ones high and the very fast ones low. Keep a dry kick, bass and snare beside it and leave open hats out.",
   "In organic styles hits of a fill may sit off the grid. Only the last one has to be exact.",

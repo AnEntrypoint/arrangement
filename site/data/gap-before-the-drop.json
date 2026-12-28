@@ -107,7 +107,7 @@
      "name": "Word",
      "bars": 1,
      "energy": 2,
-     "does": "One word on the root note, dry and near."
+     "does": "One word on the root note (the key note), dry and near."
     },
     {
      "name": "Lone instrument",
@@ -260,12 +260,12 @@
   "Have ready: the build, the drop, and a steady rhythm somewhere before them. Without a known pulse the gap is only a hole.",
   "Take the bass out for the last 2 bars and leave the kick (build-ups).",
   "Mark the gap: the last 2 beats for a quick stop, the last 4 for a full one. End every riser, roll and sweep at its start, not at the drop, and go through every other track that crosses it: a riser that stops alone leaves no hole.",
-  "Print pads, risers and echoing leads and cut their tails exactly at the start of the gap, with a fade of a few milliseconds. A synth release or a running echo will not stop cleanly.",
-  "Choose what stands in it: nothing, one quiet atmosphere, one word, one flute or string phrase, a gated lead in reverb, or one hit of the coming lead. One of them, two at most and one after the other.",
+  "Print (record as audio) pads, risers and echoing leads and cut their tails exactly at the start of the gap, with a fade of a few milliseconds. A synth release or a running echo will not stop cleanly.",
+  "Choose what stands in it: nothing, one quiet atmosphere, one word, one flute or string phrase, a gated lead (level chopped in a rhythm) in reverb, or one hit of the coming lead. One of them, two at most and one after the other.",
   "Empty the low end and the low mids of whatever stays, up to about 300 Hz. The low hit belongs at the start of the gap, never at its end.",
   "Leave the last beat, or at least the last sixteenth, free. A reversed hit or a fill has to stop just before the bar line. First try the drop with nothing there. Add a lead-in only if the drop then seems unprepared, and compare both.",
   "Clean the first beat of the drop: first kick and bass note at full level, no clash, no leftover tail. It is the most important moment of the track.",
-  "Play from 16 bars earlier with a limiter pressed hard as a check. If the first kick sounds small, something in the gap is still too loud or too close to it."
+  "Play from 16 bars earlier with a limiter (it holds down the peaks) pressed hard as a check. If the first kick sounds small, something in the gap is still too loud or too close to it."
  ],
  "settings": [
   {
@@ -405,11 +405,11 @@
   },
   {
    "name": "One big lead",
-   "change": "Pad and all else end, one lead stands alone with long echoes. Bring it in slowly under the bars before. Loop a short phrase, change its second pass slightly, echo in dotted quarters with much feedback, and print it, so that the echo can be cut clean or chopped."
+   "change": "Pad and all else end, one lead stands alone with long echoes. Bring it in slowly under the bars before. Loop a short phrase, change its second pass slightly, echo in dotted quarters with much feedback (many repeats), and print it, so that the echo can be cut clean or chopped. Let it enter 4 bars before the gap and give it the last bar alone (our values)."
   },
   {
    "name": "Speaking or chanting",
-   "change": "One held root note that says a word. Or a held vowel after a chant whose gate slowly begins to chop in triplets: it leads into a drop in triplets."
+   "change": "One held root note that says a word. Or a held vowel after a chant whose gate slowly begins to chop in triplets: it leads into a drop in triplets. 1 bar for the word, 2 for the vowel (our values)."
   },
   {
    "name": "Echo cut by hand",
@@ -421,15 +421,15 @@
   },
   {
    "name": "Pulse that slows into the beat",
-   "change": "The volume pulse of a pad slows down or speeds up freely over the chords and lands exactly on the bar line. Put one hit of the coming lead on each pulse, and the lead takes over at the drop."
+   "change": "The volume pulse of a pad slows down or speeds up freely over the chords and lands exactly on the bar line. Put one hit of the coming lead on each pulse, and the lead takes over at the drop. Start with the last 4 bars (our value)."
   },
   {
    "name": "Drums through a wild effect",
-   "change": "The drum loop runs through a dense grain and reverb chain for the last bar and is dry again on beat 1. Contrast without writing."
+   "change": "The drum loop runs through a dense effect of tiny slices (grains) and reverb for the last bar and is dry again on beat 1. Contrast without writing."
   },
   {
    "name": "Rise over silence",
-   "change": "Everything is cut at the point of the drop and one long sound grows there alone. The drop is then late, see false-drops. In quiet styles one long, evolving sound over silence can stand in for noise riser and loud drop together."
+   "change": "Everything is cut at the point of the drop and one long sound grows there alone. The drop is then late, see false-drops. In quiet styles one long, evolving sound over silence can stand in for noise riser and loud drop together. 1 to 2 bars before a dance drop, up to 8 in quiet styles (our values)."
   },
   {
    "name": "Fill in the rhythm of the lead",
@@ -445,7 +445,7 @@
   },
   {
    "name": "Dose of the pull",
-   "change": "One held bass note, one beat long, without ducking, printed, reversed and laid so that its swell ends exactly on the beat. Turn it down, then draw a volume curve over that beat: steep and late pulls hard, flat pulls mildly. Give each drop its own curve. A saw at the bass pitch does the same. A reversed kick works only with its bright start cut off, dark, faded and ending just before the line, and many leave it out: its sweep through all pitches makes the first real kick dull, with or without the click."
+   "change": "One held bass note, one beat long, without its dip in level for the kick, printed, reversed and laid so that its swell ends exactly on the beat. Turn it down, then draw a volume curve over that beat: steep and late pulls hard, flat pulls mildly. Give each drop its own curve. A saw at the bass pitch does the same. A reversed kick works only with its bright start cut off, dark, faded and ending just before the line, and many leave it out: its sweep through all pitches makes the first real kick dull, with or without the click."
   },
   {
    "name": "Bell in the flat end",
@@ -457,8 +457,8 @@
   "At the first drop of a track near silence sets the scale for all drops after it.",
   "A phrase that is played alone has to fit the theme of the track. One organic instrument is enough.",
   "Try the drop at two places, on the regular bar and a little later, and choose by ear.",
-  "A last braking gesture works in place of a rise: drone and voice bend down together.",
-  "A riser that has peaked a bar early may fall again before the silence. That sounds like a throw. Bend the end of its volume, filter and pitch curves down at the place where the gap starts, and set that place anew for each gap. A little resonance with a moving filter makes the rise a movement and not only louder noise.",
+  "A last braking gesture works in place of a rise: a held low note and a voice bend down together.",
+  "A riser that has peaked a bar early may fall again before the silence. That sounds like a throw. Bend the end of its volume, filter and pitch curves down at the place where the gap starts, and set that place anew for each gap. A little resonance (a peak where the filter cuts) with a moving filter makes the rise a movement and not only louder noise.",
   "Make the gap first and ask afterwards what may stand in it. It is the best room of the track for a chant or one word, because nothing competes there, but empty is a full answer too."
  ],
  "related": [

@@ -3,14 +3,14 @@
  "title": "Outros",
  "section": "sections",
  "summary": "The last bars: how the track lets go of its parts, what a DJ (someone who blends tracks) can still use, and how it ends for a listener at home.",
- "choose": "A club track needs a plain, loopable end of 16 to 48 bars. A listening track, song or score wants a short one that closes the story. Both can be served by one ending, see the second layout. For places to mix over the whole track see dj-friendly-tracks, for the mix itself mixing-by-phrase.",
+ "choose": "A club track needs a plain, loopable end, mostly 16 to 32 bars. A listening track, song or score wants a short one that closes the story. Both can be served by one ending, see the first layout. For places to mix over the whole track see dj-friendly-tracks, for the mix itself mixing-by-phrase.",
  "why": "An ending that takes parts away in the reverse order of the opening feels finished. A DJ needs a beat to match and room for the next low end. A listener needs something that still sounds like this track.",
  "layouts": [
   {
    "name": "Outro on the shared track, with a tune at the end",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: hats leave before the end and kick and bass run on, then one rhythmic, tuneful loop goes on after the drums stop. It is the same loop that led into the break. Bar counts are ours. Bars 257 to 272 are those of leads-over-a-track, the 8 bars after them are an extra for both kinds of listeners.",
+   "text": "Taught: hats leave before the end and kick and bass run on, then one rhythmic, tuneful loop goes on after the drums stop. It is the same loop that led into the break. Bar counts are ours. Bars 257 to 272 are the outro of track-form, the 8 bars after them are an extra for both kinds of listeners.",
    "sections": [
     {
      "name": "Final part ends",
@@ -168,7 +168,7 @@
  ],
  "steps": [
   "Have ready: the final part, the intro, and the loop that led into the main break.",
-  "Copy the last 16 bars of the final part four times. Now only delete.",
+  "Copy the last 16 bars of the final part twice to the end, 32 bars in all. Now only delete.",
   "For the dance floor: at the first border take out main lead and open hat, 8 bars later all hats and percussion. Leave kick and a plain bass for 8 to 16 bars.",
   "For listening: take out percussion and bass first and let the tune thin out instead.",
   "Let one loop with rhythm and tune, best the one from the way into the break, go on for 8 bars after the last kick.",
@@ -179,11 +179,11 @@
  "settings": [
   {
    "name": "Outro in a club track",
-   "sweet": "32 bars (54 s at 142)",
+   "sweet": "16 to 32 bars (27 to 54 s at 142), 16 in the shared plan",
    "range": "8 to 64 bars",
    "below": "no time to mix",
    "above": "listeners leave",
-   "moves": "16 when the next track is mixed fast",
+   "moves": "16 when the next track is mixed fast, more for slow blends and in techno",
    "basis": "estimate"
   },
   {
@@ -286,7 +286,7 @@
  "variants": [
   {
    "name": "Mirror of the intro",
-   "change": "Copy the intro, reverse the order of entries. Quick, and it frames the track. Wins when the intro has a clear figure."
+   "change": "Copy the intro, reverse the order of entries. Quick, and it frames the track. Wins when the intro has a clear figure. Use 16 bars, one part less every 4 or 8 (our values)."
   },
   {
    "name": "B part as the way out",
@@ -294,15 +294,15 @@
   },
   {
    "name": "Two files",
-   "change": "One with a long plain end for DJs, one with a short end for listening, see dj-friendly-tracks."
+   "change": "One with a long plain end for DJs, one with a short end for listening, see dj-friendly-tracks. 32 bars or more for the first, 8 to 16 for the second (our values)."
   },
   {
    "name": "Back to the chords",
-   "change": "When the middle of the piece stood on one root note and a tune, bring the chords of the opening back alone for one last pass and end on them. Wins in ambient, breaks and slow music without a DJ in mind."
+   "change": "When the middle of the piece stood on one root note (the key note) and a tune, bring the chords of the opening back alone for one last pass and end on them. Wins in ambient, breaks and slow music without a DJ in mind. 8 to 16 bars (our value)."
   },
   {
    "name": "Opening pattern once more",
-   "change": "After the thinned last part call an early pattern again and fade it out. The piece ends with what it began with."
+   "change": "After the thinned last part call an early pattern again and fade it out. The piece ends with what it began with. 8 bars, the fade over the last 4 (our values)."
   }
  ],
  "notes": [

@@ -10,7 +10,7 @@
    "name": "Counting parts over a psytrance track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: the full groove of the style has about one kick, one bass, two leads, percussion and effects, and extra sounds come only in builds and breaks. The counts per section and the bars are ours, on the same 272 bars as leads-over-a-track. A group of hats counts as one part.",
+   "text": "Taught: the full groove of the style has about one kick, one bass, two leads, percussion and effects, and extra sounds come only in builds and breaks. The counts per section and the bars are ours, on the same 272 bars as track-form. A group of hats counts as one part.",
    "sections": [
     {
      "name": "Intro",
@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "2 parts at first, 7 or more in the last 8 bars, all but one gone in the last bar."
+     "does": "2 parts at first, 7 or more in the last 8 bars, all but one gone in the last bar before the drop (the moment kick and bass return in full)."
     },
     {
      "name": "First drop, bare",
@@ -190,7 +190,7 @@
      "name": "Bare groove",
      "bars": 8,
      "energy": 5,
-     "does": "Main: rolling bass. One small sound at the end of bar 8."
+     "does": "Main: a rolling bass (short notes filling every beat). One small sound at the end of bar 8."
     },
     {
      "name": "Melody and answer",
@@ -251,8 +251,8 @@
   "Have ready: a section that loops, with every part on its own track.",
   "Name the job of each part: beat, low end, rhythm above it, held harmony, main line, small effects. Two parts with the same job at the same time: one goes.",
   "Mark the one main element of the block. Mute everything else, then bring parts back one at a time. Keep a part only if you miss it when it is muted again. For the next block choose another main element. That moves the track on, piling up does not.",
-  "Look for an empty job before you add. Ask: is low end there, middle, height, width, rhythm, harmony, a line that tells something? Add only for the job that is missing. Say it in plain words first, such as an arpeggio, pure tone, high register, and look for the sound after that.",
-  "If all are there, do not add. Change what plays: gate rhythm, filter, send to echo or reverb, a rest, a cut.",
+  "Look for an empty job before you add. Ask: is low end there, middle, height, width, rhythm, harmony, a line that tells something? Add only for the job that is missing. Say it in plain words first, such as an arpeggio (chord played note by note), pure tone, high register, and look for the sound after that.",
+  "If all are there, do not add. Change what plays: the gate rhythm (the level chopped in a pattern), filter, send to echo or reverb, a rest, a cut.",
   "Make room first. Fade, mute or thin one running part before a new one comes in.",
   "If the last addition must go into a full loop, find the hole first. Write one or two notes for that hole, in a register (height) where nothing plays (a deep line can vanish where the same notes an octave up are heard at once), for example on the last sixteenth (a quarter of a beat) of the bar.",
   "If a good new part does not fit, put it after: 16 bars with the melody, then 16 bars with the new sequence in its place. For a loop that gets fuller and never longer do this with every new idea, and let the chords or one long sound run through so that it stays one piece.",
@@ -266,8 +266,8 @@
    "range": "3 to 10",
    "below": "bare, only works with rich sounds",
    "above": "no part has room",
-   "moves": "minimal styles: 4 (kick, bass, one percussion, one pluck)",
-   "basis": "several"
+   "moves": "minimal styles: 4 (kick, bass, one percussion, one short plucked sound)",
+   "basis": "once"
   },
   {
    "name": "Tracks in the whole project",
@@ -342,15 +342,6 @@
    "basis": "estimate"
   },
   {
-   "name": "Voices per synth note (unison)",
-   "sweet": "1 in a busy section, 2 to 4 where the section is bare",
-   "range": "1 to 8",
-   "below": "thin when alone",
-   "above": "wide parts clash at the sides",
-   "moves": "",
-   "basis": "estimate"
-  },
-  {
    "name": "Channels that carry a block",
    "sweet": "about 3: the main sound, one far behind it that only pushes, a few hats",
    "range": "1 to 5",
@@ -370,7 +361,7 @@
   {
    "hear": "Few tracks sound like many",
    "cause": "several share middle and top range at the same time",
-   "fix": "vary, echo out or remove one before you use EQ. If an arpeggio carries the section, drop the one-shot that doubles it"
+   "fix": "vary, echo out or remove one before you use EQ. If an arpeggio carries the section, drop the one-shot (a sound played once) that doubles it"
   },
   {
    "hear": "A stack that grows in even steps",
@@ -406,7 +397,7 @@
  "variants": [
   {
    "name": "One sound that fills the drop",
-   "change": "A complex lead with kick, bass and percussion and nothing behind it. Harder than hiding squelches under it, and stronger. When you find such a sound, delete the rest and build the track round it. Ask if it could carry the whole drop alone. If not, work on the lead before you add layers."
+   "change": "A complex lead with kick, bass and percussion and nothing behind it. Harder than hiding squelches (wet, bubbling synth sounds) under it, and stronger. When you find such a sound, delete the rest and build the track round it. Ask if it could carry the whole drop alone. If not, work on the lead before you add layers."
   },
   {
    "name": "One big instrument",
@@ -414,15 +405,15 @@
   },
   {
    "name": "One line with echo",
-   "change": "One lead without stereo width, a chosen delay and a filtered reverb send can fill the space. Three plain sounds with rests do more than an acid line on every sixteenth."
+   "change": "One lead without stereo width, a chosen delay and a filtered reverb send can fill the space. Three plain sounds with rests do more than an acid line (a squelching synth tune) on every sixteenth (four notes a beat)."
   },
   {
    "name": "Seven layers by tension",
-   "change": "When nobody knows how long a part will last, write one loop as seven layers in order: pad or sparse drums, rhythm, second drum layer, siren, choir or arpeggio, bass, full drums with guitars. Print each as its own loop and let one control from 0 to 100 fade them in. Sort and colour the tracks in this order while writing. See game-music."
+   "change": "When nobody knows how long a part will last, write one loop as seven layers in order: pad or sparse drums, rhythm, second drum layer, siren, choir or arpeggio, bass, full drums with guitars. Print each (record it as audio) as its own loop and let one control from 0 to 100 fade them in. Sort and colour the tracks in this order while writing. See game-music."
   },
   {
    "name": "Few instruments, many rhythms",
-   "change": "Keep one set of instruments all through. Change the rhythm each plays and the way sections join. Bring a group in piece by piece: some strings, more, all, then the break."
+   "change": "Keep one set of instruments all through. Change the rhythm each plays and the way sections join. Bring a group in piece by piece: some strings, more, all, then the break. Bring one more in every 4 or 8 bars (our value)."
   },
   {
    "name": "Calm track",
@@ -430,15 +421,15 @@
   },
   {
    "name": "Four jobs under two hands",
-   "change": "Percussion, low pulse on the root, held pad, one moving lead. Only the pad plays chords, the low pulse one note at a time, drums ignore the key. One player can then carry the whole arrangement."
+   "change": "Percussion, low pulse on the root (key note), held pad, one moving lead. Only the pad plays chords, the low pulse one note at a time, drums ignore the key. One player can then carry the whole arrangement."
   },
   {
    "name": "One bass as the whole point",
-   "change": "In very minimal styles the bass sound is the front of the track. Put the work into it and let kick and percussion only support it. If it cannot hold a listener alone, more layers are the wrong cure. See psytech-and-minimal."
+   "change": "In very minimal styles the bass sound is the front of the track. Put the work into it and let kick and percussion only support it. If it cannot hold a listener alone, more layers are the wrong cure. See psytech-and-minimal. Let its sound change every 8 bars (our value)."
   },
   {
    "name": "One stab instead of a phrase",
-   "change": "For the last melodic layer take one stab out of a phrase or loop and repeat only that. A whole loop competes with bass and pad, a stab is an accent. One or two such parts are enough."
+   "change": "For the last melodic layer take one stab (short chord hit) out of a phrase or loop and repeat only that. A whole loop competes with bass and pad, a stab is an accent. One or two such parts are enough."
   },
   {
    "name": "Percussion set of five",
@@ -450,7 +441,7 @@
   },
   {
    "name": "Strong base, changing top",
-   "change": "When kick, sub and groove stand, almost anything works above them. Keep these the same and swap the parts on top from section to section."
+   "change": "When kick, sub (the lowest bass) and groove stand, almost anything works above them. Keep these the same and swap the parts on top from section to section. A new top every 16 to 32 bars is a good start (our value)."
   },
   {
    "name": "Full sounds, placed",
@@ -468,17 +459,18 @@
   "In a dense section choose plain drums. The attack of a big snare is not heard under a kick on every beat, so a simple snare or a little white noise does the job and leaves room. In a bare section choose the richer one.",
   "If two sections need different settings of one sample, use a second track for it, not a slow change between them.",
   "Limits give a period sound: few layers, one drum set, short samples played fast is how early jungle came about.",
-  "A ghost layer so quiet that muting changes nothing may stay as air or go. It is never the fix for a weak groove.",
+  "A layer so quiet that muting it changes nothing may stay as air or go. It is never the fix for a weak groove.",
   "Fill from the bottom: kick and bass, mid synth, voice or texture, pads, percussion on top. Before each addition look which stretch of height and width is still empty, and try sounds until one lands there by itself. Two pads share the width when one is very wide and the other keeps some middle. When nothing is empty the section is full.",
   "Leave the stretch just above kick and bass thin. A low, thick pad belongs where these two are silent.",
   "A one-shot with much effect is neither lead nor running rhythm. It comes after the leads and main parts, is used sparsely, has its lows cut and gives way to them.",
-  "An elaborate sound often serves best in the plainest role. A voice made of random grains may play one note for 32 bars: no grain repeats, so it stays alive.",
+  "An elaborate sound often serves best in the plainest role. A voice made of random grains (tiny slices of sound) may play one note for 32 bars: no grain repeats, so it stays alive.",
   "Kick and bass own the attacks. Percussion supports, mostly higher up. If the kick starts its sweep no higher than about 8 kHz, bright percussion above it seldom collides.",
   "One part at a time carries the wild treatment. When the drums get it, turn the lead down or take it out.",
   "If the loop seems full but dull, compare with other music. Mostly one range is empty, often the top, and one part such as a ride loop cures it.",
   "One sound worked out until it does its job tells more than a hundred that do a little each.",
   "The more instruments play, the stricter the tuning. One recorded solo player may drift, in a full section pull the notes that stand out a few cents closer to pitch, since small offsets add up. Do it by ear, not for every note.",
-  "A good base for one more rhythmic part is plain but has a groove and a small repeating progression of its own, such as a bass line with a few high notes. There is a rhythm to play against and room left. See interlocking-parts."
+  "A good base for one more rhythmic part is plain but has a groove and a small repeating progression of its own, such as a bass line with a few high notes. There is a rhythm to play against and room left. See interlocking-parts.",
+  "The number of voices a synth plays per note (unison) counts too. We expect 1 to be right in a busy section and 2 to 4 where the section is bare. One voice alone is thin in a bare section, and several wide parts clash at the sides."
  ],
  "related": [
   "taking-away",

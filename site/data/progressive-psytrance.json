@@ -10,31 +10,31 @@
    "name": "Whole track with woodwind and two leads",
    "tempo": 138,
    "basis": "estimate",
-   "text": "Taught: intro of 40 to 60 seconds with one atmosphere as bed, beat without percussion first, percussion by filter, a micro break, a breakdown with woodwinds, a lead part that serves as build, a small break before the main drop, and a drop with kick, bass, percussion and two leads. Bar counts and tempo are ours. For a main drop at 3 minutes leave out bars 73 to 104.",
+   "text": "Taught: intro of 40 to 60 seconds with one atmosphere as bed, beat without percussion first, percussion by filter, a micro break, a breakdown with woodwinds, a lead part that serves as build, a small break before the main drop (the moment when kick and bass come back in full), and a drop with kick, bass, percussion and two leads. Bar counts and tempo are ours. For a main drop at 3 minutes leave out bars 73 to 104.",
    "sections": [
     {
      "name": "Intro",
      "bars": 32,
      "energy": 2,
-     "does": "Bars 1 to 32. Bar 1 is only a fade-in. Sub hit, one atmosphere in key, reversed splash. From bar 17 a second layer with higher notes, flute phrase, kick and bass loop under a filter that opens. Riser and a small gap at the end."
+     "does": "Bars 1 to 32. Bar 1 is only a fade-in. Sub hit, one atmosphere in key, reversed splash. From bar 17 a second layer with higher notes, flute phrase, kick and bass loop under a filter that opens. A riser (climbing sound) and a gap of 1 or 2 beats at the end."
     },
     {
      "name": "Kick and long bass",
      "bars": 16,
      "energy": 4,
-     "does": "Bars 33 to 48. Full kick, one long bass note between kicks, nothing else for 8 bars. Then a few stabs."
+     "does": "Bars 33 to 48. Full kick, one long bass note between kicks, nothing else for 8 bars. Then a few stabs (short synth hits)."
     },
     {
      "name": "Percussion opens",
      "bars": 24,
      "energy": 5,
-     "does": "Bars 49 to 72. The percussion group enters through one knob that opens the filter over 16 bars. One small break of 1 or 2 bars at bar 64: short cut-up loops, a splash."
+     "does": "Bars 49 to 72. The percussion group enters through one knob that opens the filter over 16 bars. One small break at bars 63 and 64: short cut-up loops, a splash."
     },
     {
      "name": "Second line",
      "bars": 16,
      "energy": 6,
-     "does": "Bars 73 to 88. Melody changes a little and gets more echo, bass thins at the end."
+     "does": "Bars 73 to 88. The first lead enters with a short, open melody. In the last 4 bars it changes a little and gets more echo, and the bass thins out."
     },
     {
      "name": "Breakdown",
@@ -64,7 +64,7 @@
      "name": "Long break",
      "bars": 32,
      "energy": 2,
-     "does": "Bars 177 to 208. The widest place. Whole woodwind theme over held notes."
+     "does": "Bars 177 to 208. The widest place. Whole woodwind theme over held notes, once a far echo of the first lead."
     },
     {
      "name": "Climb",
@@ -266,7 +266,7 @@
      "name": "First break",
      "bars": 16,
      "energy": 3,
-     "does": "Bars 81 to 96. Kick out for 12 bars, two extra sounds, a riser in the last 4."
+     "does": "Bars 81 to 96. Kick out for 12 bars, two extra sounds, single hits of the pluck as a hint. In the last 4 bars a filtered kick and a riser (a climbing sound)."
     },
     {
      "name": "Pluck",
@@ -312,7 +312,7 @@
       1,
       2,
       3,
-      0,
+      1,
       3,
       2,
       3,
@@ -412,7 +412,7 @@
    "below": "no scene set",
    "above": "the floor waits",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Main drop",
@@ -501,7 +501,7 @@
   {
    "hear": "Boom in the low end",
    "cause": "kick tail runs into the long note",
-   "fix": "end the bass before the kick, shorten the tail. The style takes a longer kick than newer psytrance with its short, tight one, not an endless one. Settle it before the bass, since its tail takes the sixteenth after it"
+   "fix": "End each bass note before the next kick and shorten the kick tail. This style takes a longer kick than full-on, but the tail must be over before the long bass note starts. Settle the kick before you write the bass"
   },
   {
    "hear": "Nothing happens for two minutes",
@@ -526,7 +526,7 @@
   },
   {
    "name": "Turning into full-on",
-   "change": "At half time let an acid line dissolve in echo, pass kick, bass and percussion through one filter, and come back with sixteenth bass and brighter sounds. Change bass and sounds together, one alone is half a change. See second-half."
+   "change": "At half time let an acid line (a squelching, resonant synth) dissolve in echo, pass kick, bass and percussion through one filter, and come back with sixteenth bass and brighter sounds. Change bass and sounds together, one alone is half a change. See second-half."
   },
   {
    "name": "No small break",
@@ -542,7 +542,7 @@
   },
   {
    "name": "Triplet drop with a chant",
-   "change": "Before: straight four, single vowels of the chant as hints, a normal build. Then silence, in which the natural phrase speaks. Hold its last note and fade a gate in triplet steps over it. Drop: four kicks as before, but two bass notes between them in place of three, under the gated chant. Set the grid to eighth triplets, not the metre to 3/4. Some listeners find it worn, so once per track. See triplets-and-other-metres."
+   "change": "Before: straight four, single vowels of the chant as hints, a normal build. Then silence, in which the natural phrase speaks. Hold its last note and fade in a volume gate (it chops the level in rhythm) in triplet steps over it. Drop: four kicks as before, but two bass notes between them in place of three, under the gated chant. Set the grid to eighth triplets, not the metre to 3/4. Some listeners find it worn, so once per track. See triplets-and-other-metres."
   },
   {
    "name": "Offbeat pluck in place of a tune",
@@ -550,7 +550,7 @@
   },
   {
    "name": "Old loop turned dark",
-   "change": "Split a finished loop of your own and keep only the tune part, treated with filter, dub echo and more reverb. Put new, straighter drums under it, duck its bass with the kick and take the bass highs off, so that only a low movement stays. The theme is the same, the style another."
+   "change": "Split a finished loop of your own and keep only the tune part, treated with filter, dub echo and more reverb. Put new, straighter drums under it, let its bass dip in level on each kick and take the bass highs off, so that only a low movement stays. The theme is the same, the style another."
   },
   {
    "name": "Square bass in shrinking loops",
@@ -558,11 +558,11 @@
   }
  ],
  "notes": [
-  "Taught layouts name order and rough clock times, seldom bars. The style values for tempo and block length come from general knowledge and are marked as estimate.",
+  "Taught layouts name order and rough clock times, seldom bars. The bar counts and block lengths here are ours and are marked as estimate.",
   "A finished percussion or drum loop from the main part, with lows cut, makes a good hint in the intro.",
   "Use a second channel for the same sample when two sections need other settings.",
   "Traditional instruments belong here more than in full-on or night styles. One or two are enough.",
-  "Choose the root by mood before you print parts. Below F the bass turns swampy, towards dark progressive. For a cleaner bass in a low key use many octave jumps.",
+  "Choose the root by mood before you render parts to audio. Below F the bass turns swampy, towards dark progressive. For a cleaner bass in a low key use many octave jumps.",
   "To practise lines for this style: loop 16 bars of a finished track, find its root by ear, lay a short rhythm on that one note, lift some notes an octave, add a quick filter move per note and a slow one over the loop. Shifted to its key, the same clip works over another track.",
   "An acid sound in a square wave, low and with little resonance, serves as the bass line here. Kick and one acid line with effects can already fill the room as a pair for a stretch.",
   "For a strongly rhythmic bass alternate the lengths: every second note much longer than the one before."

@@ -28,7 +28,7 @@
      "name": "First groove",
      "bars": 32,
      "energy": 5,
-     "does": "Bars 33 to 64. Light bass: one long note between kicks, or two short ones at the end of the beat, a small change every 4 bars. Single stabs cut out of the hook."
+     "does": "Bars 33 to 64. Light bass: one long note between kicks, or two short ones at the end of the beat, a small change every 4 bars. Single stabs (short hits) cut out of the hook."
     },
     {
      "name": "Second groove",
@@ -52,7 +52,7 @@
      "name": "Main part",
      "bars": 40,
      "energy": 8,
-     "does": "Bars 129 to 168. Hook from bar 129. A grinding running line, now and then one acid stab or one vowel-like stab as answer. Second idea from bar 145."
+     "does": "Bars 129 to 168. Hook from bar 129. A grinding running line, now and then one acid stab (squelching synth hit) or one vowel-like stab as answer. Second idea from bar 145."
     },
     {
      "name": "Main break",
@@ -82,7 +82,7 @@
      "name": "Outro",
      "bars": 16,
      "energy": 4,
-     "does": "Bars 257 to 272. Hats, leads and bass leave in turn, kick and one arpeggio stay."
+     "does": "Bars 257 to 272. The light bass is back. Hats, last bits of the hook and bass leave in turn, kick and one arpeggio stay."
     }
    ],
    "parts": [
@@ -144,11 +144,11 @@
       1,
       1,
       2,
-      0,
+      1,
       2,
       3,
       0,
-      2,
+      1,
       2,
       3,
       2
@@ -157,11 +157,11 @@
     {
      "name": "Percussion loops",
      "on": [
-      1,
+      0,
       0,
       0,
       2,
-      1,
+      0,
       0,
       2,
       0,
@@ -185,7 +185,7 @@
       1,
       0,
       3,
-      0
+      1
      ]
     },
     {
@@ -246,13 +246,13 @@
      "name": "Percussion enters",
      "bars": 32,
      "energy": 6,
-     "does": "Bars 49 to 80. Percussion of the main part without open hat, filtered in. Second place to mix."
+     "does": "Bars 49 to 80. Percussion of the main part without open hat, filtered in. One hit of theme B every 8 bars. Second place to mix."
     },
     {
      "name": "Break",
      "bars": 16,
      "energy": 3,
-     "does": "Bars 81 to 96. Long kick tail on beat 1, pads, one synth starts to come in."
+     "does": "Bars 81 to 96. Long kick tail on beat 1, pads, the synth of theme A starts to come in."
     },
     {
      "name": "Build",
@@ -379,7 +379,7 @@
       1,
       1,
       1,
-      0,
+      1,
       1,
       3,
       0,
@@ -437,17 +437,17 @@
    "basis": "several"
   },
   {
-   "name": "Beat enters",
+   "name": "Full beat enters",
    "sweet": "0:40 to 1:00 (bar 25 to 36 at 142)",
    "range": "0:00 to 1:45",
    "below": "no place or mood set",
    "above": "the floor waits",
-   "moves": "later in listening versions",
+   "moves": "a kick with its lows cut may start at about 0:30; later in listening versions",
    "basis": "several"
   },
   {
    "name": "Main hook in full",
-   "sweet": "about 3:00 (bar 97 to 129 at 142 to 145)",
+   "sweet": "about 3:00, 2:40 to 3:35 (bar 97 to 129 at 142)",
    "range": "0:30 to 4:00",
    "below": "peak spent early, though some tracks open with it on purpose",
    "above": "listener stops waiting",
@@ -461,7 +461,7 @@
    "below": "the drop has no more low end to give",
    "above": "sounds like another style",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Passes of a loop",
@@ -488,7 +488,7 @@
    "below": "hook hides the hit",
    "above": "a hole",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Lead characters taking turns",
@@ -607,7 +607,7 @@
   },
   {
    "name": "One lead in many versions",
-   "change": "A wild piece through a filter, hard cut to the main version, now and then the chaotic one, a chopped turn that slows onto the beat, then the next version. The last print, cut in threes, can lead into the drop, see echo-and-reverb-tails."
+   "change": "A wild piece through a filter, hard cut to the main version, now and then the chaotic one, a chopped turn that slows onto the beat, then the next version. The last version as audio, cut into pieces of three sixteenths, can lead into the drop, see echo-and-reverb-tails."
   },
   {
    "name": "Alternating shots",

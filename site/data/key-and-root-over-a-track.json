@@ -4,7 +4,7 @@
  "section": "harmony",
  "summary": "How to choose the root (the key note that kick and bass stand on), how long to stay on it, where a change of root is safe, and how to keep every part in the same key.",
  "choose": "One held root is the first choice for psychedelic, hypnotic and techno tracks. Take moving roots when the track should sound uplifting, sung or song-like, see chords-over-a-track. If you want new colour but the same root, change the scale instead, see mode-changes.",
- "why": "A root that never moves becomes a drone. The ear stops following chords and hears rhythm, tone and small notes against it, and that repetition brings on the trance. A move of the root is then a big event: it lifts, but it also interrupts the momentum of kick and bass.",
+ "why": "A root that never moves becomes a drone (a held ground note). The ear stops following chords and hears rhythm, tone and small notes against it, and that repetition brings on the trance. A move of the root is then a big event: it lifts, but it also interrupts the momentum of kick and bass.",
  "layouts": [
   {
    "name": "One root, chords only in the main break",
@@ -46,7 +46,7 @@
      "name": "First drop, bare",
      "bars": 8,
      "energy": 7,
-     "does": "Bars 121 to 128: F alone."
+     "does": "Bars 121 to 128: full kick and bass, F alone."
     },
     {
      "name": "Main part",
@@ -240,13 +240,13 @@
  "steps": [
   "Have ready: a kick, a bass, one theme or lead, even if it is one long note, all as notes and not as audio. The bass often shows only when it is played that the key does not suit, so stay with notes until then.",
   "Write in one key you know, C minor (C D D# F G G# A#) or C phrygian (C C# D# F G G# A#).",
-  "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best. Move the kick last and not too exactly. Tuned down it may lose its click, so give it some attack back.",
+  "Choose the root by ear with all parts running: move theme and bass together by semitones (single key steps on a piano), starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best. Move the kick last and not too exactly. Tuned down it may lose its click, so give it some attack back.",
   "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips, except by an octave. Then clips of a bank can swap at any time and a move of root is one control. Set audio samples by hand, since they don't follow. Tuned resonators and ringing filters must follow as well, or their tail stays in the old key.",
   "Tune the kick to the root, or try its fifth (7 semitones up). Then tune hits, impacts and resonating percussion to the root or fifth in different octaves.",
   "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers. Pads and other held parts may go up or down by whole octaves without any harm to the harmony.",
   "Add one or two parts whose notes change. Keep them inside the scale; held notes need more care than passing ones.",
   "Decide whether the root moves at all. If so, place the move in a break without bass, and bring the bass back on beat 1 after it. Decide it before you write chords: a bass that moves with them feels uplifting, one that stays is steadier and more psychedelic. If chords change root while the bass plays, the bass must follow.",
-  "At the end mute part by part and listen for one that is off against bass and kick alone. Print to audio only when the key is final: a finished stab shifted later is heard. Or keep sounds as playable instruments sampled on every note, then a new key is one setting."
+  "At the end mute part by part and listen for one that is off against bass and kick alone. Print to audio only when the key is final: a finished stab (very short chord) shifted later is heard. Or keep sounds as playable instruments sampled on every note, then a new key is one setting."
  ],
  "settings": [
   {
@@ -263,7 +263,7 @@
    "sweet": "A# (58 Hz)",
    "range": "F to B (43.7 to 61.7 Hz)",
    "below": "darker, heavier",
-   "above": "no sub left",
+   "above": "no sub (deepest bass) left",
    "moves": "",
    "basis": "several"
   },
@@ -271,7 +271,7 @@
    "name": "Roots in one track",
    "sweet": "1, plus chords in a break",
    "range": "1 to 4",
-   "below": "no fault, the drone is wanted",
+   "below": "one even colour, heard as a drone, usually wanted",
    "above": "reads as uplifting or pop",
    "moves": "4 for uplifting trance",
    "basis": "several"
@@ -281,7 +281,7 @@
    "sweet": "the whole first half, up to bar 169 (4:44 at 142)",
    "range": "16 bars to the whole track",
    "below": "no centre forms",
-   "above": "no fault, if layers and tone change",
+   "above": "hypnotic, but flat if layers and tone stand still too",
    "moves": "much shorter in chord music",
    "basis": "estimate"
   },
@@ -334,7 +334,7 @@
    "name": "Shift of a finished sample",
    "sweet": "up to 1 semitone, 2 or 3 for atmospheres and woodwind",
    "range": "0 to 5 semitones, more with a suited stretch method",
-   "below": "no fault",
+   "below": "sounds natural, but fits only if its key matches already",
    "above": "audible artefacts",
    "moves": "short hits take more. Look for a sample in the nearest key first, and judge it with everything running, alone it always seems to fit",
    "basis": "once"
@@ -390,7 +390,7 @@
  "variants": [
   {
    "name": "Four roots all the way",
-   "change": "The bass repeats four roots through the whole track and every sequence moves along. An arpeggio left on one chord above is correct, but weaker. Wins for uplifting and melodic tracks. Choose these roots first: they show the scale, and all else may vary freely above them."
+   "change": "The bass repeats four roots through the whole track and every sequence moves along. An arpeggio (chord notes played one by one) left on one chord above is correct, but weaker. Wins for uplifting and melodic tracks. Choose these roots first: they show the scale, and all else may vary freely above them."
   },
   {
    "name": "Held root with microtones",
@@ -434,7 +434,7 @@
   "Low roots leave room for an octave jump in the bass. From F it still works, from A the upper note already sounds like a lead. Below F the bass gets swampy, which suits dark progressive. Octave jumps keep it clean there.",
   "Tracks at 145 to 150 often stand in G, A, F, D or E.",
   "Minor is the safe start for darker styles, phrygian gives the eastern colour, pentatonic minor (0, 3, 5, 7, 10) is hard to get wrong.",
-  "Effects and squelches with a fast sweep hardly show their key, so leave them on one note. Arpeggios hold a track together and must stay in the scale.",
+  "Effects and squelches (short whistling filter sweeps) with a fast sweep hardly show their key, so leave them on one note. Arpeggios hold a track together and must stay in the scale.",
   "Speech grains stay on the root, musical grains on fifths or the scale, beats on octaves.",
   "To find the key of a reference, move your bass until its low peak covers theirs in an analyser. To find a scale, shift all bass notes so that the first is C and compare.",
   "Pitch of a noisy texture: huge reverb, then a tuner. If it flips between two notes a fifth apart, the lower is the root.",

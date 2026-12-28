@@ -10,7 +10,7 @@
    "name": "A lead melts into the next part",
    "tempo": 145,
    "basis": "estimate",
-   "text": "Taught: a fully wet copy of the lead fades in only near the end of the part, gets a little pulse from an echo, and stays as a thin wash over the new part. The bar counts are ours.",
+   "text": "Taught: a fully wet copy of the lead (only its reverb, nothing dry) fades in only near the end of the part, gets a little pulse from an echo, and stays as a thin wash over the new part. The bar counts are ours.",
    "sections": [
     {
      "name": "Part A",
@@ -89,7 +89,7 @@
    "name": "Way out of a break",
    "tempo": 145,
    "basis": "estimate",
-   "text": "Taught: play the full progression, then only its first bit, let that echo with filter and feedback rising, then drop kick and bass. The bar counts are ours.",
+   "text": "Taught: play the full progression, then only its first bit, let that echo with filter and feedback rising, then bring kick and bass back. The bar counts are ours.",
    "sections": [
     {
      "name": "Full progression",
@@ -150,7 +150,7 @@
  "steps": [
   "Have ready: the last bar of the old part, the first bars of the new one, an echo and a reverb on their own channels at 100 percent wet.",
   "Pick one sound to carry over: the last word, the last note of the lead, one drum hit, or two beats of the whole rhythm.",
-  "Keep the way into the effect closed. Open it only for that last sound. Move this input and not the mix: closing an insert's mix cuts the tail, and opening it lets out old echoes.",
+  "Keep the way into the effect closed. Open it only for that last sound. Move this input and not the mix: closing the mix of an effect that sits in the channel cuts the tail, and opening it lets out old echoes.",
   "Set the echo to a dotted quarter, feedback 80 to 90 percent for a tail of some bars.",
   "Stop the notes of the source. If the tail does not die at the drop, check this first.",
   "In the last bar before the new part lower the feedback, or render the tail and cut it exactly where silence should begin.",
@@ -181,7 +181,7 @@
    "name": "Feedback of a long tail",
    "sweet": "80 to 90 percent",
    "range": "60 to 95 percent",
-   "below": "gone after 2 or 3 bars",
+   "below": "gone after about 3 bars",
    "above": "still there in the next section",
    "moves": "see the first note",
    "basis": "once"
@@ -214,7 +214,7 @@
    "basis": "several"
   },
   {
-   "name": "Reverb that opens on a stab",
+   "name": "Reverb that opens on a stab (a very short chord)",
    "sweet": "dry to 75 percent over 1 bar",
    "range": "40 to 100 percent, 2 beats to 4 bars",
    "below": "stays a stab",
@@ -233,11 +233,11 @@
   },
   {
    "name": "Tail over the new part",
-   "sweet": "2 to 4 bars, 12 dB under the lead",
+   "sweet": "2 to 4 bars over a busy part, 4 to 8 over an open one, 12 dB under the lead",
    "range": "0 to 16 bars",
    "below": "hard edge",
    "above": "cloud over the groove",
-   "moves": "long over open parts, none over a dense drop",
+   "moves": "none into a hard drop, see crossing-the-edge",
    "basis": "estimate"
   },
   {
@@ -295,7 +295,7 @@
  "variants": [
   {
    "name": "Copy of the channel",
-   "change": "A second, fully wet copy with its own filters lets dry and wet move against each other or in waves. A send is lighter, but every move on the source changes what the reverb gets."
+   "change": "A second, fully wet copy with its own filters lets dry and wet move against each other or in waves. A send (a side path that feeds the effect) is lighter, but every move on the source changes what the reverb gets."
   },
   {
    "name": "Lead dies in the drop",
@@ -323,7 +323,7 @@
   },
   {
    "name": "Hold the last phrase",
-   "change": "Catch the end of a lead in a delay with a hold function, add reverb. It is the pad under the break or a change of key. A grain effect fed by the running lead gives such a pad live, over any join."
+   "change": "Catch the end of a lead in a delay with a hold function, add reverb. It is the pad under the break or a change of key. A grain effect (chops sound into tiny overlapping pieces) fed by the running lead gives such a pad live, over any join."
   },
   {
    "name": "Stab that blooms",
@@ -355,11 +355,11 @@
   },
   {
    "name": "Late entry",
-   "change": "At the start let one echo ring alone for 2 to 4 bars, then place the entry a few beats after the bar line instead of on it. The listener settles, and the entry is not foreseen. The number of bars is ours."
+   "change": "At the start let one echo ring alone for 2 to 4 bars, then place the entry 1 to 3 beats after the bar line instead of on it. The listener settles, and the entry is not foreseen. Bars and beats are ours."
   },
   {
    "name": "One line for the last bars",
-   "change": "Echo mix, feedback, reverb, low cut and compression hang on one control, each with its own curve. Echo and reverb rise from the first moment. Only in the last part a low cut behind them climbs and thins the cloud, and a compressor after everything brings the effects forward and pushes the dry sound down. At zero completely dry, so the change is large and the dry sound can be printed too. Take time to tune each curve."
+   "change": "Echo mix, feedback, reverb, low cut and compression hang on one control, each with its own curve. Echo and reverb rise from the first moment. Only in the last part a low cut behind them climbs and thins the cloud, and a compressor after everything brings the effects forward and pushes the dry sound down. At zero completely dry, so the change is large and the dry sound can be recorded to audio too. Take time to tune each curve."
   },
   {
    "name": "Three pieces",

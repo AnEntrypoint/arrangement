@@ -3,7 +3,7 @@
  "title": "Hinting at the hook",
  "section": "harmony",
  "summary": "How to let small traces of the main sounds and phrases appear before their real entry, so that the ear knows them and still finds them new. Covers intro, breakdown, build and the last drop.",
- "choose": "For any track whose main lead, voice or bass enters after the first minute. Leave it out when the shock of an unknown sound is the point of the drop, or when the hook already plays from the start, as in short songs. Then vary its density or tone instead, see two-versions-of-a-part.",
+ "choose": "For any track whose main lead, voice or bass enters after the first minute. Leave it out when the shock of an unknown sound is the point of the drop (where full kick and bass land), or when the hook already plays from the start, as in short songs. Then vary its density or tone instead, see two-versions-of-a-part.",
  "why": "A sound heard faintly before is recognised at its entry, so it feels right at once and does not seem foreign. As the whole idea was never shown, there is still something to gain. If the full phrase is heard in the intro, its real entry has no interest left.",
  "layouts": [
   {
@@ -40,7 +40,7 @@
      "name": "Break and build",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 97 to 112: two or three notes of the tune, dark. Bars 113 to 120: a drum fill in the rhythm of the lead, then nothing."
+     "does": "Bars 97 to 112: two or three notes of the tune, dark, and once a filtered hint of the moving bass. Bars 113 to 120: a drum fill in the rhythm of the lead, then nothing."
     },
     {
      "name": "First drop, bare",
@@ -90,7 +90,7 @@
      "name": "Lead, trace",
      "on": [
       1,
-      1,
+      0,
       2,
       2,
       1,
@@ -149,7 +149,7 @@
       2,
       0,
       0,
-      1,
+      0,
       0,
       0
      ]
@@ -508,7 +508,7 @@
   },
   {
    "name": "One huge pluck",
-   "change": "Print the first hit of the lead, or another on the root, with a big echo and reverb and put it on the first beat of a bar in the intro, later behind a groove. It has the colour of the lead without its rhythm or tune, so nothing is spent."
+   "change": "Print the first hit of the lead, or another on the root (the key note), with a big echo and reverb and put it on the first beat of a bar in the intro, later behind a groove. It has the colour of the lead without its rhythm or tune, so nothing is spent."
   },
   {
    "name": "Echo that teaches the harmony",

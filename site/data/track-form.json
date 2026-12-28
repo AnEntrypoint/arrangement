@@ -22,7 +22,7 @@
      "name": "Kick in",
      "bars": 16,
      "energy": 3,
-     "does": "Job: the pulse, thin or filtered, and a place for a DJ to start mixing. Usual: 8 to 32 bars (14 to 54 s). How: intro-for-the-dj."
+     "does": "Job: the pulse, thin or filtered, and a place for a DJ (someone who blends one track into the next) to start mixing. Usual: 8 to 32 bars (14 to 54 s). How: intro-for-the-dj."
     },
     {
      "name": "First groove",
@@ -46,7 +46,7 @@
      "name": "First drop, bare",
      "bars": 8,
      "energy": 7,
-     "does": "Job: kick and bass hit with room around them. Usual: 4 to 16 bars (7 to 27 s). How: the page on drops, after-the-drop."
+     "does": "Job: kick, bass and one hat hit with room around them. Usual: 4 to 16 bars (7 to 27 s). How: the page on drops, after-the-drop."
     },
     {
      "name": "Main part",
@@ -194,7 +194,7 @@
    "name": "From one style into another",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: a progressive first half with long bass notes and few leads, a full-on second half with rolling bass, chaos and melody in turns, the simplest and largest tune last. Bars and tempo are ours. The second half is of another kind, not only louder.",
+   "text": "Taught: a progressive first half (steady, spacious) with long bass notes and few leads, a full-on second half (fast, busy psytrance) with rolling bass, chaos and melody in turns, the simplest and largest tune last. Bars and tempo are ours. The second half is of another kind, not only louder.",
    "sections": [
     {
      "name": "Intro",
@@ -212,13 +212,13 @@
      "name": "Progressive half",
      "bars": 48,
      "energy": 6,
-     "does": "Long bass notes, voices, few leads. A fast roll of printed bass notes ends it."
+     "does": "Long bass notes, voices, few leads. A fast roll of printed (recorded as audio) bass notes ends it."
     },
     {
      "name": "Crossing",
      "bars": 16,
      "energy": 5,
-     "does": "An acid line dissolves in its own echo. Kick, bass and percussion pass one filter."
+     "does": "An acid line (a squelching synth tune) dissolves in its own echo. Kick, bass and percussion pass one filter."
     },
     {
      "name": "Full-on half",
@@ -416,7 +416,7 @@
    "basis": "once"
   },
   {
-   "name": "Sections, drops counted apart",
+   "name": "Number of sections, each drop counted as one",
    "sweet": "10 to 12",
    "range": "5 to 16",
    "below": "large flat areas",
@@ -487,15 +487,15 @@
   },
   {
    "name": "Voice as carrier",
-   "change": "A track at 140 with spoken words: intro of about 1 minute with short pieces of the phrase, first beat part with a plucked figure, break of about 1 minute at about minute 3 with the whole phrase, then the same voice stretched and cut to the beat as hook of the drop. A melodic part, a rhythmic random line, a small second break, a last lead in two runs (first down, then up, ending high), the voice again, and the first arpeggio alone as exit. Wins when the voice is the identity."
+   "change": "A track at 140 with spoken words: intro of about 1 minute (36 bars) with short pieces of the phrase, first beat part with a plucked figure (64), break of about 1 minute at about minute 3 with the whole phrase (32), then the same voice stretched and cut to the beat as hook of the drop (32). A melodic part (16), a rhythmic random line (16), a small second break (8), a last lead in two runs, first down, then up, ending high (32), the voice again (16), and the first arpeggio (chord played note by note) alone as exit (16). The order and the times in minutes are taught, the bars are ours: 268 bars, 7:39. Wins when the voice is the identity."
   },
   {
    "name": "Two states",
-   "change": "Only two parts over one key: one stands on a flat root, one has moving bass and chords. Enough for a slow track of 5 to 8 minutes at 80 to 110. All the work goes into the join, because cut straight together they sound wrong. See crossing-the-edge."
+   "change": "Only two parts over one key: one stands on the root (the key note) and never moves, one has moving bass and chords. Enough for a slow track of 5 to 8 minutes at 80 to 110. All the work goes into the join, because cut straight together they sound wrong. Start with 32 bars of the moving part, a break of 4 bars and 48 to 64 bars of the still part (our values), worked out on the page about contrast between sections. See crossing-the-edge."
   },
   {
    "name": "Same instruments throughout",
-   "change": "No new sounds after the first two minutes. The rhythm each one plays and the kind of join keep changing. Groups grow from inside: a few strings, more, all, then the break."
+   "change": "No new sounds after the first two minutes. The rhythm each one plays and the kind of join keep changing. Groups grow from inside: a few strings, more, all, then the break. Start with one such change every 16 bars (our value)."
   },
   {
    "name": "One long filter curve",
@@ -503,23 +503,23 @@
   },
   {
    "name": "Late reward",
-   "change": "First break kept short. The time saved goes to a long break with chords near the end, then the main drop with a new lead, while the old lead now serves as fill. Wins when the best tune is a slow one."
+   "change": "First break kept short, 8 to 16 bars. The time saved goes to a long break of 32 to 40 bars with chords near the end, then the main drop with a new lead, while the old lead now serves as fill. Wins when the best tune is a slow one. The order is taught, the bars are ours."
   },
   {
    "name": "End from known parts",
-   "change": "A, B, A, B, then both at once: rhythm and bass stay, the rhythmic synth takes over the lead's tune, some of its sixteenths are muted and filled with hits of the former lead. Put a build in front, else it comes too suddenly. See two-versions-of-a-part."
+   "change": "A, B, A, B, then both at once: rhythm and bass stay, the rhythmic synth takes over the lead's tune, some of its sixteenths are muted and filled with hits of the former lead. Put a build in front, else it comes too suddenly. See two-versions-of-a-part. Worked layout on final-section."
   },
   {
    "name": "Very short piece",
-   "change": "One printed loop with bass, pads and texture plus a beat up to the drop. At the drop it splits: bass, pads and tune become separate parts and the beat changes."
+   "change": "One printed loop with bass, pads and texture plus a beat for 16 to 20 bars up to the drop. At the drop it splits for 16 bars: bass, pads and tune become separate parts and the beat changes. The bars are ours. Worked layout under One body splits into parts on the page about drops."
   },
   {
    "name": "Equal blocks",
-   "change": "32 bars, break, 32 bars, break and so on. The safest default for dance music, and bass and drums can come back as linked copies. Shrink the late blocks if it feels even, see section-lengths."
+   "change": "32 bars, break, 32 bars, break and so on, with breaks of 8 to 24 bars (our value). The safest default for dance music, and bass and drums can come back as linked copies. Shrink the late blocks if it feels even, see section-lengths."
   },
   {
    "name": "Nine minutes with two ways in",
-   "change": "Intro, first kick and bass, a first drop of its own, a short release, first section, a few echoed hits of the later lead. Break: kick in reverb, plain arpeggio, then its melodic form as a wide build. Groove without the melody, a break of rhythm only with one echoed fragment across it, a second break with a long echo lead, then the big drop. The kick and bass pattern changes only after that last build. A DJ can enter at bar 1 or at the first section. Wins for long club versions. The order is taught, lengths are not."
+   "change": "Intro, first kick and bass, a first drop of its own, a short release, first section, a few echoed hits of the later lead. Break: kick in reverb, plain arpeggio, then its melodic form as a wide build. Groove without the melody, a break of rhythm only with one echoed fragment across it, a second break with a long echo lead, then the big drop. The kick and bass pattern changes only after that last build. A DJ can enter at bar 1 or at the first section. Wins for long club versions. The order is taught, the bars are ours: intro 24, kick and bass 32, release 8, first section 48, break 40, groove 48, break of rhythm 16, second break 32, last part 56, outro 16. That is 320 bars, 9:01 at 142."
   },
   {
    "name": "Song from one pattern",

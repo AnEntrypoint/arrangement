@@ -4,7 +4,7 @@
  "section": "harmony",
  "summary": "Kick, bass and held sounds stay on one root (the key note) and one or two notes of the scale change. The mood turns without a new chord or sound. A mode is a scale seen from its root, with its own pattern of steps.",
  "choose": "When a long part on one root needs a new colour, and moving chords would break the hypnosis. Best for one main lead after a plain section. If kick and bass themselves should move see key-and-root-over-a-track, for a full progression chords-over-a-track, for a single biting note at a phrase end tension-notes.",
- "why": "Everything else stands on the root, so the ear measures each note against it. A note one semitone above or below pulls hardest, and stands out of the mix without more level. Notes far from the root can change with little effect.",
+ "why": "Everything else stands on the root, so the ear measures each note against it. A note one semitone (the next key on a piano) above or below pulls hardest, and stands out of the mix without more level. Notes far from the root can change with little effect.",
  "layouts": [
   {
    "name": "One colour change in a main part, then back",
@@ -40,7 +40,7 @@
      "name": "Break in the new colour",
      "bars": 16,
      "energy": 3,
-     "does": "Bars 73 to 88. Pads show the scale openly: C minor and C# major over a C drone."
+     "does": "Bars 73 to 88. Pads show the scale openly: C minor and C# major over a held C (a drone)."
     },
     {
      "name": "Build",
@@ -302,7 +302,7 @@
    "sweet": "16 to 32 bars (27 to 54 s at 142)",
    "range": "8 to 96 bars",
    "below": "no norm to leave",
-   "above": "no fault, the turn is stronger",
+   "above": "the wait may drag, though the turn hits harder",
    "moves": "",
    "basis": "estimate"
   },
@@ -319,7 +319,7 @@
    "name": "Changes of mode in one section",
    "sweet": "1, then back",
    "range": "0 to 2",
-   "below": "no fault, one scale can hold a section",
+   "below": "one even colour, which can hold a section",
    "above": "attention leaves the rhythm",
    "moves": "",
    "basis": "once"

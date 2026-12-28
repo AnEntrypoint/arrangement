@@ -28,7 +28,7 @@
      "name": "30 to 45",
      "bars": 8,
      "energy": 4,
-     "does": "Second drum loop with no rhythm of its own, only more drive. The pad begins to leave."
+     "does": "Second drum loop with no rhythm of its own, only more drive. The pad begins to leave, the siren is heard far off."
     },
     {
      "name": "45 to 60",
@@ -40,7 +40,7 @@
      "name": "60 to 75",
      "bars": 8,
      "energy": 7,
-     "does": "Choir and a small arpeggio (chord notes one by one): the first real harmony."
+     "does": "Choir and a small arpeggio (chord notes one by one): the first real harmony. The bass starts low in level."
     },
     {
      "name": "75 to 90",
@@ -176,7 +176,7 @@
      "name": "C, thin",
      "bars": 8,
      "energy": 4,
-     "does": "Theme out, bass and pulse. The last bar leads to A exactly as the intro did. Jump to bar 5."
+     "does": "Theme out, pad, bass and pulse. The last bar leads to A exactly as the intro did. Jump to bar 5."
     },
     {
      "name": "Ending",
@@ -204,7 +204,7 @@
       2,
       3,
       3,
-      3,
+      2,
       1
      ]
     },
@@ -215,7 +215,7 @@
       3,
       3,
       0,
-      1,
+      0,
       3
      ]
     },

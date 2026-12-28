@@ -16,7 +16,7 @@
      "name": "Pulse",
      "bars": 4,
      "energy": 4,
-     "does": "Bars 193 to 196. Copy of the groove with its lows cut. One snare a beat fades in. Two or three notes of the hook loop."
+     "does": "Bars 193 to 196. Copy of the groove with its lows cut. One snare a beat fades in. Two or three notes of the hook (the short idea people remember) loop."
     },
     {
      "name": "Doubling",
@@ -28,7 +28,7 @@
      "name": "Climb",
      "bars": 6,
      "energy": 7,
-     "does": "Bars 201 to 206. Snare on sixteenths, two risers, percussion gone. High-pass on the kick moves up."
+     "does": "Bars 201 to 206. Snare on sixteenths (four a beat), two risers, percussion gone. The high-pass (a filter that takes away the lows) on the kick moves up."
     },
     {
      "name": "Bass out",
@@ -139,7 +139,7 @@
      "name": "Figure",
      "bars": 2,
      "energy": 3,
-     "does": "Short repeated figure on violas, one voice of a choir holds the root."
+     "does": "Short repeated figure on violas, one voice of a choir holds the root (the key note)."
     },
     {
      "name": "Second voice",
@@ -223,7 +223,7 @@
    "name": "Simpler instead of fuller",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: before a join the bass pattern is replaced by one note on the offbeat (halfway between two kicks), and some stabs leave. Energy goes up without any riser. Bars are ours. For joins inside a running groove.",
+   "text": "Taught: before a join the bass pattern is replaced by one note on the offbeat (halfway between two kicks), and some stabs (short chord hits) leave. Energy goes up without any riser. Bars are ours. For joins inside a running groove.",
    "sections": [
     {
      "name": "Groove",
@@ -291,7 +291,7 @@
   }
  ],
  "steps": [
-  "Have ready: the drop itself, placed on the timeline, the hook, a print of kick, bass and drums. Build backwards from the drop.",
+  "Have ready: the drop itself, placed on the timeline, the hook, a print (audio recording) of kick, bass and drums. Build backwards from the drop.",
   "Copy the last 16 bars of the drop section to the left of it and simplify: lows cut, open hat out, hook reduced to its first 3 or 6 sixteenths, looped.",
   "Take away in steps from the drop leftward, so that each 4 bars is sparser than the next. Check that something changes every 4 bars, and faster in the last 4.",
   "Set the accelerating hits: 1 a beat, then 2, then 4. Let each new layer of hits fade in, so that the doubling creeps in. Turn the row down a little as it gets denser, because quick repeats sound louder. Details on drum-rolls.",
@@ -346,7 +346,7 @@
    "below": "a buzz, no hint",
    "above": "the idea is given away",
    "moves": "shorter towards the end",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Something changes",
@@ -435,15 +435,15 @@
   },
   {
    "name": "Weight arrives",
-   "change": "The high-pass on the groove moves down instead of up, with the busiest bass line running under it. The low end that returns is the build, then the drop goes back to the simple bass. Wins on the way out of a thin break."
+   "change": "The high-pass on the groove moves down instead of up, with the busiest bass line running under it. The low end that returns is the build, then the drop goes back to the simple bass. Wins on the way out of a thin break. Move it over 8 to 16 bars (our value)."
   },
   {
    "name": "Quicker instead of louder",
-   "change": "Free a simple riff from fixed steps so that its speed moves without jumps, raise it slowly until the drop, then return to normal. Or gate a hat with a pulse that speeds up, or change the number of steps of a sequence while it plays, so that it shifts against the bar."
+   "change": "Free a simple riff from fixed steps so that its speed moves without jumps, raise it slowly until the drop, then return to normal. Or gate a hat (chop its level) with a pulse that speeds up, or change the number of steps of a sequence while it plays, so that it shifts against the bar. Start with 4 to 8 bars from normal to double speed (our values)."
   },
   {
    "name": "Wilder instead of higher",
-   "change": "Print a mild and a screaming version and fade the second in. Or raise distortion with a high-pass in front of it, crush the loop and take hits out, widen the random range of a three-step cell while it sinks and climbs again, or mix a layer with hard sync (a harsh, tearing tone) in over time. A single held vowel in a grain player, with a ramp on its pitch that repeats ever faster, climbs again and again."
+   "change": "Print a mild and a screaming version and fade the second in. Or raise distortion with a high-pass in front of it, make the loop coarse with a bit crusher and take hits out, widen the random range of a three-step cell while it sinks and climbs again, or mix a layer with hard sync (a harsh, tearing tone) in over time. A single held vowel in a grain player (it repeats tiny slices of a sound), with a ramp on its pitch that repeats ever faster, climbs again and again."
   },
   {
    "name": "More melody",
@@ -455,11 +455,11 @@
   },
   {
    "name": "Tight then wide",
-   "change": "One slow move raises brightness and detune together, so a low croak opens from mono to wide."
+   "change": "One slow move raises brightness and detune together, so a low croak opens from mono to wide. Move it over 8 bars (our value)."
   },
   {
    "name": "Section turned into a small build",
-   "change": "Copy the section, mute some of it, hold a pad, let the kick of the track speed up into a tone over it, cut that a little early, bring the beat back."
+   "change": "Copy the section, mute some of it, hold a pad, let the kick of the track speed up into a tone over it, cut that a little early, bring the beat back. 8 bars in all, the kick speeds up over the last 2 (our values)."
   },
   {
    "name": "Pad that slides",
@@ -467,11 +467,11 @@
   },
   {
    "name": "Tune as build",
-   "change": "A melodic part serves as the climb itself, with a rhythmic sound in its gaps, and the drop is the rhythm. Within the climb play the plain form of the figure first, the melodic one second. Wins in styles where the drop has little melody."
+   "change": "A melodic part serves as the climb itself, with a rhythmic sound in its gaps, and the drop is the rhythm. Within the climb play the plain form of the figure first, the melodic one second. Wins in styles where the drop has little melody. 8 bars of the plain form and 8 of the melodic one (our values)."
   },
   {
    "name": "One block for break and build",
-   "change": "With 16 bars for both, one long filter curve on the arpeggio starts at bar 1 of the block, two echo throws and the returning loop do the rest."
+   "change": "With 16 bars for both, one long filter curve on the arpeggio (chord played note by note) starts at bar 1 of the block, two echo throws and the returning loop do the rest."
   },
   {
    "name": "Climb twice",
@@ -479,7 +479,7 @@
   },
   {
    "name": "Echo that becomes an instrument",
-   "change": "Write the repeats of a dotted echo as notes, one every 3 sixteenths, loop them on a new synth and let it grow out of the real echo. The echo seems to turn into a synth and builds. For an echo that jumps from side to side write two figures, one left, one right."
+   "change": "Write the repeats of an echo as notes, one every 3 sixteenths (a dotted eighth), loop them on a new synth and let it grow out of the real echo. The echo seems to turn into a synth and builds. For an echo that jumps from side to side write two figures, one left, one right."
   },
   {
    "name": "Row of small stops",
@@ -491,7 +491,7 @@
   },
   {
    "name": "Hits thinned backwards",
-   "change": "Take the full row of changing synth hits, set it right before the drop, copy it leftward and remove more pieces the further back you go. Or keep the row and add effects to single hits towards the end. Works before a break as well. See effect-sequences."
+   "change": "Take the full row of changing synth hits, set it right before the drop, copy it leftward and remove more pieces the further back you go. Or keep the row and add effects to single hits towards the end. Works before a break as well. See effect-sequences. Take out a quarter more of the pieces for every 4 bars to the left (our value)."
   },
   {
    "name": "Riser without an end",
@@ -499,11 +499,11 @@
   },
   {
    "name": "Voice as the way up",
-   "change": "From a plain chopped word to ever wilder pieces of the same phrase, small bits with echo between them. The drop gets a slower version. See voices-and-samples. Or hold a voice, cut it into tiny grains and let its pitch climb again and again. With random pitch in place of the climb the same grains are an atmosphere."
+   "change": "From a plain chopped word to ever wilder pieces of the same phrase, small bits with echo between them. The drop gets a slower version. See voices-and-samples. Or hold a voice, cut it into tiny grains and let its pitch climb again and again. With random pitch in place of the climb the same grains are an atmosphere. Halve the pieces every 4 bars: a word, half a word, a syllable (our values)."
   },
   {
    "name": "All into one point",
-   "change": "Break and build seem weak: let everything run together into one zap. Rise slowly, and only at the very end shoot up into a point, then the drop. Draw it as one automation line, because the last bit has to sit exactly."
+   "change": "Break and build seem weak: let everything run together into one zap (a quick laser-like blip). Rise slowly, and only at the very end shoot up into a point, then the drop. Draw it as one automation line, because the last bit has to sit exactly. Give the shot upward the last beat or two (our value)."
   },
   {
    "name": "Energy layer that stays",

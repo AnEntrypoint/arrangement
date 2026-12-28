@@ -222,8 +222,8 @@
  "steps": [
   "Have ready: the first sound of the next section and the exact bar line. Listen to the last bar before it. If a stop, stutter or roll is there, stop here or keep the swell to one beat.",
   "Take the source from the track: the first note of the melody, one word, a pad hit, a single drum hit, a clap. Switch its echo off.",
-  "Give it a longer body if it is a pluck: slower envelope, more open filter. A short pluck reversed swells too quickly and is heard as a click, not a pull. Print one extra longer note only for this, and try it at several places.",
-  "Put a fully wet reverb on it, with a tail as long as the swell must be: about 2 s for 1 bar, 4 s for 2 bars at 145. Leave room after it, mute the notes that follow.",
+  "Give it a longer body if it is a pluck: slower envelope, more open filter. A short pluck reversed swells too quickly and is heard as a click, not a pull. Print (record to audio) one extra longer note only for this, and try it at several places.",
+  "Put a fully wet reverb (only the reverb, nothing dry) on it, with a tail as long as the swell must be: about 2 s for 1 bar, 4 s for 2 bars at 145. Leave room after it, mute the notes that follow.",
   "Render hit and tail to a file. Reverse it. Trim the silence at its start.",
   "Move it so that its end falls on beat 1. If the hit itself is a drum, cut that last piece off, fade a few milliseconds and let it end just before the line.",
   "Draw a level curve over it: steep for one beat, even for bars. Turn it down until it seems as loud as the forward sound.",
@@ -378,7 +378,7 @@
   },
   {
    "name": "Reversed kick without its end",
-   "change": "If it must be a kick: cut the click and the fast pitch sweep off at a zero crossing, fade, keep only the sub (lowest tone) part, set it lower. The more you cut, the darker it gets and the less it fights the first kick."
+   "change": "If it must be a kick: cut the click and the fast pitch sweep off at a zero crossing (where the wave passes through silence, so nothing clicks), fade, keep only the sub (lowest tone) part, set it lower. The more you cut, the darker it gets and the less it fights the first kick."
   },
   {
    "name": "Same voice as the loop",
@@ -424,7 +424,7 @@
   "Muting every second note of a lead gives its echo room for a clean long tail. Keep the full version.",
   "A common device is not wrong because it is common. Ask whether it does its job here, and whether you shaped it for this track. A stock one dropped in out of haste can be heard.",
   "Keep a second track only for reversed copies and leave the originals as they are. Any print with its reverb can then become a swell later, its loud end on the start of a bar.",
-  "Switch off sends and ducking and print the groove dry before you reverse or cut it. The space comes after, timed to the track.",
+  "Switch off added echo and reverb and the ducking (dips under the kick) and print the groove dry before you reverse or cut it. The space comes after, timed to the track.",
   "One long evolving print cut and reversed can give two rises, stacked at a large join or used apart."
  ],
  "related": [

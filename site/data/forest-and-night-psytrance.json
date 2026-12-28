@@ -22,13 +22,13 @@
      "name": "Pulse",
      "bars": 24,
      "energy": 4,
-     "does": "Bars 25 to 48. Kick and bass on one note, dry. Atmosphere stays."
+     "does": "Bars 25 to 48. Kick and bass on one note, dry, with one thin hat. Atmosphere stays."
     },
     {
      "name": "First creature",
      "bars": 32,
      "energy": 6,
-     "does": "Bars 49 to 80. One held root note with stepped sixteenth movement of the filter. Small percussion around it."
+     "does": "Bars 49 to 80. One held root note with stepped sixteenth movement of the filter. Small percussion around it. The second creature is heard twice in the last 8 bars."
     },
     {
      "name": "Bass out",
@@ -52,7 +52,7 @@
      "name": "Dark roll",
      "bars": 40,
      "energy": 8,
-     "does": "Bars 153 to 192. Bass jumps an octave at phrase ends. Fast short sounds left and right."
+     "does": "Bars 153 to 192. Bass jumps an octave at phrase ends. Fast short sounds left and right, of the creatures only single bits."
     },
     {
      "name": "Stumble",
@@ -134,7 +134,7 @@
       3,
       1,
       3,
-      2
+      1
      ]
     },
     {
@@ -229,7 +229,7 @@
      "name": "First groove",
      "bars": 32,
      "energy": 6,
-     "does": "Bars 41 to 72. Bass on the root, closed hat, single stabs."
+     "does": "Bars 41 to 72. Bass on the root, closed hat, single stabs (short hits), a hint of the running line in the last 8 bars."
     },
     {
      "name": "Break",
@@ -408,19 +408,19 @@
   "Have ready, at 145 to 152: a dry kick, a bass on one root, 4 to 6 textures with movement inside, 10 or more short odd sounds, one drone, one or two voices.",
   "Choose the notes: root, the semitone above it, and at most one more. For deep forest leave random pitches off the scale. For a track that must blend with others in a set, keep them on it.",
   "Make each texture from one long root note. Let a stepped random movement at sixteenths open and close it. Record 5 minutes, keep the best 8 to 16 bars, see random-to-phrases.",
-  "Lay kick and bass from about 0:40 to the end and mark only 3 to 5 places where they stop.",
+  "Lay kick and bass from about 0:40 to the end and mark only 3 or 4 places where they stop for 4 to 16 bars.",
   "Give each block of 32 to 48 bars one main texture. Let the next one be heard twice in the last 8 bars of the block before.",
   "Fill holes, not beats: one odd sound per bar, placed after the texture, not over it.",
-  "Make the changes with bass out, a stumble or a tail. Keep long snare rolls and bright risers for one place or leave them out.",
+  "Make the changes with bass out, a stumble or a tail. Keep long snare rolls and bright risers (climbing sounds) for one place or leave them out.",
   "Put the densest block last, 8 to 12 bars before its end thin it out by half."
  ],
  "settings": [
   {
    "name": "Tempo, forest",
    "sweet": "148 to 152",
-   "range": "140 to 160",
+   "range": "140 to 165",
    "below": "sounds slow and heavy",
-   "above": "turns into hi-tech",
+   "above": "turns into hi-tech, a faster and busier style",
    "moves": "",
    "basis": "estimate"
   },
@@ -508,7 +508,7 @@
  ],
  "right": [
   "You remember places and creatures, not a tune.",
-  "With all textures muted, kick and bass still run without a hole for minutes.",
+  "With all textures muted, kick and bass still carry you, for at least a minute at a time without a hole.",
   "Each new texture has been heard once in small before it takes over."
  ],
  "faults": [
@@ -570,7 +570,7 @@
   },
   {
    "name": "A family from one patch",
-   "change": "Go back into the patch, move only the octave or the bend a little, and print again, two or three times. Each print gets its own colour, the way it moves stays, so pieces of all of them can stand one after another. Lower and calmer for the deep side, random octave jumps for the hectic one. Lay the pieces on a track that carries the echo, never print the echo with them."
+   "change": "Go back into the patch, move only the octave or the bend a little, and print it (render it to audio) again, two or three times. Each print gets its own colour, the way it moves stays, so pieces of all of them can stand one after another. Lower and calmer for the deep side, random octave jumps for the hectic one. Lay the pieces on a track that carries the echo, never print the echo with them."
   },
   {
    "name": "Twitter from two clocks",
@@ -578,7 +578,7 @@
   },
   {
    "name": "Random line under three controls",
-   "change": "Hold one long note and let a new pitch come on every sixteenth, only from root, third and fifth. Lock a phrase you like. If it is too neat for the style, add a little pure chance to the pitch and a separate chance of rests: phrase, disturbance and gaps can then be set apart. Gate it with 6 sixteenths of long and short steps, some always on and some by chance, and move an effect with a second pattern of another length. Held to the chord it is the melodic kind, released from the scale it fits forest better."
+   "change": "Hold one long note and let a new pitch come on every sixteenth, only from root, third and fifth of the chord. Record it and loop a phrase you like. If the loop is too neat, add two more chances: a little free pitch change on some notes, and rests on some steps. Then phrase, disturbance and gaps can each be set alone. For a rhythm that does not repeat with the bar, cut the line with a volume gate of 6 sixteenths, some steps always open, some only by chance. Held to the chord this is the tuneful kind, released from the scale it fits forest better."
   }
  ],
  "notes": [

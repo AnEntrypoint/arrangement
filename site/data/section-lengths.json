@@ -10,7 +10,7 @@
    "name": "Blocks that shrink towards the last peak",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: long blocks early, short ones late, with a break about every 8 bars near the peak in full-on. Bar counts are ours. Not every style wants this. Hypnotic music keeps its blocks long.",
+   "text": "Taught: long blocks early, short ones late, with a break about every 8 bars near the peak in full-on (fast, busy psytrance). Bar counts are ours. Not every style wants this. Hypnotic music keeps its blocks long.",
    "sections": [
     {
      "name": "Kick and bass",
@@ -64,7 +64,7 @@
      "name": "Drop",
      "bars": 8,
      "energy": 9,
-     "does": "A block of 8, then a stop."
+     "does": "Kick and bass come back in full. A block of 8, then a stop."
     },
     {
      "name": "Stop",
@@ -293,9 +293,9 @@
   "Give early sections 24 or 32 bars, sections after the first main part 16 to 24, and the ones around the last peak 8 to 16. The outro may be long again.",
   "Count the room for a break that climbs into the main part: one block of 16 bars if it is one movement, two blocks if you want calm first and then a climb.",
   "Move the borders away from an even grid at two or three places: 24 instead of 32, or 3 passes of 8 plus 1 leading bar. Keep whole passes of the loop so that its pattern closes. A dummy time signature marker at the odd place makes the count start at a neat bar again.",
-  "For a fixed time turn it round: take the time asked, set a tempo, count the 8 bar blocks that fit, keep 2 to 4 seconds free at each end for sweeps. 1:15 at 75 is three blocks of 25.6 s: scene, intense, wind-down.",
+  "For a fixed time turn it round: take the time asked, set a tempo, count the 8 bar blocks that fit, keep 2 to 4 seconds free at each end for sweeps. For a piece of 1:15 to 1:30 at 75, three blocks of 8 bars are 77 s, and 3 s free at each end make 1:23: scene, intense, wind-down.",
   "Cutting pass, first half: listen from bar 1 to the end and change nothing. Drop an empty marker with one word at each place: drags, loops, needs a fill.",
-  "Cutting pass, second half: at every drags or loops marker find the moment when a change is wanted and cut there. Take the surplus out of the middle of the section, slide everything after it to the left, and leave the prepared ending with its riser whole.",
+  "Cutting pass, second half: at every drags or loops marker find the moment when a change is wanted and cut there. Take the surplus out of the middle of the section, slide everything after it to the left, and leave the prepared ending with its riser (rising sound) whole.",
   "Play over each cut from 4 bars before it. With audio, look for clips that now overlap and mute what sounds twice. Then read the new total and decide whether to spend the time on a later section."
  ],
  "settings": [
@@ -328,7 +328,7 @@
   },
   {
    "name": "Start of the first large break",
-   "sweet": "shortly before 3:00 (bar 97 to 105 at 142)",
+   "sweet": "shortly before 3:00 (bar 97 to 106 at 142)",
    "range": "1:30 to 4:00",
    "below": "no momentum to release",
    "above": "the stretch before runs dry",
@@ -341,12 +341,12 @@
    "range": "8 to 64 bars",
    "below": "neither rest nor climb has time",
    "above": "the floor cools down",
-   "moves": "",
+   "moves": "the size of a block is ours. The shared plan takes 24 bars at the first break and 40 at the main one",
    "basis": "once"
   },
   {
-   "name": "Long breakdown",
-   "sweet": "about 1 minute (36 bars at 142)",
+   "name": "Long breakdown with its build",
+   "sweet": "about 1 minute (36 bars at 142, 40 in the shared plan)",
    "range": "30 s to 2:00",
    "below": "nothing resets",
    "above": "energy is gone for good",
@@ -357,7 +357,7 @@
    "name": "Main part before something new",
    "sweet": "16 to 32 bars (27 to 54 s at 142)",
    "range": "8 to 64 bars",
-   "below": "the hook is not learned",
+   "below": "the hook (the short idea people remember) is not learned",
    "above": "loop is noticed",
    "moves": "32 is the plain default, 24 if three passes say it all. The simplest form of the style is 32 bars, breakdown, 32 bars, breakdown, with largely the same clips. Spare time goes here and not into breaks",
    "basis": "several"
@@ -441,7 +441,7 @@
  "variants": [
   {
    "name": "Where to cut time",
-   "change": "Look in this order: the last pass of any loop before a drop, the second rest inside a breakdown, the start of a build, an intro longer than 1 minute, the second half of the first groove. Leave alone: the first 8 bars after a drop, the bar before it, the DJ stretch at both ends."
+   "change": "Look in this order: the last pass of any loop before a drop, the second rest inside a breakdown, the start of a build, an intro longer than 1 minute, the second half of the first groove. Leave alone: the first 8 bars after a drop, the bar before it, and the stretch of plain beat at both ends that a DJ needs for mixing."
   },
   {
    "name": "Time as a budget",
@@ -457,7 +457,7 @@
   },
   {
    "name": "Loops for a live set",
-   "change": "Print loops of 4, 8, 16 or 32 bars in the usual keys and at each tempo you play (140, 141, 142) in place of stretching them on stage. See live-set-from-loops."
+   "change": "Print (record as audio) loops of 4, 8, 16 or 32 bars in the usual keys and at each tempo you play (140, 141, 142) in place of stretching them on stage. See live-set-from-loops."
   },
   {
    "name": "Mixed block sizes",

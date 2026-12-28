@@ -28,7 +28,7 @@
      "name": "First main part",
      "bars": 32,
      "energy": 7,
-     "does": "High-pass switched off on beat 1, so the full bass lands at once. Fill at bars 8, 16 and 24 of the part, a longer one at bar 32."
+     "does": "High-pass switched off on beat 1, so the full bass lands at once. Fill at bars 40, 48 and 56, a longer one at bar 64. One stab every 4 bars."
     },
     {
      "name": "Break",
@@ -40,7 +40,7 @@
      "name": "Build",
      "bars": 8,
      "energy": 5,
-     "does": "Clap on every beat, then every half beat. Thin riff back. Last beat empty."
+     "does": "Clap on every beat, then every half beat. Thin riff back, one word of the voice repeated. Last beat empty."
     },
     {
      "name": "Second main part",
@@ -75,9 +75,9 @@
       3,
       3,
       0,
-      1,
+      0,
       3,
-      2,
+      3,
       3,
       3
      ]
@@ -131,7 +131,7 @@
       0,
       1,
       3,
-      1,
+      0,
       3,
       0,
       2,
@@ -145,9 +145,9 @@
       1,
       1,
       3,
-      2,
-      2,
       1,
+      2,
+      0,
       2,
       0
      ]
@@ -188,7 +188,7 @@
      "name": "Main part",
      "bars": 32,
      "energy": 9,
-     "does": "All parts. Voice clip every 4 bars. Kick out for the last beat of bar 16."
+     "does": "All parts. Voice clip every 4 bars. Kick out for the last beat of bar 128."
     },
     {
      "name": "Down to the riff",
@@ -200,7 +200,7 @@
      "name": "Second main part",
      "bars": 32,
      "energy": 9,
-     "does": "Chords back with one new voicing (the same chord with its notes in other octaves)."
+     "does": "Chords back with one new voicing (the same chord with its notes in other octaves). The voice clip whole again, every 4 bars."
     },
     {
      "name": "Drums out",
@@ -392,7 +392,7 @@
   {
    "name": "Place of the bass accent",
    "sweet": "garage: beat 2. House: the offbeats",
-   "range": "beat 2 in every bar to every second bar",
+   "range": "one accent every second bar to two a bar",
    "below": "no gait, a plain pumping bass",
    "above": "accents on all beats cancel each other",
    "moves": "",
@@ -508,7 +508,7 @@
   },
   {
    "name": "Whole length",
-   "sweet": "5:00 to 7:00 (165 to 230 bars at 132, 155 to 217 at 124)",
+   "sweet": "speed garage 5 to 6 minutes (165 to 198 bars at 132), house 6:00 to 7:30 (186 to 232 bars at 124)",
    "range": "3:00 to 8:30",
    "below": "one main part only",
    "above": "needs another riff",

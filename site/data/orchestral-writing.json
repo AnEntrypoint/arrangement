@@ -74,7 +74,7 @@
       0,
       2,
       1,
-      1,
+      0,
       2,
       1,
       0
@@ -108,8 +108,8 @@
      "name": "Bass and cellos",
      "on": [
       0,
-      1,
-      1,
+      0,
+      0,
       2,
       3,
       1,
@@ -134,7 +134,7 @@
       0,
       0,
       0,
-      1,
+      0,
       3,
       0,
       0
@@ -146,7 +146,7 @@
    "name": "Eight bars that rise by notes",
    "tempo": 75,
    "basis": "estimate",
-   "text": "Taught in F: low notes stay, the top climbs one step of the scale a bar up to the F, a long note marks each group, and a run of up, up, up, down one fills the last bar. The scale here is F minor, the spread over the bars and the voices of the choir are laid out by us. A bar lasts 3.2 seconds.",
+   "text": "Taught in F: low notes stay, the top climbs one step of the scale a bar up to the F, a long note marks each group, and a run (two steps up, one down, and on) fills the last bar. The scale here is F minor, the spread over the bars and the voices of the choir are laid out by us. A bar lasts 3.2 seconds.",
    "sections": [
     {
      "name": "Bars 1 and 2",
@@ -439,7 +439,7 @@
       2,
       1,
       3,
-      2
+      0
      ]
     },
     {
@@ -466,7 +466,7 @@
   "Share a pattern out by register: lowest notes to cello and bass, middle to viola, top to violin. Copy it and delete the other notes in each copy. Put one long note at the start of each group.",
   "Draw the loudness of every note. Louder where you imagine a large drum, and let bass, low drums and short strings meet there. Softer and shorter between.",
   "Shape long notes: choose the most important moment of each bar, like the stressed word in a sentence, and let level and brightness swell to it and fall after it. If it feels off, move the swell onto the accent. Brass needs it as much as strings.",
-  "Grow by notes: 1 voice, then the third, then the fifth, then the climbing top. Lead into the new part with a one bar run (1-2-3-2, 3-4-5-4 and so on up the scale) or with a phrase that takes up the rhythm already going."
+  "Grow by notes: 1 voice, then the third, then the fifth, then the climbing top. Lead into the new part with a one bar run (two steps up, one down: 1-2-3-2, 3-4-5-4 and so on up the scale) or with a phrase that takes up the rhythm already going."
  ],
  "settings": [
   {

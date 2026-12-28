@@ -3,8 +3,8 @@
  "title": "Tension notes and their release",
  "section": "harmony",
  "summary": "Which notes rub against the root, where in the phrase to put them, and where to let them go. With an unchanged kick and bass below, one such note alone can build toward the next bar.",
- "choose": "At phrase ends, before drops and breaks, and in lines that need bite, over a held root. In tracks with moving chords the chords do this job, see chords-over-a-track. When the next bar brings nothing new, leave it out: tension without an event teaches the listener to ignore it. For tension by rhythm, noise or filter see tension-tools.",
- "why": "The ear has been fed the root and its fifth for many bars and expects them. A note a semitone beside one of them breaks that expectation, the consonant note on the next beat fulfils it. The sameness before is what makes the end count.",
+ "choose": "At phrase ends, before drops (where full kick and bass land) and breaks, and in lines that need bite, over a held root (the key note). In tracks with moving chords the chords do this job, see chords-over-a-track. When the next bar brings nothing new, leave it out: tension without an event teaches the listener to ignore it. For tension by rhythm, noise or filter see tension-tools.",
+ "why": "The ear has been fed the root and its fifth for many bars and expects them. A note a semitone (the next key on a piano) beside one of them breaks that expectation, the consonant note on the next beat fulfils it. The sameness before is what makes the end count.",
  "layouts": [
   {
    "name": "Rub at the end, solved on the first beat",
@@ -89,7 +89,7 @@
      "name": "Solved before the line",
      "bars": 1,
      "energy": 5,
-     "does": "Beat 1 and 2 still rub, from beat 3 the pad is on C and G. Its printed reverb tail is cut to fit."
+     "does": "Beat 1 and 2 still rub, from beat 3 the pad is on C and G. Its reverb tail is recorded to audio and cut to fit."
     },
     {
      "name": "Simpler part",
@@ -224,7 +224,7 @@
    "sweet": "14 bars of a 16-bar phrase",
    "range": "4 to 62 bars",
    "below": "no expectation to break",
-   "above": "no fault, if other parts move",
+   "above": "static, unless other parts move",
    "moves": "",
    "basis": "estimate"
   },
@@ -235,7 +235,7 @@
    "below": "0, 7 and 12 are at home",
    "above": "clusters sound like horror",
    "moves": "1 is part of phrygian, in plain minor it stands out",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Place of the release",

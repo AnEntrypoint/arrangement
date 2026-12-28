@@ -40,7 +40,7 @@
      "name": "Break",
      "bars": 8,
      "energy": 2,
-     "does": "Bars 17 to 24. A splash with a long tail on beat 1. Pad and echo remain."
+     "does": "Bars 17 to 24. A splash (short burst of bright noise, like a cymbal) with a long tail on beat 1. Pad and echo remain."
     }
    ],
    "parts": [
@@ -110,7 +110,7 @@
    "name": "A lead underlines the change of bass groove",
    "tempo": 140,
    "basis": "estimate",
-   "text": "Taught: the bass moves from offbeat to sixteenths (four to the beat) while a printed lead with an opening high-pass is chopped on the beat, repeated, and its last piece plays to the end. Bar counts are ours.",
+   "text": "Taught: the bass moves from offbeat to sixteenths (four to the beat) while a lead, recorded to audio with its high-pass (removes lows) opening, is chopped on the beat, repeated, and its last piece plays to the end. Bar counts are ours.",
    "sections": [
     {
      "name": "Offbeat bass",
@@ -150,8 +150,8 @@
     {
      "name": "Bass",
      "on": [
-      1,
-      1,
+      2,
+      2,
       3,
       3
      ]
@@ -182,8 +182,8 @@
   "At the start of the work choose 2 or 3 marker sounds from the track, for example a natural noise, an accent of the drone (a held low sound) and a sweep. Use them at every join and nowhere else.",
   "In the last 4 bars take something away in steps: first a percussion line, then some bass notes, then change the rhythm of what is left.",
   "In the same bars let one part change its behaviour: its echo grows, its filter speed drifts, or it repeats one slice on the beat.",
-  "Choose the sign by direction. Down into a break: falling effect, splash, melody that ends on the root. Up into a drop: rising effect, thickening rhythm.",
-  "If the low end will change a lot, put 2 to 4 bars of filtered kick and bass before the join, so that the change is led in and is no hole. A falling zap with much echo and reverb beside its first beat tells that a break is on its way and fills the thinned bars.",
+  "Choose the sign by direction. Down into a break: falling effect, splash, melody that ends on the root. Up into a drop (where full kick and bass land): rising effect, thickening rhythm.",
+  "If the low end will change a lot, put 2 to 4 bars of filtered kick and bass before the join, so that the change is led in and is no hole. A falling zap (a very fast fall in pitch, like a laser) with much echo and reverb beside its first beat tells that a break is on its way and fills the thinned bars.",
   "Put the last sign on the last bar and let it end exactly on the bar line. Place falling hits on beat 1 of the new section.",
   "Mute all signs once, then bring them back one at a time. Keep those whose absence you notice. Then play over the seam once more. If the ear is still surprised without being told, put in one short event that belongs to neither part."
  ],
@@ -199,7 +199,7 @@
   },
   {
    "name": "Marker sounds for the whole track",
-   "sweet": "3",
+   "sweet": "2 or 3",
    "range": "1 to 4",
    "below": "nothing to learn",
    "above": "no single one is recognised",
@@ -216,12 +216,12 @@
    "basis": "estimate"
   },
   {
-   "name": "Length of a one-shot sign (squelch, run, fully opened effect)",
+   "name": "Length of a sign that sounds once (squelch, run, fully opened effect)",
    "sweet": "1 bar (1.7 s at 142)",
    "range": "1 beat to 2 bars",
    "below": "heard as an ornament",
    "above": "heard as a part",
-   "moves": "",
+   "moves": "a squelch is a short sweep through a whistling, resonant filter",
    "basis": "several"
   },
   {
@@ -256,7 +256,7 @@
    "sweet": "at least 3 times",
    "range": "2 to 8",
    "below": "early change is taken for a mistake",
-   "above": "none, but the track gets predictable",
+   "above": "the track gets predictable",
    "moves": "",
    "basis": "estimate"
   },
@@ -293,7 +293,7 @@
   {
    "hear": "The empty space before the new part feels wrong whatever effect is put there",
    "cause": "a progression is missing, not a fill",
-   "fix": "bring in a stronger synth that moves and leads into the part"
+   "fix": "bring in a stronger synth over the last 4 to 8 bars that moves and leads into the part"
   },
   {
    "hear": "Effects no longer excite anyone",
@@ -308,7 +308,7 @@
   {
    "hear": "Jump into triplets (three to the beat) trips the floor",
    "cause": "no bridge",
-   "fix": "a figure that fits both, such as 3 against 4, for 2 to 4 bars before, see triplets-and-other-metres"
+   "fix": "a figure that fits both, such as 3 against 4 (three even notes in the time of four), for 2 to 4 bars before, see triplets-and-other-metres"
   },
   {
    "hear": "Nobody notices that the bass groove changed",
@@ -328,7 +328,7 @@
   {
    "hear": "The crash no longer tells anything",
    "cause": "it falls every bar or every phrase, as a drummer would play it",
-   "fix": "one on the first beat of a new part, straight after the small break or filter climb, then none until the next change"
+   "fix": "one on the first beat of a new part, straight after the small break or filter climb, then none until the next large change, about 4 in a whole track, see impacts-and-crashes"
   }
  ],
  "variants": [
@@ -362,11 +362,11 @@
   },
   {
    "name": "Bass becomes the sign",
-   "change": "The growl of the bass with its movement slowed to one long rise, lows cut, large reverb. Or a plain acid phrase that appears only between two bars."
+   "change": "The growl of the bass with its movement slowed to one long rise, lows cut, large reverb. Or a plain acid phrase (a whistling line with slides) that appears only between two bars."
   },
   {
    "name": "Badly stretched sweep",
-   "change": "Print a sweep, stretch it with a wrong tempo so that it turns grainy, and end it on the change."
+   "change": "Record a sweep to audio, stretch it with a wrong tempo so that it turns grainy, and end it on the change."
   },
   {
    "name": "Dive into a pulse",
@@ -378,7 +378,7 @@
   },
   {
    "name": "Chant between two parts",
-   "change": "For a seam that comes too fast: a chant-like voice in the key of the track, played long and cut later with a gate. A softer fade does not cure such a seam, a small event of its own does."
+   "change": "For a seam that comes too fast: a chant-like voice in the key of the track, played long and cut later with a gate (chops the level in a rhythm). A softer fade does not cure such a seam, a small event of its own does."
   },
   {
    "name": "Softer than a crash",

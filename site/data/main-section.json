@@ -10,7 +10,7 @@
    "name": "Bars 121 to 168 of the shared example track",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Zooms into first drop and main part on track-form. Taught: kick and bass first with one or two atmospheres, the lead on a later pass, no new layer every 4 bars, leads that take turns and never sound together, the open hat out after the peak. The bar counts are ours.",
+   "text": "Zooms into first drop and main part on track-form. Taught: kick and bass first with one or two atmospheres, the lead on a later pass, no new layer every 4 bars, leads that take turns and never sound together, the open hat out after the peak. The bar counts are ours. This is the plain way to fill these bars. One with a step down in the middle is on after-the-drop, and one that ends in a turn is on switch-up.",
    "sections": [
     {
      "name": "Bare",
@@ -22,7 +22,7 @@
      "name": "First pass",
      "bars": 8,
      "energy": 8,
-     "does": "Bars 129 to 136. The hook enters, plain version. Clap and closed hats run."
+     "does": "Bars 129 to 136. The hook (the short idea people remember) enters, plain version. Clap and closed hats run."
     },
     {
      "name": "Second pass",
@@ -152,7 +152,7 @@
      "name": "A",
      "bars": 16,
      "energy": 7,
-     "does": "A grinding, metallic figure as base. Bar 4 of each 8: one acid stab. Bar 8: one stab like a sung vowel."
+     "does": "A grinding, metallic figure as base. Bar 4 of each 8: one acid stab (a short, squelching hit). Bar 8: one stab like a sung vowel."
     },
     {
      "name": "A, changed",
@@ -164,7 +164,7 @@
      "name": "End mark",
      "bars": 1,
      "energy": 6,
-     "does": "One short falling zap instead of a new lead."
+     "does": "One short falling zap (a quick laser-like blip) instead of a new lead."
     },
     {
      "name": "B",
@@ -313,8 +313,8 @@
   {
    "name": "Distance between new layers",
    "sweet": "8 to 16 bars, uneven",
-   "range": "8 to 32 bars",
-   "below": "the hamburger: a layer every 4 bars",
+   "range": "4 to 32 bars",
+   "below": "a stack: one more layer every 4 bars and no development",
    "above": "stands still",
    "moves": "",
    "basis": "estimate"
@@ -322,11 +322,11 @@
   {
    "name": "Entry of the lead after the drop",
    "sweet": "2 to 8 bars later (3.4 to 13.5 s at 142), 8 in the shared plan",
-   "range": "0 to 16 bars",
+   "range": "2 beats to 16 bars",
    "below": "the groove has no moment of its own",
    "above": "people wonder what it was for",
    "moves": "2 when the track should push on, a full pass of the groove at major drops. See after-the-drop",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Share of all main parts in the track",
@@ -389,7 +389,7 @@
  "variants": [
   {
    "name": "New bass, same rest",
-   "change": "Copy an earlier section and rewrite only the bass notes into a more melodic, driving line. The track moves on without a new sound, and since all else is known, the bass alone tells that the main part has begun. Edit the copy, never the original. Wins when the first groove is already strong."
+   "change": "Copy an earlier section and rewrite only the bass notes into a more melodic, driving line. The track moves on without a new sound, and since all else is known, the bass alone tells that the main part has begun. Edit the copy, never the original. Wins when the first groove is already strong. Start with 32 bars (our value)."
   },
   {
    "name": "Plain bass first, lively bass later",
@@ -401,7 +401,7 @@
   },
   {
    "name": "Fitting random material",
-   "change": "Record a random sequence as notes, cut it, and shift the bits until they fall between the synths. Fills a groove without a new lead. See random-to-phrases."
+   "change": "Record a random sequence as notes, cut it, and shift the bits until they fall between the synths. Fills a groove without a new lead. See random-to-phrases. Two bits of 2 to 4 sixteenths a bar are enough at first (our values)."
   },
   {
    "name": "One sound per block",
@@ -417,7 +417,7 @@
   },
   {
    "name": "Theme in two stages",
-   "change": "Before the break the theme with few notes, its root held back to the last one. After it the same theme with the gaps filled. See second-half."
+   "change": "Before the break the theme with few notes, its root (the key note) held back to the last one. After it the same theme with the gaps filled. See second-half."
   }
  ],
  "notes": [

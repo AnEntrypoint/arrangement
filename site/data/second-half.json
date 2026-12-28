@@ -10,7 +10,7 @@
    "name": "Whole form from a few tried parts",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught, in this order: A, B, an odd sound, breakdown, long build, drop with a second main lead, build, drop, B again to wind down, with main parts running twice and break and build overlapping a little. The intro and all bar counts are ours. 256 bars are 7:13.",
+   "text": "Taught, in this order: A, B, an odd sound, breakdown, long build, drop with a second main lead, build, drop, B again to wind down, with main parts running twice and break and build overlapping a little. The intro and all bar counts are ours. The second half begins with the drop at bar 145.",
    "sections": [
     {
      "name": "Intro",
@@ -218,7 +218,7 @@
   "Decide what the first drop keeps back: at least one of second lead, full percussion, full vocal phrase, widest sound. Remove it there.",
   "Make 3 or 4 versions of the main line from its own notes: whole phrase, a loop of 2 beats, a loop of 1 beat, a denser one. Place simple early, busy late.",
   "Mark the middle. Between the halves put 8 to 16 bars of something odd or a turn into other material, see switch-up.",
-  "Choose the main break of the second half. If intro and first break together already take 2 minutes, use a reset of 4 to 8 bars instead of a full break.",
+  "Choose the main break of the second half. If intro and first break together already take 2 minutes or more, use a reset of 4 to 8 bars instead of a full break.",
   "Bring a known theme back in pieces: 8 bars without it, then single bits here and there, then the whole phrase.",
   "Run each main part twice, with small changes in the second pass. These are the parts people dance to longest.",
   "Pay for every added bar: find the same number of surplus bars in the first half and cut them there.",
@@ -227,21 +227,21 @@
  ],
  "settings": [
   {
-   "name": "Place of the middle",
-   "sweet": "at 45 to 55% of the track, bar 116 to 141 of 256",
-   "range": "35 to 65%",
+   "name": "Where the second half begins, with its turn or its first drop",
+   "sweet": "at 50 to 65% of the track (bar 128 to 166 of 256)",
+   "range": "35 to 75%",
    "below": "long second half drags",
    "above": "rushed end",
-   "moves": "",
+   "moves": "an odd part or a break may stand before it, from about a third of the track on",
    "basis": "estimate"
   },
   {
    "name": "Bare part at the first drop",
-   "sweet": "16 bars (27 s at 142)",
-   "range": "8 to 32 bars",
+   "sweet": "8 to 16 bars (13.5 to 27 s at 142)",
+   "range": "4 to 32 bars",
    "below": "no measure for the second",
    "above": "the drop disappoints",
-   "moves": "8 if the build was short",
+   "moves": "8 when the main part follows it, as in the shared plan. 16 when the bare part is the whole first drop and a second build follows",
    "basis": "estimate"
   },
   {
@@ -291,11 +291,11 @@
   },
   {
    "name": "Bars found by trimming the first half",
-   "sweet": "36 bars (1 minute at 142), from about 4 places",
+   "sweet": "36 bars (1 minute at 142)",
    "range": "8 to 48 bars",
    "below": "late section has no time",
    "above": "first half has no room",
-   "moves": "",
+   "moves": "mostly from about four places",
    "basis": "once"
   },
   {
@@ -327,7 +327,7 @@
   {
    "hear": "Second drop feels smaller than the first",
    "cause": "the first one had everything",
-   "fix": "take leads and percussion out of the first for 16 bars"
+   "fix": "take leads and percussion out of the first for 8 to 16 bars"
   },
   {
    "hear": "Second half is a copy",
@@ -358,7 +358,7 @@
  "variants": [
   {
    "name": "Longer second break",
-   "change": "Shorten the first break and several loops, and spend the time on a longer second one with chords near the end. Wins in melodic tracks. The opposite choice, a short reset, wins when the intro and first break were long."
+   "change": "Shorten the first break and several loops, and spend the time on a longer second one with chords near the end. Wins in melodic tracks. The opposite choice, a short reset, wins when the intro and first break were long. Start with 16 bars for the first and 40 for the second (our values)."
   },
   {
    "name": "One phrase over two drops",
@@ -370,11 +370,11 @@
   },
   {
    "name": "Flourishes later",
-   "change": "Use the plain version of a random part as the main one. Keep the complicated one for small extras in the second half. Print both without echo and reverb, choose bars, then put the effects back."
+   "change": "Use the plain version of a random part as the main one. Keep the complicated one for small extras in the second half. Print both (record them as audio) without echo and reverb, choose bars, then put the effects back."
   },
   {
    "name": "Theme in bits",
-   "change": "Print the returning voice, cut it, choose which bits go where, and fill between with delayed and reversed copies."
+   "change": "Print the returning voice, cut it, choose which bits go where, one bit every 4 bars at first, two or three later (our values), and fill between with delayed and reversed copies."
   },
   {
    "name": "Written in an empty project",
@@ -382,11 +382,11 @@
   },
   {
    "name": "Other bass, same drums",
-   "change": "Leave the drums and write a second bass with nearly the same rhythm and as different a line as you can, with more movement. It feels like another groove for little work."
+   "change": "Leave the drums and write a second bass with nearly the same rhythm and as different a line as you can, with more movement. It feels like another groove for little work. Give it at least 16 bars (our value)."
   }
  ],
  "notes": [
-  "Simple first, dense later works with the same notes. More energy and still recognisable. Put the change across a break or build, for example the theme with gaps before it, the gaps filled with low and high root notes after it. The running form can then go on for long under slow automation.",
+  "Simple first, dense later works with the same notes. More energy and still recognisable. Put the change across a break or build, for example the theme with gaps before it, the gaps filled with low and high root notes (the key note in two octaves) after it. The running form can then go on for long under slow automation.",
   "A track that climbs only by adding ends up flat, see energy-curve. The plain stretch after the first drop does as much for the second as the extra parts.",
   "Collect the parts first and lay out the form afterwards. An odd sound with no other place is often the right middle.",
   "The pattern that opened the track, called again as the very last one with a fade, closes the circle."

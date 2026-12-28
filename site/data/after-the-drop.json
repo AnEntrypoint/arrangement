@@ -16,13 +16,13 @@
      "name": "Echo of the lead",
      "bars": 2,
      "energy": 7,
-     "does": "Bars 121 and 122. Lead cut on the first kick, a short piece rings on in a ridden echo above kick and bass."
+     "does": "Bars 121 and 122. Lead cut on the first kick, a short piece rings on above kick and bass in an echo whose repeats are turned up and down by hand."
     },
     {
      "name": "Bare",
      "bars": 6,
      "energy": 7,
-     "does": "Bars 123 to 128. Kick, bass, open hat. In bar 128 a taste of the hook inside a small fill."
+     "does": "Bars 123 to 128. Kick, bass, open hat. In bar 128 a taste of the hook (the short idea people remember) inside a small fill."
     },
     {
      "name": "Lead",
@@ -293,7 +293,7 @@
   "Have ready: the full version of the section (its last 8 bars) and the drop in front of it. Work out the way between them by taking away, not by adding.",
   "Fill the whole section with copies of the full 8 bars.",
   "In the first 8 bars mute everything but kick, bass, one hat and one dark atmosphere.",
-  "Let the lead of the break die: cut it on the first kick, put a piece of about 1 beat on a copy with an echo, turn the feedback up until it nearly runs away, then pull it back within 2 bars.",
+  "Let the lead of the break die: cut it on the first kick, put a piece of about 1 beat on a copy with an echo, turn the feedback (the share of the echo that is repeated) up until it nearly runs away, then pull it back within 2 bars.",
   "Write the order of return, one part a time, most important first: lead or hook from bar 9, percussion loop from bar 17, second idea from bar 25. Keep one prepared layer for the second half of the section or the second drop.",
   "Break the raster, because a new thing on beat 1 of every loop is what makes a track dull. Move one of these entries to beat 3, one a bar later, and let one passage of 8 bars pass with only a change in what plays (a filter, an answer) and nothing new.",
   "After the fullest 8 bars go down for 4 to 8: open hat and one synth out. Only then the next part or the next build.",
@@ -303,11 +303,11 @@
   {
    "name": "Kick and bass alone",
    "sweet": "2 to 8 bars (3.4 to 13.5 s at 142), 8 in the shared plan",
-   "range": "2 to 16 bars, 32 in minimal styles",
+   "range": "2 beats to 32 bars, above 16 only in minimal styles",
    "below": "the hit is covered at once",
    "above": "the drop feels unfinished",
    "moves": "shorter when the section is short or the track should push on",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Time until the section is full",
@@ -322,7 +322,7 @@
    "name": "Distance between new parts",
    "sweet": "8 bars, not the same each time",
    "range": "4 to 16 bars",
-   "below": "a new layer every 4 bars, like a stacked sandwich, no dynamics",
+   "below": "a new layer every 4 bars, a pile with no rise and fall",
    "above": "drags",
    "moves": "",
    "basis": "estimate"
@@ -409,15 +409,15 @@
  "variants": [
   {
    "name": "Show, take away, give back",
-   "change": "The full idea for a moment at the drop, then a simpler version, then a climb back to the full one. The arrangement makes the wish, the return is the reward. Layout on taking-away."
+   "change": "The full idea for a moment at the drop, then a simpler version, then a climb back to the full one. The arrangement makes the wish, the return is the reward. Layout on taking-away. Start with 8 bars full, 16 simple, 16 of climb (our values)."
   },
   {
    "name": "Everything back at once, once",
-   "change": "Keep the drop with all parts for after the next break."
+   "change": "Keep the drop with all parts for after the next break. In the shared plan that is the final part at bar 217, or bar 209 if you leave out the bare drop."
   },
   {
    "name": "Colours wait in a flat section",
-   "change": "Record riff, large drums and stabs for the whole section, begin only with bells, gongs and held chords. Prepared layers need not play from its start. Wins in slow and orchestral music."
+   "change": "Record riff, large drums and stabs (short chord hits) for the whole section, begin only with bells, gongs and held chords. Prepared layers need not play from its start. Wins in slow and orchestral music. Bring one in every 16 bars (our value)."
   },
   {
    "name": "Weight first, drive second",
@@ -428,7 +428,7 @@
   "If the build ran a lively bass line, start the section with the plain one and let in bits of the lively one until it takes over. See bass-line-development.",
   "Synths that climbed through the whole break have to leave at the drop, and come back slowly. It feels backwards while you work and right when you listen.",
   "Energy counts only against what was heard a moment ago. A smaller bar before makes the next one larger without any new sound.",
-  "The first pass after the drop is also the best place for a DJ to have the low end free of leads.",
+  "The first pass after the drop is also the best place for a DJ, who blends two tracks here, to have the low end free of leads.",
   "The atmosphere may leave slowly after the drop and creep back while the energy grows again. Its return does part of the work of the next build, see pads-and-atmospheres."
  ],
  "related": [

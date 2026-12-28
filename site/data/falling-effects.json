@@ -106,7 +106,7 @@
      "name": "Drone",
      "bars": 8,
      "energy": 3,
-     "does": "One low held note, C2 in the taught case. It fills the bottom while kick and bass are silent."
+     "does": "One low held note, for example C2. It fills the bottom while kick and bass are silent."
     },
     {
      "name": "Voice over it",
@@ -230,8 +230,8 @@
  ],
  "steps": [
   "Have ready: the bar line of the change and what plays on both sides. Decide what the fall is for: to end a part, to mark beat 1, or to lead the bass home. Place falls only when the parts stand in order, and before the risers.",
-  "For a noise fall: take noise through a band-pass with some resonance. Draw one curve of 2 bars for the filter: 3 or 4 zigzags, each smaller than the last, then one long slide down.",
-  "Squeeze the zigzags into the first beat and stretch the slide. The zap comes at once, the descent lasts.",
+  "For a noise fall: take noise through a band-pass (lets only a slice of the range through) with some resonance (a whistling peak at that slice). Draw one curve of 2 bars for the filter: 3 or 4 zigzags, each smaller than the last, then one long slide down.",
+  "Squeeze the zigzags into the first beat and stretch the slide. The zap (the laser-like start) comes at once, the descent lasts.",
   "Cut the lows first, then add a large reverb and echo, in this order.",
   "Place it: on beat 1 of the break, or 1 or 2 bars before it as an announcement, or over the bars where kick and bass are filtered out.",
   "For a bass slide: use the bass patch itself with its plucking filter and its ducking (automatic dip under the kick) off. Write two overlapping notes in the last beat and let the first glide to the second. End on the root.",
@@ -338,7 +338,7 @@
  ],
  "faults": [
   {
-   "hear": "The section after the splash sounds dull",
+   "hear": "The section after a bright fall or splash (burst of noise) sounds dull",
    "cause": "too much bright noise too often",
    "fix": "lower it, use fewer"
   },
@@ -379,7 +379,7 @@
   },
   {
    "name": "Tone that becomes percussion",
-   "change": "Sweep a struck tonal sound lower until its repeats nearly match the tempo. Render it, cut where a hit falls on the grid, loop that piece. If the hit sits on the offbeat, where an open hat would be, bring the percussion in on it. Pitch and speed may fall together: print it, set its slowest point on the grid and repeat the last piece in tempo. At 145 eighths are 4.8 hits a second."
+   "change": "Sweep a struck tonal sound lower until its repeats nearly match the tempo. Render it, cut where a hit falls on the grid, loop that piece. If the hit sits on the offbeat, where an open hat would be, bring the percussion in on it. Pitch and speed may fall together: record it to audio, set its slowest point on the grid and repeat the last piece in tempo. At 145 eighths are 4.8 hits a second."
   },
   {
    "name": "Glide or repeated bend",
@@ -407,7 +407,7 @@
   },
   {
    "name": "Up, then down again",
-   "change": "Let the riser itself peak about a bar early and slide back in the last bar, for example with a frequency shifter in its chain. One gesture closes the climb and leads into silence, softer than a sudden stop."
+   "change": "Let the riser itself peak about a bar early and slide back in the last bar, for example with a frequency shifter (moves all partials by the same number of Hz) in its chain. One gesture closes the climb and leads into silence, softer than a sudden stop."
   },
   {
    "name": "Note that dissolves",
@@ -415,7 +415,7 @@
   },
   {
    "name": "Quick zap for a thin spot",
-   "change": "In a groove of stabs a very short, fast fall fills one hole without a new part. Let it end on the root, try it an octave lower, and give it a small room."
+   "change": "In a groove of stabs (very short chords) a very short, fast fall fills one hole without a new part. Let it end on the root, try it an octave lower, and give it a small room."
   }
  ],
  "notes": [

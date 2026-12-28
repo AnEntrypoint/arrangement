@@ -4,7 +4,7 @@
  "section": "styles",
  "summary": "Slow, heavy beats in which the bass is the singer. It changes its sound every half beat, one voice at a time, held together by a plain heavy hit every two bars.",
  "choose": "Take this when sound design should be the melody and the beat is felt slow, about 80 to 115, or 140 to 150 at half speed. If the bass should just roll under other leads, this is the wrong form: take a psytrance or techno page. As a guest of 20 to 60 seconds in a faster track read switch-up as well.",
- "why": "The ear follows change. If only one sound plays at a time, even an extreme change stays readable, and the large hit every two bars tells where one is. The drop feels large because the material before it was one simple block.",
+ "why": "The ear follows change. If only one sound plays at a time, even an extreme change stays readable, and the large hit every two bars tells where one is. The drop (the place where the full bass and beat arrive) feels large because the material before it was one simple block.",
  "layouts": [
   {
    "name": "Glitch hop track grown from the drop",
@@ -46,7 +46,7 @@
      "name": "Main drop",
      "bars": 32,
      "energy": 9,
-     "does": "Heavy hit every 2 bars, the bass relay between, hats from bar 9, arpeggio from bar 17."
+     "does": "Heavy hit every 2 bars, the bass relay (4 or 5 sounds taking turns) between, hats from bar 59, arpeggio from bar 67."
     },
     {
      "name": "Short break",
@@ -73,7 +73,7 @@
      "on": [
       0,
       2,
-      1,
+      0,
       1,
       0,
       3,
@@ -105,7 +105,7 @@
       0,
       1,
       3,
-      1,
+      0,
       3,
       0
      ]
@@ -129,8 +129,8 @@
      "on": [
       0,
       0,
-      1,
-      1,
+      0,
+      0,
       0,
       2,
       0,
@@ -144,7 +144,7 @@
       0,
       1,
       0,
-      1,
+      0,
       0,
       3,
       0,
@@ -158,7 +158,7 @@
    "name": "One block that splits at the drop",
    "tempo": 140,
    "basis": "estimate",
-   "text": "Taught: up to the drop only one printed loop (bass, pads and texture in one file) plus a beat; at the drop it splits into separate bass, pads and a melody and the beat changes; a fill of one hit divided into 24. Bars and tempo are ours. The beat is felt at 70.",
+   "text": "Taught: up to the drop only one printed loop (bass, pads and texture rendered into one audio file) plus a beat; at the drop it splits into separate bass, pads and a melody and the beat changes; a fill of one hit divided into 24. Bars and tempo are ours. The beat is felt at 70.",
    "sections": [
     {
      "name": "Bed",

@@ -4,13 +4,13 @@
  "section": "joins",
  "summary": "A row of repeated hits that gets denser, louder or higher and leads to a beat 1. From one bar that lets percussion in, to a whole build in which kicks melt into a tone.",
  "choose": "Use a roll when the next part is stronger. For the way into a weaker part let it fall in level or take an uneven fill, see fills. Leave it out if the build already has a rising lead and noise. The rest of the build stands on build-ups, the hole after it on gap-before-the-drop.",
- "why": "Faster repeats are heard as more energy even at the same level, and a listener can count where a row that doubles must end. If it ends there, the drop feels due.",
+ "why": "Faster repeats are heard as more energy even at the same level, and a listener can count where a row that doubles must end. If it ends there, the drop (where full kick and bass land) feels due.",
  "layouts": [
   {
    "name": "Sixteen bars of build with snare and kick rolls",
    "tempo": 145,
    "basis": "estimate",
-   "text": "Taught: snare starts with one hit per beat and doubles, the faster hits fade in, percussion sinks under it, a second kick doubles the speed, a high-pass climbs, the last 4 beats have no kick, a quiet 1/32 kick roll leads in. Bar counts are ours.",
+   "text": "Taught: snare starts with one hit per beat and doubles, the faster hits fade in, percussion sinks under it, a second kick doubles the speed, a high-pass (removes lows) climbs, the last 4 beats have no kick, a quiet 1/32 kick roll leads in. Bar counts are ours.",
    "sections": [
     {
      "name": "Start",
@@ -111,7 +111,7 @@
    "name": "One bar of snare lets the percussion in",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: over bare kick and bass a one-bar snare roll with rising velocity, then percussion and synths enter together. The lengths around it are ours.",
+   "text": "Taught: over bare kick and bass a one-bar snare roll with rising velocity (how hard each hit is), then percussion and synths enter together. The lengths around it are ours.",
    "sections": [
     {
      "name": "Bare groove",
@@ -239,15 +239,15 @@
   }
  ],
  "steps": [
-  "Have ready: the bar where the next part starts, the track's own kick and snare as one-shots, and a separate group for effects. The roll goes there, not into the percussion group, or it sinks with it.",
+  "Have ready: the bar where the next part starts, the track's own kick and snare as one-shots (single hits, triggered one by one), and a separate group for effects. The roll goes there, not into the percussion group, or it sinks with it.",
   "Choose the size. One bar over the running groove for a new layer, 4 to 16 bars for a build.",
-  "Write sixteenths over the whole bar and draw velocity (how hard each hit is) as a straight rise from about 30 to 100 percent.",
+  "Write sixteenths (four to a beat) over the whole bar and draw velocity as a straight rise from about 30 to 100 percent.",
   "For a longer roll begin with one hit per beat, then eighths, then sixteenths. Give every second note a slow rise from soft to full, so that each doubling creeps in.",
   "Start the audio with a fade-in, so the roll grows out of the groove. Lower the percussion group at the same time: the loop seems to turn into the roll.",
   "If kicks roll, mute the bass under them. Leave the first kick of the bar whole, put the others on a second track with less low end and 1 to 3 dB lower.",
   "Make it uneven: a stronger and a weaker hand, accents on every third hit in one bar and on every second in the next.",
   "End it. Either on the last sixteenth before beat 1, or a beat to a bar early so that a gap opens. Bring reverb in only on the last beat.",
-  "Check that the first kick after it is louder and lower than any hit of the roll. Print the roll and keep it for other joins."
+  "Check that the first kick after it is louder and lower than any hit of the roll. Print the roll (record it to audio) and keep it for other joins."
  ],
  "settings": [
   {
@@ -302,7 +302,7 @@
    "below": "the drop loses its first beat",
    "above": "roll is only clicks",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Level along an accelerating row",
@@ -329,7 +329,7 @@
    "below": "no acceleration is heard",
    "above": "buzz",
    "moves": "",
-   "basis": "several"
+   "basis": "once"
   },
   {
    "name": "Climb of a melting kick row",
@@ -392,7 +392,7 @@
    "fix": "switch it off outside the build, even an open filter changes them"
   },
   {
-   "hear": "Limiter pumps in the roll",
+   "hear": "The whole mix dips during the roll, because the limiter (it holds peaks down) works too hard",
    "cause": "single peaks add up at 1/16 to 1/64",
    "fix": "trim the peaks of the roll evenly, set by exaggerating first and then backing off"
   }
@@ -405,6 +405,10 @@
   {
    "name": "Every third step",
    "change": "Snare on every third sixteenth with one step left out, starting afresh in bar 2. It quickens without a new note value."
+  },
+  {
+   "name": "Kick row that melts into a tone",
+   "change": "Put 24 bars of the track's kick in a row, one hit per beat, and print them as one clip. Draw a pitch curve over it that starts flat and ends 16 semitones up, with time correction off, so that speed rises with pitch. Print, and do the same to the result twice more. About 8 bars are left, the last hits run at almost 40 a second and have fused into a tone. Cut the row so that it ends 1 bar before the drop. The length in bars is ours."
   },
   {
    "name": "Bent spacing",
@@ -448,7 +452,7 @@
   "Some older goa tracks let the bass run under double kicks. It works and is muddier.",
   "Copy the notes of the kick roll to the snare for an instant pair. Switch the grid between 1/16, 1/32 and 1/64 while drawing.",
   "A small stock of printed rolls, some filtered, some not, gives many different joins by placing and combining alone.",
-  "Pitch and speed rise together only when time correction is off. Put the finished row on the timeline last, because its length changes."
+  "Put the finished melting row on the timeline last, because its length changes."
  ],
  "related": [
   "fills",

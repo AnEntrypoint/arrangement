@@ -46,7 +46,7 @@
      "name": "Whole bar out",
      "bars": 1,
      "energy": 4,
-     "does": "Bar 96. A splash on beat 1, two snippets of glitch, nothing on beat 4."
+     "does": "Bar 96. A splash (a short burst of noise or cymbal) on beat 1, two snippets of glitch (stuttering bits), nothing on beat 4."
     },
     {
      "name": "Break",
@@ -110,7 +110,7 @@
    "name": "Bass steps out, the kick stays",
    "tempo": 145,
    "basis": "estimate",
-   "text": "Taught for goa: a fill with uneven accents stops the push, bass and percussion leave, the kick goes on with four hits a bar, then both are built in again. Bars and tempo are ours.",
+   "text": "Taught for Goa (melodic early psytrance): a fill with uneven accents stops the push, bass and percussion leave, the kick goes on with four hits a bar, then both are built in again. Bars and tempo are ours.",
    "sections": [
     {
      "name": "Groove",
@@ -212,7 +212,7 @@
      "name": "Low impact",
      "bars": 1,
      "energy": 2,
-     "does": "Bar 205. The sub hit of the intro and its atmosphere."
+     "does": "Bar 205. The sub hit (a very deep boom) of the intro and its atmosphere."
     },
     {
      "name": "One lead hit",
@@ -300,37 +300,37 @@
    "name": "A hard seam repaired with a small break",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: the last sound of the old part alone feeds a reverb, a stab that used to start on beat 1 moves into the break so that only its tail sounds over beat 1, and the fill is shifted until its last hit falls where the groove has its accent. The groove then starts clean. Bars and tempo are ours.",
+   "text": "Taught: the last sound of the old part alone feeds a reverb, a stab (short chord hit) that used to start on beat 1 moves into the break so that only its tail sounds over beat 1, and the fill is shifted until its last hit falls where the groove has its accent. The groove then starts clean. Bars and tempo are ours.",
    "sections": [
     {
      "name": "Old part",
      "bars": 7,
      "energy": 7,
-     "does": "full, one short high pattern fills its thin spot"
+     "does": "Full, one short high pattern fills its thin spot."
     },
     {
      "name": "Last piece into reverb",
      "bars": 1,
      "energy": 5,
-     "does": "only the closing sound goes into the reverb"
+     "does": "Only the closing sound goes into the reverb."
     },
     {
      "name": "Small break",
      "bars": 1,
      "energy": 3,
-     "does": "the stab speaks here, kick and bass are out"
+     "does": "The stab speaks here, kick and bass are out."
     },
     {
      "name": "Fill",
      "bars": 1,
      "energy": 4,
-     "does": "last hit on the offbeat, where the pluck of the groove will be"
+     "does": "Last hit on the offbeat (halfway between two kicks), where the pluck of the groove will be."
     },
     {
      "name": "New part",
      "bars": 8,
      "energy": 8,
-     "does": "kick and bass from beat 1, no lead starts there, the tail of the stab fades"
+     "does": "Kick and bass from beat 1, no lead starts there, the tail of the stab fades."
     }
    ],
    "parts": [
@@ -388,11 +388,11 @@
   }
  ],
  "steps": [
-  "Have ready: the running section, a print of kick, bass and percussion as one file with clean cuts, and four or five short leftovers: a bass slide, a stutter, a stab with echo, two glitch snippets.",
+  "Have ready: the running section, a print (audio recording) of kick, bass and percussion as one file with clean cuts, and four or five short leftovers: a bass slide, a stutter, a stab with echo, two glitch snippets.",
   "Mark where the loop tires, usually the end of the second or fourth 8 bar phrase. Put the stop in the last beat or last bar before the new phrase, not at its start.",
   "Choose the size by the weight of the place. Inside a section: 1 or 2 beats. Between sections: 1 to 2 bars. Before a main drop or as a late reset: 2 to 8 bars.",
   "Cut kick and bass out, for more effect the percussion too. At a bar's end the bass alone may go, with a soft kick roll in its place: it says that the bar is over, where a bass that runs through sounds sloppy. Cut in the printed file with a fade of a few milliseconds, so that nothing clicks and no layer is forgotten.",
-  "Fill the hole with one thing: a bass slide in one beat, a stutter in two, two snippets in a bar (one swept up, one down). Make the slide from a copy of the bass already playing, simplified: one steady tone, no filter pluck, no noise, no ducking, because no kick is there. Put a splash where a stop of a bar or more begins.",
+  "Fill the hole with one thing: a bass slide in one beat, a stutter in two, two snippets in a bar (one swept up, one down). Make the slide from a copy of the bass already playing, simplified: one steady tone, no filter pluck, no noise, no dip in level for the kick, because no kick is there. Put a splash where a stop of a bar or more begins.",
   "Make the next stop another length and another filling. One beat, then two, then a bar.",
   "Keep the big gestures away. A single large cinematic drum hit is right in the main break and too much in a reset.",
   "Bring the groove back on beat 1 with one small change: a varied bass note, a new hat, a new answer.",
@@ -447,10 +447,10 @@
   {
    "name": "Distance between short stops",
    "sweet": "16 bars",
-   "range": "8 to 48 bars",
+   "range": "4 to 48 bars",
    "below": "the groove stutters",
    "above": "a straight line",
-   "moves": "closer towards the end of a section",
+   "moves": "closer towards the end of a section, down to 4 bars at the climax",
    "basis": "estimate"
   },
   {
@@ -464,7 +464,7 @@
   },
   {
    "name": "Rhythm thrown into an echo",
-   "sweet": "2 beats of the printed groove, echo at a dotted quarter, feedback up to about half",
+   "sweet": "2 beats of the printed groove, echo at a dotted quarter (one repeat every beat and a half), feedback (the share that is repeated) up to about half",
    "range": "1 beat to 1 bar, feedback 20 to 70 percent",
    "below": "no pulse left",
    "above": "repeats turn to dirt",
@@ -527,23 +527,23 @@
  "variants": [
   {
    "name": "Scrambled loops",
-   "change": "Feed a kick and bass loop, a percussion loop and the main synth into a tool that jumps between slices at random, three voices at once. Record while turning its controls, keep the best 1 or 2 bars, take the percussion out below. Full bars of stutter over a kick roll give more versions. It stays related because it is cut from the track itself. Printed single hits work too: step them through a chain whose slots switch at random, with a filter that moves slower than the steps."
+   "change": "Feed a kick and bass loop, a percussion loop and the main synth into a tool that jumps between slices at random, three voices at once. Record while turning its controls, keep the best 1 or 2 bars, take the percussion out below. Full bars of stutter over a kick roll give more versions. It stays related because it is cut from the track itself. Printed single hits work too: let a random choice pick one of them on each step, and let a filter move over all of them more slowly than the steps."
   },
   {
    "name": "Tom and hand drum fill",
-   "change": "Copy the rhythm of the lead that is about to enter onto toms, bongos and a chopped loop, spread left and right at random. Wins before a new lead."
+   "change": "Copy the rhythm of the lead that is about to enter onto toms, bongos and a chopped loop, spread left and right at random. Wins before a new lead. One bar is enough, two before a main drop (our values)."
   },
   {
    "name": "Inward echo",
-   "change": "A lead stab whose echoes grow towards it, laid over the hole, joined to the same stab echoing out. It leads out and in with one sound. How to make it: reverse-lead-ins."
+   "change": "A lead stab whose echoes grow towards it, laid over the hole, joined to the same stab echoing out. It leads out and in with one sound. How to make it: reverse-lead-ins. One bar in, one bar out (our values)."
   },
   {
    "name": "Played echo",
-   "change": "Play the full bar of the lead, then loop only its first 6 sixteenths while a filter closes. It seems to echo away. Put another sound, for example a squelch, in the space at the end, then let the full lead return."
+   "change": "Play the full bar of the lead, then loop only its first 6 sixteenths (four make a beat) while a filter closes. It seems to echo away. Put another sound, for example a squelch (a wet, bubbling blip), in the space at the end, then let the full lead return."
   },
   {
    "name": "Wash out and back",
-   "change": "Low-pass with distortion or reverb takes the loop away and gives the same loop back. A bridge without new material."
+   "change": "A low-pass (a filter that takes away the highs) with distortion or reverb takes the loop away and gives the same loop back. A bridge without new material. Start with 2 bars out and 2 bars back (our values)."
   },
   {
    "name": "Groove down, echo, groove up",
@@ -559,7 +559,7 @@
   },
   {
    "name": "The bass waits for it",
-   "change": "Hold the bass on one note until a stop with a drum roll and give it its movement only afterwards. The reset turns a small change into an event."
+   "change": "Hold the bass on one note until a stop with a drum roll and give it its movement only afterwards. The reset turns a small change into an event. Start with 16 bars on one note, 1 bar of stop (our values)."
   },
   {
    "name": "Melody notes across a drum break",
@@ -567,7 +567,7 @@
   },
   {
    "name": "Hole that announces a variant",
-   "change": "Let the main line play about four bars, leave a break, bring it back with another rhythm or filter movement, same sound and root, break again. The hole announces each new version. Four bars is a loose start value."
+   "change": "Let the main line play about four bars, leave a break, bring it back with another rhythm or filter movement, same sound and root (key note), break again. The hole announces each new version. Four bars is a loose start value."
   },
   {
    "name": "Tape stop in time",
@@ -579,11 +579,11 @@
   },
   {
    "name": "Between two events that crowd each other",
-   "change": "A new part comes too soon after the last one although both are good alone. Weaken neither: put a small break between them. The sign that you need it is that you know what is coming, too soon."
+   "change": "A new part comes too soon after the last one although both are good alone. Weaken neither: put a small break between them. The sign that you need it is that you know what is coming, too soon. 2 to 4 bars are enough (our value)."
   },
   {
    "name": "Torn top, whole floor",
-   "change": "Put a repeat effect on the whole mix but let it catch only the mids or the highs, while the lows run through. The music is torn up and the floor keeps its weight, with no part edited. Repeating the full band also catches the kick: keep that for a real stop."
+   "change": "Put a repeat effect on the whole mix but let it catch only the mids or the highs, while the lows run through. The music is torn up and the floor keeps its weight, with no part edited. Repeating the full band also catches the kick: keep that for a real stop. Use it for 1 or 2 bars (our value)."
   },
   {
    "name": "Crushed break between two lines",

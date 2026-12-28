@@ -10,7 +10,7 @@
    "name": "Beatless piece of eight minutes",
    "tempo": 60,
    "basis": "estimate",
-   "text": "Counted at 60 so that a bar lasts 4 seconds. Taught: no drums by decision, real chords in the pad, few pings with long echoes, chance in the notes, noise as a bed, an open middle. Order and bars are ours.",
+   "text": "Counted at 60 so that a bar lasts 4 seconds. Taught: no drums by decision, real chords in the pad, few pings (single soft bell or pluck notes) with long echoes, chance in the notes, noise as a bed, an open middle. Order and bars are ours.",
    "sections": [
     {
      "name": "Bed",
@@ -46,7 +46,7 @@
      "name": "Last chord",
      "bars": 16,
      "energy": 4,
-     "does": "The pad returns with another top note and stays on the last chord."
+     "does": "The pad returns with another top note and stays on the last chord. A few pings and the second voice, far off."
     },
     {
      "name": "Leave",
@@ -389,7 +389,7 @@
       0,
       1,
       0,
-      2,
+      1,
       0
      ]
     },
@@ -402,7 +402,7 @@
       1,
       2,
       0,
-      2,
+      1,
       0
      ]
     },
@@ -464,7 +464,7 @@
  "steps": [
   "Write the rule at the top: ambient, no kick, no beat, one hour for sounds. Without it a beat creeps in by habit.",
   "Have ready: one scale, one pad with a separate filter movement for each voice, one sound with an attack (bell, pluck, hand pan), one noise recording of 1 minute or more, one long reverb, one long echo.",
-  "Write 3 or 4 chords of 3 or 4 notes each. Don't leave them in scale order and don't give all the same length: let the first last twice as long as the others, then stretch the row until a chord lasts 10 to 30 seconds. Let the last one hang.",
+  "Write 3 or 4 chords of 3 or 4 notes each. Don't leave them in scale order and don't give all the same length: let the first last twice as long as the others, then stretch the row until a chord lasts 12 to 32 seconds. Let the last one hang.",
   "Start the notes of a chord at different times, up to a bar apart. Set random movement and slow waves free, so that they don't restart with each note.",
   "Add pings: play or generate a few notes of the scale, slow attack, long echo. Set the chance that a note sounds to about 50 percent. On beat 1 of every second bar put one foreign sound, another one each time.",
   "Before you add a fifth layer, move something that is there: filter, distance, octave, amount of echo.",
@@ -486,7 +486,7 @@
    "name": "Counting tempo",
    "sweet": "60 to 75",
    "range": "40 to 100, or no grid",
-   "below": "edits by the clock are easier",
+   "below": "bars get so long that the grid is no help when you cut",
    "above": "pings sound hurried",
    "moves": "",
    "basis": "estimate"
@@ -608,7 +608,7 @@
   },
   {
    "name": "Bed from one synth",
-   "change": "A random line in Phrygian with some notes left out, 32 steps, the root more likely than the rest, moving filter, and a reverb fed before the filter so that one sound gives two layers. Play four controls by hand and record. Written notes sound stiffer."
+   "change": "A random line in Phrygian (minor with a lowered second) with some notes left out, 32 steps, the root more likely than the rest, moving filter, and a reverb fed before the filter so that one sound gives two layers. Play four controls by hand and record. Written notes sound stiffer."
   },
   {
    "name": "Expressive pad",

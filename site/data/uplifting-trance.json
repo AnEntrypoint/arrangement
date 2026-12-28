@@ -40,7 +40,7 @@
      "name": "Climb",
      "bars": 16,
      "energy": 6,
-     "does": "Bars 137 to 152. Snare roll, riser, filter opens. Last beat or last bar empty."
+     "does": "Bars 137 to 152. Snare roll, riser (a sound that climbs), kick with its lows cut, the filter of the lead opens. Last beat or last bar empty."
     },
     {
      "name": "Anthem",
@@ -111,12 +111,12 @@
       2,
       3,
       0,
-      2,
+      0,
       3,
       3,
       1,
       3,
-      3
+      2
      ]
     },
     {
@@ -125,11 +125,11 @@
       0,
       1,
       3,
-      1,
       0,
-      1,
-      1,
-      1,
+      0,
+      0,
+      0,
+      0,
       3,
       0
      ]
@@ -168,12 +168,12 @@
      "name": "Riser and roll",
      "on": [
       0,
-      1,
-      1,
-      2,
-      3,
       0,
       1,
+      1,
+      3,
+      0,
+      0,
       2,
       0,
       0
@@ -209,7 +209,7 @@
      "name": "Melody, wide",
      "bars": 16,
      "energy": 5,
-     "does": "Bars 25 to 40. The big lead comes in dark: a low-pass after its distortion opens over 16 bars. Two rounds of 8."
+     "does": "Bars 25 to 40. The big lead comes in dark: a low-pass (a filter that takes the highs away) after its distortion opens over 16 bars. Two rounds of 8."
     },
     {
      "name": "Climb",
@@ -269,11 +269,11 @@
       0,
       0,
       0,
-      1,
+      0,
       2,
       3,
       0,
-      2
+      0
      ]
     },
     {
@@ -525,7 +525,7 @@
   },
   {
    "name": "Anthem",
-   "sweet": "2 passes of 32 bars, the second larger",
+   "sweet": "32 bars and 32 more that are larger (1:51 at 138)",
    "range": "16 to 96 bars in all",
    "below": "over before the arms are up",
    "above": "glory wears off",
@@ -598,7 +598,7 @@
   },
   {
    "name": "Chords only in the break",
-   "change": "Groove on one root. In the break gated chords play the whole progression with its change of key, then only its first bit once more, which rings out while filter and feedback rise together. Kick and bass return on the one root. Halfway to psytrance, see breakdowns."
+   "change": "Groove on one root. In the break gated chords (chopped in rhythm by a volume gate) play the whole progression with its change of key, then only its first bit once more, which rings out while filter and feedback rise together. Kick and bass return on the one root. Halfway to psytrance, see breakdowns."
   },
   {
    "name": "Gate as pulse",

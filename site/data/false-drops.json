@@ -3,7 +3,7 @@
  "title": "False drops and late drops",
  "section": "sections",
  "summary": "The build reaches the bar where kick and bass must come in, and they do not. Everything falls away, a second climb starts, and the real drop lands later and harder. Also: drops that seem early, and drops into less.",
- "choose": "At one or two places in a track, best at the first entry of the beat after a long intro, at the first large drop, or at the main one. Not at every drop: from the second time on the listener expects it. Not where a DJ has to mix over the bars in question, because the phrase gets an odd length for the count. If the plain drop does not work yet, repair that first (build-ups, gap-before-the-drop). A false drop makes a good drop better, it saves no weak one.",
+ "choose": "At one or two places in a track, best at the first entry of the beat after a long intro, at the first large drop, or at the main one. Not at every drop: from the second time on the listener expects it. Not where a DJ has to mix one track into another over the bars in question, because the phrase gets an odd length for the count. If the plain drop does not work yet, repair that first (build-ups, gap-before-the-drop). A false drop makes a good drop better, it saves no weak one.",
  "why": "Phrases come in blocks of four bars, so everybody knows the bar in which the beat will return. When it does not, the attention doubles, and the second arrival releases both climbs. The effect rests on a count that was clear before.",
  "layouts": [
   {
@@ -211,7 +211,7 @@
    "name": "Intro with a false drop that brakes",
    "tempo": 140,
    "basis": "estimate",
-   "text": "Taught order for the first entry of the beat: low hit, drone and flutes, a stretched voice, risers to the expected bar, everything out, then a second wait in which drone and voice sink together. Bars and tempo are ours.",
+   "text": "Taught order for the first entry of the beat: low hit, drone (one held low note) and flutes, a stretched voice, risers to the expected bar, everything out, then a second wait in which drone and voice sink together. Bars and tempo are ours.",
    "sections": [
     {
      "name": "Drone",
@@ -311,7 +311,7 @@
  ],
  "steps": [
   "Have ready: a normal build of 8 or 16 bars that already leads to a good drop, with its risers and roll on their own channels.",
-  "Make the expected point clear. Count from the start of the section in fours: the beat is due after 8, 12 or 16 bars. Build to it without any oddity, bass out in the last bar as usual.",
+  "Make the expected point clear. Count from the start of the section in fours: the beat is due after 8, 12 or 16 bars. Build to it without any oddity and take the bass out before it as in the normal build, for the last 1 or 2 bars.",
   "On the due beat take everything out. Leave one low hit or one tail, so that it is heard as intended.",
   "Wait 2 to 4 beats.",
   "Build again, shorter and stronger: 4 to 8 bars. Reuse and stack the risers of the first climb: one in pitch, one that stutters, one atmosphere that grows. Start the roll at the speed where the first one ended.",
@@ -437,11 +437,11 @@
   },
   {
    "name": "Drop that seems early",
-   "change": "Move the break lead a little off the grid, helped by its echo, and let the kick of the build follow that shifted feel. The ear counts from the wrong place, and when the full groove enters on the true grid it seems to come a moment too soon. Everything must return to the grid together at the drop."
+   "change": "Move the break lead a little off the grid, helped by its echo, and let the kick of the build follow that shifted feel. The ear counts from the wrong place, and when the full groove enters on the true grid it seems to come a moment too soon. Everything must return to the grid together at the drop. A shift of about a sixteenth is enough, from the break to the end of the build (our values)."
   },
   {
    "name": "Brake instead of climb",
-   "change": "The second gesture sinks: drone, voice and pad bend down and slow at the same moment. Good after a first climb full of risers."
+   "change": "The second gesture sinks: drone, voice and pad bend down and slow at the same moment. Good after a first climb full of risers. Give it the last 2 to 4 bars (our value)."
   },
   {
    "name": "Fall and climb again",
@@ -456,7 +456,7 @@
   "It works at the end of the intro, after breaks and at main drops alike.",
   "For the second climb nothing new has to be written.",
   "The simplest version needs one act: copy the last 2 bars of the build and insert them once more before the drop.",
-  "Two landing points for the same break are worth trying every time. Print both and choose by ear."
+  "Two landing points for the same break are worth trying every time. Print both (record them as audio) and choose by ear."
  ],
  "related": [
   "build-ups",

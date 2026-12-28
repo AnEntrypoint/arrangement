@@ -4,7 +4,7 @@
  "section": "form",
  "summary": "How full, loud, fast and bright each part of a track feels, drawn as a line from 1 to 10. It should rise over the whole track, but by going down several times on the way.",
  "choose": "Draw the line for every track with a peak, straight after the plan on track-form and before the details. Very hypnotic music and ambient may stay between 3 and 6 all the way. There move one slow filter or one layer instead, see automation-over-sections. For the energy of a whole evening see energy-of-a-set.",
- "why": "Energy is felt only against what was just heard. After a full minute even more sound is no longer a rise, but 16 bare bars make the same full minute feel huge. The rise before a drop does more for the drop than the number of parts after it.",
+ "why": "Energy is felt only against what was just heard. After a full minute even more sound is no longer a rise, but 16 bare bars make the same full minute feel huge. The rise before a drop (the moment kick and bass return in full) does more for the drop than the number of parts after it.",
  "layouts": [
   {
    "name": "Three lines instead of one",
@@ -70,7 +70,7 @@
      "name": "Second drop, bare",
      "bars": 8,
      "energy": 8,
-     "does": "As the first, percussion fuller."
+     "does": "As the first, with one new detail in the synths."
     },
     {
      "name": "Final part",
@@ -115,7 +115,7 @@
       3,
       0,
       2,
-      3,
+      2,
       3,
       2
      ]
@@ -243,7 +243,7 @@
    "name": "Endless rise that only loses its bass",
    "tempo": 145,
    "basis": "estimate",
-   "text": "Taught for Goa: the kick never stops, only the bass leaves and is built in again, so the energy dips without breaking the long rise. Bars are ours.",
+   "text": "Taught for Goa (the melodic early form of psytrance): the kick never stops, only the bass leaves and is built in again, so the energy dips without breaking the long rise. Bars are ours.",
    "sections": [
     {
      "name": "Groove",
@@ -347,7 +347,7 @@
   "In each breakdown empty percussion and low end and let the synths rise to the end of it.",
   "At the first drop reverse it: low end and percussion strong, synths nearly empty for 8 bars, then one synth layer back every 8 bars.",
   "After every peak go down before going up: open hat out, two or three synths left, the main one runs on over the border and is filtered away. Hold this for 8 to 16 bars, then build.",
-  "Give the bass a ladder: offbeat, offbeat with an answer, gallop (two short notes between kicks), half roll, full roll of three notes between kicks. Stay on the light steps for about the first 2 minutes and keep the full roll for the main drop.",
+  "Give the bass a ladder: offbeat (one note halfway between two kicks), offbeat with an answer, gallop (two short notes between kicks), half roll, full roll of three notes between kicks. Stay on the light steps for about the first 2 minutes and keep the full roll for the main drop. See bass-line-development.",
   "Change speed and number of notes before you touch loudness: more and faster notes for tension, fewer and slower for calm.",
   "Read the lanes from left to right. If all three go up and down together all the time, move one against the others. If the line rises in even steps, cut a small break in before each large drop."
  ],
@@ -363,11 +363,11 @@
   },
   {
    "name": "Size of a fall",
-   "sweet": "3 to 6 points of 10",
+   "sweet": "2 to 6 points of 10",
    "range": "1 to 8 points",
    "below": "the next rise is not felt",
    "above": "the floor stands still",
-   "moves": "1 or 2 points in Goa, where the kick goes on",
+   "moves": "2 at the first break, 6 at the main one. 1 or 2 points in Goa, where the kick goes on",
    "basis": "estimate"
   },
   {
@@ -376,7 +376,7 @@
    "range": "half a point to 4",
    "below": "staircase nobody notices",
    "above": "nothing left for later",
-   "moves": "4 at a drop",
+   "moves": "3 or 4 at a drop",
    "basis": "estimate"
   },
   {
@@ -435,11 +435,11 @@
   },
   {
    "name": "Old drums out at the top",
-   "sweet": "when the heaviest layer is full, at about 90 of 100",
+   "sweet": "when the heaviest layer is full, at about 90 on a line from 0 to 100",
    "range": "70 to 100",
    "below": "a hole before the peak",
    "above": "too much at once",
-   "moves": "",
+   "moves": "the line is explained under One number for all layers",
    "basis": "once"
   }
  ],
@@ -497,15 +497,15 @@
   },
   {
    "name": "Prepare, announce, release",
-   "change": "A block with one part, small hats, a long strong rise, release into a block with again few parts, one small sound that announces the next, drop. The last block already prepares the break."
+   "change": "A block with one part, small hats, a long strong rise, release into a block with again few parts, one small sound that announces the next, drop. The last block already prepares the break. Start with 16 bars, 8 bars of rise, 16 bars, then the drop (our values)."
   },
   {
    "name": "One slow change through everything",
-   "change": "A drum loop sets a rhythm early. A cut voice with the same rhythm is faded in by a filter over minutes, so that drum seems to turn into voice and back. Start it where interest must begin to rise, let both play in the climb to the main drop."
+   "change": "A drum loop sets a rhythm early. A cut voice with the same rhythm is faded in by a filter over 2 to 4 minutes (our value), so that drum seems to turn into voice and back. Start it where interest must begin to rise, let both play in the climb to the main drop."
   },
   {
    "name": "One number for all layers",
-   "change": "Draw a single line from 0 to 100 and give every layer the values at which it enters and leaves. In a game the player's progress can move that number, see game-music. An order that works: pad, main drum, second drum, one sliding tone, choir and arpeggio, moving bass, heavy drums and guitars."
+   "change": "Draw a single line from 0 to 100 and give every layer the values at which it enters and leaves. In a game the player's progress can move that number, see game-music. An order that works: pad, main drum, second drum, one sliding tone, choir and arpeggio (chord played note by note), moving bass, heavy drums and guitars."
   },
   {
    "name": "Low end second",
@@ -513,7 +513,7 @@
   },
   {
    "name": "Slow tempo, fast inside",
-   "change": "For weight and drive together stay at about 75 and write sixteenths inside it."
+   "change": "For weight and drive together stay at about 75 and write sixteenths (four notes per beat) inside it."
   },
   {
    "name": "Speed by small stops",
@@ -521,7 +521,7 @@
   },
   {
    "name": "Bass starts to move",
-   "change": "A bass on one repeated note drives but tires. Keep kick, sound and rhythm and let only its pitch move: a new level of energy with no new layer. Do not show the line of the last drop early."
+   "change": "A bass on one repeated note drives but tires. Keep kick, sound and rhythm and let only its pitch move: a new level of energy with no new layer. Do not show the line of the last drop early. Place it at a border of 16 or 32 bars, best after a break (our value)."
   },
   {
    "name": "Percussion as the staircase",

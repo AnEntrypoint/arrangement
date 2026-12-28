@@ -28,7 +28,7 @@
      "name": "Clap and percussion",
      "bars": 32,
      "energy": 6,
-     "does": "Bars 65 to 96. Clap with printed echo, low growling synth hits, offbeat hat from bar 81."
+     "does": "Bars 65 to 96. Clap with its echo printed (rendered to audio), low growling synth hits, offbeat hat from bar 81."
     },
     {
      "name": "Fuller melody",
@@ -58,7 +58,7 @@
      "name": "Down to the room",
      "bars": 16,
      "energy": 2,
-     "does": "Bars 185 to 200. Nothing but reverb and one tone."
+     "does": "Bars 185 to 200. Nothing but reverb and one long tone in it."
     },
     {
      "name": "Melody at once",
@@ -101,7 +101,7 @@
       3,
       0,
       3,
-      1
+      2
      ]
     },
     {
@@ -113,8 +113,8 @@
       1,
       0,
       3,
-      2,
       1,
+      0,
       3,
       1
      ]
@@ -131,7 +131,7 @@
       2,
       0,
       3,
-      2
+      1
      ]
     },
     {
@@ -146,7 +146,7 @@
       3,
       0,
       2,
-      0
+      1
      ]
     },
     {
@@ -161,7 +161,7 @@
       0,
       0,
       3,
-      0
+      1
      ]
     },
     {
@@ -203,13 +203,13 @@
      "name": "Hat",
      "bars": 32,
      "energy": 5,
-     "does": "Bars 49 to 80. Offbeat hat at bar 49. Ping moved one step at bar 65."
+     "does": "Bars 49 to 80. Offbeat hat at bar 49. Ping moved one step at bar 65. The sequence is there from bar 73, nearly closed."
     },
     {
      "name": "Sequence opens",
      "bars": 32,
      "energy": 7,
-     "does": "Bars 81 to 112. A saw line of 16 steps, almost closed at first, opens over all 32 bars."
+     "does": "Bars 81 to 112. A saw line of 16 steps, almost closed at first, opens over all 32 bars. The ping steps back."
     },
     {
      "name": "Kick out",
@@ -233,7 +233,7 @@
      "name": "Hole",
      "bars": 4,
      "energy": 3,
-     "does": "Bars 201 to 204. Kick out, one hit with a long tail."
+     "does": "Bars 201 to 204. Kick out, one hit of the ping with a long tail."
     },
     {
      "name": "Peak",
@@ -301,7 +301,7 @@
       2,
       2,
       1,
-      1,
+      0,
       2,
       2,
       1,
@@ -316,7 +316,7 @@
       0,
       2,
       2,
-      1,
+      0,
       3,
       3,
       0,
@@ -330,7 +330,7 @@
       0,
       0,
       0,
-      1,
+      0,
       0,
       2,
       0,
@@ -349,7 +349,7 @@
       2,
       3,
       3,
-      1,
+      0,
       3,
       1
      ]
@@ -358,7 +358,7 @@
   }
  ],
  "steps": [
-  "Have ready, at 125 to 138: a loop of 1 to 4 bars with kick, sub on one note, a second bass layer or a rumble, 2 or 3 percussion sounds, hat, one synth line or hit. Let it run for two minutes. If it tires, change the loop, not the plan.",
+  "Have ready, at 125 to 138: a loop of 1 to 4 bars with kick, sub on one note, a second bass layer or a rumble (the low reverb of the kick), 2 or 3 percussion sounds, hat, one synth line or hit. Let it run for two minutes. If it tires, change the loop, not the plan.",
   "Settle kick, sub and mid bass now, since they stay the same for the whole track. Only the upper bass layer may swing.",
   "Write the melody or line in two versions: a long full one and a short one with a third of the notes.",
   "Lay the full state at about bar 113 (3:35 at 125, 3:21 at 134) for 48 bars.",
@@ -453,7 +453,7 @@
   },
   {
    "name": "Whole length",
-   "sweet": "6:30 to 8:30 (204 to 266 bars at 125)",
+   "sweet": "6:30 to 9:00 (204 to 281 bars at 125)",
    "range": "5 to 11 minutes",
    "below": "hypnosis has no time",
    "above": "needs a second line",
@@ -510,7 +510,7 @@
   },
   {
    "name": "Detuned pumping saw",
-   "change": "One root repeated, now and then a high note, everything ducks with the kick, one filter opens over the whole section. A single part that carries 32 to 64 bars. See automation-over-sections."
+   "change": "One root repeated, now and then a high note, everything ducks (dips in level) with the kick, one filter opens over the whole section. A single part that carries 32 to 64 bars. See automation-over-sections."
   },
   {
    "name": "Step count as build",

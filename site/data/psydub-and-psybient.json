@@ -146,7 +146,7 @@
       2,
       1,
       3,
-      1,
+      2,
       2,
       2,
       2
@@ -178,7 +178,7 @@
      "name": "Echo alone",
      "bars": 8,
      "energy": 2,
-     "does": "One stab into a long echo, noise under it."
+     "does": "One pluck, then one snare hit into a long echo, noise under it."
     },
     {
      "name": "Drum and bass",
@@ -196,7 +196,7 @@
      "name": "Drop out",
      "bars": 8,
      "energy": 3,
-     "does": "Bass and drums off for 4 bars, back for 4 without the plucks."
+     "does": "Bass and drums off for 4 bars, only the echo of the last snare goes on. Both back for 4 bars, without the plucks."
     },
     {
      "name": "Voice loop",
@@ -236,7 +236,7 @@
       0,
       3,
       3,
-      1,
+      2,
       2,
       0,
       3,
@@ -250,7 +250,7 @@
       0,
       3,
       3,
-      1,
+      2,
       2,
       0,
       3,
@@ -264,9 +264,9 @@
       1,
       0,
       3,
-      1,
       0,
-      1,
+      0,
+      0,
       3,
       0,
       1
@@ -280,7 +280,7 @@
       0,
       0,
       3,
-      1,
+      0,
       2,
       0,
       0
@@ -419,7 +419,7 @@
   "Have ready: one key, one drone on its root, a drum kit with a soft kick, a bass that can slide, one plucked or struck instrument, one long echo and one long reverb. Phrygian (a minor scale with a lowered second) suits the style: in G it is G, A flat, B flat, C, D, E flat, F.",
   "Write a bass phrase of 2 or 4 bars. Leave about half of the sixteenth steps empty, let 2 or 3 notes slide into the next, start the notes softly. Listen to bass, kick and snare for two minutes. If it sways, go on.",
   "Give the holes away. Put the low half of a struck instrument, a stab with echo, or a drum answer where the bass rests, never on top of it.",
-  "Build the flat state (8 bars): bass on the root, one minor chord, a short looping figure, a rhythm figure, a bed. Two chords are enough: the root chord and the chord a semitone above, in different inversions (the same notes with another one lowest).",
+  "Build the flat state (8 bars): bass on the root, one minor chord, a short looping figure, a rhythm figure, a bed. If one chord gets too plain, add only the chord a semitone above it. Several parts can play these two in different inversions (the same notes with another one lowest).",
   "Build the moving state from the same sounds: bass and chords now change every 1 or 2 bars and one instrument has a real melody. Keep drums the same, so that the harmony makes the contrast.",
   "Join them. Take a chord that fits both sides, split it into 4 single voices with slightly different slide times, let old and new notes overlap for 2 to 4 bars. Put reverb on it. See crossing-the-edge.",
   "Lay out the blocks as in the first layout. Mark the first beat of each flat part with one gong or other large soft hit instead of a cymbal.",
@@ -594,7 +594,7 @@
   "For a slow live set, put loops of about five tracks into one project, play pieces of about 3 minutes each, record the run, and next time repeat only the good moves. See live-set-from-loops.",
   "A drone that one can sink into for a long time is the aim here, no fault. It needs a groove worth staying in and slow growth, not a trick every few bars.",
   "Move the times of an echo bed only a little and slowly. Strong fast moves turn it wild and alien: right for a psychedelic passage, wrong for a bed that carries other parts.",
-  "For the spicy lead of the style raise the seventh: 0 2 3 5 7 8 11 semitones above the root. See mode-changes."
+  "For the spicy lead of the style raise the seventh of the minor scale: 0 2 3 5 7 8 11 semitones above the root (harmonic minor). See mode-changes."
  ],
  "related": [
   "ambient",

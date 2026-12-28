@@ -3,14 +3,14 @@
  "title": "Carrying something over the edge",
  "section": "joins",
  "summary": "Joining two sections by letting something from one live on in the other: a tail, a few hits, a rhythm, a chord or a sound that turns into the next one.",
- "choose": "Use it when both parts are good but the change between them does not work, and for breaks that should melt in. It hides a seam in colour, not a clash of key or groove. For a hard drop do the opposite: end every tail exactly at the bar line. Settings for tails are on echo-and-reverb-tails, sweeps on filter-transitions.",
+ "choose": "Use it when both parts are good but the change between them does not work, and for breaks that should melt in. It hides a seam in colour, not a clash of key or groove. For a hard drop (full kick and bass land at once) do the opposite: end every tail exactly at the bar line. Settings for tails are on echo-and-reverb-tails, sweeps on filter-transitions.",
  "why": "A cut is noticed when all things change at once. If one known thing goes on, the ear holds on to it and accepts the rest as the same piece.",
  "layouts": [
   {
    "name": "The lead becomes the air of the next part",
    "tempo": 142,
    "basis": "estimate",
-   "text": "Taught: a fully wet copy of the lead fades in only near the end, gets a second reverb and late a little delay, then goes on over the next part, thinned and ducked by the kick. Bar counts are ours.",
+   "text": "Taught: a fully wet copy of the lead (only its reverb, nothing dry) fades in only near the end, gets a second reverb and late a little delay, then goes on over the next part, thinned and ducked by the kick (its level dips at each hit). Bar counts are ours.",
    "sections": [
     {
      "name": "Part A",
@@ -230,12 +230,12 @@
  "steps": [
   "Have ready: both sections finished, side by side, and played in both orders. If one order flows and the other does not, consider changing the form. Going from little harmony to much usually needs more help than the other way.",
   "Name what grates: colour, harmony, rhythm or density. Colour: carry a tail. Harmony: a bridge chord. Rhythm: borrow or turn a pattern. Density: a few parts run over.",
-  "Colour. Copy the last strong sound of the old part to its own track, reverb fully wet, lows and low middle cut. Fade it in over the last 4 bars and let it run 4 to 8 bars into the new part.",
+  "Colour. Copy the last strong sound of the old part to its own track, reverb fully wet, lows and low middle cut. Fade it in over the last 4 bars and let it run into the new part: 2 to 4 bars if that part is busy, 4 to 8 if it is open.",
   "Harmony. Leave sound design. Put the old and the new chord on a plain piano, list the chords of the scale, try each between them until one leads. Then give its notes to the synths.",
   "Rhythm. At the end of the old part let a melodic part take up the rhythm already going there and lead with it into the next.",
   "Density. Let two or three hits and one synth run into the break and start the new sequence there with a long opening of its filter.",
   "Listen to the first 4 bars of the new part with and without the carried sound. Open part: leave it. Dense part: lower it at each kick, or end it.",
-  "Clean the edge. Everything not carried on purpose ends at the bar line, printed and cut, with a few milliseconds of fade. If an echo does not die, check that no notes are still being played into it and that its feedback was taken down, since a high one goes on without end.",
+  "Clean the edge. Everything not carried on purpose ends at the bar line, printed (recorded to audio) and cut, with a few milliseconds of fade. If an echo does not die, check that no notes are still being played into it and that its feedback was taken down, since a high one goes on without end.",
   "Slide loose effects by ear until they fit, also off the grid. Kick and bass stay where they are."
  ],
  "settings": [
@@ -250,7 +250,7 @@
   },
   {
    "name": "Wash after the edge",
-   "sweet": "4 to 8 bars (6.8 to 13.5 s at 142)",
+   "sweet": "2 to 4 bars over a busy part, 4 to 8 over an open one (3.4 to 13.5 s at 142)",
    "range": "1 bar to the whole part as quiet air",
    "below": "seam shows again",
    "above": "takes the impact out of a dense part",
@@ -262,7 +262,7 @@
    "sweet": "100 percent wet",
    "range": "80 to 100 percent",
    "below": "two leads at once",
-   "above": "none",
+   "above": "100 is the end of the scale, only reverb is heard",
    "moves": "",
    "basis": "once"
   },
@@ -326,7 +326,7 @@
    "range": "2 to 16 bars",
    "below": "a jump",
    "above": "nobody notices the change",
-   "moves": "",
+   "moves": "velocity is how hard a note is played",
    "basis": "estimate"
   },
   {
@@ -388,17 +388,17 @@
   {
    "hear": "An atmosphere brought in ahead of the drop still feels sudden",
    "cause": "its fade is too short, or it starts on the same line as kick and bass",
-   "fix": "start it some bars earlier and make the fade longer, not the layer louder"
+   "fix": "start it 4 to 8 bars earlier and make the fade longer, not the layer louder"
   }
  ],
  "variants": [
   {
    "name": "Hidden swap",
-   "change": "Send both sounds through the same strong effect. The first goes to its extreme over 4 beats, the second starts there and opens. At full crush nearly all sounds are alike. Works with any effect that covers the source. A loop can enter alone this way, from crushed to clean."
+   "change": "Send both sounds through the same strong effect. The first goes to its extreme over 4 beats, the second starts there and opens. With a bit crusher (digital roughening) fully up nearly all sounds are alike. Works with any effect that covers the source. A loop can enter alone this way, from crushed to clean."
   },
   {
    "name": "Turn one sound into another",
-   "change": "Place one hit of the coming lead under every pulse of a slowing pad gate, by hand, up to the drop. Both share the rhythm, which beats a crossfade."
+   "change": "Place one hit of the coming lead under every pulse of a slowing pad gate (the chopping of a held sound), by hand, up to the drop. Both share the rhythm, which beats a crossfade."
   },
   {
    "name": "Detuned bass falls into a pulse",
@@ -414,7 +414,7 @@
   },
   {
    "name": "Slide into the root",
-   "change": "A copy of the bass, one voice, held, slides to the root exactly on the bar line. No second bass below. For the way from a part without bass to one with it. Drawing the bend is more exact than setting a glide time. Let it stay near the target for a moment, so the root is heard before kick and bass return. Fall fast at first, slow at the end: a straight ramp touches the root only in its last moment. Pluck only the first note, and give it enough sustain or the end goes dark."
+   "change": "A copy of the bass, one voice, held, slides to the root (the key note) exactly on the bar line. No second bass below. For the way from a part without bass to one with it. Drawing the bend is more exact than setting a glide time. Let it stay near the target for a moment, so the root is heard before kick and bass return. Fall fast at first, slow at the end: a straight ramp touches the root only in its last moment. Pluck only the first note, and give it enough sustain or the end goes dark."
   },
   {
    "name": "Echo that turns into rhythm",

@@ -16,7 +16,7 @@
      "name": "First hit",
      "bars": 2,
      "energy": 3,
-     "does": "Bars 1 and 2. A deep hit with a long room, a noise splash on it. The low held note and the bed start under it."
+     "does": "Bars 1 and 2. A deep hit with a long room, a splash (a short burst of noise) on it. The low held note and the bed start under it."
     },
     {
      "name": "Place",
@@ -46,7 +46,7 @@
      "name": "Second wave",
      "bars": 7,
      "energy": 5,
-     "does": "Bars 25 to 31. Closed hat on the offbeat, larger riser, the filter on the kick opens."
+     "does": "Bars 25 to 31. Closed hat on the offbeat (halfway between two kicks), larger riser, the filter on the kick opens."
     },
     {
      "name": "Gap",
@@ -373,7 +373,7 @@
    "below": "the first sound is cut hard",
    "above": "a hole at the start of the file",
    "moves": "a DJ copy starts on the first kick instead",
-   "basis": "several"
+   "basis": "once"
   }
  ],
  "right": [
@@ -392,7 +392,7 @@
   {
    "hear": "The beginning is a mess of build-up and then all is there at once",
    "cause": "percussion, bass and tune enter together at the first beat",
-   "fix": "start kick and bass alone, see first-groove. No full kick, sub bass or whole lead before that"
+   "fix": "start kick and bass alone, see first-groove. No full kick, sub (very low) bass or whole lead before that"
   },
   {
    "hear": "It loops",
@@ -427,15 +427,15 @@
   },
   {
    "name": "A pulse that looks for the beat",
-   "change": "Hold long chords and let their volume pulse. Draw the speed of the pulse: faster, slower, and exactly in time (eighths or sixteenths) in the last 2 bars. The listener loses the count and finds it when it matters."
+   "change": "Hold long chords and let their volume pulse. Draw the speed of the pulse: faster, slower, and exactly in time (eighths or sixteenths, two or four a beat) in the last 2 bars. The listener loses the count and finds it when it matters."
   },
   {
    "name": "Soft and musical before hard",
-   "change": "Strummed or held chords for 16 to 32 bars, then a dry, technical bass groove. Several colours of the root chord are enough (minor, suspended, with a seventh), with an echo and no tune. The greater the difference in mood, the heavier the beat. See contrast for how far to go."
+   "change": "Strummed or held chords for 16 to 32 bars, then a dry, technical bass groove. Several colours of the root chord (the home chord of the key) are enough (minor, suspended, with a seventh), with an echo and no tune. The greater the difference in mood, the heavier the beat. See contrast for how far to go."
   },
   {
    "name": "Figure first",
-   "change": "Start on the plucked figure and leave the atmosphere for later. Wins in streams and short pieces, because the first thing heard is already music."
+   "change": "Start on the plucked figure and leave the atmosphere for later. Wins in streams and short pieces, because the first thing heard is already music. Let it stand 4 to 8 bars before the atmosphere joins (our value)."
   },
   {
    "name": "Silent bridge filled",
@@ -449,9 +449,9 @@
  "notes": [
   "The signs under How to tell that it is right are separate jobs, and giving a DJ a beat is one more. An intro can live without one of them. Ask for each when it feels dull.",
   "If the low held note bends down and the voice slows in the same bars, several parts share one gesture and the whole room seems to sink.",
-  "The treatment of a voice tells the style early: tuned down points to techno, cut into grains to psytrance. Give a readable piece first, then freeze it into a cloud. A few clear words are enough, see voices-and-samples.",
+  "The treatment of a voice tells the style early: tuned down points to techno, cut into grains (tiny slices) to psytrance. Give a readable piece first, then freeze it into a cloud. A few clear words are enough, see voices-and-samples.",
   "An intro of about a minute suits psytrance on a floor. On streaming, where people skip, that is long: make a shorter version for it.",
-  "The high-pass that you use on kick and bass before a drop also works at the very start. The low end coming in marks the first beat."
+  "The high-pass (a filter that takes away the lows) that you use on kick and bass before a drop also works at the very start. The low end coming in marks the first beat."
  ],
  "related": [
   "intro-material",

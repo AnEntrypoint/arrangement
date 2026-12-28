@@ -28,7 +28,7 @@
      "name": "Kick opens",
      "bars": 8,
      "energy": 4,
-     "does": "Bars 25 to 32. The filter sinks slowly, closed hat on the offbeat. The filter is fully gone at the end of bar 32."
+     "does": "Bars 25 to 32. The filter sinks slowly, closed hat on the offbeat (halfway between two kicks). The filter is fully gone at the end of bar 32."
     },
     {
      "name": "Raw kick and bass",
@@ -46,7 +46,7 @@
      "name": "Percussion grows",
      "bars": 32,
      "energy": 6,
-     "does": "Bars 65 to 96. Third place. Clap, rolling hats, later a loop. Still no open hat and no tune."
+     "does": "Bars 65 to 96. Third place. Clap, rolling hats (four a beat), later a loop. Still no open hat and no tune."
     }
    ],
    "parts": [
@@ -146,7 +146,7 @@
      "name": "First build",
      "bars": 8,
      "energy": 5,
-     "does": "Risers, atmosphere at the end. Kick and bass seem due at the last bar line."
+     "does": "Risers (climbing sounds), atmosphere at the end. Kick and bass seem due at the last bar line."
     },
     {
      "name": "Real build",
@@ -245,7 +245,7 @@
  "steps": [
   "Have ready: the finished kick and bass, the percussion group of the main part, and a list of what the audience must hear whole (usually the first build and drop, or a drum roll).",
   "Copy the kick to a channel of its own for the intro. Four plain hits per bar, no fills. Lower it by 3 to 6 dB.",
-  "Put a high-pass on that channel with two controls: cutoff, and dry/wet (how much of the filtered sound is heard against the clean one). Start fully wet at about 200 to 300 Hz.",
+  "Put a high-pass on that channel with two controls: cutoff (the point below which it removes sound), and dry/wet (how much of the filtered sound is heard against the clean one). Start fully wet at about 200 to 300 Hz.",
   "Place it at bar 17 for 16 bars (27 s at 142). Keep the first 8 bars exactly alike, so that 4 or 8 of them can be looped without anybody noticing.",
   "Draw both controls over bars 25 to 32: cutoff down, and wet to 0% at the very end. Fading the mix takes the filter away without a step, so the clean kick starts at bar 33.",
   "At bar 33 bring the real kick and the plainest bass. Place one dry stab cut from a main synth every 8 bars and one effect. This is enough to tell the tone of the track.",
@@ -377,7 +377,7 @@
  "variants": [
   {
    "name": "Kick and bass from the first bar",
-   "change": "Open with a long, nearly raw stretch of kick and bass (32 bars), percussion slowly after it. Wins in full-on club tracks. Less needed since DJs can loop, but the slow start still sounds like dance music."
+   "change": "Open with a long, nearly raw stretch of kick and bass (32 bars), percussion slowly after it. Wins in full-on (fast, busy psytrance) club tracks. Less needed since DJs can loop, but the slow start still sounds like dance music."
   },
   {
    "name": "Percussion instead of kick",
@@ -393,11 +393,11 @@
   },
   {
    "name": "For your own set only",
-   "change": "Keep the beat stretch even then. In your own set you also need something to match to before the best drop."
+   "change": "Keep the beat stretch even then. In your own set you also need something to match to before the best drop. 16 bars are enough there (our value)."
   },
   {
    "name": "Intro that plays once, main part that loops",
-   "change": "In a set of clips give the intro its own group, which passes on to the main group once. The last block of the main group jumps back to its own first block. The track can then run until the next one is ready and nobody hears the intro twice. See live-set-from-loops."
+   "change": "In a set of clips (loops started by hand) give the intro its own group, which passes on to the main group once. The last block of the main group jumps back to its own first block. The track can then run until the next one is ready and nobody hears the intro twice. See live-set-from-loops."
   }
  ],
  "notes": [

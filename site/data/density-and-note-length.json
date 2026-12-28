@@ -324,6 +324,11 @@
    "hear": "A played take begins empty and ends crowded",
    "cause": "one adds more and more while playing",
    "fix": "move accents from the end to the bare beginning"
+  },
+  {
+   "hear": "Quickly repeated notes melt into one",
+   "cause": "long decay, high sustain or notes that overlap",
+   "fix": "shorten the decay and lower the sustain until each attack is heard. Overlap only the notes that should slide"
   }
  ],
  "variants": [
@@ -385,7 +390,7 @@
   },
   {
    "name": "Other step size, same part",
-   "change": "Let an arpeggiator or a small step row trigger the repeats instead of a drawn clip. Switching between eighths and shorter steps gives a calm or a fast version at once, while the track plays. A row whose length differs from the bar shifts against it."
+   "change": "Let an arpeggiator or a small step row trigger the repeats instead of a drawn clip. Switching between eighths and shorter steps gives a calm or a fast version at once, while the track plays. A row whose length differs from the bar shifts against it. When the pace doubles, halve the gaps, the random values and the length of the hits too, or they run into each other. Check again after a change of tempo."
   },
   {
    "name": "Steps that glide",
@@ -410,6 +415,14 @@
   {
    "name": "Short kind, long kind",
    "change": "Go through a line and mark each hit as short (pluck, stab) or long (sweep, glide). A phrase can move from one kind to the other. Then give each kind its own track, see interlocking-parts."
+  },
+  {
+   "name": "Gaps on a row of their own",
+   "change": "One row chooses the sound of each step, a second only says on or off: play one, leave one, play one, leave two. Each can change without the other."
+  },
+  {
+   "name": "Overlap as phrasing",
+   "change": "One voice with glide: a separate note starts a new gesture, an overlapping one slides on inside the tail of the last. Note length alone sets where a phrase begins."
   }
  ],
  "notes": [

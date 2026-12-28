@@ -388,7 +388,7 @@
   },
   {
    "name": "Wobble that quickens",
-   "change": "Raise the speed of the slow filter wobble on the lead into the change. The notes stay as they are and the lead itself announces what comes, no riser needed."
+   "change": "Raise the speed of the slow filter wobble on the lead into the change. The notes stay as they are and the lead itself announces what comes, no riser needed. Let pitch and filter read one shared movement, each through its own curve. One change of speed then quickens both and they stay locked."
   },
   {
    "name": "One curve, two climbs",

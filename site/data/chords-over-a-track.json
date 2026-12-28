@@ -586,6 +586,14 @@
   {
    "name": "Moving part, still part",
    "change": "First part a progression with held sound, second part one repeated rhythm of short notes on one harmony. Harmony stops, rhythm takes over: a strong contrast for little work."
+  },
+  {
+   "name": "Loop that plays the chord",
+   "change": "Send a loop without pitch through very narrow bands tuned to one note in all octaves, one set for each chord note, such as C, D# and G. The rhythm stays and carries the harmony. Move one set and the chord changes. Keep the ringing as short as a pluck, or the rhythm blurs."
+  },
+  {
+   "name": "Only one voice bends",
+   "change": "On a held or fading chord bend only the note played last: up 1 semitone, or down 2 or 12. One voice moves against still ones. Needs a long release."
   }
  ],
  "notes": [

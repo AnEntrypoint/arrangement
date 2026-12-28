@@ -303,7 +303,7 @@
   "Put mutes on kick, dry synth, hats and reverb. Mute the trigger of a voice, not its audio: the tail rings out and the voice comes back in time.",
   "Map 2 to 4 knobs, the same for every sound: brightness, movement, echo, and one that drives two or three effect settings at once. Two hands turn two of them at a time, the others wait for a second pass.",
   "Limit each knob to the usable part of its travel. Put a limiter behind.",
-  "Learn each control alone. Choose two or three gestures and practise them like a tune.",
+  "Learn each control alone. Choose two or three gestures and practise them like a tune. Then play one pass without thinking of what each knob does. It gives moves nobody would plan.",
   "Record. Start with little, change one thing every 8 bars, and leave the hands off between changes.",
   "Play 3 passes, each with another group of faders. Go back to the plain groove when you are lost.",
   "Listen back another time. Keep the best pass, or cut the best parts, see print-and-cut.",
@@ -478,7 +478,7 @@
   },
   {
    "name": "Fixed form, played sounds",
-   "change": "Write the whole song in the sequencer, send its parts to instruments and play only their knobs while it runs. The arrangement is safe, the live part is the movement of the sounds."
+   "change": "Write the whole song in the sequencer, send its parts to instruments and play only their knobs while it runs. The arrangement is safe, the live part is the movement of the sounds. When a move has found its shape, hand it to a slow cycle of a bar and use the free hand for the next control."
   },
   {
    "name": "Runs alone, waits when you want",
@@ -507,6 +507,18 @@
   {
    "name": "Voices opened by filter",
    "change": "Three gated layers run on one rhythm, each with its own filter, all closed at first. Open one, close another, and the movement wanders from layer to layer while the pulse stays. Controls for the length of the hits add a second hand's work. A minute and more can be played this way."
+  },
+  {
+   "name": "Wheel for colour",
+   "change": "Set the pitch range of the bend wheel to zero and let it move the tone, for example detune and filter at once. The line keeps its notes and gets its expression in the same take. If you also want bend, 1 semitone each way is a leaning and not another tune."
+  },
+  {
+   "name": "Effects over the bare groove",
+   "change": "Mute all synths and let only kick, bass and percussion run. Put up to eight controls on one effect sound (filter, movement, echo time and feedback), record a few minutes, cut out the best moments, lay them out as a loop and group them. The keepers are often slips."
+  },
+  {
+   "name": "Speed as the groove",
+   "change": "Hold one note and let a falling ramp cut its volume. The rate of the ramp is the rhythm: play it with one hand and the filter with the other. With echo in place of reverb it leans to dub techno."
   }
  ],
  "notes": [

@@ -522,6 +522,14 @@
   {
    "name": "Four sources in one field",
    "change": "Take two tonal prints of the track, such as a dry and a wet piano, and two struck or plucked ones. Play the tonal ones in large grains as a wash, the others in small grains as texture. Put them at the corners of one field and let two slow, smooth random movements wander through it, with the amount on one control. A long held note then changes by itself."
+  },
+  {
+   "name": "Bed from one low note",
+   "change": "Fade a few pieces of one low bowed sound into each other and print. Stretch it twice, from slightly different starts and by different amounts, so that several voices cross the same material. Print again."
+  },
+  {
+   "name": "Gate that breathes",
+   "change": "While a gated pad plays, move the length of its short steps and of its long steps, each by its own control. The steps keep their places, the pattern never stands still."
   }
  ],
  "notes": [
@@ -542,7 +550,9 @@
   "A wide low-mid synth is a region and no lead. Cut its highs and lows and do not let it run all the time.",
   "A sound that did not fit in key or rhythm can be a bed when reversed and faded. The bare tail of an extreme sound does it too, with a short rise over the first beat.",
   "A tiny, slow drift is enough for a bed, for example of echo times. Strong fast movement turns alien and suits an effect, not a floor. If a pad is too dark add one quiet high overtone that drifts in and out before you write a new part.",
-  "With a tuned resonator holding the pitch, the pitch of the source changes only the rhythm: low saw notes beat slowly and give a held chord a pulse of its own."
+  "With a tuned resonator holding the pitch, the pitch of the source changes only the rhythm: low saw notes beat slowly and give a held chord a pulse of its own.",
+  "Two layers of one texture, hard left and hard right, may slowly change sides on one linked movement.",
+  "If a soft passage lies too far away, drive its group gently into saturation, for example 10 dB more in and 10 dB less out. It comes forward and keeps its rise and fall."
  ],
  "related": [
   "breakdowns",

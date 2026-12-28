@@ -356,7 +356,7 @@
   },
   {
    "name": "One held note as a whole bed",
-   "change": "Two voices from one random source, a written two-bar lead and a pad, all fed by one held key. Arrange by removing layers. See one-sound-many-roles."
+   "change": "Two voices from one random source, a written two-bar lead and a pad, all fed by one held key. Arrange by removing layers. See one-sound-many-roles. Or hold many notes under a very slow arpeggiator and roll only the tone: it seems to write itself, and the harmony is yours."
   },
   {
    "name": "A line from a number",
@@ -396,7 +396,7 @@
   },
   {
    "name": "Drawn order of slices",
-   "change": "A drawn curve one bar long picks the slices in place of chance, and a second lane says which run backwards, some of the time. Limit the choice to 16 or 32 so that each slice starts on an attack."
+   "change": "A drawn curve one bar long picks the slices in place of chance, and a second lane says which run backwards, some of the time. Limit the choice to 16 or 32 so that each slice starts on an attack. Good food is a print of 32 different one-shots that fit together, one on each eighth, 4 bars long. It can feed a whole track."
   },
   {
    "name": "Chance stored in the notes",
@@ -420,7 +420,7 @@
   "Chance works better between two drums than between a drum and nothing.",
   "Loops read from random spots, without slicing, give offbeat grooves nobody would plan. A firm kick and snare must run under them.",
   "Gate a pad after its reverb: steps at 100 percent make the rhythm, others at 20 to 50 add hits. Use fixed steps where a fill or the drop must fall exactly.",
-  "Repeaters: give musical lengths a high chance and very fast ones a low one. A little random repeat mixed in under a formless sound, not fully wet, gives it a pulse that seats it in the groove, and the free sound stays audible.",
+  "Repeaters: give musical lengths a high chance and very fast ones a low one. A little random repeat mixed in under a formless sound, not fully wet, gives it a pulse that seats it in the groove, and the free sound stays audible. A chance on each repeat of a chopped phrase puts the holes elsewhere at every pass.",
   "As chance thins a line, raise its echo.",
   "Use the simple take as the main version, the complicated one for flourishes later. Two or three good loops, each printed once stepped and once gliding, are enough to alternate through a section, and one can serve as a looped effect.",
   "Acid and psychedelic lines need only a small repeating random loop. Pieces that live on chord changes need a plan, see chords-over-a-track.",
@@ -434,7 +434,9 @@
   "Decide for each clip: fixed values for what people should recognise, new ones at every pass for decoration. For the side from left to right a spread of about 100 percent is enough, 200 is a bit much.",
   "A small random amount nudges a pattern and makes a variation, the full amount replaces it. Roll notes, sounds, envelopes and order apart from each other.",
   "A new tone and start pitch on every note can stay in key if the ringing tail is tuned to the root. Let the start pitch jump only upward, and put it on one control, on for some bars and off for others.",
-  "Two jobs, two ways. If you don't know what you want, one long note with a moving sequence is there to surprise you. If a bass already sets the rhythm, write the notes, since only then can you lay them against the bass."
+  "Two jobs, two ways. If you don't know what you want, one long note with a moving sequence is there to surprise you. If a bass already sets the rhythm, write the notes, since only then can you lay them against the bass.",
+  "Root as base: over 4 bars start on the root, let chance in, come back. Let it add only upward from the root. New values on eighths suit a held note cut by a gate.",
+  "Two controls, many gestures: one chooses among four movement shapes, one sets the speed of all. A held note then passes through quite different gestures, and all of them are laid down beforehand."
  ],
  "related": [
   "variation-over-bars",

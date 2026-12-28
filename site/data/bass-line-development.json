@@ -335,7 +335,7 @@
    "range": "80 to 420 ms",
    "below": "heard as two notes",
    "above": "eats into the next bar",
-   "moves": "use it once per phrase at most",
+   "moves": "use it once per phrase at most on a plain offbeat bass it may close every bar",
    "basis": "once"
   },
   {
@@ -480,6 +480,14 @@
   {
    "name": "Bass from the lead",
    "change": "Copy the pattern of a climbing lead or arpeggio down to the bass as it is. Both gather pace together, which suits goa-trance. Cut the lows of the lead quite high, or the two clash."
+  },
+  {
+   "name": "Loop that gets shorter",
+   "change": "Write one full bass tune. After the first drop loop only 2 beats of it, at the next drop a smaller piece. Pace rises with no new idea. Try different cuts of the tune until three or four stand as loops, and spread them over the drops."
+  },
+  {
+   "name": "Several basses, one player",
+   "change": "Put a rhythmic, a gliding, a running and a held bass on their own tracks and order the notes so that they sound like one synth. More control than one patch. The run can be six very short notes, the held one a raw long note. All need the same ducking as the main bass, which is easily forgotten."
   }
  ],
  "notes": [

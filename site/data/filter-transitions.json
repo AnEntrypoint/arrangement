@@ -415,7 +415,7 @@
   },
   {
    "name": "Played by hand",
-   "change": "A dozen effects on keys, or one ramp to several filters: record a long pass over the running mix, keep the best seconds. A single cutoff does it as well: arm the recording, sweep over the section, correct the line, take several passes and keep the best as one clip for every later copy of the lead. Choose a synth whose filter sounds good over the whole travel."
+   "change": "A dozen effects on keys, or one ramp to several filters: record a long pass over the running mix, keep the best seconds. A single cutoff does it as well: arm the recording, sweep over the section, correct the line, take several passes and keep the best as one clip for every later copy of the lead. Choose a synth whose filter sounds good over the whole travel. For a looped lead first free the filter from its envelope, so that it no longer shapes each note, then open it by hand over up to a minute (35 bars at 142) into a break or build."
   },
   {
    "name": "Filter that widens",
@@ -467,13 +467,14 @@
   "High-pass before a distortion makes it bite, low-pass after it hides or shows the harmonics. Both moved slowly over a section are a build by themselves. The high-pass needs only a small rise, too far is the common slip. The low-pass may take the whole section. A filter that sweeps over a section belongs behind the distortion, or the sweep itself turns dirty (wanted in night styles and acid), and in front of echo and reverb, so that the repeats keep the movement.",
   "Leave the fast filter movement inside a patch alone. It is the sound. Bring the lead in and out with a second filter on the channel.",
   "One high cut on a pad, drawn over the entire track, is its arrangement: open where it leads, down as others join.",
-  "Width effects after the filter add level. Check it. Limit the range of the control so that it cannot overshoot.",
+  "Width effects after the filter add level. Check it. Limit the range of the control so that it cannot overshoot. A chorus in the same lane, about 80 percent at most, widens only the transition and leaves the low end dry in the main part.",
   "Build effect chains that are silent at zero, with the main control in the same place. One curve then fits all and chains can be swapped.",
   "Do the sweeps late in the work, when the order of sections stands. Before that you do not know what they lead to.",
   "After a sweep into a break one single strong lead hit says more than a line of them.",
   "One printed clip of kick, bass and percussion gives the filtered intro groove, and cut in slices it gives fills.",
   "Direction is not a rule. Draw the sweep up, reverse a copy, compare both in place, and let the level rise beside it so that it fades in as it opens.",
-  "Leave the lead out of the group that is swept. It goes on while the ground under it changes, and the listener has something to hold."
+  "Leave the lead out of the group that is swept. It goes on while the ground under it changes, and the listener has something to hold.",
+  "One knob over a group of everything but the main drums can move the cutoff and, a little downward, the resonance. A small travel often does more than one from 0 to 100 percent."
  ],
  "related": [
   "build-ups",

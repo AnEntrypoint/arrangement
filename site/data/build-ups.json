@@ -504,6 +504,10 @@
   {
    "name": "All into one point",
    "change": "Break and build seem weak: let everything run together into one zap. Rise slowly, and only at the very end shoot up into a point, then the drop. Draw it as one automation line, because the last bit has to sit exactly."
+  },
+  {
+   "name": "Energy layer that stays",
+   "change": "Bring a rolling closed hat in during the build and copy it into the main drop. Keep it a little low, cut it below about 1 kHz, and compare with and without it. See percussion-over-a-track."
   }
  ],
  "notes": [

@@ -292,7 +292,7 @@
    "range": "2 to 5",
    "below": "no interplay",
    "above": "a mess, lower the chance of notes",
-   "moves": "",
+   "moves": "up to 5 if chance thins them out and they lie in different octaves, such as root, one up, two up, one up, root",
    "basis": "once"
   },
   {

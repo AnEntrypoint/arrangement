@@ -801,7 +801,7 @@
   },
   {
    "name": "Old jungle colour",
-   "change": "Few layers, one drum set, sped-up voices, one sampled chord moved up and down as a block (its type never changes, so leave out the steps that fall outside the key), quick repeats of that stab for an old house colour, and a sub bass an octave higher than today. Leads of that time come from few sources: saw or square, one filter, dirt in stages."
+   "change": "Few layers, one drum set, sped-up voices, one sampled chord moved up and down as a block (its type never changes, so leave out the steps that fall outside the key), quick repeats of that stab for an old house colour, and a sub bass an octave higher than today. Leads of that time come from few sources: saw or square, one filter, dirt in stages. The short memory of old samplers is why voices were sped up and parts were few."
   },
   {
    "name": "Garage gait",
@@ -848,7 +848,8 @@
   "The strong points of drum fills stand on fills and drum-rolls.",
   "Order that fills the loop: kick, snare, soft extra snares, fast hats with cuts, sliced break, stab in the empty steps with its lows cut, sub under the notes of the stab, one or two odd samples. Then main pattern, fill, group of four, intro by muting, and the form by reordering.",
   "When the loop seems done but dull, compare it with other music. Often the highs are missing, and the cure is a part, such as a ride loop, not a tone control.",
-  "Orders for a main phrase and its variants: three times main, then the variant, as the calm form. Variant, main, variant, main is busier. Write several variants from clones of one phrase."
+  "Orders for a main phrase and its variants: three times main, then the variant, as the calm form. Variant, main, variant, main is busier. Write several variants from clones of one phrase.",
+  "Keep the way into the echo closed and open it for short bursts. It then catches pieces of the break and leaves the beat clear. See echo-and-reverb-tails."
  ],
  "related": [
   "percussion-over-a-track",

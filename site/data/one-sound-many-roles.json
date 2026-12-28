@@ -451,7 +451,7 @@
   },
   {
    "name": "Lead in grains",
-   "change": "For a thin section break the lead into small grains and send them through a tuned resonator, which lays a chord on the choppy rhythm. It hints at the lead where the lead is silent. Keep the grains small, or the rhythm is lost."
+   "change": "For a thin section break the lead into small grains and send them through a tuned resonator, which lays a chord on the choppy rhythm. It hints at the lead where the lead is silent. Keep the grains small, or the rhythm is lost. A drum loop without pitch can carry a chord the same way, see chords-over-a-track."
   },
   {
    "name": "Round or sharp by the strength of a note",
@@ -480,6 +480,10 @@
   {
    "name": "Lead or arpeggio as its own bed",
    "change": "Copy the lead, keep the patch, change a few notes, switch its movement off, and raise echo, feedback and reverb a lot. The lead stays nearly dry, the copy is mostly space. Or split one arpeggio: one path to the echo, the other through a low-pass into a reverb as a low drone. The drone follows the tune even when chance picks the notes."
+  },
+  {
+   "name": "Riff to bed, bed to instrument",
+   "change": "Stretch a printed riff to several times its length: the pitch holds, so even a plain synth gives a bed with the notes of the riff. Then cut the silence at both ends and load the bed into a sampler as a playable sound. Print it at a known pitch such as C."
   }
  ],
  "notes": [

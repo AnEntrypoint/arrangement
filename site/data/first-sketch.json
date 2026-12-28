@@ -114,7 +114,7 @@
   "No idea yet? Loop kick and bass and play over them. Lock the notes to the scale and hit keys freely, or tap one key (the bass note) with input snapped to sixteenths, double taps included, and clean the result by hand.",
   "Lay down 8 bars of ready kick, bass and percussion, in about two minutes, from a small trusted set: searching a large library in the middle of an idea turns making into comparing. With a tune in mind load a finished beat, don't build one. Kick and bass need only hold together here, their fine tuning waits until other sounds stand around them, even if the snare is a stand-in. A kick that is too loud gets one quick pull on the fader and no more.",
   "Write the hook over it with the nearest sound you have. Too fast to play? Drop the tempo to about 60 percent, for example 75 instead of 130, play it in one go, then set the tempo back.",
-  "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory. Snap them to the grid afterwards. Hardware keeps nothing, so there record from the start. A good moment that was not recorded is gone.",
+  "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory. Snap them to the grid afterwards. Hardware keeps nothing, so there record from the start. A good moment that was not recorded is gone. Mute synth lines that would clash while you play, and loop the best part of the take a few times.",
   "Put stand-ins for all the rest: one pad, any riser over 16 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on. Take the simplest layout near the first idea and go on. Change it later as the track grows. Good by-products, such as a reversed wash, stay on their own track without a place for now.",
   "Spread it as in the plan above: groove, tune, air, lift, everything. Listen once through.",
   "Decide: does it become a track? If yes, take the 12 full bars to loop-to-track. If no, save the hook and the sounds under a name and close it.",
@@ -342,6 +342,10 @@
   {
    "name": "Session for chord loops",
    "change": "Apart from any track make a handful of chord loops and print them. Later one is cut up with a break or smeared in grains into a pad. Keep the notes too, for when the timing needs work. With all parts on one chord list you can try another progression with the small arrangement playing."
+  },
+  {
+   "name": "Hook over a template",
+   "change": "With drums and bass already there, step through ready patterns on one held note and take only the tune of those you like. Good for a quick idea in a style you want to hit. See synthwave."
   }
  ],
  "notes": [

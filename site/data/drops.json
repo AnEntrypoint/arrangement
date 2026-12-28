@@ -372,6 +372,15 @@
    "above": "a second riser",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Looped piece of the bass tune after a drop",
+   "sweet": "2 beats (0.85 s at 142), a smaller piece at the next drop",
+   "range": "half a beat to 2 bars",
+   "below": "a buzz, the tune is gone",
+   "above": "no gain in pace",
+   "moves": "for tuneful basses, see bass-line-development",
+   "basis": "once"
   }
  ],
  "right": [
@@ -458,6 +467,10 @@
   {
    "name": "Only a voice over the groove",
    "change": "For one stretch leave kick, bass and very faint effects, and over them a spoken line that says what the track is about. Words stay in the memory better than a sound. Use it for about 8 bars and not for the whole drop, since a floor may lose its push. The length is ours. See voices-and-samples."
+  },
+  {
+   "name": "Shorter loop at each drop",
+   "change": "Each later drop loops a smaller piece of the main bass tune. The pace jumps at the moment it enters, and no new part is needed."
   }
  ],
  "notes": [

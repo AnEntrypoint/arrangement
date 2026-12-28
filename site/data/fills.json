@@ -417,7 +417,7 @@
   },
   {
    "name": "Bending repeats",
-   "change": "Repeat a slice with gaps that shrink or grow, let it slow, then land on the beat. A mirrored copy after it goes down and up again. Raise the level slightly, fade each slice. See drum-rolls. Place the repeat in front of the echo, so that the echo catches it."
+   "change": "Repeat a slice with gaps that shrink or grow, let it slow, then land on the beat. A mirrored copy after it goes down and up again. Raise the level slightly, fade each slice. See drum-rolls. Place the repeat in front of the echo, so that the echo catches it. Cut at the repeats, about 12, and give the hits pitches from the tune that is there: the run becomes a melody."
   },
   {
    "name": "From sequence to chance on one control",
@@ -482,6 +482,10 @@
   {
    "name": "Loose first hits, exact last one",
    "change": "Let a drum hit (a bongo with a slowly growing length) come further and further apart. The early hits may lie slightly off the beat, which sounds played. Only the last is locked: on the offbeat between the last two kicks, where the open hat sits. The return follows on the next beat. Print it, or it can't be timed."
+  },
+  {
+   "name": "Wild effect for the last beat",
+   "change": "A movement too wild to stay on, such as a frequency shift on a croaky or voice-like lead, gets a control for its depth. The lead is plain for most of the bar and wiggles briefly at its end."
   }
  ],
  "notes": [

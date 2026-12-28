@@ -553,7 +553,9 @@
   "Order for stacking the loop: sub drone, mid bass on the same notes, kick, ducking, clap with printed echo, more percussion, growl hits in several printed versions, offbeat hat, shaker, one reverb over all, melody last, simple and long. For a barer kind: melody line as guide, kick, kick reverb, ping, hat.",
   "The reverb layer keeps the background alive when parts drop out.",
   "Swing belongs here on single layers. The kick and sub stay straight.",
-  "At 134 one bar lasts 1.8 s, so 32 bars are just under a minute. Think in minutes and set one event per half minute."
+  "At 134 one bar lasts 1.8 s, so 32 bars are just under a minute. Think in minutes and set one event per half minute.",
+  "Two movements on the filter of one percussive line: a stepped row locked to the tempo for the groove, and a slow wave left out of time, so that repeats differ. A dotted eighth echo fills between the hits.",
+  "A plain riff of a few notes in alternating octaves becomes the hook by the way it is played. Ride one control that detunes and opens the filter together, bend by 1 semitone at most, and leave one voice in tune as the ground."
  ],
  "related": [
   "psytech-and-minimal",

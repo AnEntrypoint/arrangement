@@ -199,6 +199,15 @@
    "above": "searching breaks the flow, most are never touched",
    "moves": "a large library belongs to another session, factory sounds seldom fit a style",
    "basis": "once"
+  },
+  {
+   "name": "Tuned sounds of each kind in stock (stabs, squelches, glitches)",
+   "sweet": "10, each playable on all twelve keys",
+   "range": "5 to 30",
+   "below": "the same hit in every track",
+   "above": "choosing takes longer than making",
+   "moves": "then a track needs only the rhythm, some tone and space",
+   "basis": "once"
   }
  ],
  "right": [
@@ -281,11 +290,13 @@
   "A sound earns its place in the template if it fills the space alone, has a few useful controls, plays from one held note and needs no heavy processing.",
   "Freezing tracks is for the mix, switching off for composing.",
   "Renew by adding what worked in the last track. A good template serves for years.",
-  "Keep a bank of sounds you made yourself: at the end of every project save presets and print drums, also those that did not fit there. One base preset per synth, improved a little each day, saves the 10 to 20 minutes that a kick or patch from nothing costs. When you hear a gap and picture the sound for it, you place one at once.",
+  "Keep a bank of sounds you made yourself: at the end of every project save presets and print drums, also those that did not fit there. One base preset per synth, improved a little each day, saves the 10 to 20 minutes that a kick or patch from nothing costs. When you hear a gap and picture the sound for it, you place one at once. Sort them by job. A sound that proves weak in a track leaves the store at once.",
   "A macro that spreads a loop to full length by your usual steps can belong to the template. The variations are still made by hand, see loop-to-track.",
   "A fussy day is good for this as well: save the finished bass with all settings, load it on a creative day and go on. Gaps of 10 or 20 minutes are for this work: sort folders, remove unused devices and packs. The next session starts at once.",
   "Percussion as one rack with a chosen instrument per channel: you try the next one by changing the channel, not by going through presets.",
-  "Where setting up a track takes long, save the whole lane as one block: sound, effects and notes together. It drops into the next project ready to play."
+  "Where setting up a track takes long, save the whole lane as one block: sound, effects and notes together. It drops into the next project ready to play.",
+  "Name about eight chords, put each on its own key and save the set. Shifted to the key of the track it gives a progression from single notes, see chords-over-a-track.",
+  "Save the bare version of a sound or setup before you start to experiment. Every variant can then begin from the same source, and the next track is not tied to this one."
  ],
  "related": [
   "order-of-work",

@@ -551,6 +551,10 @@
   {
    "name": "Old loop turned dark",
    "change": "Split a finished loop of your own and keep only the tune part, treated with filter, dub echo and more reverb. Put new, straighter drums under it, duck its bass with the kick and take the bass highs off, so that only a low movement stays. The theme is the same, the style another."
+  },
+  {
+   "name": "Square bass in shrinking loops",
+   "change": "A tuneful square bass with overlapping, sliding notes suits this style better than full-on or dark ones. It gives depth and calm, not push. After the first drop loop only 2 beats of it, at the next drop a shorter piece, for more pace. See bass-line-development."
   }
  ],
  "notes": [
@@ -560,7 +564,8 @@
   "Traditional instruments belong here more than in full-on or night styles. One or two are enough.",
   "Choose the root by mood before you print parts. Below F the bass turns swampy, towards dark progressive. For a cleaner bass in a low key use many octave jumps.",
   "To practise lines for this style: loop 16 bars of a finished track, find its root by ear, lay a short rhythm on that one note, lift some notes an octave, add a quick filter move per note and a slow one over the loop. Shifted to its key, the same clip works over another track.",
-  "An acid sound in a square wave, low and with little resonance, serves as the bass line here. Kick and one acid line with effects can already fill the room as a pair for a stretch."
+  "An acid sound in a square wave, low and with little resonance, serves as the bass line here. Kick and one acid line with effects can already fill the room as a pair for a stretch.",
+  "For a strongly rhythmic bass alternate the lengths: every second note much longer than the one before."
  ],
  "related": [
   "track-form",

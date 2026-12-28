@@ -440,7 +440,7 @@
   "White noise can be bent in pitch without any clash. Tonal risers cannot.",
   "Two controls serve a long sweep better than one: one for the sweep, one for the level.",
   "Steps in place of a smooth climb: move the pitch of a loop in jumps on the grid, the speed follows and the stutter stays in rhythm.",
-  "Do not judge a riser by starting playback in its middle. Many instruments start its curve from the beginning there. Start before it, or render it.",
+  "Do not judge a riser by starting playback in its middle. Many instruments start its curve from the beginning there. Start before it, or render it. In some programs a note entered in its middle stays silent until a setting for chasing notes is on.",
   "Audio is easier to stretch, cut and reverse than notes. Keep a few empty audio tracks with echo and reverb ready. Store sounds without a sweep, one sample then gives many.",
   "A long recorded note of the track with a rising pitch shift is the quickest riser of all.",
   "Test a set of risers inside the track, not alone, where each is only noise. The same one used twice often goes unnoticed, a bland one does not.",

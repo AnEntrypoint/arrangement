@@ -632,7 +632,7 @@
   },
   {
    "name": "Self-playing piece on one note",
-   "change": "Fix the scale. Build a chord from three voices whose levels drift each by itself, then let voices jump an octave. Add a random lead held to the scale, and a copy of it two octaves lower without its swells as bass. Reverb on the upper range only. One control slows all movement, and moving the single held note fits the whole to another track."
+   "change": "Fix the scale. Build a chord from three voices whose levels drift each by itself, then let voices jump an octave. Add a random lead held to the scale, and a copy of it two octaves lower without its swells as bass. Reverb on the upper range only. One control slows all movement, and moving the single held note fits the whole to another track. One movement shared by all voices would only make them swell as a block."
   },
   {
    "name": "Grown from one take",
@@ -657,6 +657,10 @@
   {
    "name": "Swells without a grid",
    "change": "One pure tone swells and fades. At the end of each swell a new random value sets rise, fall and pitch of the next, so neither length nor spacing repeats and no bar is heard. Then add in this order: a scale filter, a second, lower and brassier voice on the same notes, high blips with a trigger of their own into an echo whose time moves, a grain layer made of the whole, low in the mix. Take the scale filter out for a while and the piece turns to space noise. It has no sections: let it run an hour or two, record, keep the good moments."
+  },
+  {
+   "name": "Stretch upon stretch",
+   "change": "Record a few random notes of one instrument, keep the part you like and stretch it far. Print source and stretched sound together and stretch that again. Each round adds overtones and moves further from the source."
   }
  ],
  "notes": [

@@ -361,6 +361,11 @@
    "hear": "The project is full of copies of one sound",
    "cause": "Each effect got its own track",
    "fix": "Put about eight effects in one selector and automate which is on."
+  },
+  {
+   "hear": "A clear line turns to clutter once the echo is on",
+   "cause": "rhythm, stepped tone and echo all move at once",
+   "fix": "after each added layer of movement test whether the earlier one is still needed. Mostly the stepped tone can go, while pattern and echo stay"
   }
  ],
  "variants": [
@@ -450,7 +455,7 @@
   },
   {
    "name": "Row that moves with the notes",
-   "change": "A short row of values, for example 4 pitches held to the scale, goes on by one with every note played and not with the clock. Five notes over four values meet again after four rounds. More rows may drive cutoff or tone. If it gets too wild, narrow the pitch range and shorten the row."
+   "change": "A short row of values, for example 4 pitches held to the scale, goes on by one with every note played and not with the clock. Five notes over four values meet again after four rounds. More rows may drive cutoff or tone. If it gets too wild, narrow the pitch range and shorten the row. The row may also switch parts of the sound: two notes on one source, two on another, the filter off on every fourth note, chorus or phaser on a few only."
   },
   {
    "name": "Eight repeats as eight steps",
@@ -467,6 +472,10 @@
   {
    "name": "Beat in double and half speed",
    "change": "Let chance move the pitch of a loop, but only in whole octaves. The beat snaps to double or half speed and back in place of sliding, which sounds more exact than free random. Render a long pass and cut out the best bits, see fills."
+  },
+  {
+   "name": "Row and its mirror",
+   "change": "Fill a row of 32 on and off steps by chance for sound A, copy it to sound B and turn it round. Exactly one of the two plays on each step, so they answer irregularly with no gap and no doubling. See call-and-response."
   }
  ],
  "notes": [

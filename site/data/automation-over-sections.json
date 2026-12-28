@@ -335,7 +335,7 @@
  "variants": [
   {
    "name": "Move the depth, not the target",
-   "change": "Leave a fixed movement running and automate how much of it is heard. One line fades a whole set of movements in and out. Also for a chop that grows out of a held note: a gate on a voice fades in from nothing, since switched on at once it sounds wrong. On a hand control use only about 40 percent of the range, so small moves stay precise. Begin a section below full, so that something is left to open, and return to zero where it shall be clean."
+   "change": "Leave a fixed movement running and automate how much of it is heard. One line fades a whole set of movements in and out. Also for a chop that grows out of a held note: a gate on a voice fades in from nothing, since switched on at once it sounds wrong. On a hand control use only about 40 percent of the range, so small moves stay precise. Begin a section below full, so that something is left to open, and return to zero where it shall be clean. On a movement that picks notes from a scale, more depth turns a rhythm into a tune, see melody-development."
   },
   {
    "name": "Performed takes",

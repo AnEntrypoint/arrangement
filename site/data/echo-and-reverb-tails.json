@@ -387,7 +387,7 @@
   },
   {
    "name": "Repeats that grow",
-   "change": "Turn the fade of an echo with eight separate repeats round, so that they start quiet and get louder: one pluck swells in rhythm up to a beat. Spread them evenly over 1 bar or half a bar. Repeats off the grid are texture, not rhythm."
+   "change": "Turn the fade of an echo with eight separate repeats round, so that they start quiet and get louder: one pluck swells in rhythm up to a beat. Spread them evenly over 1 bar or half a bar. Repeats off the grid are texture, not rhythm. With each repeat split into many small steps that climb, a ramp leads into every hit. Unnatural on purpose, for psychedelic parts."
   },
   {
    "name": "Echo as a figure",
@@ -395,7 +395,11 @@
   },
   {
    "name": "Short bursts on the send",
-   "change": "Open the echo send for a couple of hits per bar and close it again, with a little smoothing. The echo answers chosen notes, the line stays clean. Raising a wet/dry mix instead brings up echoes that were already piling up, and turning it back cuts the tail. The tail lives on only with a send."
+   "change": "Open the echo send for a couple of hits per bar and close it again, with a little smoothing. The echo answers chosen notes, the line stays clean. Raising a wet/dry mix instead brings up echoes that were already piling up, and turning it back cuts the tail. The tail lives on only with a send. One switch that sets the feedback to zero ends the tail on the spot."
+  },
+  {
+   "name": "Second beat from an echo",
+   "change": "A very short echo in time with the track and little feedback on pads and synths seems to add another beat. With a free echo time it turns grainy and strange."
   }
  ],
  "notes": [

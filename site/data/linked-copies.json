@@ -324,6 +324,10 @@
   {
    "name": "Same chain, other sample",
    "change": "Copy the whole track of a part that works and load other samples into the copy. Envelopes, effects and rhythm stay, the original is untouched, and you have an A and a B for later sections."
+  },
+  {
+   "name": "Long first, detail later",
+   "change": "Lay a new one-bar part over the whole section as linked copies before you refine it. You hear each edit run through the track and need not loop one spot."
   }
  ],
  "notes": [

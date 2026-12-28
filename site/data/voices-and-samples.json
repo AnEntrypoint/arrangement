@@ -536,7 +536,7 @@
   },
   {
    "name": "Stutter played by hand",
-   "change": "Hold one key on a grain player (it repeats tiny pieces) and move position, length and direction. Keep the best of several takes, throw single words into the echo."
+   "change": "Hold one key on a grain player (it repeats tiny pieces) and move position, length and direction. Keep the best of several takes, throw single words into the echo. A little chance on grain length, start and level, less on pitch, keeps a held spot alive."
   },
   {
    "name": "Percussion turns into voice",

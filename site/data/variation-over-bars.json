@@ -323,7 +323,7 @@
   },
   {
    "name": "Keep rhythm or tone, change the other",
-   "change": "A new filter, vowel or metal colour on each note makes a tune out of one pitch, and a loop of five notes stops sounding like a loop. Swapping only the filter type is the cheapest variation there is. Or keep the tone and step through other gate shapes while the track plays. The first that fits is often the best."
+   "change": "A new filter, vowel or metal colour on each note makes a tune out of one pitch, and a loop of five notes stops sounding like a loop. Swapping only the filter type is the cheapest variation there is. Or keep the tone and step through other gate shapes while the track plays. The first that fits is often the best. With a gate, ride the length of its short and its long steps: the places stay, the pattern breathes."
   },
   {
    "name": "Swap or treat single hits",
@@ -430,7 +430,7 @@
   "A plain sound needs notes that change, a sound that moves inside may keep its notes. A start point that shifts a little per note keeps a repeated tune alive.",
   "Bass glides drawn by hand, range one or two octaves, can differ each time. Automatic ones all have one shape.",
   "Unwanted variation in the lowest part is a fault: a sub that answers differently on every hit makes bars louder and softer without anyone having decided it. Keep chance for the higher parts, see kick-and-bass-over-a-track.",
-  "A stiff hat: keep the rhythm, give every sixteenth a new small value for how loose or short it is, and a little random pan.",
+  "A stiff hat: keep the rhythm, give every sixteenth a new small value for how loose or short it is, and a little random pan. A rare reversed hit turns a tick into a sweep.",
   "Longer and shorter notes on the same rhythm are a variation if the sound bears length: let a falling pitch end lower, or the long note fades into a thin whistle. See density-and-note-length.",
   "Turn a few straight steps of a pitch pattern into slopes, some steep, some gentle, and leave the others fixed: same rhythm and notes, clearly another version."
  ],

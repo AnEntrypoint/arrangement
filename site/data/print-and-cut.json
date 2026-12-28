@@ -280,6 +280,15 @@
    "above": "a peak that hurts ears and speakers",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Time spent on one synth before you print it",
+   "sweet": "under 5 minutes",
+   "range": "1 to 20 minutes",
+   "below": "raw, but usable",
+   "above": "the arrangement stands still",
+   "moves": "longer for the main lead and the bass",
+   "basis": "once"
   }
  ],
  "right": [
@@ -477,7 +486,9 @@
   "A break can be made from a print of the running track, see breakdowns. Bass fills: see fills.",
   "Print some seconds past the end of a clip, or the tail is cut and can't cross an edge.",
   "A frozen or growing texture is often best late in its take. Record long, skip the first stretch and lay only the good part.",
-  "Your own theme can be treated like a bought loop: one group, one dip for the kick. The gain is that every note in it can still be changed."
+  "Your own theme can be treated like a bought loop: one group, one dip for the kick. The gain is that every note in it can still be changed.",
+  "The picture of a sound shows gaps, peaks and tails that notes don't show, and gives ideas where to cut.",
+  "Work with a partner by exchanging audio. Programs, versions and instruments need not match, and a printed part also says that it is meant to sound so."
  ],
  "related": [
   "bank-of-variations",

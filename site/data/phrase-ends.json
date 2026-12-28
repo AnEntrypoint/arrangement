@@ -309,7 +309,7 @@
   },
   {
    "name": "Octave flips",
-   "change": "Fast jumps to the octave and back on held notes, the last phrase ending upward. No new notes needed."
+   "change": "Fast jumps to the octave and back on held notes, the last phrase ending upward. No new notes needed. Or put only the last part of a phrase in the upper octave, just before the bass changes its note: the change is announced without an effect. In chosen places only."
   },
   {
    "name": "Filter flare",
@@ -346,6 +346,14 @@
   {
    "name": "Two moves at one moment",
    "change": "Let an octave jump fall exactly where the wobble speeds up. Together they are one gesture, apart they are restless."
+  },
+  {
+   "name": "Last piece once more",
+   "change": "In a round of 4 bars play its last segment again before the change. The change is held back and energy grows from nothing new. For more, lay a run over the repeat only."
+  },
+  {
+   "name": "Halving",
+   "change": "Copy a slice, cut the copy to half, copy that and halve again. The pieces shrink and the line rushes to the bar line. Simple hits first, the fastest group last."
   }
  ],
  "notes": [

@@ -210,9 +210,9 @@
  "steps": [
   "Have ready: a finished mix, its key and tempo. Take listening-room routing out of the file.",
   "Render four stems in one pass from the finished mix: kick and bass, percussion, synths, effects. In one pass the ducking from the kick stays in every stem. Do not master them. Leave headroom.",
-  "Cut every stem at the same places, mostly every 16 bars, from the true beat 1. Pickup notes before the beat shift all cuts, so move the first cut to the beat.",
-  "Listen to each loop turn round twice. It is right when you can't hear where it starts. If its energy rises inside, let it play once.",
-  "Set each block to go on to the next after one pass, so the track plays itself. Add a copy of the main drop that loops.",
+  "Cut every stem at the same places, mostly every 16 bars, from the true beat 1. If the track has a pickup of some beats before the first kick, either cut it off or start all stems earlier by the same amount, so that each block keeps its lead-in and its fill. 8, 24, 31 or 32 bars may come up. After an odd block listen where the beat really returns and count from there.",
+  "Listen to each loop turn round twice. It is right when you can't hear where it starts. If something enters inside, the repeat takes it away again: let it play once, or cut the loop after the entry.",
+  "Set each block to go on to the next after one pass, so the track plays itself. Put the intro in a group of its own that plays once, and let the last block of the main group jump to its first. Copy each main drop to a row apart from the order, in a colour of its own, without the automatic move: you can jump there, stay and return.",
   "Store the tempo in every row, not only in the first, so that you can jump in anywhere.",
   "Colour by energy: light for quiet, dark for full, white for breaks, one colour only for the safe drops. Mark the last row. Keep a few empty clips as mutes.",
   "Map controls in groups of four in the same order: volume, filter, stutter amount. Set every volume knob so that its top is the planned level.",
@@ -254,7 +254,7 @@
    "below": "every track must share one tempo",
    "above": "the jump is heard",
    "moves": "pitch may follow the tempo",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Top of a volume knob",
@@ -370,7 +370,7 @@
   },
   {
    "name": "Notes beside the stems",
-   "change": "Bring the notes of leads and arpeggios. They drive live synths over the fixed stems, an octave up or varied. This makes it really live."
+   "change": "Bring the notes of leads and arpeggios. They drive live synths over the fixed stems, an octave up or varied. This makes it really live, about four lead patterns are enough, and it is easy to get lost in patching."
   },
   {
    "name": "Build, record, fade over",
@@ -383,6 +383,18 @@
   {
    "name": "Breaks where the track has none",
    "change": "A stutter (fast repeats of a tiny piece) runs all the time on kick and bass, percussion and synths at 0% mix. Bring it in for a few beats. Not on the effects stem, which is busy already."
+  },
+  {
+   "name": "Rows that wait for you",
+   "change": "Each row loops until you start the next, so you choose when percussion grows. A first part in rows of 16 bars: intro without percussion, first percussion, more in two or three steps, main hats, percussion gone and low end faded, then all. Wins with four stems and a clear head."
+  },
+  {
+   "name": "Machine for small joins, hand for large ones",
+   "change": "Let only the short, delicate joins run by themselves and start every large part by hand. What must not go wrong is safe, and the timing of drops and breaks stays yours."
+  },
+  {
+   "name": "Played track beside a file",
+   "change": "One side holds the prepared note patterns of a track for your synths, the other a finished file, and you blend them like two records. The whole original project with all its instruments is too much for a stage."
   }
  ],
  "notes": [
@@ -393,7 +405,8 @@
   "Keep a sequencer reset in reach. If parts drift, reset, do not nudge.",
   "Keep one empty row or track, to prepare the next part silently. Controls for clips in one half, effects in the other, all on one page.",
   "Preparing is slow but needed once per track. Do not aim for exactness before the first show.",
-  "First lay out all rows with their empty clips in place, delete the empty ones later."
+  "First lay out all rows with their empty clips in place: copy the row of stems down and move its start on. Delete the empty ones later, but keep a few as quick mutes.",
+  "Write tempo and scale beside the stems of every track, automatic detection may be wrong. A last block can end the track by itself: kick and bass stop after 8 bars, their loop is halved, and the block runs twice."
  ],
  "related": [
   "playing-an-arrangement",

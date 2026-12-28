@@ -223,7 +223,7 @@
   "Do the same for joins: three bass slides, a few snare, tom and kick rolls, risers of 4 and 8 bars with and without rising pitch, made from the lead or the kick of the track. Two versions per break are enough to have a choice.",
   "Clear the working area. For each section ask which version it needs and put only that one there. Thin in intro and break, normal in the main part, busy in the final part. Sort the store by where each clip leads: driving, melodic, strange, empty. A strange, spacey one is no hook but closes a half well, because the ear is then already on the way into the break.",
   "Every 4 or 8 bars replace one bar by a spare. Go on until no two neighbouring phrases have the same movement.",
-  "Use a rejected version as the way into the chosen one. Let the wildest one appear once or twice in the track."
+  "Use a rejected version, or a small piece of a wild take with a hard cut after it, as the way into the chosen one. Let the wildest one appear once or twice in the track."
  ],
  "settings": [
   {
@@ -412,21 +412,30 @@
   {
    "name": "Basket before the session",
    "change": "Collect loops, single hits, own recordings, chopped takes and risers in the right key, each in a slot of the channel it belongs to, so that it arrives with that channel's tone and effects and may still be notes. A plain folder lacks both. A riser made in the middle of arranging costs 5 to 10 minutes."
+  },
+  {
+   "name": "Percussion bank in one sitting",
+   "change": "Over the same kick and bass roll percussion patterns and save each that works in its own slot. Then lay them out along the track as loops, or on separate tracks."
+  },
+  {
+   "name": "Marry two half tracks",
+   "change": "A track almost done with a weak bass and a sketch with only a good kick and bass, same key and tempo: drag the pair across and listen. The more you stay at one tempo, the more often it works."
   }
  ],
  "notes": [
-  "Versions with other notes and more reverb make the atmosphere where the lead is silent.",
+  "Versions with other notes, slides between them or more reverb make the atmosphere where the lead is silent. All go through one group with common reverb and EQ, so place, order and filter change over the track and the tone does not.",
   "Rolls printed once can be cut, pitched, filtered and faded many times. Placement and combination give different drops from the same few elements. A family of fills: skip a note, double the last hits, change how the velocity (how hard a note is played) ends. Mute the first two notes of a slide or roll and it is the late half of a fill.",
   "Copies of one clip with one change each (an octave up, another scale note, a rest) can serve as verse, fill and answer.",
   "Reversed prints and single hits can come in as events while the bass goes on.",
-  "Two versions of a riff that both work belong in two places, not in a contest.",
+  "Two versions of a riff that both work belong in two places, not in a contest. Whenever a pattern goes to a new channel, change something in it at once.",
   "Store shapes apart from sounds: gate curves, drawn melody steps in whole semitones, filter patterns. Any pair gives a new sequence, and one table can hold over a hundred to step or morph between.",
   "Keep phrases that did not fit with sound, effects and automation, for the next track. Put leftovers of a session in random order into one long clip named with date, key and tempo: it breaks a block later.",
-  "Know your own sounds by heart. A gap in the track then calls up one in seconds.",
+  "Save the setup of a riser as well as its print: with another kick loop in it, it belongs to the next track. Know your own sounds by heart. A gap in the track then calls up one in seconds.",
   "If others arrange your material, hand over dry and wet prints and leave the order to them.",
   "In a track with only two or three leads, versions of versions (another filter move, an octave, a faster wobble) of one short sound, spread out, keep the space between the leads alive.",
   "Record the notes of a lucky generator loop into a clip at once, after saving and reopening it is gone.",
-  "The first hour of a track can be nothing but collecting and trying which clips go together. Then the layout takes minutes, see loop-to-track."
+  "The first hour of a track can be nothing but collecting and trying which clips go together. Then the layout takes minutes, see loop-to-track.",
+  "One to three extra tracks that lie muted in the groove from the start are stored steps for later sections."
  ],
  "related": [
   "two-versions-of-a-part",

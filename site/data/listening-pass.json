@@ -173,7 +173,7 @@
   "Put the list into the project as markers or empty clips. Change nothing yet.",
   "Shorten first: where a mark says drags or loop, cut whole blocks of 4 or 8 bars, trim tails, slide all later tracks and automation left. Play over each cut from 4 bars before. A break can also be too short to slide into. Then lengthen it, and judge it from well before its first bar.",
   "Then fill: go from mark to mark and make sounds for those places only. A phrase that rises makes one expect something on the next beat 1, so put a hit there.",
-  "Check each chopped part alone, since percussion hides bad timing. Check doubtful sounds in place, since an ugly one can be right when short, reversed or late in the bar. Alone a new line may please and in the section it does not.",
+  "Check each chopped part alone, since percussion hides bad timing. Decide whether a layer stays only with all others playing, solo is for finding a fault. A line on one note says nothing alone and grooves with the beat. Check doubtful sounds in place, since an ugly one can be right when short, reversed or late in the bar. Alone a new line may please and in the section it does not.",
   "Test the music: mute all one-off effects and listen whether the patterns still move forward.",
   "Render and listen once more. If the list is done, the track is done. Do not start a new wish list."
  ],
@@ -331,7 +331,9 @@
   "Sounds and mix can be nearly done while the transitions still do not work. That is normal and takes a few sessions, see finishing.",
   "Set playback to jump back to its start on stop. Play two bars, change, play the same two bars.",
   "Keep kinds of session apart: free ones where all ideas go in without judging, and sessions that only tighten. While a new sound is being added you listen to it and not to the length of the section.",
-  "Go through the fills last, when lengths are settled, and replace only the one that never convinced you."
+  "Go through the fills last, when lengths are settled, and replace only the one that never convinced you.",
+  "End a pass by naming the weakest part of the track. That is a clear next step when the list is vague.",
+  "After hours your ears no longer notice a middle that has grown too loud. The average curve of a favourite track on screen shows it, see reference-tracks."
  ],
  "related": [
   "finishing",

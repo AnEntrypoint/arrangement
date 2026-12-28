@@ -446,6 +446,10 @@
   {
    "name": "Fall and climb again",
    "change": "Break down once more between two builds instead of one straight ramp. Energy falls twice before the release. See breakdowns."
+  },
+  {
+   "name": "False drop as a block of its own",
+   "change": "Instead of a short delay, let a thinner groove stand for 24 bars where the drop was due, then give the full one for 16. The uneven length keeps the true drop from being counted out. Wins late in a track when the floor needs to go on moving. The two lengths are taught, what plays in them is ours."
   }
  ],
  "notes": [

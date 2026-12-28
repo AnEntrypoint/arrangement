@@ -248,15 +248,15 @@
   }
  ],
  "steps": [
-  "Have ready: the groove, the key, and an emptied place for the voice. Let your loop play while you search samples, so that you hear key and mood at once.",
+  "Have ready: the groove, the key, and an emptied place for the voice. Let your loop play while you search samples, so that you hear key and mood at once. Loop the build and the drop, with samples set to your tempo and key, and choose the phrase by how it sits there. One that needs only a semitone of shift is best.",
   "Tune it. Find the note that most of the phrase hovers around and shift the whole phrase so that this note becomes the root (the key note of the track). Then lower or raise only the notes that clash, for example the third and seventh of a major phrase in a minor track.",
   "Set the tempo by tapping it, stretch to yours, and line up word starts with the beat. Leave a few syllables loose.",
   "Cut the lows, and cut the phrase into words. Choose the 2 to 6 words that carry the mood.",
   "Place the readable version in the intro or break. Mute the synth that would enter there. Send only the last word to a long echo, and repeat that throw at a later phrase end as a gesture that returns.",
   "Make chops while the bass phrase loops. Stretch a held phrase, keep the good fragments, put each consonant on a sixteenth (a quarter of a beat), then mute sixteenths one by one until the rhythm answers the bass. Shuffle syllables so that no word is read.",
   "Save half of the phrase for the later, bigger break.",
-  "In the 8 to 16 bars before the chant arrives, place single vowels of it, one every 2 to 4 bars.",
-  "Print the good takes and stop editing when the dialogue with the bass works."
+  "In the 8 to 16 bars before the chant arrives, place single vowels of it, one every 2 to 4 bars. Do this after the drop is finished, since the hints are cut from its chant. Keep them few.",
+  "Print the good takes and stop editing when the dialogue with the bass works. After placing or shifting a voice play the whole stretch once: a forgotten shift shows only there."
  ],
  "settings": [
   {
@@ -292,7 +292,7 @@
    "range": "one eighth to a dotted quarter",
    "below": "only thickens",
    "above": "words overlap",
-   "moves": "dotted quarter just before a drop",
+   "moves": "dotted quarter just before a drop. For chants a plain or triplet eighth (0.21 or 0.14 s at 142): it thickens and leaves the next silence free",
    "basis": "several"
   },
   {
@@ -458,6 +458,18 @@
   {
    "name": "Whole, then chopped",
    "change": "The full phrase in the break, its chopped form as the hook of the drop. The listener has just heard where it comes from."
+  },
+  {
+   "name": "One chant, three jobs",
+   "change": "The phrase itself, an endless note looped from its steadiest syllable, and single vowels. The gated long note becomes the rhythm of the drop, the vowels are the hints before it. If the syllable is not still in pitch and tone the loop is heard."
+  },
+  {
+   "name": "Stutter that fades in",
+   "change": "Hold the note and raise the depth of the gate from zero by hand. The voice slowly locks into its rhythm and can announce a triplet drop before the kick arrives. Switched on at once it sounds wrong."
+  },
+  {
+   "name": "Gap first, voice second",
+   "change": "Make the build and the silence before the drop first, then ask what single thing may stand in it. Nothing competes there, so it is the best room for a chant. It may also stay empty, see gap-before-the-drop."
   }
  ],
  "notes": [

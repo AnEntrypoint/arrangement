@@ -255,13 +255,13 @@
   }
  ],
  "steps": [
-  "Have ready: a loop with kick and bass, two or three other parts, and the key. Open a spectrum display on the sum.",
+  "Have ready: a loop with kick and bass, two or three other parts, and the key. Open a spectrum display on the sum. With note tracks open all clips of the section at once: if they show the same octave, move some. Go by the lowest written note, not by the spectrum, since resonant sounds fill far more than their own place.",
   "Write down each part in one line: lowest and highest note, clean or rough, and the sixteenths it plays on. Parts that agree in two of the three will fight.",
-  "Move, do not cut. Set one of two parts that share an octave 12 semitones up or down with a transpose control on the track, and compare. Notes stay as they are.",
+  "Move, do not cut. Set one of two parts that share an octave 12 semitones up or down with a transpose control on the track, and compare. Notes stay as they are. Example with four parts on one octave: the deep stab goes down one octave with its lows cut, the resonant line goes up one or more, one pad stays in the low middle and fills the sides, the other goes far up.",
   "If a part adds nothing, for example a deep line under a full bass, try it one octave higher before you throw it away.",
   "Listen to the 8 or 16 bars where something is missing. Say in words what they lack, such as a rhythmic, high, thin lead. Only then look for the sound.",
   "Before the new part comes in, ask whether a running part must stop or can simply be faded by 3 to 6 dB. Thin its low middle over the 4 bars before the entry.",
-  "Fill in this order: middle, high, low above the bass, very high. Give each new part another tone as well, and start it on sixteenths that are free.",
+  "Fill in this order: middle, high, low above the bass, very high. Give each new part another tone as well, and start it on sixteenths that are free. Another good order: one middle synth, a voice or gated texture, wide pads, percussion on top. Try sounds until one lands in the free place by itself.",
   "Make the last part of a full loop the simplest: two notes on the last sixteenth of beat 4, leaning into the next bar.",
   "Check the first 8 bars of every drop. A lead that starts low there takes force from kick and bass. Start it an octave higher or cut its lows.",
   "Mute every part once alone. Each must be missed when it goes and make sense when it plays alone."
@@ -424,17 +424,26 @@
   {
    "name": "Clear the stage",
    "change": "Before a wild echo or a spoken line mute the synth that would enter there. In an empty place a voice is heard as a voice, in a full one as one more synth effect. Choose which you want."
+  },
+  {
+   "name": "Open chords",
+   "change": "Spread the notes of a chord over the range instead of a tight triad low down. Each voice can then step up or down without hitting a neighbour or the lows. Keep the row of chords in one band: move a note that sticks out down an octave, unless it lands a semitone from another. See chords-over-a-track."
   }
  ],
  "notes": [
-  "Octave is also character. Down with a low cut is gritty texture, up is brighter and lighter.",
+  "Octave is also character. Down with a low cut is gritty texture that stays behind, up is brighter and lighter. The same move changes a later section without a new part.",
   "Choosing sounds for free places with a spectrum display and a reference curve beside it, from kick and bass up to the percussion, leaves little for the equaliser. Take the curve as a rough guide, see reference-tracks.",
   "A high-pass (removes lows) on a lead leaves room below and gives a nasal goa tone. A low-pass gives warmth. Put the sweeps of the arrangement on a second filter behind the synth.",
   "For heavy chords also cut the top until it sounds like a filter, then go back a little.",
   "Old jungle bass lines often lay an octave or more higher than today. For that character move the sub up, see breakbeat-and-jungle.",
   "Soft muted strokes between the notes of a sparse part keep it moving without taking a new place.",
   "Set the lowest layer to one voice, so that chords played above put only one note into the lows.",
-  "Decide which layer leads, then dull the others before adding parts. In relaxed styles take the punchy highs out of the kick, so that pads, keys and strings carry the top."
+  "Decide which layer leads, then dull the others before adding parts. In relaxed styles take the punchy highs out of the kick, so that pads, keys and strings carry the top.",
+  "Decide the octave at the moment a part comes in. Repairing it in the mix means fighting your own track.",
+  "Keep the stretch just above kick and bass thin. A low, full pad belongs where kick and bass are silent.",
+  "A thin peak: first try the parts you have in other octaves with a few low cuts. That alone can make it far fuller, before any new layer.",
+  "Small slow moves, such as slight panning, are heard only when parts lie apart. If a movement has no effect, clear what covers it before you make it bigger.",
+  "Share out width as well: one pad very wide with little middle, the next less wide. Cut the lows of a riser before you print it, so it can lie over kick and bass for 4 to 8 bars."
  ],
  "related": [
   "layering-parts",

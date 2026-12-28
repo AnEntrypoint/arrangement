@@ -376,7 +376,7 @@
   },
   {
    "name": "One knob for stutter",
-   "change": "At rest nothing, then a loop that gets shorter with the turn. For ends of phrases. Each slice must restart at its own beginning."
+   "change": "At rest nothing, then a loop that gets shorter with the turn. For ends of phrases. Each slice must restart at its own beginning. With one such knob on kick and bass, percussion and synths you make a break where the track has none."
   },
   {
    "name": "Same patch, open random",
@@ -389,6 +389,18 @@
   {
    "name": "Fixed form, played sounds",
    "change": "Write the whole song in the sequencer, send its parts to instruments and play only their knobs while it runs. The arrangement is safe, the live part is the movement of the sounds."
+  },
+  {
+   "name": "Runs alone, waits when you want",
+   "change": "Blocks of a finished track follow each other by themselves. You step in to hold one, take the leads out or treat one stem. Automate the short joins, start the large parts by hand. Or let every row loop until you go on, so that each entry is your choice."
+  },
+  {
+   "name": "One tune by hand over finished stems",
+   "change": "Take a few note patterns out of the project, send them to one synth, loop them, shift octaves and vary. The track gives the ground. Stay with one part, patching carries you away. The other half can also be a whole track on synths, blended with a file as a DJ does."
+  },
+  {
+   "name": "Bed that is played",
+   "change": "A generated line loops into a synth with effects. Four settings on one touch field, moved by hand while it runs and recorded. Written beds repeat fixed lines, this one keeps changing. All on one named track."
   }
  ],
  "notes": [

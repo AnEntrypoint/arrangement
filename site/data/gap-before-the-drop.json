@@ -259,11 +259,11 @@
  "steps": [
   "Have ready: the build, the drop, and a steady rhythm somewhere before them. Without a known pulse the gap is only a hole.",
   "Take the bass out for the last 2 bars and leave the kick (build-ups).",
-  "Mark the gap: the last 2 beats for a quick stop, the last 4 for a full one. End every riser, roll and sweep at its start, not at the drop.",
+  "Mark the gap: the last 2 beats for a quick stop, the last 4 for a full one. End every riser, roll and sweep at its start, not at the drop, and go through every other track that crosses it: a riser that stops alone leaves no hole.",
   "Print pads, risers and echoing leads and cut their tails exactly at the start of the gap, with a fade of a few milliseconds. A synth release or a running echo will not stop cleanly.",
   "Choose what stands in it: nothing, one quiet atmosphere, one word, one flute or string phrase, a gated lead in reverb, or one hit of the coming lead. One of them, two at most and one after the other.",
   "Empty the low end and the low mids of whatever stays, up to about 300 Hz. The low hit belongs at the start of the gap, never at its end.",
-  "Leave the last beat, or at least the last sixteenth, free. A reversed hit or a fill has to stop just before the bar line.",
+  "Leave the last beat, or at least the last sixteenth, free. A reversed hit or a fill has to stop just before the bar line. First try the drop with nothing there. Add a lead-in only if the drop then seems unprepared, and compare both.",
   "Clean the first beat of the drop: first kick and bass note at full level, no clash, no leftover tail. It is the most important moment of the track.",
   "Play from 16 bars earlier with a limiter pressed hard as a check. If the first kick sounds small, something in the gap is still too loud or too close to it."
  ],
@@ -412,7 +412,7 @@
   },
   {
    "name": "Glitch that finds the grid",
-   "change": "Keep every second sixteenth of a printed lead tail, cut each to another tiny length, repeat it until its hole is filled. Very short slices need no grid. Only the last one is set to 1/64 so that the groove locks in."
+   "change": "Keep every second sixteenth of a printed lead tail, cut each to another tiny length, repeat it until its hole is filled. Very short slices need no grid. Print the groups and swap their order until it works. The last one may be set to 1/64: the ear gets the time back an instant before the kick, and the drop lands in time. Only for the final moment."
   },
   {
    "name": "Pulse that slows into the beat",
@@ -437,6 +437,10 @@
   {
    "name": "Longer: a mini break",
    "change": "Low hit, atmosphere, one lead hit, a solo phrase over 4 bars. Layout on short-breaks."
+  },
+  {
+   "name": "Dose of the pull",
+   "change": "One held bass note, one beat long, without ducking, printed, reversed and laid so that its swell ends exactly on the beat. Turn it down, then draw a volume curve over that beat: steep and late pulls hard, flat pulls mildly. Give each drop its own curve. A reversed kick works only with its bright start cut off, dark, faded and ending just before the line."
   }
  ],
  "notes": [
@@ -445,7 +449,8 @@
   "A phrase that is played alone has to fit the theme of the track. One organic instrument is enough.",
   "Try the drop at two places, on the regular bar and a little later, and choose by ear.",
   "A last braking gesture works in place of a rise: drone and voice bend down together.",
-  "A riser that has peaked a bar early may fall again before the silence. That sounds like a throw. Bend the end of its volume, filter and pitch curves down at the place where the gap starts, and set that place anew for each gap. A little resonance with a moving filter makes the rise a movement and not only louder noise."
+  "A riser that has peaked a bar early may fall again before the silence. That sounds like a throw. Bend the end of its volume, filter and pitch curves down at the place where the gap starts, and set that place anew for each gap. A little resonance with a moving filter makes the rise a movement and not only louder noise.",
+  "Make the gap first and ask afterwards what may stand in it. It is the best room of the track for a chant or one word, because nothing competes there, but empty is a full answer too."
  ],
  "related": [
   "build-ups",

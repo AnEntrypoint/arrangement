@@ -102,7 +102,7 @@
   "Make a kick group and a bass group, put both in one parent, and take all ducking (level dips under the kick) from the kick group. A second kick then ducks the rest too, and the low end moves along the timeline as one block.",
   "Make the main rhythm group: closed hat, open hat on the offbeat, plain snare, a second clap-like snare. Make a second group for odd and atmospheric percussion and leave it nearly empty.",
   "Give fills a sampler track of their own, with less low end and a little reverb, next to the printed kick. Do the same for the snare.",
-  "Load a few favourite synths in one lead group with two sends: reverb and a dotted eighth echo (three sixteenths long, 317 ms at 142). Keep more risers, basses and instruments switched off, tuned to one key.",
+  "Load a few favourite synths in one lead group, turned down so that later layers have room, with two sends: reverb and a dotted eighth echo (three sixteenths long, 317 ms at 142). Keep more risers, basses and instruments switched off, tuned to one key.",
   "Make an effects group in audio: crash, big drum hit with reverb, riser, white noise sweep, one voice. Add three empty audio tracks with echo and reverb connected.",
   "Put one sweep control on the kick and bass group (high-pass, some reverb, mix). At zero it must change nothing: compare with it bypassed.",
   "Write one plain 8 bar loop and put it at bar 97. Add a simple stand-in for each job: something runs, something sweeps, something speaks.",
@@ -190,6 +190,15 @@
    "above": "you polish what will be replaced",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Chosen samples at hand",
+   "sweet": "20 to 50 that suit the style",
+   "range": "10 to 150",
+   "below": "the same hits in every track",
+   "above": "searching breaks the flow, most are never touched",
+   "moves": "a large library belongs to another session, factory sounds seldom fit a style",
+   "basis": "once"
   }
  ],
  "right": [
@@ -254,7 +263,9 @@
   "Sort favourite effects, sounds and folders into groups before you write, for example favourites, mix, creative.",
   "A sound earns its place in the template if it fills the space alone, has a few useful controls, plays from one held note and needs no heavy processing.",
   "Freezing tracks is for the mix, switching off for composing.",
-  "Renew by adding what worked in the last track. A good template serves for years."
+  "Renew by adding what worked in the last track. A good template serves for years.",
+  "Keep a bank of sounds you made yourself. When you hear a gap and picture the sound for it, you place one at once.",
+  "A macro that spreads a loop to full length by your usual steps can belong to the template. The variations are still made by hand, see loop-to-track."
  ],
  "related": [
   "order-of-work",

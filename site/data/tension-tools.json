@@ -357,6 +357,22 @@
   {
    "name": "Rise under the untouched part",
    "change": "Blend a copy of the part that climbs or slows down at a low level under the original. The pattern goes on while something below pulls up or down. No separate riser is needed."
+  },
+  {
+   "name": "Last segment once more",
+   "change": "Play the last piece of a phrase again just before the change is due, for example the last bar of 4. The change is held back and energy grows without new material. Quick string runs over that repeat only make it stronger."
+  },
+  {
+   "name": "Octave jump before the bass moves",
+   "change": "Keep the harmony and put only the last part of the phrase an octave up, right before the next root. It announces the change without an effect. For chosen places, not each round."
+  },
+  {
+   "name": "Wrong turn where the return is due",
+   "change": "After many true rounds of a chord row, change the chords at the very place where the first root should come back. It pulls into another part. Only at the end of a section, and only if the row was heard often."
+  },
+  {
+   "name": "Small figure to a peak",
+   "change": "Carry a short rhythm upward in steps, play it at double density, loop that piece until it is expected, change it slightly, resolve on the last notes. See melody-development."
   }
  ],
  "notes": [
@@ -367,7 +383,8 @@
   "Bad takes, squeaks and flutters give small tension when they appear for a moment. Keep them in a folder.",
   "A change to another gate pattern marks a breakdown at once, more hits in the old one lead toward the end of a section.",
   "If a tense pad and a calm pad differ too little, add a second means: opening filter, slide or silence.",
-  "Do the job in notes first. Noise and risers only support it."
+  "Do the job in notes first. Noise and risers only support it.",
+  "How high a rise may go is a choice: stopped at about 90 percent of the pitch range it stays musical, with more it vanishes off the top. The last tenth often sounds odd."
  ],
  "related": [
   "tension-notes",

@@ -312,12 +312,17 @@
   {
    "name": "One glitch clip, shifted each time",
    "change": "Pack the chosen cuts into one clip, copy it, open the copy and move a few pieces. Every return differs a little and stays in the family."
+  },
+  {
+   "name": "Glue, then copy",
+   "change": "When a cut-up loop works, join its slices to one block and copy the block over the passage. You hear whether it holds up, and stops can be cut into single copies without touching the rhythm."
   }
  ],
  "notes": [
   "Linking keeps a fix from being forgotten. It is no reason to repeat: the variation still has to be written, see variation-over-bars.",
   "Sounds that are already in the track, set differently, can mark a section start. No new crash is needed.",
-  "Holding back the lively version is easier when its colour shows on the timeline that it has not been used yet."
+  "Holding back the lively version is easier when its colour shows on the timeline that it has not been used yet.",
+  "Links serve best while the theme is still being written: one correction reaches all repeats. Free the fourth copy before you write a fill or an ending into it."
  ],
  "related": [
   "two-versions-of-a-part",

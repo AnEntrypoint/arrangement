@@ -243,9 +243,9 @@
   "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best.",
   "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips. Set audio samples by hand, since they don't follow.",
   "Tune the kick to the root, or try its fifth (7 semitones up). Then tune hits, impacts and resonating percussion to the root or fifth in different octaves.",
-  "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers.",
+  "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers. Pads and other held parts may go up or down by whole octaves without any harm to the harmony.",
   "Add one or two parts whose notes change. Keep them inside the scale; held notes need more care than passing ones.",
-  "Decide whether the root moves at all. If so, place the move in a break without bass, and bring the bass back on beat 1 after it.",
+  "Decide whether the root moves at all. If so, place the move in a break without bass, and bring the bass back on beat 1 after it. Decide it before you write chords: a bass that moves with them feels uplifting, one that stays is steadier and more psychedelic. If chords change root while the bass plays, the bass must follow.",
   "At the end mute part by part and listen for one that is off against bass and kick alone. Print to audio only when the key is final."
  ],
  "settings": [
@@ -390,7 +390,7 @@
  "variants": [
   {
    "name": "Four roots all the way",
-   "change": "The bass repeats four roots through the whole track and every sequence moves along. An arpeggio left on one chord above is correct, but weaker. Wins for uplifting and melodic tracks."
+   "change": "The bass repeats four roots through the whole track and every sequence moves along. An arpeggio left on one chord above is correct, but weaker. Wins for uplifting and melodic tracks. Choose these roots first: they show the scale, and all else may vary freely above them."
   },
   {
    "name": "Held root with microtones",
@@ -434,8 +434,10 @@
   "Sending sequence, pad and random notes through one shared scale makes them sound composed together. Instruments tuned to one scale, such as hand pan or tongue drum, do the same by themselves.",
   "Noise or drums through narrow filters tuned to root or chord make intros and transitions in key.",
   "Sample all shots so that one key plays the root. Then they can swap places in the arrangement.",
-  "A scale lock that counts from the held key only fits while you hold the root. For playing over a track use fixed notes, and change the list at every key change.",
-  "Colour notes by name: a glance then shows how often root and third return."
+  "A scale lock that counts from the held key only fits while you hold the root. For playing over a track use fixed notes, and change the list at every key change. Without one lay the scale notes in the clip before its start, seen but not heard, as a guide.",
+  "Colour notes by name: a glance then shows how often root and third return.",
+  "Random or keyless passages are allowed in parts of the track as long as there is a root to return to.",
+  "When speed and pitch are tied, as on a record player, a new tempo also moves the key. With live melodic parts play each track at the tempo it was written in."
  ],
  "related": [
   "mode-changes",

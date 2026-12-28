@@ -248,7 +248,7 @@
   "Have ready: a kick and bass loop, the key, a rough drum loop. Work on the hook before the long timeline. Without a chosen theme there is nothing to hint at early, vary in the middle or combine at the end.",
   "Choose the theme. Pick the one or two strongest sounds you have, or an idea one can name in two words, and sounds everybody connects with it. Say in one sentence how a listener would describe the track. If you can't, choose something more obvious.",
   "Hum the tune several times or record it with a phone before you open the program. New sounds quickly overwrite the one in your head.",
-  "Write the hook: 1 or 2 bars of rhythm on one pitch, then move a few notes by one or two scale steps. Three equal passes and a fourth with one change make a full lead.",
+  "Write the hook: 1 or 2 bars of rhythm on one pitch, then move a few notes by one or two scale steps. Three equal passes and a fourth with one change make a full lead. About five notes of the scale are plenty: take range from octaves, not from more notes. A small set is easy to remember and later versions stay related.",
   "Check it for distinct tune, distinct rhythm and distinct sound. If fewer than two of them are there, keep the notes and change the sound, for example to a more cutting one an octave lower.",
   "Give one feature a fixed place, for example a slide on the first note of every second beat. The ear learns where it comes.",
   "Make four roles from the sound: chords or pulse for the intro, tails and reversals for sweeps, the plain phrase for the break, cut pieces for the final part. Print it to audio first, so the cuts fall exactly where you want them.",
@@ -259,10 +259,10 @@
   {
    "name": "Main themes in one track",
    "sweet": "1",
-   "range": "1 to 2",
+   "range": "1 to 3",
    "below": "a well-made track that could be anybody's",
-   "above": "listeners can't say what it was about",
-   "moves": "older trance often had two or more written tunes",
+   "above": "listeners can't say what it was about, unless each hook is written well",
+   "moves": "older trance and melodic full-on often had two or more written tunes. Minimal tracks live by one sound",
    "basis": "several"
   },
   {
@@ -440,6 +440,10 @@
   {
    "name": "Same riff, new players",
    "change": "Give the notes of the riff to three plucked sounds, left, centre and right, with small differences in level and timing. The theme returns in a new colour."
+  },
+  {
+   "name": "Hook over drums alone",
+   "change": "Mute bass and synths, keep drums and a few effects and loop 8 bars, the repeats as linked copies. Lay the notes of the scale (minor: 0, 2, 3, 5, 7, 8, 10, 12) over a few octaves before the clip, seen but not heard, and place notes only from them. Move the line to the key, then bring bass and the rest back one by one and check at each step. That way back is already a first order for the arrangement."
   }
  ],
  "notes": [
@@ -449,7 +453,8 @@
   "When you take a pattern of your own into a new track, vary it and keep the versions to compare.",
   "Writing one piece with bare waves is good practice, because tune, harmony and form have to do the work.",
   "A theme can also be a gate or filter gesture: a gated (chopped) sound that grows into held notes by raising sustain, or a filter that is always in motion.",
-  "When to write it: after the one-note sequences and the bed stand, before the layout. Play several free passes over the running loop and keep one."
+  "When to write it: after the one-note sequences and the bed stand, before the layout. Play several free passes over the running loop and keep one.",
+  "Two ways to hold a track: writing (several hooks, moving roots) or sound (few notes, much detail). Know which one yours lives by. Writing notes first gives a hook to hum, rhythm first gives one that drives, see melody-development."
  ],
  "related": [
   "hinting-at-the-hook",

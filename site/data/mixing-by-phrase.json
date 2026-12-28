@@ -3,7 +3,7 @@
  "title": "Mixing two tracks by phrase",
  "section": "live",
  "summary": "How to change from one finished track to another, or lay a part of one over the other, so that their sections line up and only one low end sounds at a time.",
- "choose": "For DJ sets, for live sets with two players, and inside an arrangement when two sections with different kick and bass must meet. When two tracks clash in key or differ by more than about 6% in tempo, don't blend them: cut on a phrase end, or use the echo bridge on energy-of-a-set.",
+ "choose": "For DJ sets, for live sets with two players, and inside an arrangement when two sections with different kick and bass must meet. When two tracks clash in key or differ by more than about 6% in tempo, don't blend them: cut on a phrase end, or use the echo bridge on energy-of-a-set: track into a synced echo with very high feedback, track out, tempo ramp, new track in on the beat.",
  "why": "Dance music is built in phrases (groups of 8 or 16 bars), so listeners expect changes at their borders. If both tracks turn a phrase on the same beat, the change sounds composed. Two kicks and basses at once cancel and boost each other in the lows, which the body feels first.",
  "layouts": [
   {
@@ -391,6 +391,15 @@
    "above": "plain beat goes on too long",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Depth of the cut on the lows",
+   "sweet": "about 32 dB, two equal cuts of 16 dB in a row",
+   "range": "24 to 48 dB",
+   "below": "the other bass is still felt, one cut of 16 dB is not enough",
+   "above": "three or more in a row begin to smear",
+   "moves": "lows and volume do most of the work, top of the volume control at 0 dB",
+   "basis": "once"
   }
  ],
  "right": [
@@ -462,10 +471,12 @@
   "Volume and lows do most of the work. Touch the mids when two tunes meet, the rest seldom.",
   "Automatic beat sync is no shame in psytrance: it frees both hands for loops, layers and effects.",
   "Key lock (pitch stays while tempo changes) can dull the kick. Listen before you use it.",
-  "For small tempo changes such as 140 to 142 prepare one ramp up and one back down, each started with one press and named after what it does.",
+  "For small tempo changes such as 140 to 142 prepare one ramp up and one back down, each started with one press, running once, and named after what it does.",
   "Entry marks for each track: a loop over the opening that waits, first kick and bass, halfway, near the end.",
   "Prepare routines: the drop of one track with a part of another, a filter move for certain changes. Improvised blends of unknown tracks sound rough.",
-  "Look for what a section lacks and pick from your own tracks one that has just that. You need to know them well."
+  "Look for what a section lacks and pick from your own tracks one that has just that. You need to know them well.",
+  "Write tempo and scale beside every track and set. Automatic detection can be far off, for example 89 for a track at 142.",
+  "A line of your own over other records: render it in the keys and tempos you play most, such as 140, 141 and 142, and check its rhythm against each groove."
  ],
  "related": [
   "dj-friendly-tracks",

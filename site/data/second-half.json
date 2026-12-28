@@ -375,6 +375,14 @@
   {
    "name": "Theme in bits",
    "change": "Print the returning voice, cut it, choose which bits go where, and fill between with delayed and reversed copies."
+  },
+  {
+   "name": "Written in an empty project",
+   "change": "Judge the first part and keep its strongest things, usually the groove. Open a new project with only kick, bass and percussion, write new themes over them, then copy the new tracks back behind the old section as part B. The groove links the halves, and since the old part was not heard while writing, the contrast is large. If the new part turns out better than the old, let it become its own track."
+  },
+  {
+   "name": "Other bass, same drums",
+   "change": "Leave the drums and write a second bass with nearly the same rhythm and as different a line as you can, with more movement. It feels like another groove for little work."
   }
  ],
  "notes": [

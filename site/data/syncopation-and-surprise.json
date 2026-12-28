@@ -350,6 +350,14 @@
   {
    "name": "One ping in the hole",
    "change": "Music stops, silence, a single hit off the expected place, then the beat."
+  },
+  {
+   "name": "First six steps, again and again",
+   "change": "For a fill paste the first six sixteenths of the pattern over and over to the end of the bar. The known loop rolls over the grid and drops back at the next bar. Then take some hits out, so that it is a fill and not a dense copy."
+  },
+  {
+   "name": "Back on the grid just before the drop",
+   "change": "After a free glitch set its last group to a true note value, 1/64 for example. The ear gets the time back an instant before the kick, so the drop lands in time. Not every time. See gap-before-the-drop."
   }
  ],
  "notes": [
@@ -360,7 +368,8 @@
   "Prepare blank blocks of several lengths and build the arrangement from them. Intro in eights, breakdown and lead-in in twos. See blank-blocks-and-markers.",
   "You can also choose the order of gaps first. Gaps of 1, 2, 1, 2 steps give 11 hits in 16. Think in gaps, not in hits.",
   "A held lead that swells in slowly can carry a two against four figure, its last two sixteenths pulled slightly early.",
-  "The number of new layers is not what counts, the broken guess is."
+  "The number of new layers is not what counts, the broken guess is.",
+  "Double the loop first, so that the shifted bars and the return both have a place. If strings and drums sit too squarely together, shift a few notes only and let the others land straight."
  ],
  "related": [
   "odd-lengths",

@@ -535,6 +535,14 @@
   {
    "name": "Same effect twice",
    "change": "If a striking effect is used in the small break, use much less of it at the drop, or the other way round."
+  },
+  {
+   "name": "Dreamy lead in four passes",
+   "change": "One pattern of 4 bars, played four times over 16: first only its first 3 notes, then 4, then 3 again, then all. Long quarter echoes fill the rest, sound and echo stay the same. In front of it a swell made of its own first note. The number of notes is taught, the 4 bars are worked out."
+  },
+  {
+   "name": "Triplet drop with a chant",
+   "change": "Before: straight four, single vowels of the chant as hints, a normal build. Then silence, in which the natural phrase speaks. Hold its last note and fade a gate in triplet steps over it. Drop: four kicks as before, but two bass notes between them in place of three, under the gated chant. Set the grid to eighth triplets, not the metre to 3/4. Some listeners find it worn, so once per track. See triplets-and-other-metres."
   }
  ],
  "notes": [

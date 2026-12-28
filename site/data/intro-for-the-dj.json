@@ -394,6 +394,10 @@
   {
    "name": "For your own set only",
    "change": "Keep the beat stretch even then. In your own set you also need something to match to before the best drop."
+  },
+  {
+   "name": "Intro that plays once, main part that loops",
+   "change": "In a set of clips give the intro its own group, which passes on to the main group once. The last block of the main group jumps back to its own first block. The track can then run until the next one is ready and nobody hears the intro twice. See live-set-from-loops."
   }
  ],
  "notes": [

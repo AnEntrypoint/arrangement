@@ -404,6 +404,10 @@
   {
    "name": "Sinking copy under the original",
    "change": "Blend a falling or rising copy of the running part in at low level while the original plays on. The pattern stays and the floor under it moves."
+  },
+  {
+   "name": "Up, then down again",
+   "change": "Let the riser itself peak about a bar early and slide back in the last bar, for example with a frequency shifter in its chain. One gesture closes the climb and leads into silence, softer than a sudden stop."
   }
  ],
  "notes": [

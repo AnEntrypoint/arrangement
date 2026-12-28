@@ -10,7 +10,7 @@
    "name": "Full track with one great breakdown",
    "tempo": 138,
    "basis": "estimate",
-   "text": "Little of this style is taught: a lead pattern played four times with a run at its end, a lead that comes in dark through a filter, and that moving chords are what separates this style from psytrance. Order, bars and tempo come from general knowledge of the style and are our estimate.",
+   "text": "Only pieces of this style are taught: a lead pattern played four times with a run at its end, a lead that comes in dark through a filter, and that moving chords are what separates this style from psytrance. Order, bars and tempo come from general knowledge of the style and are our estimate.",
    "sections": [
     {
      "name": "Beat for mixing",
@@ -595,11 +595,19 @@
   {
    "name": "Key lift",
    "change": "Last pass of the anthem 1 or 2 semitones higher after the breath. Effective once, cheap when expected, see key-and-root-over-a-track."
+  },
+  {
+   "name": "Chords only in the break",
+   "change": "Groove on one root. In the break gated chords play the whole progression with its change of key, then only its first bit once more, which rings out while filter and feedback rise together. Kick and bass return on the one root. Halfway to psytrance, see breakdowns."
+  },
+  {
+   "name": "Gate as pulse",
+   "change": "Long wide chords with a soft start and end, chopped by a pattern of 32 steps, echo and reverb in the holes. The chords change slowly, the gate keeps the drive, also where no kick plays."
   }
  ],
  "notes": [
-  "The more the bass follows the chords, the nearer to this style. A bass held on one root pulls towards psytrance. That one choice is the border.",
-  "Most values here are ours, since the style is hardly touched in what is taught."
+  "The more the bass follows the chords, the nearer to this style. A bass held on one root pulls towards psytrance. That one choice is the border, so make it for each section before you write chords. If the chords move to another root while the bass plays, the bass has to go along, or they clash.",
+  "Most values here are ours. Taught are the bass that goes up where the chords change, the gated chords, and the way out of the break."
  ],
  "related": [
   "breakdowns",

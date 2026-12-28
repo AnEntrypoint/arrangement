@@ -505,6 +505,14 @@
   {
    "name": "Break tune at the front",
    "change": "If the track has no intro, copy the melodic material of the break to its start. The tune is heard twice with the rhythm parts between. This shows the phrase early, so use it for a break tune and keep the lead of the drop back."
+  },
+  {
+   "name": "One huge pluck",
+   "change": "Print the first hit of the lead, or another on the root, with a big echo and reverb and put it on the first beat of a bar in the intro, later behind a groove. It has the colour of the lead without its rhythm or tune, so nothing is spent."
+  },
+  {
+   "name": "Echo that teaches the harmony",
+   "change": "Play only the first few notes of the tune into a long echo. They ring into something like a chord, so the last notes feel expected when they come. All notes must belong to the scale or the tail turns muddy."
   }
  ],
  "notes": [
@@ -512,7 +520,8 @@
   "Hints can also be notes: small fills that use the motifs of the main part prepare it without its sound. Decide which feature is the surprise, such as an arpeggio at the end of the lead, and leave exactly that out of every hint. Its rhythm or its tone may be shown.",
   "For the most energy play percussion and lead in the same rhythm together just before the drop.",
   "A deep hit is a good first sound; the traces come after it.",
-  "The way a hint is thinned matters: reverb with little direct sound puts it far away, a low-pass puts it behind a wall."
+  "The way a hint is thinned matters: reverb with little direct sound puts it far away, a low-pass puts it behind a wall.",
+  "Cut vowel hints from the finished chant, after the drop is done, and keep them single and sparse."
  ],
  "related": [
   "hooks-and-themes",

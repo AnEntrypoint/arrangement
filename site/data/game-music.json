@@ -511,6 +511,10 @@
   {
    "name": "Simple 8-bit style",
    "change": "Three or four plain voices without effects. Nothing hides weak writing, so melody, chords and form must carry it. Good practice for any style."
+  },
+  {
+   "name": "Two parts of one cue",
+   "change": "For a scene that comes back often: a main part with choir chords, a second part of about 4 bars with other chords of the same key and another rhythm, then the main part with the choir singing a tune in place of its chords. No new instrument, no exact repeat. Bars and plan on orchestral-writing."
   }
  ],
  "notes": [

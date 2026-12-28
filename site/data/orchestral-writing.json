@@ -255,6 +255,96 @@
    ]
   },
   {
+   "name": "Main part, other part, main part changed",
+   "tempo": 90,
+   "basis": "estimate",
+   "text": "Taught: choir voice by voice over an unchanged chord row, a string run into a second part of 4 bars with other chords of the same key and another rhythm, its last piece played twice, then the main part with the choir on a new tune. Tempo and the other bar counts are ours. A bar lasts 2.7 seconds.",
+   "sections": [
+    {
+     "name": "Main part, choir grows",
+     "bars": 7,
+     "energy": 6,
+     "does": "Low instruments and big drums share the accents. Choir on one line in bar 1, with the third in bar 2, then the fifth."
+    },
+    {
+     "name": "Run",
+     "bars": 1,
+     "energy": 7,
+     "does": "The same, plus a string run up the scale."
+    },
+    {
+     "name": "Other part",
+     "bars": 4,
+     "energy": 5,
+     "does": "Other chords, same key, another rhythm. Strings may change from short to plucked."
+    },
+    {
+     "name": "Last piece again",
+     "bars": 1,
+     "energy": 7,
+     "does": "The closing bar of the other part once more, violin runs over it. The return is held back."
+    },
+    {
+     "name": "Main part, new tune",
+     "bars": 8,
+     "energy": 9,
+     "does": "As the first, but the choir leaves the chords and sings two lines: low voices below, high voices above. Small quick drums in the gaps."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Low strings and big drums",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Quick drums",
+     "on": [
+      1,
+      1,
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Choir chords",
+     "on": [
+      2,
+      2,
+      2,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Choir tune",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "String run",
+     "on": [
+      0,
+      3,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
    "name": "Small form with a contrasting middle",
    "tempo": 100,
    "basis": "estimate",
@@ -368,14 +458,14 @@
   }
  ],
  "steps": [
-  "Have ready: a scale, 4 chords, a theme of 2 or 4 bars, and a list of the groups you may use: high strings, low strings, one brass group, choir, drums. Write on a plain piano sound first.",
+  "Have ready: a scale, 4 chords, a theme of 2 or 4 bars, and a list of the groups you may use: high strings, low strings, one brass group, choir, drums. Write on a plain piano sound first, or on one patch with basses in the low keys, cellos in the middle and violins on top. Order: bass tune, accents, chords voice by voice, then split to instruments, playing styles, swells, big drums, small rhythms, second part, joins, lead tune last.",
   "Fix the chord pace: every half bar, every bar or every two bars, and keep it for the whole section. Lead from chord to chord with short passing notes.",
   "Open the chords. Instead of three notes within one hand, spread them over 3 or 4 octaves, one note each, wide at the bottom and closer on top. Each voice becomes its own line that moves by small steps.",
   "Write upper and lower melody together: when one moves the other holds. Play each one alone. Both must make sense, and better together.",
   "Give lines to instruments. Ask who could play this: most play one note at a time, some two. If the bass line goes below the good notes of the instrument, transpose the whole piece or let the bass play only the accents.",
   "Share a pattern out by register: lowest notes to cello and bass, middle to viola, top to violin. Copy it and delete the other notes in each copy. Put one long note at the start of each group.",
   "Draw the loudness of every note. Louder where you imagine a large drum, and let bass, low drums and short strings meet there. Softer and shorter between.",
-  "Shape long notes: choose the most important moment of each bar and let level and brightness swell to it and fall after it.",
+  "Shape long notes: choose the most important moment of each bar, like the stressed word in a sentence, and let level and brightness swell to it and fall after it. If it feels off, move the swell onto the accent. Brass needs it as much as strings.",
   "Grow by notes: 1 voice, then the third, then the fifth, then the climbing top. Lead into the new part with a one bar run (1-2-3-2, 3-4-5-4 and so on up the scale) or with a phrase that takes up the rhythm already going."
  ],
  "settings": [
@@ -510,6 +600,11 @@
    "hear": "A sampled instrument sounds false although the sample is good",
    "cause": "the notes are not its notes",
    "fix": "copy its range, typical riffs and odd notes, for example about one octave for a kalimba"
+  },
+  {
+   "hear": "The piece marches in place",
+   "cause": "one accent rhythm from start to end",
+   "fix": "a quicker small rhythm between the accents, and a second part with other chords and another rhythm. The key may stay"
   }
  ],
  "variants": [
@@ -528,6 +623,10 @@
   {
    "name": "Synth orchestra",
    "change": "The same rules on synth pads and leads: one line per sound, drawn swells, wide chords. Wins in a trance break."
+  },
+  {
+   "name": "Other way of playing, same notes",
+   "change": "Short and hard on the accents, plucked in between, long and smooth for beds, trembling bows for the way from one part to the next. Contrast without a new instrument. If a passage lacks bite, shorten the strings before you add drums."
   }
  ],
  "notes": [

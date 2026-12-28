@@ -257,9 +257,9 @@
   "Have ready: a kick, one bass sound, the key, and a drum loop to judge against.",
   "Write the richest line first. Take 2 bars with three sixteenths after each kick, all on the root, and cut them into 8 clips of one beat.",
   "Keep one clip flat. In each of the others move one note, at most two: by +1, -2, +2, +3 or +7 semitones or an octave, inside the scale. +1 and -2 are the safest. Leave the first note after the kick on the root.",
-  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority.",
+  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority. Keep the flat clip as home: return to it again and again and vary what stands between.",
   "Make a true separate copy of the winner, not a linked one, and give it its own colour. Flat and moving stretches can then be seen at a glance.",
-  "Work backwards. In the main part replace most changed beats by flat ones. For the second groove keep only the last two sixteenths of each beat, for the first groove one long note between the kicks.",
+  "Work backwards. In the main part replace most changed beats by flat ones. For the second groove keep only the last two sixteenths of each beat, for the first groove one long note between the kicks. Taking away keeps every early change a piece of the later line. Writing forwards you would have to invent more and more.",
   "Lay the ladder: offbeat from bar 33, gallop from bar 65, flat roll on the first drop at bar 121, the moving line in full only from bar 217.",
   "Hint at the moving line in the break, and run it through a sinking high-pass in the build. Then drop into the flat roll.",
   "Change patterns across a break, or fade the added notes in by velocity over about 8 bars. Do not switch in the middle of a running groove: the ear has not been reset and hears a jolt. There use only a small variant.",
@@ -308,7 +308,7 @@
    "range": "half to all",
    "below": "restless, changes stop counting",
    "above": "static, fine under busy leads",
-   "moves": "lower in the final part",
+   "moves": "lower in the final part. Use it as a dial: more flat beats calm the line, fewer lift it",
    "basis": "estimate"
   },
   {
@@ -377,6 +377,11 @@
    "hear": "Momentum breaks near the end",
    "cause": "a gliding bass section with no way back",
    "fix": "put a new bass groove in the middle of the track, where there is room to return, with a second transition back. The last part keeps the plain groove"
+  },
+  {
+   "hear": "The bass sounds like a tune and the lead gets lost",
+   "cause": "all three notes of a beat move, or no beat stays flat",
+   "fix": "move one or two notes per beat and put whole flat beats between the changed ones"
   }
  ],
  "variants": [
@@ -394,11 +399,11 @@
   },
   {
    "name": "Bass that carries the harmony",
-   "change": "Four roots, for example F sharp, A, B, D, stay through the track and all sequences move with them. A low, low, high octave pattern keeps the pitch audible. See key-and-root-over-a-track."
+   "change": "Four roots, for example F sharp, A, B, D, stay through the track and all sequences move with them. A low, low, high octave pattern keeps the pitch audible, with another turn about every sixth kick. See key-and-root-over-a-track."
   },
   {
    "name": "Bass follows the lead",
-   "change": "Find the lead's moving line first and let the bass take the same steps. One section on a static note, the next on the progression."
+   "change": "Find the lead's moving line first and let the bass take the same steps. One section on a static note, the next on the progression. In a melodic track the four roots can be the one thing that never changes from first bar to last. Choose them first: they show the scale, and leads, pads and effects may vary freely above them."
   },
   {
    "name": "Two basses taking turns",
@@ -431,6 +436,18 @@
   {
    "name": "Two hits and a lick",
    "change": "From a busy phrase keep the two strongest hits and one small answer, mute the rest and repeat. Enough for a hip hop loop, with air for drums and a voice. Two notes a semitone apart can carry a riff too, if rhythm and sound do the telling."
+  },
+  {
+   "name": "One note all the way",
+   "change": "Keep the bass on one note and rhythmic, with a flourish now and then as a fill, and do all experiments above it. The low note grounds the ear, so odd notes on top are accepted. Wins under strange or very free leads."
+  },
+  {
+   "name": "Second bass, same drums",
+   "change": "For each key make two grooves with nearly the same rhythm and bass notes as different as possible, one still, one moving. Swapping them gives a new section while the drums go on. The least work for a second half, see second-half."
+  },
+  {
+   "name": "Shift the blocks",
+   "change": "For a small change along the track move the place of one or two changed beats and keep the rest. It is plainly the same line, only the groove turns a little."
   }
  ],
  "notes": [

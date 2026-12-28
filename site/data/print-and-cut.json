@@ -186,8 +186,8 @@
   "Listen through once. The best part often comes late, so expect to drop the first minutes. Mark 5 to 10 moments.",
   "Cut at the start of a hit. Mute weak slices while it plays, then delete. Fade every slice end. Make lengths unequal.",
   "Order by what a slice does: one that rises goes to the end of a bar, a small motif may repeat, gaps make the rhythm. Build one calm and one busy phrase, each with its own colour and name. From then on arrange phrases.",
-  "Put echo back on the audio track, so that tails run over the cuts and fill the gaps.",
-  "Save the preset or the whole channel, mute and hide the source, keep the uncut take off to the side.",
+  "Put the same echo and reverb back on the audio track (easily forgotten), so that tails run over the cuts and fill the gaps.",
+  "Save the preset or the whole channel, mute and hide the source, keep the uncut take off to the side. Do the same with the setup of a riser: with another kick loop it serves the next track.",
   "Place: single hits first, calm phrase in the groove, busy phrase in the main part, raw long pieces in the break."
  ],
  "settings": [
@@ -337,7 +337,7 @@
   },
   {
    "name": "Speeding slices",
-   "change": "Repeat one slice with gaps that shrink or grow smoothly in place of the grid, and land on the beat. Copy and mirror it to slow down, then speed up."
+   "change": "Repeat one slice with gaps that shrink or grow smoothly in place of the grid, and land on the beat. Copy and mirror it to slow down, then speed up. Slowing first and then running straight on the grid comes home best. Move the start point to find the piece worth repeating. Halving a slice again and again gives a quick rush."
   },
   {
    "name": "Reversed second version",
@@ -390,6 +390,18 @@
   {
    "name": "Many passes of one random hit",
    "change": "A single hit with chance in it differs at each play. Print several, keep the one that fits this place, use a reversed one as a small riser elsewhere."
+  },
+  {
+   "name": "Second lead from the first",
+   "change": "Print the lead loop, mute the original, and make new lines only by cutting: slice at every kick and move pieces one grid step to either side until a new rhythm stands. Then slice every 3 or 6 steps in place of 4 for an accent against the kick. The lines stay related, so one can lead into the other under a filter."
+  },
+  {
+   "name": "Three energies from one loop",
+   "change": "A loop with long and short hits: slice at each hit. Mostly short ones at random places seem faster, only long ones calm, the original stands between. A tiny fade at each slice end."
+  },
+  {
+   "name": "Treated twin",
+   "change": "Copy a loop, cut one copy into hits with an effect on each, leave the other as it was, and choose per section which one plays."
   }
  ],
  "notes": [

@@ -347,12 +347,17 @@
    "hear": "Phrase sounds chaotic even at length",
    "cause": "two things are random at once",
    "fix": "fix one of them to the bar, for example the decay pattern, and do not let it restart with each note"
+  },
+  {
+   "hear": "The drive dies each time a block repeats",
+   "cause": "something enters in the middle of the block, and the repeat takes it away again",
+   "fix": "play every block twice before you loop it. Let it run its exact length and move on, or start the loop after the entry"
   }
  ],
  "variants": [
   {
    "name": "Late change of the chords",
-   "change": "After three rounds of a progression the ear waits for the return to the root chord. Change the last chords of the fourth round there. Pushes into the next part without any effect sound."
+   "change": "After three rounds of a progression the ear waits for the return to the root chord. Change the last chords of the fourth round there. Pushes into the next part without any effect sound. It works because the row was heard so often, so keep it for section ends, best in a part already taken down from the main energy."
   },
   {
    "name": "Tension by a single note",
@@ -381,6 +386,14 @@
   {
    "name": "Off and back",
    "change": "Double the loop, move the snare off its place for part of it and let it snap back into the straight beat. The pair is what works: always off, and the reference is lost. Good for snares and other sounds, seldom for the kick in dance music."
+  },
+  {
+   "name": "Three alike, then an answer",
+   "change": "A small figure three times, then a different run as the fourth. Grouped unevenly inside (2, 2, 1), the three equal ones already groove. The cheapest way to a full phrase, and it reads as a main lead."
+  },
+  {
+   "name": "One step back before the full form",
+   "change": "Reveal in four passes: a hint (3 notes), one more (4), back to 3, then everything. The step back makes the last jump larger than a straight climb would."
   }
  ],
  "notes": [

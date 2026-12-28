@@ -324,6 +324,11 @@
    "hear": "The new lead enters and nobody looks up",
    "cause": "its sound was already used as a fill at the end of the old phrase",
    "fix": "give the last slot of the old phrase to one short effect, such as a zap, and keep the new melodic sound back until beat 1"
+  },
+  {
+   "hear": "The crash no longer tells anything",
+   "cause": "it falls every bar or every phrase, as a drummer would play it",
+   "fix": "one on the first beat of a new part, straight after the small break or filter climb, then none until the next change"
   }
  ],
  "variants": [

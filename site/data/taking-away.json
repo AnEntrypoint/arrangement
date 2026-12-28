@@ -311,7 +311,7 @@
   }
  ],
  "steps": [
-  "Have ready: a full section of 16 or 32 bars, each part on its own channel with its own mute. Keep kick and snare in one pattern and the small percussion in another, so that either can go alone. Save a version, and make a folder for removed parts.",
+  "Have ready: a full section of 16 or 32 bars, each part on its own channel with its own mute. Keep kick and snare in one pattern and the small percussion in another, so that either can go alone. Save a version, and make a folder for removed parts: switched off and hidden, not erased. Knowing that nothing is lost makes bold cuts easier.",
   "Mute one part at a time for 4 bars. If you miss nothing, it goes to the folder, however long you worked on it.",
   "Write down what each remaining group could be used for: drums plus pad as a break, bass plus one hat as the bare groove, melody plus echo as an ending.",
   "Leads: from 32 bars delete the last 16. Cut the rest at the grid, leave gaps of 3 or 4 steps, and shift the pieces until two leads never speak at once.",
@@ -495,13 +495,21 @@
   {
    "name": "Down to three inside the track",
    "change": "Bass, percussion and one soft synth stay, all else leaves for 8 to 16 bars. Groove and harmony go on, density falls. It is also the place to judge the bass."
+  },
+  {
+   "name": "Muted extras kept ready",
+   "change": "Leave one to three extra tracks in the groove that are muted from the start. Later sections grow by opening one, with no search for new sounds."
+  },
+  {
+   "name": "Lower the rest",
+   "change": "For more energy in the bass turn the other parts down in place of the bass up. Small raises creep up until no room is left. Give each group a ceiling and stay under it."
   }
  ],
  "notes": [
   "The open hat is the first to go in percussion. The snare decides the felt pace, so try both ways.",
   "Stay with notes while you cut, since they are easy to change. Print to audio when you want to reverse or stretch a single piece.",
   "Muting at random is a quick way to find the break, the outro and the DJ intro in what you already have.",
-  "Any gap can take one effect, also in small breaks and not only before the main drop. A gap with nothing in it is allowed too."
+  "Any gap can take one effect, also in small breaks and not only before the main drop. A gap with nothing in it is allowed too. A gap exists only if every part that crosses it is cut, not just the riser: go through all tracks at that bar."
  ],
  "related": [
   "build-from-the-peak",

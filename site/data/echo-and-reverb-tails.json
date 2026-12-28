@@ -174,7 +174,7 @@
    "range": "a sixteenth to half a bar",
    "below": "a rattle",
    "above": "single far calls",
-   "moves": "quarter for a straight exit, dotted eighth for busy lines",
+   "moves": "quarter for a straight exit and for slow styles with an offbeat bass, dotted eighth for busy lines, eighth or eighth triplet on a voice, so that it stays clear of the next phrase",
    "basis": "several"
   },
   {
@@ -311,7 +311,7 @@
   },
   {
    "name": "Echo by cutting",
-   "change": "Copy a piece of audio every dotted eighth or dotted quarter, each copy darker and further left or right. No mush, every repeat is yours. For the last bars before a drop. Open the filter again next time and add hits, and the echo becomes a rhythm."
+   "change": "Copy a piece of audio every dotted eighth or dotted quarter, each copy darker and further left or right. No mush, every repeat is yours. For the last bars before a drop. With slices of 3 sixteenths take the next piece of the lead after every 3 kicks (4 slices): new notes, a pull against the four, and the change still falls on a beat. Keep the real echo on it so low that only width is heard, two echo rhythms blur. Open the filter again next time and add hits, and the echo becomes a rhythm."
   },
   {
    "name": "Fake echo by loop",
@@ -339,7 +339,7 @@
   },
   {
    "name": "Bridge between tempos",
-   "change": "From 140 to 85: running track into a synced echo with very high feedback, take the track out, let the tempo slide down, and start the new track on the slowed echoes."
+   "change": "From 140 to 85: running track into a synced echo with very high feedback, take the track out, let the tempo slide down, and start the new track on the slowed echoes. It works because nothing with its own beat sounds during the slide. An event, not a habit."
   },
   {
    "name": "Pluck to atmosphere",
@@ -365,11 +365,14 @@
   "Repeat the same throw at a later phrase end and it becomes a gesture of the track.",
   "One long echo channel for every synth that leaves gives a common way of changing scenes.",
   "Record the hand movement as a guide, redraw what does not fit, render. In the end return echo time to its synced value and feedback to zero.",
-  "Record lines dry, cut out the good phrases, then put the echo back. Cuts are clean and echoes run over the gaps.",
+  "Record lines dry, cut out the good phrases, then put the same echo back on the audio channel (easily forgotten). Cuts are clean and echoes run over the gaps.",
   "When you mute a synth stop its notes and not its output, so the tail survives and it returns in time.",
   "Reverb as a row of small, medium and large rooms with a gain in front of each acts like a send and is still part of a render.",
   "The hats can feed the same reverb now and then for a splash. A drum-only break gains a thread from a melody fragment that echoes across it. Put a few melody notes right before such a break. With a dotted quarter the repeats fall off the beat and make their own rhythm against the drums.",
-  "A long echo can hand over to a second synth that plays its pattern, see leads-over-a-track. A high-passed lead that echoes out is the cleanest exit of all."
+  "A long echo can hand over to a second synth that plays its pattern, see leads-over-a-track. A high-passed lead that echoes out is the cleanest exit of all.",
+  "Before you add an effect track, ask whether the part that ends can carry the join itself: one held note through an arpeggiator, broken up more and more, is enough.",
+  "A long echo on the few notes of an early, thin form of a tune lets them ring together almost as a chord. The later notes are then expected. All of them must lie in the scale.",
+  "The same throw can lead into a break and out of it again. Any curve on feedback or filter runs once and holds its last value, a repeating one snaps back over the edge."
  ],
  "related": [
   "space-and-tails",

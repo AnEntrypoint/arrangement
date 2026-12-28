@@ -451,7 +451,7 @@
   },
   {
    "name": "One family enters bit by bit",
-   "change": "Four string parts: mute three, bring in one more every 4 bars. Growth without a new sound."
+   "change": "Four string parts: mute three, bring in one more every 4 bars. Growth without a new sound. Or one choir over a repeating chord row: first bar one line, then with the third, then with the fifth."
   },
   {
    "name": "Tight then wide",
@@ -484,6 +484,10 @@
   {
    "name": "Row of small stops",
    "change": "Kick and bass out for one beat, later for two, each hole filled with a bass slide. Copy the pair along and set the stops closer as energy should climb. Wins inside a running groove. Layout on short-breaks."
+  },
+  {
+   "name": "Creep, then jump",
+   "change": "On a repeated slice or echo let the filter creep on from about 70% of its way, so that each repeat is a little thinner, and jump the rest at once on the drop. The slow part says that something ends, the jump gives the hard edge."
   }
  ],
  "notes": [
@@ -496,7 +500,7 @@
   "The rise may flatten in its last bar, followed by a gap with one small signature sound.",
   "Reversed hats add some sizzle to a sweep. Risers only support, the music has to say that this is the peak.",
   "Let a second movement grow with the rise, such as a phaser or flanger whose speed and feedback follow the same curve. Speeding up towards the landing works better than slowing down. Keep feedback below 100%, and do not use both at once.",
-  "A loop that speeds up into a tone breaks into digital dirt near the top. Over 8 bars its rise takes 12 to 14 s. Make the rise longer than the bars you have so that it never gets there, lower its range, or keep the dirt as the last moment of madness."
+  "The kick of the track, printed at double speed, cut exactly to tempo and held for 8 bars while its pitch only rises, starts as a beat and ends as a tone, so the riser begins with something known. Such a loop breaks into digital dirt near the top. Over 8 bars its rise takes 12 to 14 s. Make the rise longer than the bars you have so that it never gets there, lower its range, or keep the dirt as the last moment of madness."
  ],
  "related": [
   "risers",

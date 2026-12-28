@@ -192,7 +192,7 @@
   "Choose a source from the track: one beat of kick and bass, a steady slice of the lead, a percussion loop, a held note of the pad. Noise is neutral, it has no key.",
   "For a loop: cut it exactly to the tempo, one beat or one eighth long, and play it from one long held note in a sampler where pitch and speed move together. Start the sound without any fade in time, so the first hit is on the grid.",
   "Draw one curve over the whole length and send it to everything: pitch, high-pass, level, reverb share. For noise also to the speed and feedback of a flanger (a short moving delay that sounds metallic). Let it climb slowly and shoot up in the last beat.",
-  "Make the curve run once and hold its last value. If it repeats it falls back to zero at the end and cuts off the echo with a jump.",
+  "Make the curve run once and hold its last value, and listen past the last bar, not only up to it. If it repeats it falls back to zero at the end and cuts off the echo with a jump.",
   "Cut the lows below about 200 Hz as soon as kick and bass are still playing or about to return.",
   "Render it to audio. Move the clip until its end falls exactly on beat 1 of the new section. Leave the reverb or echo tail on, if it holds no lows.",
   "Let the rest follow it: a voice phrase that ends at the same moment, percussion that leaves, a last bar with less in it.",
@@ -398,7 +398,7 @@
   },
   {
    "name": "Climb out of hearing",
-   "change": "One ramp over 8 bars raises pitch and at the same time shifts all partials by a fixed number of Hz, with a high-pass behind. It climbs almost beyond hearing with a metallic colour."
+   "change": "One ramp over 8 bars raises pitch and at the same time shifts all partials by a fixed number of Hz, with a high-pass behind. It climbs almost beyond hearing with a metallic colour. If it should stay a tone instead, stop at about 90% of the instrument's pitch range, the top end sounds odd."
   },
   {
    "name": "Slow move of a part that plays",
@@ -407,6 +407,10 @@
   {
    "name": "Sweep in place of random notes",
    "change": "In a quiet or rising part jumping random notes are busy but point nowhere. One long upward sweep gives direction and can turn into a sequence at its end, see announcing-a-change."
+  },
+  {
+   "name": "Run of notes",
+   "change": "In place of noise a figure in the scale: three steps up, one down, start again one higher. Play it on strings or keys over what is there, only in the last bar or two before the new part. Or limit a whole draft to piano and drums, and solve each climb with a run up the keys or one reversed note."
   }
  ],
  "notes": [

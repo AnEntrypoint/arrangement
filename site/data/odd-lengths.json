@@ -321,7 +321,7 @@
   },
   {
    "name": "Shorten, slide, double",
-   "change": "Cut a loop to less than a bar so that it gallops against the kick, slide the window until the accents suit, then double the length and change the end of the second half. Wins when you want the gallop but a fixed bar."
+   "change": "Cut a loop to less than a bar so that it gallops against the kick, slide the window until the accents suit, then double the length and change the end of the second half. Wins when you want the gallop but a fixed bar. Long form early in the track, short one where it should run faster."
   },
   {
    "name": "Stutter at the end",
@@ -346,6 +346,18 @@
   {
    "name": "Selector over four patterns",
    "change": "Four related 16-step patterns, and one control or drawn curve that chooses which plays. A line four times as long that stays in the family. Drawing the choice by hand suits a dance track best."
+  },
+  {
+   "name": "Hats over three beats",
+   "change": "Write the sixteenth hats with their own pitches and accents over 3 beats and repeat that piece. The accents land elsewhere in every bar and come home after 3 bars. Written accents groove more than random ones. The quick way is random force with a downward range only."
+  },
+  {
+   "name": "Chosen echo",
+   "change": "Cut a printed lead to 3 sixteenths, repeat it, and after 3 beats (four slices) take the next piece. The change falls on a beat but not on the bar line. A real echo repeats what went in, here you choose. See echo-and-reverb-tails."
+  },
+  {
+   "name": "Short tune over a long row of chords",
+   "change": "Repeat one short melody of a length that does not divide the bar over the whole chord row. The chords change below it and it falls on other beats. It works as long as tune and chords stay in one scale."
   }
  ],
  "notes": [
@@ -362,7 +374,7 @@
   "Accents from two rhythms at once, the plain clock and an evenly spread pattern, shift slowly from bar to bar. This fits acid lines.",
   "A one-shot (a sound played once) looped in very short random lengths turns some hits into rolls. Let its decay follow a fixed one-bar pattern so that the chaos has a frame.",
   "No odd loop length in your sequencer? Write the figure out by hand over the next bars, each copy starting where the last one ended, and let the last notes run over into the next phrase.",
-  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths."
+  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths. A main break of 31 bars in place of 32 brings the drop before the listener has counted to the end. A DJ who loops it must cut at the real return."
  ],
  "related": [
   "triplets-and-other-metres",

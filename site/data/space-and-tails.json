@@ -327,12 +327,12 @@
   },
   {
    "name": "Wet share, front line",
-   "sweet": "15 to 30%",
+   "sweet": "20 to 25%, 15 to 30% also works",
    "range": "0 to 40%",
    "below": "pasted on",
    "above": "start of the notes smears",
-   "moves": "higher in the main break",
-   "basis": "estimate"
+   "moves": "much higher where the lead must not step forward, as in a breakdown, then slowly down as it takes over",
+   "basis": "once"
   },
   {
    "name": "Chance of the short notes",
@@ -417,6 +417,11 @@
    "hear": "An entry in a break is right but dull",
    "cause": "it comes on the expected bar line",
    "fix": "move it 1 or 2 beats later before you replace the sound"
+  },
+  {
+   "hear": "The space falls apart when the lead comes in",
+   "cause": "its attacks are far louder than the echo between them",
+   "fix": "level the peaks with a limiter so that the tail comes forward. Keep other parts out of those gaps, they carry the music here"
   }
  ],
  "variants": [
@@ -474,7 +479,8 @@
   "One reverb in three sizes, each with a level in front, serves near, middle and far. Hats into the long one for one splash now and then.",
   "The same long echo for each synth that leaves gives a track one way to change scenes and a bed nobody had to write.",
   "When a loop with echoes is already lovely, let it run for a minute or more and add nothing.",
-  "Notes with a softer start leave more room for the repeats. Few long squelches, each with slightly other speed, tone or octave, never sound copied."
+  "Notes with a softer start leave more room for the repeats. Few long squelches, each with slightly other speed, tone or octave, never sound copied.",
+  "If cut slices already play an echo rhythm, keep the real echo behind them almost unheard, only for width. Two audible echo rhythms blur each other."
  ],
  "related": [
   "echo-and-reverb-tails",

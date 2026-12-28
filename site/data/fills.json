@@ -232,7 +232,7 @@
   "Compare the parts before and after. Next one stronger: a fill that builds on, even and denser. Weaker: one that breaks off, uneven accents. Same: a small turn. If the hole asks only for a joint, take the simplest sound that fits and do not write a lead for it.",
   "Clear space first. Cut the bass from the first extra kick to the bar line, with a few milliseconds of fade at each cut. Never lay an extra kick over the running kick and bass.",
   "Write the usual kick fill: in the last 2 beats of the bar three hits in eighths, then two in sixteenths. Leave the first one whole, take the lows out of the others.",
-  "For a drum fill keep the rhythm that is there and change only which drum plays it: ghost snare (a very quiet one) to hat, then to a high and a middle tom. No more than two sounds at once beside the kick.",
+  "For a drum fill keep the rhythm that is there and change only which drum plays it: ghost snare (a very quiet one) to hat, then to a high and a middle tom. No more than two sounds at once beside the kick. Simple hits first, the fast group (thirty-seconds) at the end, so that it leads on.",
   "Set the end. The last hit falls on the beat, on the offbeat eighth, or on the groove's own accent. Move the whole fill until it does.",
   "Thin out the last eighth or quarter note before the bar line, so that the peak is the next beat 1.",
   "Print it, copy it to the other joins and change one thing each time: skip a note, end on double hits, let the level fall.",
@@ -397,7 +397,7 @@
   },
   {
    "name": "Glide instead of drums",
-   "change": "One held bass note sliding to the root, 1 to 2 beats long, a full bar drags. Use a copy of the running bass patch made plain: one steady wave, no filter pluck, no noise, no ducking. Let the first fill last 1 beat and the next one 2 beats with the kick out as well. Start each slide on another note (fifth, octave, another scale note), all land on the root. Glide about 175 ms, set it anew when the rhythm changes. Curve and rest on the target are on falling-effects."
+   "change": "Let the bass stay on one note and give it only such flourishes, the parts above need it as ground. One held bass note sliding to the root, 1 to 2 beats long, a full bar drags. Use a copy of the running bass patch made plain: one steady wave, no filter pluck, no noise, no ducking. Let the first fill last 1 beat and the next one 2 beats with the kick out as well. Start each slide on another note (fifth, octave, another scale note), all land on the root. Glide about 175 ms, set it anew when the rhythm changes. Curve and rest on the target are on falling-effects."
   },
   {
    "name": "Slice and reorder",

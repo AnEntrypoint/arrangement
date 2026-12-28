@@ -254,15 +254,15 @@
  ],
  "steps": [
   "Have ready: kick and bass that groove alone. Put kick and snare in one pattern, all small percussion in another, and the snare roll in a separate effects group.",
-  "Write the constant group for the main part: clap or snare on beats 2 and 4, open hat on every offbeat, closed hat on all sixteenths. Keep closed hats at mixed, lower velocities (how hard a note is played).",
-  "Add one moving layer: a loop, a random hat or hand drums. Play 8 to 16 bars, keep the best 2 to 4. Of one random bar loop only the half that grooves better. Lock kick, bass and clap before you let chance touch anything.",
+  "Write the constant group for the main part: clap or snare on beats 2 and 4, open hat on every offbeat, closed hat on all sixteenths. Keep closed hats at mixed, lower velocities (how hard a note is played). Give each sound a place in time of its own, so that each entry is heard. Count one-and-two-and: kick on the numbers, clap on two and four, open hat on every \"and\".",
+  "Add one moving layer: a loop, a random hat or hand drums. Play 8 to 16 bars, keep the best 2 to 4. Of one random bar loop only the half that grooves better. Lock kick, bass and clap before you let chance touch anything. Draw it against the running track, not alone: alone it gets too many hits. Keep a copy in another colour before you change it.",
   "Fill the holes last. Find steps where neither kick, hat, snare nor loop plays and put one quiet, soft hit there.",
   "Copy the finished group back over the whole earlier track. Switch elements off one by one while listening, and only then delete. The open hat goes first. Whether the clap stays sets the pace.",
   "Put a closed hat on the offbeat where the open hat is missing, on its own channel. Remove it on the bar where the open one enters.",
   "Let one element enter at a time, 8 to 16 bars apart, some of them halfway through a part. Lead a big one in with 1 bar of snare roll rising in velocity or filter.",
   "In the build fade the percussion group down over 8 bars while the snare roll grows out of it.",
   "On the drop open with kick, bass and open hat. Bring the clap 4 bars later, the sixteenth hats after 8, the loop after 16.",
-  "Put a crash only where a new part starts. In the outro remove in the opposite order: loop, sixteenths, clap, hat."
+  "Put a crash only where a new part starts. In the outro remove in the opposite order: loop, sixteenths, clap, hat. No crash at the small changes inside a part."
  ],
  "settings": [
   {
@@ -294,12 +294,12 @@
   },
   {
    "name": "Distance between entries",
-   "sweet": "8 to 16 bars, one element each",
+   "sweet": "8 to 16 bars (13.5 to 27 s at 142), one element each",
    "range": "4 to 32 bars",
    "below": "crowded, no entry counts",
    "above": "static",
    "moves": "shorter in fast, full styles",
-   "basis": "estimate"
+   "basis": "several"
   },
   {
    "name": "Layers that move",
@@ -345,6 +345,24 @@
    "above": "they compete with the main hits",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Percussion after bare kick and bass return",
+   "sweet": "halfway through the first 16 bars, so after 8 (13.5 s at 142)",
+   "range": "on beat 1 to 16 bars later",
+   "below": "weight and drive arrive together, one step is lost",
+   "above": "the return feels unfinished",
+   "moves": "works once per return: going back to bare kick and bass then needs a break",
+   "basis": "once"
+  },
+  {
+   "name": "Hats in the set",
+   "sweet": "1 or 2 closed, 1 open",
+   "range": "1 to 4",
+   "below": "no step left to add",
+   "above": "nobody hears which one entered",
+   "moves": "the quiet echo hat is extra",
+   "basis": "once"
   }
  ],
  "right": [
@@ -398,11 +416,11 @@
  "variants": [
   {
    "name": "Open for closed",
-   "change": "Every fourth hat step becomes an open hat. Enough to mark a new section. Keep both versions ready as blocks and lift or lower a section by choosing one."
+   "change": "Every fourth hat step becomes an open hat. Enough to mark a new section. Or let a closed hat play the offbeats in the first half of a part and the open hat take the very same steps from the change on: growth from one swapped sound. Keep both versions ready as blocks and lift or lower a section by choosing one."
   },
   {
    "name": "Rhythm across the bar",
-   "change": "Accent the hats every 3 beats over the 4 of the bar, or spread another number of hits evenly in each layer. See odd-lengths."
+   "change": "Accent every third note of an even hat line, or every 3 beats over the 4 of the bar, while kick and snare stay in four, or spread another number of hits evenly in each layer. See odd-lengths."
   },
   {
    "name": "Rules in place of patterns",
@@ -459,6 +477,30 @@
   {
    "name": "Swap at the peak",
    "change": "If full density is too much, replace the earlier drums with a new family. The peak is then a change of colour. Hear everything at once first and decide there what must go."
+  },
+  {
+   "name": "Digital loop over a plain frame",
+   "change": "Snare and open hat stay simple. A second group of about eight short, odd, digital sounds carries the interest, comes, goes and varies. Lay out the main form, then double it and change the second half. Give each sound its own band, and put sounds that answer each other on opposite sides."
+  },
+  {
+   "name": "Shorter loop, faster gallop",
+   "change": "Cut a loop you have to a shorter length and slide the window until the best part comes round. Same tempo, but it seems to run faster. Long form early, short form later."
+  },
+  {
+   "name": "Entry by clearing up",
+   "change": "Start the loop crushed by strong sample-rate reduction and let it go back to clean while it comes in. Wins when filters have opened many times already."
+  },
+  {
+   "name": "Echo hat",
+   "change": "Copy the open hat, move it one sixteenth later, make it shorter, much softer and slightly to one side. If it is heard as a second main hat it is too loud."
+  },
+  {
+   "name": "Second snare track",
+   "change": "Copy the snare track, leave the main hits alone and place soft extra hits on sixteenths between them, seldom on thirty-seconds. Muted main hits in the copy show where the beat is. Switch the track by section. A reversed snare may lead into some hits."
+  },
+  {
+   "name": "Ghosts from an echo",
+   "change": "A filtered echo with little feedback, bouncing left and right and mixed in until it is barely heard, puts ghost notes between the hits. Raise it a little for a denser section without writing a note."
   }
  ],
  "notes": [
@@ -467,10 +509,12 @@
   "In fast straight styles pull only the main hits of a loop to the grid.",
   "Chance: 4 bars, record, change, record again. Lay about four results in a row as one phrase. Snap wild hits to thirty-seconds with a little looseness and judge them with the kick. Swap clap for clap, or let chance choose between two drums, not between a hit and silence.",
   "Played takes get busier toward the end: move some accents to the start.",
-  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick lets hat loops breathe.",
+  "A shared room on shakers ties separate samples together. A quiet driven copy of the group keeps bare parts alive, and a light duck by the kick lets hat loops breathe, so a late layer moves with the groove from its first bar.",
   "Finished loops are good sketches. Mute their kick and bass at once, replace snare and main hats later, since separate hits can be thinned and a loop cannot.",
   "In psytrance acoustic kits fit fills and breaks. The main groove needs only open hat, closed hat and clap.",
-  "The fuller the arrangement, the plainer the drums. With a kick on every beat nobody hears the attack of a punchy snare: a simple one or a burst of noise leaves room."
+  "The fuller the arrangement, the plainer the drums. With a kick on every beat nobody hears the attack of a punchy snare: a simple one or a burst of noise leaves room.",
+  "The percussion alone can show the energy of a first part: empty intro, first percussion, more, more, the main hats last as the peak, then all falls away into the break. One step per 16-bar block.",
+  "Before adding notes to a plain beat, give single hits to another drum, a high or middle tom for instance."
  ],
  "related": [
   "kick-and-bass-over-a-track",

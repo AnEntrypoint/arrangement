@@ -205,7 +205,7 @@
   "Lay one strange lead with any old note pattern over 16 bars. If it fits at once, the section has room to grow. If not, thin the section first.",
   "Change the bass line and keep the drums. This alone can feel like another track.",
   "No line comes: write a rhythm on one pitch, move a few notes by one or two steps, play it three times the same and change the fourth. Or turn the order round: notes first gives tunes, rhythm first gives driving acid-like lines.",
-  "Too full: copy only the strongest tracks, often kick, bass and percussion, into an empty project and write on them. Bring the new parts back as section two, or go on there and drop the old one.",
+  "Too full: copy only the strongest tracks, often kick, bass and percussion, as whole tracks with their settings, into an empty project and write on them. Hearing these alone brings ideas. In a small project muting is as quick. Bring the new parts back as section two, or go on there and drop the old one.",
   "Still nothing: mute all but the drums, print the rest, throw it through stutter and reverse effects, keep what you like as new material, see print-and-cut.",
   "Then stop. Render what you have, listen away from the program, and come back another day to write the contrasting part."
  ],
@@ -356,7 +356,7 @@
  "variants": [
   {
    "name": "Limits as practice",
-   "change": "Only piano and drums, or a style you never make, or only sounds recorded in one day outdoors: one of them must become the kick, another the snare. You then have to invent riser and fill, for example from a run up the keys or a reversed note. Most results are practice. If one is good, drop the limit."
+   "change": "Only piano and drums, or a style you never make and without a guide, or only sounds recorded in one day outdoors: one of them must become the kick, another the snare. You then have to invent riser and fill, for example from a run up the keys or a reversed note. Most results are practice. If one is good, drop the limit."
   },
   {
    "name": "One rule before the start",
@@ -385,6 +385,14 @@
   {
    "name": "Three basics",
    "change": "Pad, piano or main synth, and beat. If these three work, the rest is decoration. No plan of breaks before there is music."
+  },
+  {
+   "name": "Make first, name the job later",
+   "change": "Make a few sounds without a goal, then listen from outside and ask what each could be here: kick, voice, transition. Other answers for the same hole than the usual way gives."
+  },
+  {
+   "name": "Change the first decision",
+   "change": "Chords that were there first need not stay. If another row is much better, throw the old one away and move the tune to its key, for example 2 semitones. Tune first or chords first, both work."
   }
  ],
  "notes": [
@@ -393,7 +401,7 @@
   "Free sound design is a good rest for the ears and leaves material for this or another track.",
   "Playing an instrument trains you to hear fills and lines over anything. Making a riser teaches more than browsing for one.",
   "No phone in the room, no more tutorials than work.",
-  "Time per track runs from hours to months between people. Compare how you work, not how long."
+  "Time per track runs from hours to months between people. Compare how you work, not how long. With half an hour free, choose from a table of open projects what fits the mood, see finishing. A track without a good bass and a sketch with nothing else, same key and tempo, may complete each other."
  ],
  "related": [
   "loop-to-track",

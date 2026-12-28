@@ -378,7 +378,7 @@
   },
   {
    "name": "Reversed kick without its end",
-   "change": "If it must be a kick: cut the click and the fast pitch sweep off at a zero crossing, fade, keep only the sub (lowest tone) part, set it lower."
+   "change": "If it must be a kick: cut the click and the fast pitch sweep off at a zero crossing, fade, keep only the sub (lowest tone) part, set it lower. The more you cut, the darker it gets and the less it fights the first kick."
   },
   {
    "name": "Same voice as the loop",
@@ -399,6 +399,10 @@
   {
    "name": "Pieces of one long effect",
    "change": "Render a long evolving tone, cut it up, reverse the pieces, use them singly or two at once. A restless lead with jumping octaves works too."
+  },
+  {
+   "name": "Reversed snare into a snare",
+   "change": "Before some snares, not each one. Same rule: the loud end of the copy cut off, faded in, turned down, so that only the forward hit has an attack."
   }
  ],
  "notes": [
@@ -409,7 +413,8 @@
   "Failed effect takes can be right when reversed, short, or in one spot of the bar. Try them there before you delete them.",
   "A set of files is quick, but it freezes the reverb. Keep a live version of the chain and you will try more. If a reverb nearly fits, take another variation of the same type.",
   "A rendered pad or choir has its own tail. Cut that and reverse it, no extra reverb needed.",
-  "Muting every second note of a lead gives its echo room for a clean long tail. Keep the full version."
+  "Muting every second note of a lead gives its echo room for a clean long tail. Keep the full version.",
+  "A common device is not wrong because it is common. Ask whether it does its job here, and whether you shaped it for this track. A stock one dropped in out of haste can be heard."
  ],
  "related": [
   "risers",

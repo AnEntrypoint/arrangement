@@ -432,6 +432,18 @@
   {
    "name": "Sweep of a moving comb",
    "change": "Take a sequence of the track, low cut, a comb or phaser sweep on one control and level on another. Up and down both work. Leave its reverb tail long."
+  },
+  {
+   "name": "Creep, then jump",
+   "change": "Let the cutoff creep over the last bars from about 70% of its way and jump to its extreme exactly at the drop. The creeping says that an end is near, the jump makes the edge."
+  },
+  {
+   "name": "Thinner and farther",
+   "change": "One control raises a high-pass and brings reverb in, on synths an echo whose feedback also grows. The part gets thin and distant at once, a good exit before a change. Set the top of the feedback first, with the control at full, below the point where it runs away, and let the curve hold its last value up to the edge."
+  },
+  {
+   "name": "Wild print faded in",
+   "change": "Run the lead through random effects with a limiter behind, record, take the craziest stretch and open a filter on it until the main part takes over. Too much as a loop, right as a lead-in."
   }
  ],
  "notes": [

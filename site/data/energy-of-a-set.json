@@ -255,7 +255,7 @@
   "Set the opener near the energy of the set before you, then rise by one step per track.",
   "Order the tempo so that it moves by 1 or 2 beats a minute at a time, for example 140, 142, 143, 144. Let the pitch follow the tempo.",
   "Check each neighbour pair for key and for a plain stretch to blend on, see mixing-by-phrase. Swap the order where neither fits.",
-  "Colour tracks or blocks by energy, light for quiet and dark for full, one colour used only for the safe drops to jump to.",
+  "Colour tracks or blocks by energy, light for quiet and dark for full, one colour used only for the safe drops to jump to, and another strip of colour as end mark of each track. Leave one synth loop running over that mark, so that the floor never stands in silence.",
   "Play and watch the people, not the screen. If they react to a groove, loop it. If a track doesn't take, leave at the next phrase end with a plain beat.",
   "Afterwards note where the floor lifted and where it stopped. Take that into the arrangement of those tracks."
  ],
@@ -376,7 +376,7 @@
   {
    "hear": "Live synths are out of tune with the track",
    "cause": "pitch follows a changed tempo",
-   "fix": "start each track at the tempo it was written in"
+   "fix": "start each track at the tempo it was written in. Without live tuned parts the shift matters little"
   },
   {
    "hear": "Hard to react, the set runs by itself",
@@ -408,11 +408,13 @@
   }
  ],
  "notes": [
-  "Store the tempo with every block of a live set, not only the first, so that you can jump in anywhere. More on blocks is on live-set-from-loops.",
+  "Store the tempo with every block of a live set, not only the first, so that you can jump in anywhere. Drops kept in a waiting row stay open in length: better than a fixed number of repeats. More on live-set-from-loops.",
   "Keeping the pitch while tempo changes damages the sound, letting it follow as on a turntable is cleanest.",
   "A controller with much light feedback lets you look up.",
   "What people do in a set is the test of an arrangement: which break, which drop, which sound moves whom.",
-  "Test every live channel for its loudest possible sound before the show. A bare sine or 6 dB too much on one channel is dangerous on a big system."
+  "Test every live channel for its loudest possible sound before the show. A bare sine or 6 dB too much on one channel is dangerous on a big system.",
+  "More energy in one part comes from less of the others. Small raises let the whole set creep up until no level is left, so give each stem a fixed top.",
+  "A tempo step is safest as a prepared ramp that runs once and is named by its values, for example 140 to 142."
  ],
  "related": [
   "energy-curve",

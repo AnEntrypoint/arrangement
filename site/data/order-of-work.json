@@ -14,7 +14,7 @@
   "Make two or more versions of the full loop and of its main parts, and name them (straight bass, busy bass). Print (render to audio) the pads and atmospheres. See bank-of-variations and print-and-cut.",
   "Lay out the track from the peak: full section at about 3 minutes, thinner copies to the left, then breaks, final part and outro. Write the intro last, because it needs hints of what the rest contains. loop-to-track has the bars.",
   "Now build the joins and only then decorate: filter moves, fills and effects make sense once you know what they lead to. Start each joining section as a simpler copy of its neighbour.",
-  "Replace the stand-ins against the full track. Give the main lead a session of its own. Set the balance of kick and bass again with everything playing.",
+  "Replace the stand-ins against the full track. Give the main lead a session of its own, the stand-in keeps its slot, notes and role until then. Set the balance of kick and bass again with everything playing.",
   "Mix when notes, sounds and form are done, in fixed steps you don't reopen: tidy and route, timing of kick and bass, cuts by EQ, rest and compare, dynamics, rest and compare, width, mono check, levels. One return to the EQ step after the comparison is allowed. At the end export the best hits and stabs for later tracks."
  ],
  "settings": [
@@ -98,6 +98,15 @@
    "above": "new parts replace decisions. Growing from 60 to 120 without a last drop is the warning sign",
    "moves": "scores take more",
    "basis": "estimate"
+  },
+  {
+   "name": "Level while writing",
+   "sweet": "percussion group peaks at about -12 dB, together with kick and bass about -10 dB",
+   "range": "-18 to -6 dB",
+   "below": "fine, only quiet",
+   "above": "no room for layers to come, everything must be turned down later",
+   "moves": "one fader for all percussion. Get near and go on, fine work comes in the mix. Turn each new channel down as it is loaded",
+   "basis": "once"
   }
  ],
  "right": [
@@ -110,7 +119,7 @@
   {
    "hear": "The same 8 bars for hours",
    "cause": "making and judging are mixed",
-   "fix": "name the stage. In the making stage nothing gets analysed, and after a set time the loop goes onto the timeline"
+   "fix": "name the stage. Before you open the project decide whether today is for inventing or for polishing. In the making stage nothing gets analysed, and after a set time the loop goes onto the timeline"
   },
   {
    "hear": "The track sounds like parts added one after another",
@@ -211,11 +220,23 @@
   {
    "name": "Layer order in hip hop and lo-fi",
    "change": "Mood bed (pad or vinyl crackle, about 16 bars recorded), then the bass figure, then drums fitted to the bass, then the bed moved to the key of the bass, small gap at the end of the bar. The tune last: play several free passes over the finished bed and keep one. In lo-fi beats dull kick and snare come before the bass."
+  },
+  {
+   "name": "Hook over drums only",
+   "change": "Mute bass and synths, keep drums and a few effects, loop 8 bars and place notes of the scale until a line stands. Then bring bass and the rest back one by one and check each. The order of their return is already a first arrangement."
+  },
+  {
+   "name": "Layer order for an orchestral piece",
+   "change": "Bass tune in one scale, accents, chords voice by voice, all on one patch. Only then instruments, playing styles, swells, big drums, small rhythms, second part, joins, lead tune last. A small fixed palette per job ends the endless looping: a low part leaves only a few instruments."
+  },
+  {
+   "name": "Clips or timeline",
+   "change": "Launch loops freely and join them later, or build on the timeline from the start with the whole track in view. Both work. Some programs let you try a loop over the timeline without writing it in, a safe test for an added part."
   }
  ],
  "notes": [
   "Both sides of kick first or last are taught. They agree that neither is finished in solo.",
-  "Play first, name folders later, but save as you go. Hundreds of prepared projects give few tracks.",
+  "Play first, name folders later, but save as you go. Hundreds of prepared projects give few tracks, and so do hundreds of unsorted sketches: sort them soon.",
   "Build on constant sixteenth notes to hear all movement of a sound, then swap in the sparse real notes.",
   "Sing the rhythm, draw it with a blank sound, then decide each hit: short pluck, chord, long glide or sweep. Fix how long a hit lasts against the kick, for example one beat or half a bar, before you fit any movement to it.",
   "Test one melody on several sounds, in the key of the track, with kick and bass running. When one is good, print it and go to the next part. Compare with the first sound later.",
@@ -225,7 +246,11 @@
   "Add a sound when you hear a gap and can imagine what fits. Opening sounds without a gap adds clutter.",
   "Keep a stock of melodies written in C. Transpose in one place per track only.",
   "Play the rough version in its real setting early (in the game, in a set, in the car) and only then refine sounds.",
-  "Don't copy a method note by note. Join it with an idea of your own or use it somewhere else at once. Time away from the work shows your habits: always the same sound, the same filter."
+  "Don't copy a method note by note. Join it with an idea of your own or use it somewhere else at once. Time away from the work shows your habits: always the same sound, the same filter.",
+  "Decide how a join will work before you process the lead for it. Set up two channels at once, the live synth and a dry print to cut, in one group with the same echo and reverb.",
+  "Pick samples while the section they are for runs, in tempo and key, and prefer one that needs little transposing. After placing, play the whole section once: a forgotten shift shows only there.",
+  "Give a part its octave when it comes in, from the bottom up. Several nice sounds in one octave are one mass, see free-register.",
+  "If a part is right in tone and still does nothing, look at its length and its place before its settings. A printed hit in a plain sampler leaves only these two questions."
  ],
  "related": [
   "loop-to-track",

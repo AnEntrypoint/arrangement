@@ -182,7 +182,7 @@
   "Turn it by hand and find the zone where it does something. Limit its lowest and highest value to that zone, so the whole travel is of use.",
   "Tie at most three or four things that belong to the same gesture to one control, each with its own range. Listen to each alone first. You then draw one line instead of four.",
   "Write the values for the start of each section: low in one place, high in another. Then join them. Each move takes 8 to 32 bars.",
-  "Loop 8 bars and record the control by hand, several takes. Keep the best and repair slips. Riding only the decay of a two-note percussion gives it a phrase. Try one at half tempo to shape every accent.",
+  "Loop 8 bars and record the control by hand, several takes. Keep the best and repair slips. Riding only the decay of a two-note percussion gives it a phrase. Try one at half tempo to shape every accent. For a lead one wide hand sweep of the filter over the section may be all it needs.",
   "Add a small drift inside the bar on long leads: a little pan or filter, below the point where one notices an effect.",
   "Keep wild movement at depth zero for most of the phrase. Open it on the last beat or two, or at the end of each 4 or 8 bars.",
   "At each section start check where every control stands. Bypass build filters while they are not in use, so the kick and bass of the main part stay uncoloured.",
@@ -254,7 +254,7 @@
   },
   {
    "name": "Reverb mix of a lead at the front",
-   "sweet": "about 20 percent",
+   "sweet": "about 20 percent, coming down slowly from a higher mix as it takes over",
    "range": "5 to 35 percent",
    "below": "dry, stuck on the speakers",
    "above": "far away",
@@ -325,12 +325,17 @@
    "hear": "Break ends and the group still pumps, or stops too soon",
    "cause": "The ducking (level dips in time with the kick) is a drawn curve",
    "fix": "Automate it off where the kick stops, or let the kick itself drive it."
+  },
+  {
+   "hear": "A small slow move is not heard",
+   "cause": "other parts cover the same range",
+   "fix": "thin out or move what covers it before you make the move bigger. See free-register"
   }
  ],
  "variants": [
   {
    "name": "Move the depth, not the target",
-   "change": "Leave a fixed movement running and automate how much of it is heard. One line fades a whole set of movements in and out. Also for a chop that grows out of a held note. On a hand control use only about 40 percent of the range, so small moves stay precise."
+   "change": "Leave a fixed movement running and automate how much of it is heard. One line fades a whole set of movements in and out. Also for a chop that grows out of a held note: a gate on a voice fades in from nothing, since switched on at once it sounds wrong. On a hand control use only about 40 percent of the range, so small moves stay precise."
   },
   {
    "name": "Performed takes",
@@ -379,6 +384,22 @@
   {
    "name": "Over the border",
    "change": "Let the moves on the leads run on across the section line, carried by a random sequence. The drop dissolves into the small break."
+  },
+  {
+   "name": "Clear up instead of open",
+   "change": "Bring a loop in under strong sample-rate reduction that goes back to clean. A second kind of entry when filters have opened often. On a loop the steps of the crusher do no harm. In a smooth lead sweep they do."
+  },
+  {
+   "name": "Speed as the only move",
+   "change": "Put all notes of a stretched sample on one pitch and ride its playback speed by hand. It acts like a gate whose rate changes, and can carry a stretch without a melody."
+  },
+  {
+   "name": "Swell to the moment that counts",
+   "change": "Ask which spot of the bar or phrase is the most important, let long sounds rise to it and fall after it. If it feels off, the peak misses the accents. See orchestral-writing."
+  },
+  {
+   "name": "How hard the last beat pulls",
+   "change": "On the reversed sound before a drop draw the volume over one beat: steep and late pulls hard, flat pulls mildly. Give each drop of a track its own curve. See gap-before-the-drop."
   }
  ],
  "notes": [
@@ -386,7 +407,7 @@
   "Move the average of a riff's filter values and keep its contour: each repeat a little lower, then the way back up with a wider range. A falling one-bar sweep under random steps gives them direction.",
   "More room with less top moves a part back, the opposite brings it forward. Move along one line, from chorus-like thickening to deep reverb, instead of switching effects.",
   "Spare step rows can drive brightness, release or a second tone in place of notes. Steps left at zero make the others stand out, and rows of unequal length repeat later.",
-  "A filter that opens over a phrase can lengthen the notes at the same time: line and density rise together.",
+  "A filter that opens over a phrase can lengthen the notes at the same time: line and density rise together. One quick movement per note plus one slow one free of the notes keeps even a one-note loop alive.",
   "Change the speed of movements, echoes and envelopes in multiples of the beat and they always land on the grid.",
   "One steady noise part with its level at zero lets two lines, brightness and volume, draw every splash, fall and riser of an intro. Set it lower than seems right.",
   "Let the lowest few percent of an effect control also fade its mix, so zero is truly off and one line does both jobs. One filter control per layer fades voices in and out through the track.",

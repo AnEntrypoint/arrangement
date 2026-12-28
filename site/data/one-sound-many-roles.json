@@ -277,13 +277,13 @@
    "basis": "once"
   },
   {
-   "name": "Octave between two roles at once",
-   "sweet": "1 octave",
+   "name": "Octave move for a new role",
+   "sweet": "1 octave down with the lows cut for rough texture behind, 1 or more up for a clear, bright line",
    "range": "1 to 3 octaves",
    "below": "they mask each other",
    "above": "relation is lost",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Pause before it returns in a new role",
@@ -375,7 +375,7 @@
   },
   {
    "name": "Riff handed to other instruments",
-   "change": "The notes of a riff from the first part return on three plucked instruments. Theme old, colour new."
+   "change": "The notes of a riff from the first part return on three plucked instruments. Theme old, colour new. Or give the new melody to a player that is already there: when the main part returns the choir leaves its chords and sings the tune."
   },
   {
    "name": "Bed from its own chords",
@@ -416,13 +416,22 @@
   {
    "name": "New voice for the bars before the build",
    "change": "Print the finished melody and put a second sound on the same notes. A new section without new material."
+  },
+  {
+   "name": "One chant, three things",
+   "change": "The phrase, an endless note looped from its steadiest syllable, and single vowels. The long note, gated, is the rhythm of the drop, the vowels are hints before it. See voices-and-samples."
+  },
+  {
+   "name": "Wild pass as the way in",
+   "change": "Record the sound with its movement speed pushed over the top, cut small pieces and put one just before the main part, so that it cuts straight into the lead. A relative of the lead, not a stock effect."
   }
  ],
  "notes": [
   "Printing to audio lets you cut the rhythm to fit each section.",
   "Relatives fit together with little mixing, because they share their tone.",
   "For a longer list of forms see bank-of-variations and effect-sequences. For the theme behind the sound see hooks-and-themes.",
-  "A new sound that resembles one already present ties in at once. A foreign one needs a reason."
+  "A new sound that resembles one already present ties in at once. A foreign one needs a reason.",
+  "Material may come before its job. Make some without a goal, then ask what it could be here: kick, line or transition. The answers differ from the usual ones."
  ],
  "related": [
   "one-palette",

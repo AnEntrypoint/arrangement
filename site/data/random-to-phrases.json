@@ -239,7 +239,7 @@
    "range": "1 to 16 bars",
    "below": "no time to hear it",
    "above": "search takes too long",
-   "moves": "",
+   "moves": "for a line, stop the chance once a pattern is good. For noisy hits a new one on every loop may go on for good",
    "basis": "estimate"
   },
   {
@@ -356,6 +356,10 @@
   {
    "name": "A line from a number",
    "change": "Put a note on every fifth sixteenth. Move its pitch up by 7 semitones or another number, to the nearest scale note. Fill the gaps with the root, or root and octave in turn, then change a few notes. Shift all by 1 or 2 sixteenths so it starts off the beat, shorten low notes, lengthen high ones. For later sections change only the top note."
+  },
+  {
+   "name": "Hand on a locked scale",
+   "change": "Lock the input to the scale and play a long restless pattern by hand in one go. No note can be wrong, so you think only of the slow change of emphasis. Raw material to choose from."
   }
  ],
  "notes": [

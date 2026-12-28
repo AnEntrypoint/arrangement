@@ -399,7 +399,7 @@
   {
    "hear": "The melody gets confused",
    "cause": "zaps and squelches move to other notes",
-   "fix": "keep them on one note or move them by octaves"
+   "fix": "keep them on one note or move them by octaves. If they follow the melody or the chords on purpose, let each end on a clear pitch of the harmony. A rough croak at the end is for noisier styles"
   },
   {
    "hear": "A falling zap is only noise",
@@ -466,6 +466,14 @@
   {
    "name": "One stab of a loop",
    "change": "From a string or chord loop keep the one hit you like and repeat that alone. A whole loop would fight bass and pad. Copy its place in the bar too, for example just before the first kick of bar 2."
+  },
+  {
+   "name": "One hit of the lead, ahead of the lead",
+   "change": "Take one hit of the main lead that sits on the root, print it with a big echo and reverb, and put it at the start of a bar in the intro or behind a later part. The ear learns the colour, not the tune, so nothing is spent. See hinting-at-the-hook."
+  },
+  {
+   "name": "Buzz as the last thing before the drop",
+   "change": "From the end of the printed lead cut the tail, keep a cut at every second sixteenth and fill each with one very short slice copied many times. Another slice length per group changes pitch and speed of the buzz. Print the groups and swap their order. Best kept for the last beats, see gap-before-the-drop."
   }
  ],
  "notes": [
@@ -479,7 +487,9 @@
   "Copy the movement of a natural call (long sweep, short shake, pause, jump), not its sound.",
   "A dark chord stab: put the top note of the triad at the bottom and use it once per phrase as its first hit.",
   "Drop short pieces of a lead tuned down an octave around a section with another curve each time. Two sounds give many hits.",
-  "A nearly empty break may hold one tiny drop sound that comes nowhere else. Judge it with the whole part looped, best with a fresh ear."
+  "A nearly empty break may hold one tiny drop sound that comes nowhere else. Judge it with the whole part looped, best with a fresh ear.",
+  "Sort what plays into three kinds: the groove (kick, bass, percussion), short rhythmic lead lines in the key of the bass, and noisy random hits. If one kind is missing or two parts do the same job, you know what to add or mute. Only the noisy hits may ignore the key.",
+  "A random pattern may renew itself on every loop or every second to eighth one. For noisy hits every loop is fine. For anything heard as a line wait for a good one, then switch the chance off."
  ],
  "related": [
   "call-and-response",

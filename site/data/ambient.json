@@ -472,6 +472,10 @@
   {
    "name": "Rhythm guest",
    "change": "For an ambient place inside a dance set, let one low hit a bar enter in the last third. The way in is then ready for the next track."
+  },
+  {
+   "name": "Tune over full chords",
+   "change": "A piece of 2 to 3 minutes from two things: a tune found by ear in one minor key, some passages looped, and pads with real chords under it. If the chords end up in another key, move the tune as a whole, for example 2 semitones down. Without drums the harmony has to move the piece on, so the work goes into notes, not into layers."
   }
  ],
  "notes": [

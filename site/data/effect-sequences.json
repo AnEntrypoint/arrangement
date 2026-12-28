@@ -403,6 +403,22 @@
   {
    "name": "One dissolves, one goes on",
    "change": "Put the effect on one of two leads and leave the other untouched through the join. A change and a thread at once. Mangle only the glitches, so the pads stay clean."
+  },
+  {
+   "name": "Staircase",
+   "change": "One sound plays a bar, then again in the next bar with another effect, and so on. One track with about eight effects in a selector does it, moved by hand, by automation or by chance, with one control for the wet share."
+  },
+  {
+   "name": "Random run as a lead-in",
+   "change": "Send the lead through several effects with random settings, a limiter behind, record it and pick the wildest stretch. As a loop it is too much. Opened by a filter just before the main part, it leads in well. See filter-transitions."
+  },
+  {
+   "name": "Gate by playback speed",
+   "change": "All notes on one pitch, and the speed of the stretched sample moves. The change of rate is all the ear follows. Record it by hand."
+  },
+  {
+   "name": "From crushed to clean",
+   "change": "Let a percussion loop enter under strong sample-rate reduction that clears up. As a fixed effect use less and lift the highs after it."
   }
  ],
  "notes": [
@@ -416,7 +432,9 @@
   "In a live set, echo and reverb under the hands are events to play. See playing-an-arrangement.",
   "Random pan and a reversed hit now and then keep a 2-bar loop from repeating exactly.",
   "Do not run the same effect alike in a short break and in the drop. Full in one, small in the other, and something else, such as a sweep of atmosphere, in the place left free.",
-  "Try each sweep or slide from the beat and from the offbeat. If a repeating effect line is too busy, halve its rate and let the echo fill the time between."
+  "Try each sweep or slide from the beat and from the offbeat. If a repeating effect line is too busy, halve its rate and let the echo fill the time between.",
+  "When a section changes to triplets go through all timed effects: gates on 6 or 12 steps, echoes on an eighth or an eighth triplet. See triplets-and-other-metres.",
+  "Repeats on single break or hat hits: slow ones are heard as glitches, very fast ones as a tone. Use them in few places, plain hits stay the majority."
  ],
  "related": [
   "automation-over-sections",

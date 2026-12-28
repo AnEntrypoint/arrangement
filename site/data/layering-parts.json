@@ -287,7 +287,7 @@
    "range": "2 to 4",
    "below": "thin at one end",
    "above": "nothing else fits beside it",
-   "moves": "the middle may be two layers",
+   "moves": "the middle may be two layers: one very wide with little in the centre, the other narrower",
    "basis": "several"
   },
   {
@@ -421,7 +421,7 @@
   },
   {
    "name": "Drums in two layers",
-   "change": "A base with the main rhythm and an extra layer that makes sense only on top of it. One groove, two energies. Big drums take three: main hits, accents that miss every second repeat, and a last layer of rolls with the main hits taken out."
+   "change": "A base with the main rhythm and an extra layer that makes sense only on top of it. One groove, two energies. In psytrance the base is a plain snare and open hat that stay, the extra layer a loop of short digital sounds that comes, goes and varies. Big drums take three: main hits, accents that miss every second repeat, and a last layer of rolls with the main hits taken out."
   },
   {
    "name": "Main hits and helpers",
@@ -471,7 +471,10 @@
   "One control for note length on the group changes the character while the rhythm stays.",
   "Print a complex sound as a sum and as single layers, best on all twelve notes. Then a disturbing layer can go later. See print-and-cut.",
   "Four live voices with one job each are enough for a stage: singing squelch, metallic rhythm, quick hits, vowel sounds.",
-  "Judge a new layer only with the section playing. What pleases alone often fails there. For a last melodic layer one stab of a loop serves better than the whole loop."
+  "Judge a new layer only with the section playing. What pleases alone often fails there. For a last melodic layer one stab of a loop serves better than the whole loop.",
+  "Decide with everything playing whether a layer stays. A one-note line sounds empty alone and grooves against the beat. Solo only to find a fault.",
+  "Duck a whole group of late layers lightly with the kick and cut its lows once for all: whatever joins moves with the groove from its first bar.",
+  "Layers that suit each other but share one octave are heard as one lump. Spread them first, see free-register."
  ],
  "related": [
   "free-register",

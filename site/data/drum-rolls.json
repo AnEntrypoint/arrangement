@@ -412,7 +412,7 @@
   },
   {
    "name": "Two drums chasing",
-   "change": "Two drums alternate faster and faster while one slow ramp raises the speed."
+   "change": "Two drums alternate faster and faster while one slow ramp raises the speed. Or keep a roll as it is and only move single hits to other drums, two at once at most."
   },
   {
    "name": "Roll the first sound of the drop",
@@ -425,6 +425,10 @@
   {
    "name": "Score drums",
    "change": "Big hits on the beat, accents on their own channel, rolls in 1/32 only at the end of the phrase, growing in level and slightly uneven. Play them for 8 or 16 bars. Record fast ones at half speed (part stretched to double length) and squeeze them back. See orchestral-writing."
+  },
+  {
+   "name": "Single triplet figures",
+   "change": "Over drums in straight sixteenths put one short group in sixteenth triplets here and there, as an accent and not as a layer. Hits, then a roll at the end, then hits again, each at its own strength. Test it against what plays, it does not always fit."
   }
  ],
  "notes": [

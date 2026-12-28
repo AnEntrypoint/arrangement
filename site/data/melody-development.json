@@ -248,10 +248,10 @@
   "Have ready: key, kick and bass loop, and one plain sound. Use one short default note length and think only of pitch and place.",
   "Choose 3 to 5 notes, not the whole scale. In semitones above the root: 0, 3, 5, 7, 10 for minor, or 0, 1, -2 and their octaves for a dark acid line. Natural minor in full is 0, 2, 3, 5, 7, 8, 10, 12.",
   "Rhythm: fill a bar with sixteenths (four to a beat) on the root. While kick and bass play, switch steps off until it dances. Or count: groups of three, sometimes two or four, and change the note at each new group.",
-  "Move single notes by one or two scale steps. To pull upward go in pairs, root pair then higher pair: 0 0 7 7, 0 0 8 8, 0 0 10 10, 12 (an eighth) 8 5. Passing fifth, sixth and seventh before the octave makes the ear wait for the top.",
+  "Move single notes by one or two scale steps. To pull upward go in pairs, root pair then higher pair: 0 0 7 7, 0 0 8 8, 0 0 10 10, 12 (an eighth) 8 5. Passing fifth, sixth and seventh before the octave makes the ear wait for the top. Keep one short figure of two, two and one notes three times and let a run downward answer: enough for a main lead.",
   "Set the joins: accents by lowering all other notes, one or two octave jumps, and slides on 1 to 3 chosen notes by overlapping them in mono legato (one voice, no new start of the sound).",
   "Make a phrase: three equal passes, the fourth changed. End the 4 bars downward the first time and upward the second time, so that two passes are question and answer.",
-  "Over a chord change copy the bar, shift it so that it starts on the root of the new bar, then correct notes that left the scale. Move the highest part an octave up at the end of the phrase. For a section with moving chords make one more copy with the same figure and only the notes that must change moved.",
+  "Over a chord change copy the bar, shift it so that it starts on the root of the new bar, then correct notes that left the scale. Move the highest part an octave up at the end of the phrase. For a section with moving chords make one more copy with the same figure and only the notes that must change moved. Moving each copy with the bass gives clearly more energy than leaving it still, so the still form suits the calm section and the moving one the main part.",
   "Make versions from the full line: thin (root plus two notes), plain, airy (about 80% deleted), and one with the top notes in reversed order. Keep each as a real copy.",
   "Lay them along the track: thin first, full after the first drop, airy in the main break, reversed or higher in the final part."
  ],
@@ -429,7 +429,7 @@
   },
   {
    "name": "Gesture",
-   "change": "With the scale locked, bend and circle around a tone, record long, keep the best. Good for goa lines that turn off the grid. Holding one key and flicking the scale note above gives a trill."
+   "change": "With the scale locked, bend and circle around a tone, or play a long restless pattern in one go, thinking only of its slow change. Record long, keep the best. Good for goa lines that turn off the grid. Holding one key and flicking the scale note above gives a trill."
   },
   {
    "name": "One melody for all parts",
@@ -466,6 +466,18 @@
   {
    "name": "By elimination",
    "change": "Lay out all notes of the scale and try them until a pattern sounds good, under one condition: the root comes only at the end. A short dark theme without theory."
+  },
+  {
+   "name": "Subtract from the end",
+   "change": "Write the last, complete loop first, copy it over 16 bars and take notes out of the earlier passes: first three notes, four, three again, then all. The step back makes the full line arrive as a bigger jump. Shown on hinting-at-the-hook."
+  },
+  {
+   "name": "Off the root",
+   "change": "Move the whole figure so that it starts on another scale note than the bass, for example 3 semitones up, and shift the single notes that leave the scale until all fit."
+  },
+  {
+   "name": "Surface only",
+   "change": "For the return of a known line keep the notes and add quick glides and fast changes with the semitone beside a note. Record many passes, keep the best."
   }
  ],
  "notes": [
@@ -483,7 +495,9 @@
   "Chords can come after the melody if both use one scale. Root, fifth and octave stacked fit on every scale note; major or minor stacks only on some. See chords-over-a-track.",
   "Moving whole sections down by scale steps keeps the mood dark; three up already sounds light.",
   "Keep clips of your melodies in C for later tracks. Reversing the order of the top notes makes an old one new.",
-  "Played live, patterns started on the next quarter note feel loose, on the next 1 or 2 bars they are safe."
+  "Played live, patterns started on the next quarter note feel loose, on the next 1 or 2 bars they are safe.",
+  "Over moving chords the lead must turn to other notes at nearly every change. A clash can pass in a quick run, not in a held note. A short tune of an odd length can run over the whole chord row if all stay in one scale, see odd-lengths.",
+  "A plain sound will do if no two stretches have quite the same notes. One good line repeated is not yet a finished track."
  ],
  "related": [
   "hooks-and-themes",

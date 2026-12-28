@@ -214,7 +214,7 @@
  "steps": [
   "Finish the full version first, in the main section, where it has to stand up to kick and bass. Write it as one line even if two sounds will share it later.",
   "Switch echo and reverb off and print a dry pass, or work on the notes. Cuts through a wet recording chop the tails.",
-  "Copy the clip before every change, as an independent copy: a linked one changes with the first, see linked-copies. Keep the first one: it is often the best.",
+  "Copy the clip before every change, as an independent copy: a linked one changes with the first, see linked-copies. Keep the first one: it is often the best. Whenever a pattern goes to a new track, alter it there. Compare the versions side by side and go back if the first was better.",
   "Make the thin version by taking away. Cut the pass into equal slices of a sixteenth or an eighth, mute 3 of 4 for an intro or about half for a calm groove, then move one or two slices.",
   "Put the echo back on the thin version, longer and with more feedback than on the full one, until the repeats just reach the next hit.",
   "Make the third form only if a section asks for it: calm for the break, harsh for the build, reversed for the way out.",
@@ -348,7 +348,7 @@
   {
    "hear": "Random take is too much for the melodic section",
    "cause": "It never settles and plays on every step",
-   "fix": "Use the simple take as the main version, the wild one after 8 or 16 melodic bars or in the break. Narrow its range and let some steps rest."
+   "fix": "Use the simple take as the main version, the wild one now and then for a moment, after 8 or 16 melodic bars, or in the break. Narrow its range and let some steps rest."
   }
  ],
  "variants": [
@@ -415,6 +415,18 @@
   {
    "name": "Top notes in reverse order",
    "change": "Reverse the order of the top notes, keep low notes and rhythm. The dramatic moment moves, the groove stays. Good for a B part."
+  },
+  {
+   "name": "Sparse from the accents",
+   "change": "Write the accents first, then lower notes that lead into them, then the pitches. The accents alone are the early version, all of it the late one."
+  },
+  {
+   "name": "Second lead cut from the first",
+   "change": "Print the lead, mute the original and build only by cutting the copy. You can go wild and always return. Set one after the other they fill the same place in the track, for example with a filter opening from the first into the second. See print-and-cut."
+  },
+  {
+   "name": "Plain loop and treated twin",
+   "change": "Copy a loop to a second track, cut the copy into hits with an effect on each, leave the other as it was. Then choose for each section which of the two plays. Extreme stacks of effects are for finding ideas."
   }
  ],
  "notes": [
@@ -428,7 +440,8 @@
   "If both recorded takes of a riff work, use both in different places. See bank-of-variations.",
   "Keep a clean second version of any glitched lead for the calm sections.",
   "A player that runs through a loop in order with a little randomness makes a transition from known material that never repeats exactly.",
-  "Even a slow drum part needs two patterns in turn. The quickest second one: run other samples through the same cut pattern."
+  "Even a slow drum part needs two patterns in turn. The quickest second one: run other samples through the same cut pattern.",
+  "Make the change rare: the copy with the altered second half comes every now and then, not on each round."
  ],
  "related": [
   "variation-over-bars",

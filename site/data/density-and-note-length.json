@@ -327,7 +327,7 @@
   },
   {
    "name": "Cut and sort by length",
-   "change": "Slice a loop at its attacks. Replace most long slices with short ones and it seems to speed up. Only long ones calm it down."
+   "change": "Slice a loop at its attacks. Replace most long slices with short ones and it seems to speed up. Only long ones calm it down. With the original that makes three stages of energy from one sound. Add a tiny fade at the end of each slice."
   },
   {
    "name": "One knob from plucks to cloud",
@@ -352,6 +352,18 @@
   {
    "name": "Slow pulse, fast inside",
    "change": "A slow tempo of about 75 beats a minute for weight, with a faster rhythm laid over it for drive. Size and action together."
+  },
+  {
+   "name": "Denser without drawing",
+   "change": "A filtered echo with little feedback on the percussion, mixed so low that it is hardly heard, adds ghost notes. Raise its mix a little for a later section."
+  },
+  {
+   "name": "Extra hits on their own track",
+   "change": "Leave clap or snare on beats 2 and 4 and put soft extra hits on a copy, on sixteenths rather than thirty-seconds, each with slightly other pitch and start. Or copy the open hat one sixteenth later, shorter and much softer. Switch the copy on where the section should be denser."
+  },
+  {
+   "name": "Uneven chords",
+   "change": "Make the first chord twice as long, the others equal, and leave the last one hanging. Set the proportions while the row is short, then stretch it as a whole. See chords-over-a-track."
   }
  ],
  "notes": [

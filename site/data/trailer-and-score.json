@@ -493,6 +493,10 @@
   {
    "name": "Hybrid",
    "change": "Synth pulse and themes with played drums and strings. The pulse holds the tempo when drums stop."
+  },
+  {
+   "name": "Chords by their job in the scene",
+   "change": "Choose first what the harmony has to do: arrive, wait or end. A row that resolves in a major key closes a story, a last chord left open holds suspense. Then build the parts around it."
   }
  ],
  "notes": [

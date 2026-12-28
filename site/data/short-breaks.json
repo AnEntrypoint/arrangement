@@ -465,7 +465,7 @@
   },
   {
    "name": "Stutter on standby",
-   "change": "Keep a repeat effect with its mix at zero on kick and bass, percussion and synths, and turn it up for a few beats when a stop is wanted. Not on the effects group, it is busy already. Wins on stage."
+   "change": "Keep a repeat effect with its mix at zero on kick and bass, percussion and synths, and turn it up for a few beats when a stop is wanted. Not on the effects group, it is busy already, a filter and level are enough there. Also wakes up a line that has run too long. Wins on stage and with finished tracks that have no break where you need one."
   },
   {
    "name": "The bass waits for it",
@@ -478,7 +478,7 @@
  ],
  "notes": [
   "Print the whole stack to one file if its layers act as one instrument: a stop is then one cut. Keep the source tracks, because single parts are wanted later, for example the bass alone at the drop. The print can also seed another track.",
-  "Many random versions, most of them nonsense, and two good bars kept: that is a normal way to make breaks.",
+  "Many random versions, most of them nonsense, and two good bars kept: that is a normal way to make breaks. When a cut-up loop works, join its slices to one block, copy it over the passage, and cut the stops into single copies. The rhythm itself stays unharmed.",
   "Strong effects need not be saved for the main build. As short accents in small breaks they keep repeats from sounding like repeats.",
   "A small break can also stand a little before the large one, with one kick in reverb or an echoed word, as first sign of it.",
   "Count the rests before you add one. An intro of a minute and a break of a minute are already two.",

@@ -256,7 +256,7 @@
   "Make room first. Fade, mute or thin one running part before a new one comes in.",
   "If the last addition must go into a full loop, find the hole first. Write one or two notes for that hole, in a register (height) where nothing plays (a deep line can vanish where the same notes an octave up are heard at once), for example on the last sixteenth (a quarter of a beat) of the bar.",
   "If a good new part does not fit, put it after: 16 bars with the melody, then 16 bars with the new sequence in its place.",
-  "Keep muted versions in their group as a store. More muted than sounding tracks is normal while you work, see versions-and-deleting.",
+  "Before the new part, try the old ones in another octave, or give a part that is free now the new line, such as the choir that held the chords. Keep muted versions in their group as a store. More muted than sounding tracks is normal while you work, see versions-and-deleting.",
   "When the section tells its story and nothing is missing, close it with a short effect. The next idea, for example a new lead, opens the next section."
  ],
  "settings": [
@@ -425,6 +425,14 @@
   {
    "name": "One stab instead of a phrase",
    "change": "For the last melodic layer take one stab out of a phrase or loop and repeat only that. A whole loop competes with bass and pad, a stab is an accent. One or two such parts are enough."
+  },
+  {
+   "name": "Percussion set of five",
+   "change": "Two closed hats on the sixteenths, one open hat between the kicks, a snare on two and four, a crash, plus one small hand drum or similar. Each has its own place in time, so each can enter alone and be heard entering."
+  },
+  {
+   "name": "Three kinds of layer",
+   "change": "Groove (kick, bass, percussion), short rhythmic lines in the key of the bass, and noises without pitch on top. A section with one of each is complete, two parts of one kind are a reason to check."
   }
  ],
  "notes": [
@@ -434,7 +442,9 @@
   "In a dense section choose plain drums. The attack of a big snare is not heard under a kick on every beat, so a simple snare or a little white noise does the job and leaves room. In a bare section choose the richer one.",
   "If two sections need different settings of one sample, use a second track for it, not a slow change between them.",
   "Limits give a period sound: few layers, one drum set, short samples played fast is how early jungle came about.",
-  "A ghost layer so quiet that muting changes nothing may stay as air or go. It is never the fix for a weak groove."
+  "A ghost layer so quiet that muting changes nothing may stay as air or go. It is never the fix for a weak groove.",
+  "Fill from the bottom: kick and bass, mid synth, voice or texture, pads, percussion on top. Before each addition look which stretch of height and width is still empty, and try sounds until one lands there by itself. Two pads share the width when one is very wide and the other keeps some middle. When nothing is empty the section is full.",
+  "Leave the stretch just above kick and bass thin. A low, thick pad belongs where these two are silent."
  ],
  "related": [
   "taking-away",

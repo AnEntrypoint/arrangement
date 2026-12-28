@@ -230,7 +230,7 @@
   "Bring in the pad from bar 3. Use the chords the arpeggio or hook already plays, with single notes moved to other octaves: a new voicing, the same harmony. Add chorus and reverb, and keep a filter moving on it.",
   "Put one event at a time in the holes, a beat or two after the bar line rather than on it: a short flute or string phrase drowned in echo, a slice of a recorded glitch, one word. Tune every sampled phrase to the key.",
   "Play the hook once as a whole, distant, with full chords. When the bass returns, go back to the root chord only.",
-  "Turn round: the full progression, then only its first bit, then its echo with filter and feedback rising. Begin the climb 2 to 4 bars before the rest is over.",
+  "Turn round: the full progression, then only its first bit, then its echo with filter and feedback rising together until the edge. The ear expects another round and gets a hole, so no riser is needed. Begin the climb 2 to 4 bars before the rest is over.",
   "Go on with build-ups. Then play from 32 bars before the break: can you slide into it, and do you want the beat back when it comes?"
  ],
  "settings": [
@@ -250,7 +250,7 @@
    "below": "no time to settle into it",
    "above": "the floor cools and people leave it",
    "moves": "longer when it holds the best tune",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Room to plan for",
@@ -390,7 +390,7 @@
   },
   {
    "name": "Change of key",
-   "change": "Chords that leave the key go only into the break, where no bass plays. The steady bass hits harder afterwards. See key-and-root-over-a-track."
+   "change": "Chords that leave the key go only into the break, where no bass plays. The steady bass hits harder afterwards. The plain rule: movement in the harmony while the drums are away, root chord only while they play, the whole sequence again in the next break. See key-and-root-over-a-track."
   },
   {
    "name": "The same notes grow wide",
@@ -419,6 +419,18 @@
   {
    "name": "Almost empty, one small mark",
    "change": "Leave the break nearly bare and put one tiny sound in it, such as a drop of water, that is heard nowhere else. Judge it only with the whole break looped, with and without. If you cannot decide, take a rest or ask someone: a fresh ear knows at once."
+  },
+  {
+   "name": "One trick at both ends",
+   "change": "Cut the chord or lead to its first bit and echo it out to go into the break, then do the same to leave it. The same sound at both borders ties the break together."
+  },
+  {
+   "name": "One bar short",
+   "change": "Let the main break last 31 bars in place of 32. The beat is back before the count is finished. It costs something in a mix: whoever loops or blends it must go by the real return. See odd-lengths."
+  },
+  {
+   "name": "Tune that does not fit the bar",
+   "change": "Over two rounds of a three-chord row lay a short tune whose length doesn't divide into the bar. It meets the chords in new places each time. In the groove only the root chord stays and the tune runs on."
   }
  ],
  "notes": [

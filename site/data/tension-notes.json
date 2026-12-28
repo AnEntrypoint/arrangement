@@ -374,6 +374,10 @@
   {
    "name": "Siren on one note",
    "change": "One note with constant glide around it is tension without a chord. Choir, arpeggio and guitars can enter over it later. Start a bed with rhythm and this, add harmony after."
+  },
+  {
+   "name": "Figure moved off the root",
+   "change": "Shift a whole pattern to a scale note that is not the bass root, for example 3 semitones up, and correct the single notes that leave the scale. More pull for a repeat, without a new line."
   }
  ],
  "notes": [
@@ -382,7 +386,10 @@
   "The fourth (5 semitones) also pulls a little over the root and is a softer choice than the sixth.",
   "Phrygian is minor with the second lowered by a semitone. That one note, used just around the root, makes the eastern colour. See mode-changes.",
   "A wrong note that sounds good may stay. Listen again if the tuning of the track changes.",
-  "A repeated phrase that ends on the bass note helps the trance; an open end pulls into the next part."
+  "A repeated phrase that ends on the bass note helps the trance; an open end pulls into the next part.",
+  "Stay in the scale and leave it at one chosen spot, for example sliding through the semitones between two scale notes. Leaving it everywhere sounds careless.",
+  "Quarter tones and other strange lines float well over kick and bass on one root. Alone they sound random, and over a changing chord they break at the first change.",
+  "Semitone steps in the scale sound tense and eastern, whole tones plain. A swap of one note turns a known line tense in a later section, see mode-changes."
  ],
  "related": [
   "tension-tools",

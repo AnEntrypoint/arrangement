@@ -396,6 +396,11 @@
    "hear": "Quarter tones collapse",
    "cause": "chords change under them",
    "fix": "use such notes only over a drone or one root"
+  },
+  {
+   "hear": "A daring line sounds random",
+   "cause": "it is judged alone, or the root is missing in that section",
+   "fix": "judge it with kick and bass on the one root. Keep it out of breaks without a root and away from moving chords"
   }
  ],
  "variants": [
@@ -426,13 +431,18 @@
   {
    "name": "Few notes, moved",
    "change": "Two notes around the root plus the lowered second, the same shape transposed for the next section. Wins in dark, fast styles around 140 and above."
+  },
+  {
+   "name": "Only the pairs",
+   "change": "For a stronger eastern colour in a later section lower the second or raise the seventh, then drop the notes that have no semitone neighbour. The same line turns from neutral to tense."
   }
  ],
  "notes": [
   "Minor is a safe start: most darker electronic music uses it. Minor or major is only the coarse choice, the mode gives the flavour. Pentatonic is the harmless one.",
   "Chords of the phrygian scale on G: G minor, G# major, A# major, C minor, D diminished, D# major, F minor. From another root count the same steps.",
   "Count scales as gaps, they stay the same from every root. Major: 2 2 1 2 2 2 1. Phrygian: 1 2 2 2 1 2 2.",
-  "Shifting electronic parts by semitones costs nothing. Only a played acoustic part changes its feel in another key."
+  "Shifting electronic parts by semitones costs nothing. Only a played acoustic part changes its feel in another key.",
+  "Over a root that never moves, three things carry the form: the scale, the number of layers, and the number of notes in them. Change them one at a time along the track."
  ],
  "related": [
   "tension-notes",

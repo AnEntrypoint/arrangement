@@ -503,11 +503,15 @@
   },
   {
    "name": "Grow new parts outside",
-   "change": "Loop 8 finished bars of kick, bass and percussion in an empty place, try new instruments over them, move back what works. If a sound gets too deep, close it and return."
+   "change": "Loop 8 finished bars of kick, bass and percussion in an empty place, try new instruments over them, move back what works. If a sound gets too deep, close it and return. With a large project open an empty one and copy over the core tracks, not only their clips. Kick and bass alone bring ideas at once. What grows there comes back as part B, or becomes a track of its own."
   },
   {
    "name": "Two running leads become a dialogue",
    "change": "Keep the full 32 bars aside. On a copy of 16 bars cut both leads on the grid, delete pieces so that gaps appear, slide the rest so that A and B alternate, lengthen the echo to fill the gaps, raise both a little. See call-and-response."
+  },
+  {
+   "name": "Routine by one press",
+   "change": "If you always spread a loop by the same steps, store them as a macro. It gets you past the empty timeline, not to a track: the variations stay handwork."
   }
  ],
  "notes": [

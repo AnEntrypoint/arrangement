@@ -268,6 +268,14 @@
   {
    "name": "Study on the floor",
    "change": "At a party watch how people react to single sounds and to the way tracks are built. Judge your own track there against those played before and after it, since every system is tuned differently."
+  },
+  {
+   "name": "Your part on their track",
+   "change": "Loop 16 bars of the reference and add one part of your own. Groove and form are given, so you learn what a part must do there. Practice only. See first-sketch."
+  },
+  {
+   "name": "Line at half speed",
+   "change": "To learn how a melody is built: find the bass roots with a plain synth beside it, which gives the scale. Stretch one round to half speed, write the notes by ear on a dry sound, squeeze the copy back. Know the key first, stretching bends the pitch. Study how the phrases differ, then write your own."
   }
  ],
  "notes": [
@@ -276,7 +284,8 @@
   "Copying a sound: keep its structure, change glide, wave or second filter. The identity changes, and the same kind of sound serves dark and bright styles.",
   "A short piece of each section with short averaging gives a clearer curve than a long one.",
   "Two styles done well are plenty. Ten half-learned ones weaken all.",
-  "When you borrow a stab or lick, borrow its place too. A hit just before the first kick of bar two works because of that place, on the kick it is another idea."
+  "When you borrow a stab or lick, borrow its place too. A hit just before the first kick of bar two works because of that place, on the kick it is another idea.",
+  "The average curve of one or two favourites on screen resets ears that have heard a loop for hours, for example when the middle has crept up. Read it as how full the section may be, not as a line to match."
  ],
  "related": [
   "blank-blocks-and-markers",

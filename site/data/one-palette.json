@@ -381,6 +381,15 @@
    "above": "events without development",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Samples kept at hand",
+   "sweet": "20 to 50 chosen ones",
+   "range": "5 to 200",
+   "below": "a gap in the track stays open while you design",
+   "above": "time goes into searching",
+   "moves": "for all tracks of one style",
+   "basis": "once"
   }
  ],
  "right": [
@@ -440,12 +449,21 @@
   {
    "name": "Related second lead",
    "change": "Copy the first lead and put it through a heavy filter and reverb effect: same notes, other space, for another section."
+  },
+  {
+   "name": "Two instruments do every job",
+   "change": "Draft with piano and drums only, or drums and one string instrument. Rises, joins and section changes must come from them: a run up the keys, or one note recorded and reversed. You find transitions no sample shelf offers."
+  },
+  {
+   "name": "Joins from the cast",
+   "change": "Before the drop: one held bass note a beat long whose filter falls but does not close, reversed. Before a lead or a voice: its first note, dry, into a very long reverb, reversed. For a longer rise: the steadiest slice of the lead looped on one note while its pitch climbs. White noise has no pitch, so use it as the neutral lift. See reverse-lead-ins and risers."
   }
  ],
  "notes": [
   "To use one of the voices in several jobs see one-sound-many-roles. To arrange by leaving out see taking-away.",
   "Clever links that need explaining do not count. The listener follows the ear.",
-  "Choosing costs time that the track needs. Keep about five favourites per type of effect, one synth you know well, and delete once a year what stayed unused."
+  "Choosing costs time that the track needs. Keep about five favourites per type of effect, one synth you know well, and delete once a year what stayed unused. Sounds you made and saved earlier fill a gap at once, without a stop to design.",
+  "Avoid fixed loops as the base: they cannot be opened up and pull the track their way. Take loops whose sounds and steps can be exchanged."
  ],
  "related": [
   "one-sound-many-roles",

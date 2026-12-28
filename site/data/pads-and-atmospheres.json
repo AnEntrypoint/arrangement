@@ -312,7 +312,7 @@
    "range": "1 to 16 bars",
    "below": "too busy for a bed",
    "above": "no harmony is felt",
-   "moves": "longer at fast tempos",
+   "moves": "longer at fast tempos. Without drums use real chords, not single notes, since harmony is then all that moves the piece",
    "basis": "estimate"
   },
   {
@@ -330,7 +330,7 @@
    "range": "8 to 64 steps",
    "below": "stutter",
    "above": "no pattern is felt",
-   "moves": "match the bass rhythm",
+   "moves": "match the bass rhythm. In a break without drums the gate gives the pulse in place of the kick",
    "basis": "several"
   },
   {
@@ -395,7 +395,7 @@
   {
    "hear": "The bed is lifeless",
    "cause": "drawn curves on a grid",
-   "fix": "put four controls under your hands, record some minutes, keep the best bars. The best often comes late"
+   "fix": "loop a random line of notes into one synth, put four controls under your hands, record some minutes, keep the best bars. The best often comes late"
   },
   {
    "hear": "Muddled harmony",
@@ -469,12 +469,24 @@
   {
    "name": "One part, four sounds",
    "change": "Let one chord part drive a deep dark sound, a high noisy one and two in the middle. It is heard as one huge pad, and everything else can stay single."
+  },
+  {
+   "name": "Two pads, two widths",
+   "change": "When two pads run together make one very wide with little in the middle, the other less wide with some middle left. Small amounts are enough and neither has to leave."
+  },
+  {
+   "name": "Strum in place of a tune",
+   "change": "Play the chords as a loose strum on piano or a plucked sound with echo. Spread notes already give a small melody. Try this in an intro before adding another part."
+  },
+  {
+   "name": "Bed from the lead, in several prints",
+   "change": "Print a hit of the lead a few times: other reverb, other note patterns, one with glides. Place them wherever the leads are silent. The lead stays the only foreground and the track keeps one colour."
   }
  ],
  "notes": [
   "Quickest: add no pad, only lift reverb and feedback on a lead at the end of a part. Fuller, for a long intro: three bands of new sounds.",
   "In an intro that feels empty, add a pad and move the lead later. Two root notes an octave apart are enough at first. Then double the clip, adding higher notes in the second pass: progress with one layer.",
-  "Judge a high layer with the low one playing. A pad that is too high moves by an octave, not to another note.",
+  "With two pads let one hold the low mids and the sides and the other lie very high. Alone the high one seems too big a jump, so judge it with the low one playing. A pad that is too high moves by an octave, not to another note.",
   "Raise the third of a minor chord by an octave: wide, clear, and every move is heard. Slowly moving slices of the spectrum make a held chord move without new notes.",
   "A background lead with more echo than note is also a bed.",
   "A pad that stood for calm should leave slowly before the heavy layers come.",

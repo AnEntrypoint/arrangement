@@ -765,7 +765,7 @@
    "page": "parts/leads-over-a-track.html",
    "data": "data/leads-over-a-track.json",
    "summary": "When a lead (the line the listener follows) is hinted at, enters, changes, shares the space and leaves. A few that take turns carry further than many that pile up.",
-   "layouts": 2,
+   "layouts": 3,
    "terms": [
     "lead",
     "melody",
@@ -1295,7 +1295,7 @@
    "page": "harmony/chords-over-a-track.html",
    "data": "data/chords-over-a-track.json",
    "summary": "Where chords move, where they stand still, how fast they change, and how to lead from a flat section into a moving one. A chord is three or more notes sounding together, a progression is a series of chords.",
-   "layouts": 3,
+   "layouts": 4,
    "terms": [
     "chord progression",
     "harmony",
@@ -1628,7 +1628,7 @@
    "page": "styles/orchestral-writing.html",
    "data": "data/orchestral-writing.json",
    "summary": "How to write for strings, brass, choir and drums, real or sampled, so that size comes from the notes: spread chords, lines that take turns, shared accents, swelling phrases and a top line that climbs.",
-   "layouts": 3,
+   "layouts": 4,
    "terms": [
     "orchestra",
     "strings",

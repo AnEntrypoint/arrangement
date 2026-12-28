@@ -213,14 +213,14 @@
  ],
  "steps": [
   "Have ready: a finished loop of kick, bass and drums, 1 or 2 bars long, that already works. Fix the swing and the key.",
-  "Find the open steps. Loop it and listen where it asks for something, mostly where drums are silent or where a bass note jumps up.",
+  "Find the open steps. Loop it and listen where it asks for something, mostly where drums are silent or where a bass note jumps up. Press stop at the moment you feel the hit: the cursor stands on that step or one after it. Put the sound there, repeat it later, then try the second one a note higher.",
   "Sing a rhythm for the first part and draw it with a plain sound. Or write the rhythm of all parts as one line and share it out over channels afterwards. Three to five hits a bar are enough. Give it its real sound once it moves.",
   "Copy this pattern to the next track and mute the notes there. They stay visible as taken places. Write the second part only between them.",
   "Do the same for a third part and leave at least a quarter of the steps empty.",
   "Alternate unlike sounds: after a low dark hit a high bright one, after a short pluck a chord, a slide or a sweep.",
   "Give the first hit of the phrase its own track and sound, so that the round has a clear start.",
   "No idea for a rhythm? Copy the bass pattern, delete the root notes (the key note) or the steps on the kick, put the rest on one pitch an octave or two up, even out the velocities (how hard notes are played), change a few notes.",
-  "After 8 bars change one part only: double a hit, reverse one, or play its answer in the second half of a 2-bar clip."
+  "After 8 bars change one part only: double a hit, reverse one, or play its answer in the second half of a 2-bar clip. Always loop 2 or 4 bars of the running track while you move notes. Written alone, a pattern gets too many hits. Keep a coloured copy before each change."
  ],
  "settings": [
   {
@@ -408,7 +408,7 @@
   },
   {
    "name": "Two melodies",
-   "change": "Write upper and lower line together on a plain piano: one moves while the other holds. Each must work alone. Then cast the instruments, first from those already in the piece."
+   "change": "Write upper and lower line together on a plain piano: one moves while the other holds. Each must work alone. Then cast the instruments, first from those already in the piece, and by mood: strings and choir dark, brass bright."
   },
   {
    "name": "Third part from two",
@@ -417,6 +417,10 @@
   {
    "name": "Accents by level",
    "change": "Two or three loops at once: with a volume shape lift another sixteenth in each. They fit together like one."
+  },
+  {
+   "name": "Stab and sub as one hook",
+   "change": "Let the sub (lowest bass) play the same roots as the stab chord at its own places. Set where each bass note stops as carefully as where it starts: held where wanted, silent where the drums need room. Wins in slow, sparse beats."
   }
  ],
  "notes": [
@@ -427,7 +431,8 @@
   "Parts that never overlap can be rendered to one or two tracks. Order need not follow the recording.",
   "If similar hits come too often, leave the first and replace the second with another sound.",
   "Two routes to one groove: alternate, or share one rhythm. Mixing both on the same steps is what gets crowded.",
-  "A row of different one-shots on one rhythm is on one-shots-and-ear-candy."
+  "A row of different one-shots on one rhythm is on one-shots-and-ear-candy.",
+  "If parts still blur although their steps differ, open all note clips of the section: often every one is written in the same octave. See free-register."
  ],
  "related": [
   "call-and-response",

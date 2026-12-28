@@ -299,13 +299,18 @@
   {
    "name": "Back to the chords",
    "change": "When the middle of the piece stood on one root note and a tune, bring the chords of the opening back alone for one last pass and end on them. Wins in ambient, breaks and slow music without a DJ in mind."
+  },
+  {
+   "name": "Opening pattern once more",
+   "change": "After the thinned last part call an early pattern again and fade it out. The piece ends with what it began with."
   }
  ],
  "notes": [
   "The two ways of removing differ on purpose. A DJ needs your kick and bass last, because the bass is swapped in one move. A listener needs the tune last.",
   "The loop that stays alone must be simple enough to lie over a foreign bass line for a while: few notes, little low end.",
   "When two leads answer each other near the end, mute the short chord hits that sit on the grid between them.",
-  "Intro and outro are easiest to make last, from finished main parts, see intro-material."
+  "Intro and outro are easiest to make last, from finished main parts, see intro-material. Copy the last part, cut elements and put the plain bass of the first sections back in place of the varied one.",
+  "A long improvised set closes the same way: one last full piece, then calm, then no beat, see energy-of-a-set."
  ],
  "related": [
   "dj-friendly-tracks",

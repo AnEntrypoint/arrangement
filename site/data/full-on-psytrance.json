@@ -511,8 +511,8 @@
   {
    "name": "Whole length",
    "sweet": "7 to 8 minutes (248 to 284 bars at 142)",
-   "range": "4:30 to 9:30",
-   "below": "blocks cannot settle",
+   "range": "4:00 to 9:30",
+   "below": "blocks cannot settle, though 4 to 5 minutes are now common for streaming. Once 9 or 10 was the least",
    "above": "needs a third idea or a change of style",
    "moves": "",
    "basis": "several"
@@ -616,6 +616,22 @@
   {
    "name": "Flute call and voice as thread",
    "change": "Intro with a plain flute on two or three sliding notes, a little changed at each return, and spoken words. The words go on over the first drop. The breakdown holds the best known voice of the track. The second drop has one lead of four bars, copied on with small changes, over a plain arpeggio that alters one note a round and many very simple sounds. Order taught, lengths not. See two-versions-of-a-part."
+  },
+  {
+   "name": "Break by emptying",
+   "change": "Do not stack a build on a build. Fall to the reverb of what was playing, then let the main melody enter at once, its last note going up. A stranger sound leads out of it. Another tension: a chord held off pitch that bends home as the kick comes in, see tension-tools."
+  },
+  {
+   "name": "Opening from its own loops",
+   "change": "One big impact, then printed versions of the track's loops (one dry and choppy, one with long tails), a wide low synth, a reverb tail as air, a lead built on the first melody, a hand drum loop that slows into the drop. First loop four times with other effects each time. A last bass note bends down an octave, then new gated bass and new lead together."
+  },
+  {
+   "name": "Tune, then groove",
+   "change": "First part with a rising, bright melody over a high root. A short kick roll without bass closes it. In the second part the tune rests, a tuned hand drum loop leads the groove, and one voice note is held for 32 bars."
+  },
+  {
+   "name": "Written in patterns",
+   "change": "Bar of kick and bass, percussion, four unlike one-shots, plucked lead. Copy the pattern and hand single lead notes to an acid sound, more in each copy. Later open hats for closed ones, then a varied bass and a lead with its notes. Final section, outro by thinning it over the plain bass, intro last."
   }
  ],
  "notes": [
@@ -626,7 +642,10 @@
   "A track on one root can be laid out in a day or two, moving bass and chords take much longer and pay off only if kick and bass stay as hard.",
   "A sequence cut from 8 to 6 steps rolls like triplets over the beat, see triplets-and-other-metres.",
   "Write a theme after the sound-led lines, before the layout, see hooks-and-themes.",
-  "From nothing: empty blocks, lead notes, kick, bass, percussion, print of the groove for the intro, high arpeggio, order of sections, effects, main part as a copy with a new bass, break last. Or sequences on one long root note before the leads, see first-sketch."
+  "From nothing: empty blocks, lead notes, kick, bass, percussion, print of the groove for the intro, high arpeggio, order of sections, effects, main part as a copy with a new bass, break last. Or sequences on one long root note before the leads, see first-sketch.",
+  "Take one or two sounds of each kind: rhythmic stabs that answer, squelches, glitches. Mix old synth colours with new ones.",
+  "Once you know the form well it turns into a stencil. Keep what it taught you and do a few things another way.",
+  "Pick the root with the first sounds or the tune, then make kick and bass. Bright melodies ask for a high root, A sharp is near the top."
  ],
  "related": [
   "track-form",

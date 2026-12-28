@@ -496,7 +496,7 @@
   },
   {
    "name": "Second snare track",
-   "change": "Copy the snare track, leave the main hits alone and place soft extra hits on sixteenths between them, seldom on thirty-seconds. Muted main hits in the copy show where the beat is. Switch the track by section. A reversed snare may lead into some hits."
+   "change": "Copy the snare track, leave the main hits alone and place soft extra hits on sixteenths between them, seldom on thirty-seconds. Muted main hits in the copy show where the beat is. Switch the track by section. Alone such hits are obvious, in the mix they only push the main ones. One that draws attention is too loud. A reversed snare may lead into some hits."
   },
   {
    "name": "Ghosts from an echo",
@@ -513,6 +513,14 @@
   {
    "name": "One loop, three controls",
    "change": "A loop with one control for the amount of hats, one for the snares and one that shifts the start of its rhythms in steps. Turn up the first two over a section, use the third for a changed bar or a fill. Saves a search through many samples."
+  },
+  {
+   "name": "Slices of your own loop",
+   "change": "Print the treated percussion, slice it on every sixteenth and play the slices anew, at other pitches too. A new rhythm in the same colours for a fill or a varied repeat. Copy the track first."
+  },
+  {
+   "name": "One roll of the dice",
+   "change": "Randomise the steps once, press until a good pattern comes, then it repeats exactly and can be learned. Better for odd scraping sounds than chance that goes on. One free voice with its chance in percent may run above."
   }
  ],
  "notes": [
@@ -526,7 +534,10 @@
   "In psytrance acoustic kits fit fills and breaks. The main groove needs only open hat, closed hat and clap.",
   "The fuller the arrangement, the plainer the drums. With a kick on every beat nobody hears the attack of a punchy snare: a simple one or a burst of noise leaves room.",
   "The percussion alone can show the energy of a first part: empty intro, first percussion, more, more, the main hats last as the peak, then all falls away into the break. One step per 16-bar block.",
-  "Before adding notes to a plain beat, give single hits to another drum, a high or middle tom for instance."
+  "Before adding notes to a plain beat, give single hits to another drum, a high or middle tom for instance.",
+  "Kick and bass own the attacks, percussion supports in higher ranges. A kick whose sweep starts no higher than about 8 kHz seldom meets it.",
+  "Hand drum loops against a steady bass: pull pitch and timing toward the track, or play simple hits. For played takes correct only the hits that disturb the groove, on the part you need, and keep every hit different.",
+  "Change the beat where you grow tired of it while listening, not where the grid says."
  ],
  "related": [
   "kick-and-bass-over-a-track",

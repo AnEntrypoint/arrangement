@@ -428,6 +428,10 @@
   {
    "name": "Open chords",
    "change": "Spread the notes of a chord over the range instead of a tight triad low down. Each voice can then step up or down without hitting a neighbour or the lows. Keep the row of chords in one band: move a note that sticks out down an octave, unless it lands a semitone from another. See chords-over-a-track."
+  },
+  {
+   "name": "One melody at three heights",
+   "change": "A line that sounds like a lone preset: give it to a bass voice on the main rhythm, to one two octaves up that sounds only now and then on a random count of 15 steps, and perhaps to one an octave up. All pitches agree, heights and density differ. Octaves are the safe distance, other intervals easily sound awkward."
   }
  ],
  "notes": [
@@ -444,7 +448,9 @@
   "A thin peak: first try the parts you have in other octaves with a few low cuts. That alone can make it far fuller, before any new layer.",
   "Small slow moves, such as slight panning, are heard only when parts lie apart. If a movement has no effect, clear what covers it before you make it bigger.",
   "Share out width as well: one pad very wide with little middle, the next less wide. Cut the lows of a riser before you print it, so it can lie over kick and bass for 4 to 8 bars.",
-  "Two synth lines at once in a full section: one takes the middle, the other the high range, with an equaliser if the notes do not do it already."
+  "Two synth lines at once in a full section: one takes the middle, the other the high range, with an equaliser if the notes do not do it already.",
+  "A wide low-mid synth serves best as a filled region and not as a lead: lows and highs cut, much of its dry signal out. Do not let it run all the time at full range.",
+  "Before you record a live instrument strip the loop to beat, percussion and a bass on the root. Nearly any line fits over that, and the take can be used elsewhere. Check that the lows of the loop do not disturb the microphone."
  ],
  "related": [
   "layering-parts",

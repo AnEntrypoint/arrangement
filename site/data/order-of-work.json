@@ -7,12 +7,12 @@
  "why": "Making and judging pull against each other. Judging too early kills ideas, and inventing during the mix breaks what already works. Work done on the fullest section first also gives every earlier bar something to point at.",
  "steps": [
   "Have ready: a mood in one sentence or a small picture board, the style, a tempo, a key and a rough length. For commissioned work read the brief two or three times and ask about anything unclear before the first note. Length, mood and any sound that must be used are settled there.",
-  "On another day, without a beat and without a track in mind, make stock: single sounds, 5 to 10 transition effects, a set of drums in 20 to 30 minutes. Sort it the next day with fresh ears and keep about a fifth. In a later technical session turn the takes into presets and named files. Render drums and good sounds of every project, also those that did not fit, and keep one base preset per synth that you improve a little each day: rebuilding a kick or patch from nothing costs 10 to 20 minutes each time.",
+  "On another day, without a beat and without a track in mind, make stock, never in the middle of a track: single sounds, 5 to 10 transition effects, a set of drums in 20 to 30 minutes. Sort it the next day with fresh ears and keep about a fifth. In a later technical session turn the takes into presets and named files. Render drums and good sounds of every project, also those that did not fit, and keep one base preset per synth that you improve a little each day: rebuilding a kick or patch from nothing costs 10 to 20 minutes each time.",
   "Find the idea and the hook (the short figure people remember) over a quick stand-in beat, so you hear at once whether it fits. Develop the one or two strongest sounds into the theme. Use plain sounds and one short note length, and think only of pitch and place. Lengths, slides and effects come in a second pass.",
   "Set kick and sub (the lowest part of the bass) in an 8 bar loop. Go on when the two alone make you move. Put every held or repeating sound on the same root note at first. Add one or two parts with a changing melody only when the loop works on that single note.",
   "Add percussion, then stabs (short chord hits) and atmosphere. Lay out hits with plain sounds first: their place in the bar matters more than their tone. Stop when the 8 bars feel like the high point of the track.",
   "Make two or more versions of the full loop and of its main parts, and name them (straight bass, busy bass). Print (render to audio) the pads and atmospheres. See bank-of-variations and print-and-cut. Take the simplest layout near the first idea and develop later.",
-  "Lay out the track from the peak: full section at about 3 minutes, thinner copies to the left, then breaks, final part and outro. Write the intro last, because it needs hints of what the rest contains. loop-to-track has the bars. Falls first, then risers.",
+  "Lay out the track from the peak: full section at about 3 minutes, thinner copies to the left, then breaks, final part and outro. Write the intro last, because it needs hints of what the rest contains: push everything right to make room. loop-to-track has the bars. Falls first, then risers.",
   "Now build the joins and only then decorate: filter moves, fills and effects make sense once you know what they lead to. Start each joining section as a simpler copy of its neighbour.",
   "Replace the stand-ins against the full track. Give the main lead a session of its own, the stand-in keeps its slot, notes and role until then. Set the balance of kick and bass again with everything playing.",
   "Mix when notes, sounds and form are done, in fixed steps you don't reopen: tidy and route, timing of kick and bass, cuts by EQ, rest and compare, dynamics, rest and compare, width, mono check, levels. One return to the EQ step after the comparison is allowed. At the end export the best hits and stabs for later tracks."
@@ -252,6 +252,22 @@
   {
    "name": "Free hour, then craft",
    "change": "Write alone for an hour with nothing technical, then do mix and technical work, if you like with somebody watching. If you drift off at the loop stage, turn it round: an onlooker or a set time gives the push that a running loop takes away."
+  },
+  {
+   "name": "From free recordings",
+   "change": "Play pads, leads and struck tones free and record. Make a rough beat for them to lead into before you clean anything. Then the first transition, a drop from a lucky find, stitching, fills, and filter moves after more than three hours."
+  },
+  {
+   "name": "Session for the gaps",
+   "change": "The form pleases, something is missing: write down which kinds of layer, make only those for named places, play the whole again."
+  },
+  {
+   "name": "Main patterns first, ends last",
+   "change": "One bar of kick and bass, percussion, four unlike hits, lead. Copied patterns with one change each, a final section, then outro and intro by copying and removing. Make bass fills for several parts before you stretch the track to full length."
+  },
+  {
+   "name": "Jam with a backbone",
+   "change": "Kick and bass on players of their own, or one box for all that supports, so something runs from the first minute. Every other voice gets a job beforehand and two hands stay free. A jam gives material, no form."
   }
  ],
  "notes": [
@@ -277,7 +293,11 @@
   "A rough mastering chain while producing keeps the mood up. It is a reference only, see finishing.",
   "Tiny fades of about a millisecond on all cut pieces come once, when nothing moves any more.",
   "In the middle of writing take an instrument that does one kind of sound well, make that sound, place it and go on. A tool that can do everything invites endless turning of knobs there.",
-  "Choose a sound for what it can become in this track with the tools you have, not for how it is raw."
+  "Choose a sound for what it can become in this track with the tools you have, not for how it is raw.",
+  "Pick the root with the first samples, or by the least flexible instrument, before anything is printed.",
+  "Pushed, a track takes about 12 hours: 4 to make, 4 to arrange, 4 to mix. A few weeks is normal.",
+  "If one sound eats half an hour, name the next missing kind of part. If you lose your place, play the whole loop and add something plain.",
+  "If all parts must stand before you arrange, set a point where adding stops, or the day ends on the loop."
  ],
  "related": [
   "loop-to-track",

@@ -309,6 +309,15 @@
    "above": "not enough known by heart",
    "moves": "short tracks of 3 minutes",
    "basis": "once"
+  },
+  {
+   "name": "Time on one idea, improvised",
+   "sweet": "about 13 minutes, five ideas an hour",
+   "range": "5 to 30 minutes",
+   "below": "nothing settles",
+   "above": "you are surprised how long it has been",
+   "moves": "slow material holds longest, see energy-of-a-set",
+   "basis": "once"
   }
  ],
  "right": [
@@ -407,19 +416,24 @@
   {
    "name": "Same sequence, new key",
    "change": "Send the step sequence through a scale lock. For the next track choose its scale there, and the tune fits without new notes. For a variation copy the sequence to a spare slot, change it while only you hear it, then switch over."
+  },
+  {
+   "name": "Open set with one self-running box",
+   "change": "A sequencer that needs no help plays kick, bass, percussion and two simple parts. Two main voices stay for the hands, and one slot stays empty, so that the next layer can answer what is sounding. Get the sounds right first, then write several patterns for each and launch those: new sections from the same sounds. Add a new voice only where there is room."
   }
  ],
  "notes": [
   "Kick and bass still, percussion and leads free: that is where live gear is worth its place.",
-  "One clock and one transpose control for all hardware. A drop from G to F with a slower 136 beats a minute can turn the mood to a deeper groove in one move.",
-  "Bass needs its own sequencer. Thinking about its pattern on a shared one while playing confuses.",
+  "One clock and one transpose control for all hardware. Then a full stop and restart lands together, which is among the strongest moves by hand. Note each new root. A drop from G to F with a slower 136 beats a minute can turn the mood to a deeper groove in one move.",
+  "Bass needs its own sequencer, as does any part that you change most. Thinking about its pattern on a shared one while playing confuses.",
   "Put a limiter just below 0 dB behind live synths. Try it before the show, since some sound harsh.",
   "Keep a sequencer reset in reach. If parts drift, reset, do not nudge.",
   "Keep one empty row or track, to prepare the next part silently. Controls for clips in one half, effects in the other, all on one page.",
   "Preparing is slow but needed once per track. Do not aim for exactness before the first show.",
   "First lay out all rows with their empty clips in place: copy the row of stems down and move its start on. Delete the empty ones later, but keep a few as quick mutes.",
   "Write tempo and scale beside the stems of every track, automatic detection may be wrong. A last block can end the track by itself: kick and bass stop after 8 bars, their loop is halved, and the block runs twice.",
-  "Let started clips wait for the next bar, or for the next two. Then you may press at any moment and every change lands in time. A wait of one beat is for quick fills. When a key is released the clip stops or plays to its end: choose before the show."
+  "Let started clips wait for the next bar, or for the next two. Then you may press at any moment and every change lands in time. A wait of one beat is for quick fills. When a key is released the clip stops or plays to its end: choose before the show.",
+  "A set built only from the devices that come with the program opens on a borrowed computer, and years later as well."
  ],
  "related": [
   "playing-an-arrangement",

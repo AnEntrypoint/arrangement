@@ -352,7 +352,7 @@
   },
   {
    "name": "Chord that solves itself",
-   "change": "All notes start off pitch and reach the chord as the kick enters. See tension-notes for how."
+   "change": "All notes start off pitch and reach the chord as the kick enters. Hold it short and bend late, or the tension is gone before the drop. See tension-notes for how."
   },
   {
    "name": "Rise under the untouched part",
@@ -381,6 +381,10 @@
   {
    "name": "From word to tone",
    "change": "Repeat a slice of speech. Low notes repeat slowly and it stays a word, each octave up doubles the rate, until the repeats melt into a tone. Going up is a ready rise in one sample. End on the root or its fifth. See voices-and-samples."
+  },
+  {
+   "name": "From chaos into key",
+   "change": "Begin with a noisy, atonal sound and slowly turn up how much of it is tuned. Tension by the amount of pitch, not by loudness or filter. For intros and builds."
   }
  ],
  "notes": [

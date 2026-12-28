@@ -438,6 +438,18 @@
   {
    "name": "Main loop muted",
    "change": "Copy the main loop to the front and mute drums, break and bass. Copy that and let the bass in, so that it plays only in the last part of the intro. Tone first, weight second, drums kept for the main part. The same block serves as rest in the middle and as ending. Quickest way for short pieces."
+  },
+  {
+   "name": "Pattern copied to the front",
+   "change": "Main patterns and final section first, then the ends: put a copy of the first pattern in front, take out bass and percussion, leave a few lead notes slightly changed, then a cut before the track proper. Both ends can take five minutes."
+  },
+  {
+   "name": "Two prints of one loop",
+   "change": "Print a loop of the track twice, one raw and choppy, one with long echo and reverb. They answer each other over a wide low synth. A hand drum loop leads out: time it to land on a hit, then let it slow into the drop."
+  },
+  {
+   "name": "Only the tail",
+   "change": "Print an extreme sound with its reverb, cut the notes away and keep the tail. Raise the gain over the first beat so that it sweeps in."
   }
  ],
  "notes": [
@@ -452,7 +464,10 @@
   "Or copy the main part and remove: percussion and bass first, then lead notes. See taking-away.",
   "One tone rendered out of a synth session can open the track. Make it low and an octave up, and try each alone and both together.",
   "While you choose sounds for the main part, mark what suits the intro and go on listening. One round then feeds several sections.",
-  "Two sounds for the first 2 bars over a bare loop: a plain tone with slow, slightly squelchy movement, or one falling note that dissolves (falling-effects)."
+  "Two sounds for the first 2 bars over a bare loop: a plain tone with slow, slightly squelchy movement, or one falling note that dissolves (falling-effects).",
+  "Play the whole track, then push everything right and make the intro from what is there, for example the pad printed and played back in grains.",
+  "A leftover sound out of key and rhythm can still be a bed: reverse it and fade it in and out. Send it through a resonator only if it is mostly texture. Try homeless loops here too, they may fit better than in the main part.",
+  "A soft opening may break into a beat of another kind. One step away gives contrast, the far extreme is a joke."
  ],
  "related": [
   "intro-for-the-listener",

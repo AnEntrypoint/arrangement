@@ -338,7 +338,7 @@
   }
  ],
  "steps": [
-  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing. Ask which role it has: an open, tuneful lead may belong to the build, a dense rhythmic one to the drop. If so, the main part is still to be written. Making sounds and laying out are two kinds of session. If you never leave the loop, keep the second one free of sound design: only throw your stock into the track by the taste of the day.",
+  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing. Ask which role it has: an open, tuneful lead may belong to the build, a dense rhythmic one to the drop. If so, the main part is still to be written. Making sounds and laying out are two kinds of session, and a jam does not give a form by itself. If you never leave the loop, keep the second one free of sound design: only throw your stock into the track by the taste of the day.",
   "Make loop B in an empty place to the right: 8 bars, same key and tempo, new hook or bass pattern, nothing copied. Keep kick and hats if time is short. Then let A and B borrow one part from each other. Print 3 or 4 versions of the hook (thin, normal, busy, only echo), see bank-of-variations.",
   "Decide the form in a few minutes with empty blocks (blank-blocks-and-markers) or take the plan above. Move all old material far to the right as a store. Put A at bar 121 (3:23 at 142) and call it the main drop.",
   "Lay out the peak. Bars 121 to 128: kick, bass and open hat alone. Bars 129 to 168: A in full, five passes of 8 bars, with one small change per pass (variation-over-bars), parts of B as answers from bar 145.",
@@ -516,6 +516,18 @@
   {
    "name": "Seed from a generator",
    "change": "One held note on a source that shuffles hits, kick, snare and samples under it. Copy the section and try melodies and a drawn squelch on the copy. Raise and lower echo and reverb as the way across. New part: a long one-shot on the root on beat 1, the lead answers from beat 2. Swap both sounds until they fit, bass sounds last. A few minutes are enough for a first draft."
+  },
+  {
+   "name": "Second part from empty clips",
+   "change": "Not a copy with mutes. Lay empty clips on the same tracks and write other notes, another rhythm, another role: chords in the first part, one repeated short rhythm in the second. The sounds hold the track together."
+  },
+  {
+   "name": "A, B and a break in one sitting",
+   "change": "Set this as the goal of the day: three blocks that differ make an outline, the rest is order, links and polish. For the second part take many things out and let one or two new voices into the room. Make the break from a print."
+  },
+  {
+   "name": "Loop with bent time",
+   "change": "A loop whose steps change in length fights any steady beat. Silence its drums, print it, trim it until it lands on the bar and build a track round it as the theme."
   }
  ],
  "notes": [
@@ -524,7 +536,10 @@
   "A cheap fill for the fourth pass: take the first six sixteenths of the pattern and repeat them.",
   "If all patterns follow one clock, a new tempo alone takes the material into another style. Try it before writing more.",
   "Work from a messy sketch in the same way: look for the best rhythms, put one hook in the main place, replace weak sounds on the same notes.",
-  "Old loops on the disk often lack only surroundings: drop one late on the timeline, open one group for the intro, throw ideas in at about -10 dB and balance them last."
+  "Old loops on the disk often lack only surroundings: drop one late on the timeline, open one group for the intro, throw ideas in at about -10 dB and balance them last.",
+  "If you want all parts ready before you arrange, set a point where adding stops, or the day ends on the loop.",
+  "Playing over a click makes takes that can be cut. Long takes first without judging, then cut out the good places. A running patch works the same way: print some minutes and set a beat to the best loop.",
+  "You may also explore first: save each good small piece, come back later with a fresh ear and build the track from the best."
  ],
  "related": [
   "build-from-the-peak",

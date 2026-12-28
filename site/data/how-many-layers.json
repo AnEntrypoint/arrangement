@@ -455,6 +455,10 @@
   {
    "name": "Full sounds, placed",
    "change": "With finished sounds that each fill their own range, kick and bass, one or two synths and perhaps an atmosphere are enough and nothing needs stacking. The work goes into where each one stands. A whole draft can take about an hour this way."
+  },
+  {
+   "name": "Session for the gaps only",
+   "change": "When the order of the track pleases, write down which kinds of layer are missing (a tune, glitches for the break, a stab pattern) and make only those, each for a named place. Then play the whole track again."
   }
  ],
  "notes": [
@@ -467,7 +471,12 @@
   "A ghost layer so quiet that muting changes nothing may stay as air or go. It is never the fix for a weak groove.",
   "Fill from the bottom: kick and bass, mid synth, voice or texture, pads, percussion on top. Before each addition look which stretch of height and width is still empty, and try sounds until one lands there by itself. Two pads share the width when one is very wide and the other keeps some middle. When nothing is empty the section is full.",
   "Leave the stretch just above kick and bass thin. A low, thick pad belongs where these two are silent.",
-  "A one-shot with much effect is neither lead nor running rhythm. It comes after the leads and main parts, is used sparsely, has its lows cut and gives way to them."
+  "A one-shot with much effect is neither lead nor running rhythm. It comes after the leads and main parts, is used sparsely, has its lows cut and gives way to them.",
+  "An elaborate sound often serves best in the plainest role. A voice made of random grains may play one note for 32 bars: no grain repeats, so it stays alive.",
+  "Kick and bass own the attacks. Percussion supports, mostly higher up. If the kick starts its sweep no higher than about 8 kHz, bright percussion above it seldom collides.",
+  "One part at a time carries the wild treatment. When the drums get it, turn the lead down or take it out.",
+  "If the loop seems full but dull, compare with other music. Mostly one range is empty, often the top, and one part such as a ride loop cures it.",
+  "One sound worked out until it does its job tells more than a hundred that do a little each."
  ],
  "related": [
   "taking-away",

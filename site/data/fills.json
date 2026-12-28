@@ -425,7 +425,7 @@
   },
   {
    "name": "Fill from your own bass",
-   "change": "Run only the middle layer of the bass through step effects, record, put the few good pieces into holes of the riff. Leave the sub (the lowest layer) alone. It belongs to the groove it interrupts."
+   "change": "Run only the middle layer of the bass through step effects, record, put the few good pieces into holes of the riff. Fill the clip to one unbroken block first, take the ducking off while you print, and put it back on a group with the played bass and the pieces. Leave the sub (the lowest layer) alone. It belongs to the groove it interrupts."
   },
   {
    "name": "Scrambled groove for a wild break",
@@ -466,6 +466,14 @@
   {
    "name": "Played drum fill",
    "change": "A ready acoustic fill for the turn or the break only, while the steady hats and clap stay electronic. Try it in its place in the track: many good fills do not fit at all."
+  },
+  {
+   "name": "Muted second player",
+   "change": "A written source plays the sliced break. A second source of random triggers goes to the same slices and wins whenever it sends. Keep it muted, open it for a moment and the break scrambles, close it and the written beat goes on in place. Good live."
+  },
+  {
+   "name": "One held key, one fill",
+   "change": "A patch that plays a whole percussion fill from a held key gives another one on each key. A family for the whole track with no sample that people know. For snare fills morph one snare into several shapes."
   }
  ],
  "notes": [
@@ -481,7 +489,7 @@
   "Quick relatives of a sound: copy a hit and move its start point, give each note a random pitch, or let one kick repeat very fast inside its step (as a fill, not on the main pulse). A rhythmic one-note line turns with two stepped notes at its end: a fill from a sound that already lives in the track holds together better than a foreign effect.",
   "The riff thinned by a high-pass for a fill also serves as an intro.",
   "Strong effects need not wait for the main break. Short ones also suit small breaks and running sections.",
-  "Fills come last, when lengths and phrases are fixed, since every cut would move or break them. Keep a store of printed ones and make short versions by muting the first two notes. Then go along the track and replace only the weakest."
+  "Place fills last, when lengths and phrases are fixed, since every cut would move or break them. Make a store of printed ones early, while the project is small, for several parts, and make short versions by muting the first two notes. Then go along the track and replace only the weakest."
  ],
  "related": [
   "drum-rolls",

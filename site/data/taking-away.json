@@ -443,7 +443,7 @@
   {
    "hear": "Mutes sound cut off",
    "cause": "tails stopped with the part",
-   "fix": "mute the notes and let echo and reverb ring, see echo-and-reverb-tails"
+   "fix": "mute the notes or triggers, not the sound, and let echo and reverb ring, see echo-and-reverb-tails. One press, exactly on or off, and no fader to find again"
   },
   {
    "hear": "You can't bring yourself to delete",
@@ -516,13 +516,23 @@
   {
    "name": "Move before you add",
    "change": "A thin section that seems static: first change something that already sounds, by filter, space, chance of notes or pitch bend. Add a part only where a job is really empty, such as a sweep into a change or a missing low layer. Wins in ambient and minimal styles."
+  },
+  {
+   "name": "Down to the drums, then try anything",
+   "change": "A sketch that feels like a loop: take all but the drum beat away and throw resampled bits over it. In little more than an hour you may have several new loops. The old version is still there. Hard is only the choice."
+  },
+  {
+   "name": "New section by removal",
+   "change": "Take out many parts at once for the second part, then let one or two new voices into the room."
   }
  ],
  "notes": [
   "The open hat is the first to go in percussion. The snare decides the felt pace, so try both ways.",
   "Stay with notes while you cut, since they are easy to change. Print to audio when you want to reverse or stretch a single piece.",
   "Muting at random is a quick way to find the break, the outro and the DJ intro in what you already have.",
-  "Any gap can take one effect, also in small breaks and not only before the main drop. A gap with nothing in it is allowed too. A gap exists only if every part that crosses it is cut, not just the riser: go through all tracks at that bar."
+  "Any gap can take one effect, also in small breaks and not only before the main drop. A gap with nothing in it is allowed too. A gap exists only if every part that crosses it is cut, not just the riser: go through all tracks at that bar.",
+  "Where two leads alternate take the filler sounds on the grid away: the talk is then heard.",
+  "One part at a time holds the wild processing. When a new idea gets it, the older one leaves."
  ],
  "related": [
   "build-from-the-peak",

@@ -468,6 +468,14 @@
   {
    "name": "Build around a find",
    "change": "A chance sound may beat weeks of careful work. Take everything else out, make this the subject of the track, and write a new peak around it."
+  },
+  {
+   "name": "Three things that carry",
+   "change": "Choose three elements, for example piano, pad and beat, and make them work alone. All else is decoration. Do not fix early where a break or build must come. Wins as a way out of routine."
+  },
+  {
+   "name": "Peak loop for old jungle",
+   "change": "Held sub, sliced break, one retriggered chord stab, a grain layer and a copy of it with other samples, underwater pad played as chops, cuts of one long siren sweep, a ride loop for the highs, an acid line last. Then set a point where adding stops, or the form never gets made."
   }
  ],
  "notes": [
@@ -475,10 +483,11 @@
   "Copying the loop forward and adding to it is the habit to avoid. The start is then as full as the loop and the rest has nowhere to go.",
   "For a 1990s sound take a few synths and work only with patterns and automation, no audio cutting.",
   "Mute the stabs (short chords) on the beat where two leads answer each other.",
-  "An effect, a fill or a gap can only be fitted to a drop that exists. That is why bass and percussion come first even if they don't sound in the intro.",
+  "An effect, a fill or a gap can only be fitted to a drop that exists. The same goes for a break: write the melody it leads to, then the break can borrow its key, notes and sounds. That is why bass and percussion come first even if they don't sound in the intro.",
   "Repeat one early pattern near the end, it closes the circle.",
   "If you fill an intro and feel that the drop lacks a lead, stop. Copy the parts you have to an empty place further right, in the shape of a main part, and write the lead there. A hint of it can be written only when it exists.",
-  "Starting at the peak is a habit and no law. Some begin with the intro or with the breaks and get there too."
+  "Starting at the peak is a habit and no law. Some begin with the intro or with the breaks and get there too.",
+  "Around a played instrument the order can be: drone, bass, hand drums, one low string hit every few bars, rhythmic takes, one synthetic sound, a riser from the instrument, and only then the real melody cut out of the takes."
  ],
  "related": [
   "loop-to-track",

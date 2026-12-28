@@ -323,7 +323,7 @@
   },
   {
    "name": "Hold the last phrase",
-   "change": "Catch the end of a lead in a delay with a hold function, add reverb. It is the pad under the break or a change of key."
+   "change": "Catch the end of a lead in a delay with a hold function, add reverb. It is the pad under the break or a change of key. A grain effect fed by the running lead gives such a pad live, over any join."
   },
   {
    "name": "Stab that blooms",
@@ -380,13 +380,17 @@
   {
    "name": "Word here, tail there",
    "change": "Print the echo of a word, then mute the word. The two are now separate pieces: dry in one place, only the tail in another, on either side of a border."
+  },
+  {
+   "name": "Three switches for one voice",
+   "change": "Dry, to the echo, to the reverb. Tap to send one hit to the echo and the next to the reverb while the rest stays dry, lock it to wet the whole line. Accents, answers and phrase ends without writing a note. Best with short hits."
   }
  ],
  "notes": [
   "How long echoes last until they are 40 dB down, worked out for a dotted quarter at 145: feedback 60 percent about 3.5 bars, 85 percent about 10.5, 90 percent about 16.5, 95 percent about 34. Real units differ a little.",
   "Do it at every join and in both directions, and some air of the last part is always there. Sections then belong to one place without a separate pad.",
   "Put the amount of reverb on a control: dry and near for lines, washed for joins.",
-  "Repeat the same throw at a later phrase end and it becomes a gesture of the track.",
+  "Repeat the same throw at a later phrase end and it becomes a gesture of the track. Dry bar, large echo and reverb only on its last short figure: the tail fills the bar and no other fill is needed.",
   "One long echo channel for every synth that leaves gives a common way of changing scenes.",
   "Record the hand movement as a guide, redraw what does not fit, render. In the end return echo time to its synced value and feedback to zero.",
   "Record lines dry, cut out the good phrases, then put the same echo back on the audio channel (easily forgotten). Cuts are clean and echoes run over the gaps.",
@@ -398,7 +402,8 @@
   "A long echo on the few notes of an early, thin form of a tune lets them ring together almost as a chord. The later notes are then expected. All of them must lie in the scale.",
   "The same throw can lead into a break and out of it again. Any curve on feedback or filter runs once and holds its last value, a repeating one snaps back over the edge.",
   "Print every long throw. A live echo rings into the next section for an unknown time. As audio its end and its fade are yours, so the tail's length is a choice of arrangement.",
-  "The amount of wash is the size of a change: a little at a turn inside a section, much between sections. See transition-size."
+  "The amount of wash is the size of a change: a little at a turn inside a section, much between sections. See transition-size.",
+  "If the first repeat is not what the ear takes as the hit, slide the clip until the important repeat falls on the beat, see crossing-the-edge."
  ],
  "related": [
   "space-and-tails",

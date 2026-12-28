@@ -396,7 +396,7 @@
  "variants": [
   {
    "name": "Kick and bass that trade places",
-   "change": "Drive the kick from hits on 4 of 16 steps and the bass from every step without a hit. Add kicks at the end of a bar and those bass notes vanish by themselves: fills without a clash."
+   "change": "Drive the kick from hits on 4 of 16 steps and the bass from every step without a hit. Add kicks at the end of a bar and those bass notes vanish by themselves: fills without a clash, and hardly any ducking is needed."
   },
   {
    "name": "Bass on the kick",
@@ -451,7 +451,11 @@
   "Decide now which later part needs the space just above the bass. If low growling synths will come, roll off the top of the bass already at this stage.",
   "Group kick and bass, since they leave together: a break is then one move.",
   "Choose the root so that every later move of the bass stays between about 37 and 73 Hz, see key-and-root-over-a-track.",
-  "Settle the groove of the pair early, its final sound late. One kick sample and a plain bass will do while the track grows. Then one or two hours on both, when all other parts stand: earlier there is nothing to balance them against, and you polish details nobody will hear."
+  "Settle the groove of the pair early, its final sound late. One kick sample and a plain bass will do while the track grows. Then one or two hours on both, when all other parts stand: earlier there is nothing to balance them against, and you polish details nobody will hear.",
+  "The rule for rolls holds for a single extra or missing kick too: delete the bass note where the kick lands. Placing notes that way solves the clash with no processing.",
+  "A fill of kicks is meant to be a little weaker than the groove on both sides of it. Groove, louder roll, groove makes the return a step down.",
+  "A bright melody asks for a high root and a punchy bass. Of several bass patterns keep the one whose accents fall with those of the tune.",
+  "Under a busy break beat a short bass that takes the notes of the plucked line reads as one figure with it. Under many pads use a plain sub of few notes, with glide."
  ],
  "related": [
   "bass-line-development",

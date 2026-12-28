@@ -313,7 +313,7 @@
   {
    "hear": "Squelches or talking sounds are not understood",
    "cause": "Too many and too short",
-   "fix": "Fewer and longer notes, so the movement has time."
+   "fix": "Fewer and longer notes, so the movement has time. A wobble too: once per note, resting at its end, is a low lead."
   },
   {
    "hear": "Clicks at the cuts",
@@ -394,18 +394,28 @@
   {
    "name": "Anchors and ghosts in an arpeggio",
    "change": "Six notes at one loudness are flat, random loudness on all is only random. Keep one or two of them, the highest or the lowest, loud and fixed in each round, pull the others far down and let only those vary. The loud ones form a figure that rings in the echo, stronger still when the echo swings left and right."
+  },
+  {
+   "name": "Layers at different speeds",
+   "change": "When several voices share one melody, let some of them be plucked at a slower rate. The texture stops being one block and gaps open between the notes."
+  },
+  {
+   "name": "Fewer of the striking gesture",
+   "change": "A bent lead figure that returns too fast needs no new sound. Delete two of its places and shift one. The more special a gesture, the rarer it may be."
   }
  ],
  "notes": [
   "Work on density before loudness. More notes and faster steps raise tension, fewer and slower calm it.",
-  "In dub the missing notes make the groove as much as the slides do.",
+  "In dub the missing notes make the groove as much as the slides do. A stab groove may work alike: fewer hits, longer echoes, reversed sounds in the reverb between them. The space is then a part and not a hole for another layer.",
   "Leave no row of equal square pieces after cutting: lengthen one a little, shorten another. Print an arpeggio to notes, check that it sounds the same, then mute some and lengthen every second or third note of one pitch. An untouched arpeggiator sounds mechanical.",
   "A held note whose tone steps on the clock is heard as melody: calm on quarters, a riff on sixteenths. Let the volume follow the same clock.",
   "For a background lead write for the tail: echo mix above half, feedback until the repeats just reach the next phrase, and gaps left on purpose. For a front lead the note is louder than its tail. See space-and-tails.",
   "Bright metallic sounds are often more use as short sixteenth hits than held.",
   "A pulse dip that is made shallower calms a gated lead for a quiet section without changing a note.",
   "In sound recordings, one long found moment may stay whole. Cut the rest short and let the gaps make a rhythm.",
-  "Off-grid rolls such as three hits in a space or five in two beats need a thin bass. See triplets-and-other-metres."
+  "Off-grid rolls such as three hits in a space or five in two beats need a thin bass. See triplets-and-other-metres.",
+  "After a stretch of very short hits set the sound to hold as long as the key is down, so that one line can mix clipped and held notes.",
+  "For a synthetic voice one note bent slowly by a semitone at most may be enough. Shorten its notes by hand where the exact end of the voice matters, a gate gives less control."
  ],
  "related": [
   "variation-over-bars",

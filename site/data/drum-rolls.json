@@ -433,10 +433,18 @@
   {
    "name": "Bursts by chance",
    "change": "Over a strictly regular kick let chance decide when a snare burst starts and how many hits it has. No two are alike, and the kick keeps the bar readable. Print a long take and keep the best places."
+  },
+  {
+   "name": "One track for kick and bass",
+   "change": "Put both on a track that plays one note at a time. Every roll hit then replaces the bass note and nothing overlaps. Elsewhere mute the bass under the roll."
+  },
+  {
+   "name": "One snare in many shapes",
+   "change": "Morph one snare toward other hits, print a set and play the fill from it. The tone changes from hit to hit and it stays one drum. A single distinctive hit goes at the end of the bar."
   }
  ],
  "notes": [
-  "The order of energy should be groove, roll a little lower, groove again. The low end does not feel empty under a kick roll, because the roll fills it.",
+  "The order of energy should be groove, roll a little lower, groove again. The low end does not feel empty under a kick roll, because the roll fills it. Compare the roll with the groove around it, not with the same roll over bass: it is meant to be weaker.",
   "Some older goa tracks let the bass run under double kicks. It works and is muddier.",
   "Copy the notes of the kick roll to the snare for an instant pair. Switch the grid between 1/16, 1/32 and 1/64 while drawing.",
   "A small stock of printed rolls, some filtered, some not, gives many different joins by placing and combining alone.",

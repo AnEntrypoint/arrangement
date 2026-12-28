@@ -364,7 +364,8 @@
   "A tail cut short sounds cheap. Render more than you need and trim by ear.",
   "Do not polish an opening hit for long. A muffled kick in a large room is good enough to go on with.",
   "Render at once. One file gives the opening, the break hit, the lead-in and the stray effect.",
-  "A made hit lets you choose between a hard click at the front and a pure low boom. Before a quiet break the boom is safer. Mixed with a falling effect a splash marks each new thing in an intro, see announcing-a-change."
+  "A made hit lets you choose between a hard click at the front and a pure low boom. Before a quiet break the boom is safer. Mixed with a falling effect a splash marks each new thing in an intro, see announcing-a-change.",
+  "An intro of pads, tails and loops can still lack a first event. One large hit at the very start tells the listener that something begins, see intro-for-the-listener."
  ],
  "related": [
   "reverse-lead-ins",

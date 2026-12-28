@@ -500,6 +500,10 @@
   {
    "name": "Voice as the way up",
    "change": "From a plain chopped word to ever wilder pieces of the same phrase, small bits with echo between them. The drop gets a slower version. See voices-and-samples."
+  },
+  {
+   "name": "All into one point",
+   "change": "Break and build seem weak: let everything run together into one zap. Rise slowly, and only at the very end shoot up into a point, then the drop. Draw it as one automation line, because the last bit has to sit exactly."
   }
  ],
  "notes": [
@@ -509,7 +513,7 @@
   "Fade groups with a separate gain stage and leave the mixer fader free.",
   "Put the closing filter in front of the reverb: the sound thins while its tail rings on.",
   "Echo can climb too: taps that get louder up to the bar line, or feedback and time turned by hand, then returned to the synced value and zero.",
-  "The rise may flatten in its last bar, followed by a gap with one small signature sound.",
+  "The rise may flatten at the very end of its 8 bars, so that one small signature sound (a bell, a word) is heard clearly right before the drop. A sound that still climbs would cover it.",
   "Reversed hats add some sizzle to a sweep. Risers only support, the music has to say that this is the peak.",
   "Let a second movement grow with the rise, such as a phaser or flanger whose speed and feedback follow the same curve. Speeding up towards the landing works better than slowing down. Keep feedback below 100%, and do not use both at once.",
   "The kick of the track, printed at double speed, cut exactly to tempo and held for 8 bars while its pitch only rises, starts as a beat and ends as a tone, so the riser begins with something known. Such a loop breaks into digital dirt near the top. Over 8 bars its rise takes 12 to 14 s. Make the rise longer than the bars you have so that it never gets there, lower its range, or keep the dirt as the last moment of madness."

@@ -184,7 +184,7 @@
   "Set every gate, stepped filter and echo in this part to threes: 6 or 12 steps, echo of an eighth or an eighth triplet.",
   "Make the bridge. For 2 to 4 bars thin the bass and let percussion or a gated held note bring the new count in quietly.",
   "Hold the triplet part for 8 or 16 bars, no more on the first try.",
-  "Go back on beat 1 without a build and let the melody run through. Check the four bars around each edge in a loop."
+  "Go back on beat 1 without a build or a warning, so that the straight bass lands as a blow, and let the melody run through on the straight steps. Check the four bars around each edge in a loop."
  ],
  "settings": [
   {
@@ -221,7 +221,7 @@
    "below": "slow pulse",
    "above": "a buzz. 8 or 16 fight the bass",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Triplet end of a straight theme",
@@ -334,6 +334,10 @@
   {
    "name": "Echoes in their own time",
    "change": "Cut a hit with free-running echoes so that the hit itself is exactly on the beat, and let the tails run against the grid for a few beats. The anchored hit makes it sound meant, too long and it is only wrong."
+  },
+  {
+   "name": "Pattern with bent time",
+   "change": "If the number of rows per beat changes inside a pattern the rhythm speeds up and slows down. A steady beat on top hardly works. Silence the drums, print the loop, lengthen or shorten it until it lands on the beat, and use it as the theme of a track."
   }
  ],
  "notes": [
@@ -341,7 +345,7 @@
   "At the same tempo an eighth triplet is a third longer than a sixteenth: 0.138 against 0.103 s at 145. The part sounds slower although the kick is the same.",
   "Sixteen bars of 3/4 take the time of 12 bars of 4/4. A block of 4 such bars meets the 4/4 bar again after 3 bars.",
   "For the held vowel: play the natural start once, then loop inside the steady part with a short crossfade. Raise the attack of the loop so that it slips in under the end of the phrase. Tune it to the bass.",
-  "Hints help the change: single vowels of the chant, not yet gated, in the straight part before. Not everyone likes this device in psytrance, so use it knowingly. True 3/4 is rarer there than triplets.",
+  "Hints help the change: single vowels of the chant, not yet gated, in the straight part before. Not everyone likes this device in psytrance, and many file a track with triplets under progressive, so use it knowingly. True 3/4 is rarer there than triplets.",
   "A theme sounds plain: look at its rhythm before its sound. Notes slightly off the grid and a triplet end turn a sine tone into a theme, and the triplets announce the turn."
  ],
  "related": [

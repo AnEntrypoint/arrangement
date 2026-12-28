@@ -480,6 +480,10 @@
   {
    "name": "Near and far twin",
    "change": "Of two similar leads the sliding one gets clearly more echo and reverb, the short-note one stays drier. One stands behind the other, although range and tone are alike. Long gestures bear the space, busy ones blur."
+  },
+  {
+   "name": "Tail on a handle",
+   "change": "A pad with a very long tail is hard to place. Print it, play it in a grain player and draw or hold the place that is read. The tail then ends where the arrangement wants it."
   }
  ],
  "notes": [
@@ -490,10 +494,11 @@
   "Width is space too: about 10% to each side is heard, 50% is plenty. Keep it on one control and open it in the bare parts.",
   "One reverb in three sizes, each with a level in front, serves near, middle and far. Hats into the long one for one splash now and then.",
   "The same long echo for each synth that leaves gives a track one way to change scenes and a bed nobody had to write.",
-  "When a loop with echoes is already lovely, let it run for a minute or more and add nothing.",
-  "Notes with a softer start leave more room for the repeats. Few long squelches, each with slightly other speed, tone or octave, never sound copied.",
+  "When a loop with echoes is already lovely, let it run for a minute or more and add nothing. A plain lead into an echo that keeps changing fills a long stretch of techno or ambient, the change sits in the effect.",
+  "Notes with a softer start leave more room for the repeats. Few hits, long echoes and reversed bits in the reverb between them: the space is a part of its own, no hole for a layer. Few long squelches, each with slightly other speed, tone or octave, never sound copied.",
   "If cut slices already play an echo rhythm, keep the real echo behind them almost unheard, only for width. Two audible echo rhythms blur each other.",
-  "Print hits with their reverb if you like, but never with their echo. Clean ends can be cut, reversed and moved, and echo on chosen hits is then a means to build up."
+  "Print hits with their reverb if you like, but never with their echo. Clean ends can be cut, reversed and moved, and echo on chosen hits is then a means to build up.",
+  "If the end of one phrase needs more length, lengthen only its echo: with few notes the tail belongs to the phrase."
  ],
  "related": [
   "echo-and-reverb-tails",

@@ -345,7 +345,7 @@
   },
   {
    "name": "Selector over four patterns",
-   "change": "Four related 16-step patterns, and one control or drawn curve that chooses which plays. A line four times as long that stays in the family. Drawing the choice by hand suits a dance track best."
+   "change": "Four related 16-step patterns, and one control or drawn curve that chooses which plays. A line four times as long that stays in the family. Drawing the choice by hand suits a dance track best, since the changes then fall where the track needs them. A very slow ramp suits calm music."
   },
   {
    "name": "Hats over three beats",
@@ -366,6 +366,14 @@
   {
    "name": "Octaves on a slower clock",
    "change": "Above patterns that alternate lay one very long row, 32 bars for example, that says only octave up, same, or octave down. The register changes at other times than the pattern, so simple material hardly seems to repeat."
+  },
+  {
+   "name": "Notes and sound on two counts",
+   "change": "Notes over 8 steps, the choice of sound or accent over 5: the pair returns after 40 sixteenths, 2.5 bars. A trigger row of 7 on top stretches it to 280 steps, 17.5 bars. Tiny parts that hardly repeat. The way it loops is a little awkward, so best without a strict beat."
+  },
+  {
+   "name": "Ten beats",
+   "change": "An exercise in form: a whole piece of exactly ten beats, two and a half bars, with a beginning, an event and an end. Parts may run in double time."
   }
  ],
  "notes": [
@@ -382,7 +390,8 @@
   "Accents from two rhythms at once, the plain clock and an evenly spread pattern, shift slowly from bar to bar. This fits acid lines.",
   "A one-shot (a sound played once) looped in very short random lengths turns some hits into rolls. Let its decay follow a fixed one-bar pattern so that the chaos has a frame.",
   "No odd loop length in your sequencer? Write the figure out by hand over the next bars, each copy starting where the last one ended, and let the last notes run over into the next phrase.",
-  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths. A main break of 31 bars in place of 32 brings the drop before the listener has counted to the end. A DJ who loops it must cut at the real return."
+  "Exchange two filter clips now and then, or swap them between two filters: many versions of one note. Drawn clips allow steps and free shapes, a cycle does not. Blocks of the track with odd bar counts are on section-lengths. A main break of 31 bars in place of 32 brings the drop before the listener has counted to the end. A DJ who loops it must cut at the real return.",
+  "A chopped voice in triplets wants a gate on triplet steps and a count that three divides, such as 12. Other counts work but do not close with the bar."
  ],
  "related": [
   "triplets-and-other-metres",

@@ -303,7 +303,7 @@
  "variants": [
   {
    "name": "Clone, then change one thing",
-   "change": "Loop the phrase twice, make the second pass an independent copy and edit a few notes or swap the closed hat for an open one on the same steps. Twice the length for little work. A lead once plain and once edited, with filter and echo moving over the pair, is enough for a break."
+   "change": "Loop the phrase twice, make the second pass an independent copy and edit a few notes or swap the closed hat for an open one on the same steps, or for one open hat on every fourth step. Twice the length for little work. A lead once plain and once edited, with filter and echo moving over the pair, is enough for a break."
   },
   {
    "name": "Change only the velocities",
@@ -331,7 +331,7 @@
   },
   {
    "name": "Choose between written phrases",
-   "change": "Keep several two-beat clips, one rising and one falling, and let chance pick one on each beat. Or let a slow control over tens of bars play pattern 1 several times, then 2, 3 and 4, while a longer layer shifts everything by an octave."
+   "change": "Keep several two-beat clips, one rising and one falling, and let chance pick one on each beat. Or let a slow control over tens of bars play pattern 1 several times, then 2, 3 and 4, while a longer layer shifts everything by an octave. Let the first block go round a few times before the next one comes."
   },
   {
    "name": "A loop that slowly rewrites itself",
@@ -388,6 +388,10 @@
   {
    "name": "Detail in one round only",
    "change": "Write a drum phrase as two rounds and put the cowbell, the tom or the bell of the hat into only one of them. With details in both it is too full. For a played feel keep to what one drummer could do: rim and snare close together seldom convince."
+  },
+  {
+   "name": "Two short counts",
+   "change": "Notes on 8 steps, their sound or accent on 5: home after 2.5 bars. See odd-lengths."
   }
  ],
  "notes": [
@@ -404,7 +408,11 @@
   "Swapping only the click of a kick changes its era or style and keeps its weight.",
   "A part that stays flat: cut the sound in pieces and leave gaps before you add a layer. If the edits keep getting worse, stop. The first version often wins.",
   "Lock kick and bass before you try random versions: over one steady rhythm changes read as development, not as another track. A simple sound will do if no two segments have quite the same notes.",
-  "Let the send levels of a repeating line wander a little at random: its space changes and nothing is drawn. For textures, not as the normal state."
+  "Let the send levels of a repeating line wander a little at random: its space changes and nothing is drawn. For textures, not as the normal state.",
+  "Two or three versions and a new order each time go further than a fourth version. If the pattern is a catchy, uneven one play it four times first, then a twist from its own notes, such as a small group of three played twice.",
+  "Place the change where you grow tired in listening through, not where the grid says. For played percussion repair only what disturbs and keep every hit different.",
+  "A plain sound needs notes that change, a sound that moves inside may keep its notes. A start point that shifts a little per note keeps a repeated tune alive.",
+  "Bass glides drawn by hand, range one or two octaves, can differ each time. Automatic ones all have one shape."
  ],
  "related": [
   "two-versions-of-a-part",

@@ -507,13 +507,25 @@
   {
    "name": "String of hits first, places later",
    "change": "Record single hits in the key of the track, one every half note, print them and cut the file at the half notes into a drum sampler. Each has its own filter, pan and reverb. Then place them like percussion. Sound and place, thought of apart, go faster."
+  },
+  {
+   "name": "Turntable answers",
+   "change": "Print a long piece of the voice and play it from random start points with the speed braked down to a stop. A row of 16 steps says which notes brake: random first, then a few set by hand. For phrase ends."
+  },
+  {
+   "name": "Now and then, never the same",
+   "change": "Draw notes at irregular places for a bank of tuned stabs picked by chance, give them a very long reverb of their own and let them float behind the groove."
+  },
+  {
+   "name": "One free drum voice",
+   "change": "Over the written drums one voice whose hits come by chance, with pitch and tone changing too, through a glitch effect. The percentage is a density control: low where the part should breathe, up toward a change."
   }
  ],
  "notes": [
   "Keep main leads and small effects in two separate groups. Effects do the step into the next bar, so the leads need not.",
   "Print one large stab with its reverb as a short sample and keep it aside for the strongest places. Whether it is used is decided last.",
   "Split a small figure over several sounds, some dry and short, some long, one with echo, and double single hits for stress. Each can then enter or leave by itself, and one group control fades them all.",
-  "A recorded sweep of a minute is raw material: take one or two seconds. Of a hit with random movement render several passes and place the one that fits, else the track changes at every play. Reversed it is also a small riser.",
+  "A recorded sweep of a minute is raw material: take one or two seconds. Print it without echo, choose the point of the movement for each hit, then put the echo on. Of a hit with random movement render several passes and place the one that fits, else the track changes at every play. Reversed it is also a small riser.",
   "A formless noise fits once it has a pulse: chop it with a gate on the grid (the content stays wild, the on and off follows the beat, and it can run longer), or put it on one long note with two curves of 1 to 2 bars.",
   "Sparkles at a free rate sound like a cloud, locked to the grid they belong to the groove.",
   "Failed notes, squeaks and breath from recordings give a moment of tension. Keep them in a folder.",
@@ -524,7 +536,13 @@
   "Sort what plays into three kinds: the groove (kick, bass, percussion), short rhythmic lead lines in the key of the bass, and noisy random hits. If one kind is missing or two parts do the same job, you know what to add or mute. Only the noisy hits may ignore the key.",
   "A random pattern may renew itself on every loop or every second to eighth one. For noisy hits every loop is fine. For anything heard as a line wait for a good one, then switch the chance off. The same for effects or sounds picked anew at each note: half of it may be unusable, so record long, for effects and for melodic lines, and keep the good moments.",
   "Do not judge effect material alone. Drum hits through echoes with random times sound bad solo, and cut, reversed and set before a change they work. Mangled and resampled loops are raw material too, not finished parts.",
-  "Sounds with much inner movement (rows of changing hits, one-shots) want long notes on the root and little tune. One-shots come after leads and main parts and give way to them."
+  "Sounds with much inner movement (rows of changing hits, one-shots) want long notes on the root and little tune. One-shots come after leads and main parts and give way to them.",
+  "Build with plain things that run through, season with strange ones. Near the end of a loop two or three effects from odd sources are often what is missing. Print each, even if it is for another track.",
+  "One vocal phrase with its pitch pulled to the root gives chops that can fall anywhere: calls, fills, a held choir.",
+  "Two alike hits do not answer each other. Take a chord, a zap, a squelch.",
+  "Hand drum loops drift in pitch and play finer than the grid. Pull both toward the track or play simple hits, and keep only the loop that works.",
+  "A bend only on the last chord of a phrase marks its end. The strangest sound serves best as the way out of a part, wild glitches best in the break.",
+  "Check once that loose samples still sit on the grid. A bell struck in the track must ring out."
  ],
  "related": [
   "call-and-response",

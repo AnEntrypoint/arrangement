@@ -380,14 +380,26 @@
   {
    "name": "Three shapes in pairs",
    "change": "Draw three slow shapes. The first and second together give the pitch, the first and third decide if a note sounds, the second and third move the filter. Each pair shares a source, so the result keeps a sense of rhythm and centre that free chance lacks. Lock the pitch to the scale. New shapes give a new line, so record several."
+  },
+  {
+   "name": "Generator with a memory",
+   "change": "Put a recorder behind the random source and switch it off when a good run appears: it loops. Record at the speed of the notes, or the phrase is half as long. Then shorten it, slide to a neighbouring stretch, widen or narrow its range, and return to the first form: the return makes the detour a variation."
+  },
+  {
+   "name": "Same tune, other rates of chance",
+   "change": "Several clips with one melody: plain, a new random value each beat, a new one each sixteenth. Switch plain, random, plain. The chance is not stored in the notes, so print a pass you like."
+  },
+  {
+   "name": "Drawn order of slices",
+   "change": "A drawn curve one bar long picks the slices in place of chance, and a second lane says which run backwards, some of the time. Limit the choice to 16 or 32 so that each slice starts on an attack."
   }
  ],
  "notes": [
   "One random value held for each note makes tone or decay follow the rhythm, so even a single pitch stays alive. Short notes suit it best, squelches with their own sweep want longer ones. Keep the depth small enough that all hits stay one family.",
   "One clock tied to the tempo and one free give surprise that still belongs to the beat. For more groove set them to two and four times one rate.",
   "Pair chance with something that repeats every bar, such as a decay pattern or a sweep of tone. The ear holds the repeating half and accepts the rest.",
-  "Reduce the pitch range first, then snap to the scale. A second chance of an octave up, none or down spreads the register without wrong notes.",
-  "Unsnapped pitch sounds eerie, a choice for dark styles and beatless parts. A minor pentatonic is the fastest way to a tune. Wild bends need only notes that surely fit: in Phrygian root, flat second, flat third, flat sixth and flat seventh.",
+  "Reduce the pitch range first, to 30 to 50 percent, then snap to the scale. A second chance of an octave up, none or down spreads the register without wrong notes.",
+  "Unsnapped pitch sounds eerie, a choice for dark styles and beatless parts. Several overlapping random voices want plain minor, since the lowered second rubs with the root. A minor pentatonic is the fastest way to a tune. Wild bends need only notes that surely fit: in Phrygian root, flat second, flat third, flat sixth and flat seventh.",
   "Open the allowed notes over the track: first octaves, later the fifth and third. A new set moves the harmony, and one held key can shift the whole pattern.",
   "One random melody in several layers with other tone and length, its rhythm also driving noise hits, ties a part together.",
   "If a device renews each row on its own, let kick and snare stay and renew the groove rows least often. Bring in a chance layer by raising its chance from zero.",
@@ -402,7 +414,10 @@
   "Random pitch gives drum fills in bass music and creeping lines in forest styles.",
   "To plan with wild audio cut it to an exact bar, slice it at eighths and lay the slices out as notes. Then single hits can be muted, moved or looped. If it is already busy, add no more effects.",
   "Start from a guide rhythm, then leave it: double hits, add some, reverse some. The departures make the row your own.",
-  "Record the whole session while you roll and play, cut afterwards. Glitched and resampled loops are raw material, not finished parts. A drone with a moving filter and long echo gives a background from one note."
+  "Record the whole session while you roll and play, cut afterwards. Glitched and resampled loops are raw material, not finished parts. A drone with a moving filter and long echo gives a background from one note.",
+  "For odd scraping percussion roll the steps once and keep the result fixed. For one free drum voice over the groove set the chance in percent by section.",
+  "A random stepped figure tuned to the key can pass into an arpeggio within one part. A rare row of notes on tuned stabs, very wet, gives details behind the groove. For braked voice answers see one-shots-and-ear-candy.",
+  "One line for several voices, the bass on every trigger, others late or rare, makes a whole texture, see ambient and interlocking-parts."
  ],
  "related": [
   "variation-over-bars",

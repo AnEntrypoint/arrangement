@@ -596,6 +596,18 @@
   {
    "name": "Single plucks off the beat",
    "change": "In progressive styles one short hit between the kicks, or a few, can stand in for a melody. It takes little room, so it can stay for a long part. See progressive-psytrance."
+  },
+  {
+   "name": "Handed over note by note",
+   "change": "Copy the pattern and send a few scattered notes to a second sound, in each next copy more, until the whole line has changed its voice. A talk inside one line and a slow way from one lead to the next. Tune the second sound to the key first."
+  },
+  {
+   "name": "One figure, three heights",
+   "change": "Same figure and sound: one version goes down, one up, one lies much lower. Spread them over the section in turn."
+  },
+  {
+   "name": "Lead from the new bass",
+   "change": "At a new bass groove copy its notes to a new lead and drop the kicks and velocities. A bass leaves beat 1 empty, so shift the notes to land there, then add a repeat, an octave, short glides. Old lead out, new one in, on the seam where the bass changes."
   }
  ],
  "notes": [
@@ -612,7 +624,11 @@
   "Run all versions of a lead through one group with one reverb and one tone control: place and energy change, the colour does not.",
   "Tune first: lock the notes and step through sounds while the track plays. Old, plain presets do well, since the sequence brings the movement. Sounds with much inner movement want one long root note, not a tune.",
   "On a repeating acid line soften all notes but the accents, join some high notes into slides, partly to the fifth, and draw a filter move over the loop. Pan and tone per note change only slightly.",
-  "Last note of a gliding phrase a hair off the grid: the slide falls differently and the repeat has another ending. One slow movement may drive pitch and filter in opposite ways."
+  "Last note of a gliding phrase a hair off the grid: the slide falls differently and the repeat has another ending. One slow movement may drive pitch and filter in opposite ways.",
+  "After two leads of short steps let the next one be a long, bending note.",
+  "A very quick jump of an octave and back enlivens a phrase without a new note in the tune. Now and then only.",
+  "Many small flourishes are no lead. Find the place in your takes where a real tune was played.",
+  "Old acid lines owe their character to few octaves and a small step row. Keep those limits. With keys locked to the scale nearly any pattern makes a simple lead: choose even sounds, squelches among them turn it into effects."
  ],
  "related": [
   "hooks-and-themes",

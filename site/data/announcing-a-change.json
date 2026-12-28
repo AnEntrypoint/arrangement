@@ -383,6 +383,10 @@
   {
    "name": "Softer than a crash",
    "change": "A snare or kick in a long reverb marks a change without shouting that a new bar begins. One marker for each change, see impacts-and-crashes."
+  },
+  {
+   "name": "Voice that ends with the sweep",
+   "change": "Shift a spoken sample until its last word ends at the peak of the riser. Voice and sweep arrive at one point and the next part starts from there. In front of a change place a voice by its end, not by its start."
   }
  ],
  "notes": [
@@ -390,7 +394,8 @@
   "Falling effects have three places: beat 1 of a bar or phrase, just before a break, and over a passage without kick and bass. A zapping one whose zaps slow down as they fall suits all three. See falling-effects.",
   "An early change works only when three things hold: the markers were always on the join before, all of them move together, and the thinning has already begun.",
   "A splash marks, the content delivers. Wherever one stands, change something real on the same beat: a new atmosphere, or the first bars of a filtered loop. Never a rising sweep before a break, it promises a peak.",
-  "Place the signs only when the order of the parts is fixed: they mark changes, so the changes come first. Falling effects first, the riser after them."
+  "Place the signs only when the order of the parts is fixed: they mark changes, so the changes come first. Falling effects first, the riser after them.",
+  "Of the sounds you found while trying things, keep the strangest for the way out of a part. Tuneful sounds carry a section. An odd texture says that something ends and adds no second tune."
  ],
  "related": [
   "transition-size",

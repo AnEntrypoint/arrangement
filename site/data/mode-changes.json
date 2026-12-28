@@ -260,7 +260,7 @@
  ],
  "steps": [
   "Have ready: 16 bars or more in which kick, bass, stabs and drones stay on the root, and one lead or theme as notes, not audio.",
-  "Write or move the line to C, natural minor (C D D# F G G# A#). Everything is easier to see there. Shift it to the key of the track last.",
+  "Write or move the line to C, natural minor (C D D# F G G# A#). Everything is easier to see there, each mode is learned only once, and a small keyboard has more room above C. Shift it to the key of the track last.",
   "Look at how the line reaches the root. From above, or stepping root and second: lower the second, D to C# (phrygian). From below, or using the seventh: raise the seventh, A# to B (harmonic minor).",
   "Duplicate the clip and change only that note in the copy. Leave rhythm, sound and level.",
   "Let the changed note resolve on the root, at the latest on the next strong beat.",
@@ -442,7 +442,8 @@
   "Chords of the phrygian scale on G: G minor, G# major, A# major, C minor, D diminished, D# major, F minor. From another root count the same steps.",
   "Count scales as gaps, they stay the same from every root. Major: 2 2 1 2 2 2 1. Phrygian: 1 2 2 2 1 2 2.",
   "Shifting electronic parts by semitones costs nothing. Only a played acoustic part changes its feel in another key.",
-  "Over a root that never moves, three things carry the form: the scale, the number of layers, and the number of notes in them. Change them one at a time along the track."
+  "Over a root that never moves, three things carry the form: the scale, the number of layers, and the number of notes in them. Change them one at a time along the track.",
+  "Random notes in several overlapping voices want plain minor. The lowered second rubs with the root when chance puts them together: keep it for lines you place yourself."
  ],
  "related": [
   "tension-notes",

@@ -245,6 +245,129 @@
      ]
     }
    ]
+  },
+  {
+   "name": "Text in the opening, two sentences before the melody",
+   "tempo": 140,
+   "basis": "estimate",
+   "text": "Taught: clock times of about 0:42, 1:42, 2:05 and 3:29 for the first four blocks, four or five short phrases with gaps of several seconds, later two sentences about 14 seconds apart. After that the order is taught and the bars are ours. Worked out from the times: at 140 a bar lasts 1.7 s.",
+   "sections": [
+    {
+     "name": "Text",
+     "bars": 24,
+     "energy": 2,
+     "does": "Four or five short phrases, seconds of space between them. A high pad under it, else it seems empty."
+    },
+    {
+     "name": "Music without voice",
+     "bars": 36,
+     "energy": 5,
+     "does": "Beat and first lines. A lead may creep in here, not in the opening."
+    },
+    {
+     "name": "Two sentences",
+     "bars": 12,
+     "energy": 5,
+     "does": "Bars 61 to 72. Second one 8 bars after the first, ending on its key word."
+    },
+    {
+     "name": "Melody",
+     "bars": 48,
+     "energy": 7,
+     "does": "Running melodic lines, no voice."
+    },
+    {
+     "name": "Rhythm only",
+     "bars": 16,
+     "energy": 6,
+     "does": "Last word of the groove, no melody, so that the break is news."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 2,
+     "does": "Atmosphere, then a stretch of free sweeps."
+    },
+    {
+     "name": "Rise to one zap",
+     "bars": 8,
+     "energy": 6,
+     "does": "All climbs to a point. The last word ends with it."
+    },
+    {
+     "name": "Drop",
+     "bars": 16,
+     "energy": 9,
+     "does": "Kick, bass, main line."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Voice",
+     "on": [
+      3,
+      0,
+      3,
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Kick and bass",
+     "on": [
+      0,
+      2,
+      2,
+      3,
+      3,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Melodic lines",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      0,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Pad and air",
+     "on": [
+      2,
+      1,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Sweeps",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0
+     ]
+    }
+   ]
   }
  ],
  "steps": [
@@ -474,6 +597,10 @@
   {
    "name": "Shift the words",
    "change": "Keep the rhythm of the chops and move the voice clip by a sixteenth or an eighth: other syllables are caught, one version per repeat."
+  },
+  {
+   "name": "Voice into riser",
+   "change": "A held chant plain, then chopped on the beat, then broken up by filter and bit reduction until its overtones climb. One control for all of it. The filter carries most, the crusher little."
   }
  ],
  "notes": [
@@ -485,9 +612,11 @@
   "Slow movement of the throat size is a sweep that keeps the level.",
   "For chops that are always in key use a sampler that flattens pitch, and choose the syllable by the force of the note. Write the hook in that lane.",
   "Seldom keep the whole chopped sequence, only when it has the main role. A whispered repeat or a two-beat stutter is a hint. Place bits first and the whole phrase later, with some reversed.",
-  "Bend pitch only at the end of a phrase, ending with the sweep.",
+  "Bend pitch only at the end of a phrase, ending with the sweep. Place a voice that leads into a change by its end: last word and peak of the riser together.",
   "A sound whose movement is turned to zero can sit behind a vocal, turned up it stands alone in a break.",
-  "Moving a few notes of a phrase gives a second ending. Sing or play chants in long lines, they can still be chopped later: a held call in the break, a rhythmic one in the groove. Print the voice when it serves as pad or texture, leave it as notes while the tune may still change. Voice as a drone is on pads-and-atmospheres."
+  "Moving a few notes of a phrase gives a second ending. Sing or play chants in long lines, they can still be chopped later: a held call in the break, a rhythmic one in the groove. Print the voice when it serves as pad or texture, leave it as notes while the tune may still change. Voice as a drone is on pads-and-atmospheres.",
+  "A synthetic voice may need one note only, bent slowly by at most a semitone. Shorten its notes by hand where the exact end matters.",
+  "One phrase with all slices pulled to the root gives calls, fills and a held choir for several sections, wherever they fall."
  ],
  "related": [
   "call-and-response",

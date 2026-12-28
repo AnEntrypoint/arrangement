@@ -322,16 +322,34 @@
   {
    "name": "Layered seed",
    "change": "One sound with several layers that a single long note sets going: a short noisy sound gated by chance on sixteenths, a second voice that fills its rests, a line of 32 steps, a high-passed pad in open fifths. Only kick, bass and percussion are missing. It follows key and tempo, so try it at any pitch and speed. Then take layers out."
+  },
+  {
+   "name": "Hits first, then low end",
+   "change": "Lay ready stabs and hits on the keys, all on one root, find a groove with a few of them and go straight on to kick and bass on that root. No stop to build a sound."
+  },
+  {
+   "name": "Borrowed notes",
+   "change": "For a blank day load a ready note pattern into a sound of your own and shape filter and tone while it plays. Give the notes to another instrument too. Check the clip length: stray notes behind its end make it miss the bar."
+  },
+  {
+   "name": "Track of ten beats",
+   "change": "A complete piece in ten beats, with a beginning, an event and an end. Parts may run in double time. It shows which parts are really needed."
   }
  ],
  "notes": [
   "A stand-in stands for a job: here something sweeps, here something runs, here a voice speaks. Naming the job keeps you from adding the same role twice.",
   "Program drums early, mute them while you write harmony, and try both together an hour later.",
-  "A collection from the stock (loops, hits, recordings, risers in key on the right channels) beats making them now. One riser made while writing costs 5 to 10 minutes of flow.",
+  "A collection from the stock (loops, hits, recordings, risers in key on the right channels) beats making them now. One riser made while writing costs 5 to 10 minutes of flow, a clap designed from nothing more. Build drum sounds in a project of their own.",
   "The main lead gets its own session later, the stand-in keeps its slot. Chords for an intro are found on a plain sound over the main section, then moved, see intro-material. A side sound does not need one.",
   "A sketch may lie for months. Try it at another tempo before you delete it. Don't force the form while there are only loose ideas. When you suddenly see the whole, rebuild fast, even if only the intro sounds survive from the old version.",
   "Export notes as well as audio from a borrowed loop. A copied melody on another sound with its own filter movement becomes yours. Check that the source allows such use.",
-  "Put the rough version into its real setting early. Once it runs there, swapping a loop takes minutes."
+  "Put the rough version into its real setting early. Once it runs there, swapping a loop takes minutes.",
+  "With kick and percussion only, no key is fixed yet. Loop them and move the riff through several roots before you write the bass, because afterwards every part has to move along.",
+  "With a pile of free recordings, build a rough version of the beat they lead into before you clean them. Then you know which hits matter and what can go.",
+  "Limit the first version to sounds recorded the same day, and add a synth only where they fall short, for example for the sub. Or let three elements carry it alone, such as piano, pad and beat.",
+  "When you forget to turn knobs and just play, record: the idea carries.",
+  "Play on keys to find the idea, draw the notes to place the part. A program that works in patterns is quick for ideas, breaks and effects. Long moves across sections want a timeline.",
+  "Even on a day for trying a tool make a backing first, about 40 minutes. Sounds made against a groove are easier to judge and have a place."
  ],
  "related": [
   "order-of-work",

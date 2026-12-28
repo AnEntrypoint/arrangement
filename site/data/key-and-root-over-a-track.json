@@ -246,7 +246,7 @@
   "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers. Pads and other held parts may go up or down by whole octaves without any harm to the harmony.",
   "Add one or two parts whose notes change. Keep them inside the scale; held notes need more care than passing ones.",
   "Decide whether the root moves at all. If so, place the move in a break without bass, and bring the bass back on beat 1 after it. Decide it before you write chords: a bass that moves with them feels uplifting, one that stays is steadier and more psychedelic. If chords change root while the bass plays, the bass must follow.",
-  "At the end mute part by part and listen for one that is off against bass and kick alone. Print to audio only when the key is final."
+  "At the end mute part by part and listen for one that is off against bass and kick alone. Print to audio only when the key is final: a finished stab shifted later is heard. Or keep sounds as playable instruments sampled on every note, then a new key is one setting."
  ],
  "settings": [
   {
@@ -265,7 +265,7 @@
    "below": "darker, heavier",
    "above": "no sub left",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Roots in one track",
@@ -384,7 +384,7 @@
   {
    "hear": "After a wild glitch passage the key is lost",
    "cause": "no pitch centre",
-   "fix": "lead into a pad that holds root and scale"
+   "fix": "lead into a pad that holds root and scale. Check this after every glitch or effect stretch"
   }
  ],
  "variants": [
@@ -402,7 +402,7 @@
   },
   {
    "name": "Key by the lead",
-   "change": "With only kick and percussion, move the main sequence through several keys, for example D#, F, G, and keep the best. Then tune the rest."
+   "change": "With only kick and percussion, move the main sequence through several keys, for example D#, F, G, and keep the best. A bright melody asks for a high root and a punchy bass. Then tune the rest."
   },
   {
    "name": "Acoustic instrument over a static key",
@@ -418,11 +418,15 @@
   },
   {
    "name": "Whole set down a step",
-   "change": "Everything moved at once from G to F and to 136 beats a minute feels groovier and more progressive. Needs one transposition for all parts."
+   "change": "Everything moved at once from G to F and to 136 beats a minute feels groovier and more progressive. Needs one transposition for all parts, a voice left behind stays in the old key. Write each new root down."
   },
   {
    "name": "Held key moves the pattern",
    "change": "Let the incoming note set the root of a sequence. A short pattern (three notes, or octaves only) then works like an arpeggiator played by chord roots: the pattern stays, the long notes in the arrangement tell the harmony. Several voices stack several of them."
+  },
+  {
+   "name": "Chord bent home by the kick",
+   "change": "Every note of a chord starts off pitch and bends to the key only just before the kick comes in. Hold it short and bend late. The bends must land exactly on the chord notes."
   }
  ],
  "notes": [
@@ -437,14 +441,16 @@
   "One low root note under a slowly opening filter, with reverb, makes a sweep that fits anywhere in the track.",
   "Sending sequence, pad and random notes through one shared scale makes them sound composed together. Instruments tuned to one scale, such as hand pan or tongue drum, do the same by themselves.",
   "Noise or drums through narrow filters tuned to root or chord make intros and transitions in key.",
-  "Sample all shots so that one key plays the root. Then they can swap places in the arrangement.",
+  "Sample all shots so that one key plays the root. Rhythmic stabs live by staying on it: shift one to another note only as an effect. Then they can swap places in the arrangement.",
   "A scale lock that counts from the held key only fits while you hold the root. For playing over a track use fixed notes, and change the list at every key change. Without one lay the scale notes in the clip before its start, seen but not heard, as a guide.",
   "Colour notes by name: a glance then shows how often root and third return.",
   "Random or keyless passages are allowed in parts of the track as long as there is a root to return to.",
   "When speed and pitch are tied, as on a record player, a new tempo also moves the key. With live melodic parts play each track at the tempo it was written in.",
   "Lowest and highest root for a psytrance bass: about D (36.7 Hz) and the D an octave above (73.4 Hz), the middle near A (55 Hz) is comfortable. Every later chord or key move of the bass has to fit in that octave too. Octave numbers differ between programs, so go by Hz.",
   "To find bass notes, loop the root pattern and move single notes along the scale until it grooves, see bass-line-development.",
-  "When a melody or moving roots come in, leave kick, bass and rhythm exactly as strong as before and put the feeling into what lies above. Then even a very sweet tune sounds grown-up. The usual fault is a drive that goes soft with the chords."
+  "When a melody or moving roots come in, leave kick, bass and rhythm exactly as strong as before and put the feeling into what lies above. Then even a very sweet tune sounds grown-up. The usual fault is a drive that goes soft with the chords.",
+  "For a sub in slower bass music aim at F to G too. Below D sharp it is felt more than heard, from A up it is high, and the C above (near 70 Hz) is the top for most subs. Check in the room and on headphones, since a room can show G and hide F.",
+  "A run that ends on a held tone must end on the root. Shift it until it does: that last tone stays in the ear."
  ],
  "related": [
   "mode-changes",

@@ -432,11 +432,11 @@
   },
   {
    "name": "Natural against electronic",
-   "change": "Against sitar, flute and hand drums one plainly digital sound stands out, and the other way round. Recorded instruments over electronic drums and bass can be the whole idea of a track."
+   "change": "Against sitar, flute and hand drums one plainly digital sound stands out, and the other way round. One such voice is enough, a second lot undoes the contrast. Recorded instruments over electronic drums and bass can be the whole idea of a track."
   },
   {
    "name": "Soft before hard",
-   "change": "A musical intro with chords before a hard, technical bass track makes the drop heavier. If a finished track feels too hard, add this in front and leave the drop as it is. The chords belong before the beat, not over it. Or end an ambient opening with a broken beat, and save its top melody for later."
+   "change": "A musical intro with chords before a hard, technical bass track makes the drop heavier. If a finished track feels too hard, add this in front and leave the drop as it is. The chords belong before the beat, not over it. Or end an ambient opening with a broken beat, one step away in style and not at the extreme, and save its top melody for later."
   },
   {
    "name": "Width as the event",
@@ -473,17 +473,26 @@
   {
    "name": "Wide against narrow",
    "change": "A track sounds wide when the bass stays in the centre and the parts around it are wide. If all are at full width, nothing is. To let the bass itself grow in a section, widen only an added higher layer of it, or add saturation."
+  },
+  {
+   "name": "Each new line moves another way",
+   "change": "After two leads of short steps make the third one long, bending note, then something random. Stepped, gliding, random: three kinds of motion are told apart at once."
+  },
+  {
+   "name": "A part to follow, a part to move to",
+   "change": "After the tune do not add to it. Leave it out, let a straight groove with other percussion, for example a hand drum loop, take its place. The return of the tune then has a purpose. Or trade moving chords for one still, repeated rhythm of short notes."
   }
  ],
  "notes": [
   "A still section is the place for experiments: nothing laid over it can clash with a chord change. A moving section carries tune, a still one carries sounds.",
-  "If most lines are arpeggios (chords played note by note), make one section of free sweeps only.",
+  "If most lines are arpeggios (chords played note by note), make one section of free sweeps only, once in the track. The contrast lies in gliding against stepped, not in level.",
   "A new element that comes too early goes to a later section, not into the bin. Try each new idea over the main groove and in the break before you judge it: a part of another style that disturbs the groove may be right for the breaks alone.",
   "One slightly wrong or loose part in an exact mix gets attention without more level.",
   "Something from outside the style can refresh it, such as a straight techno loop or big festival synths in psytrance. The groove tells the style, so keep kick and bass at home and take what lies above them from elsewhere.",
   "Sounds of one family, such as wooden flutes and reeds, give a theme at once. What counts is what a sound makes people think of. See one-palette.",
   "The same rule works for a row of tracks, see energy-of-a-set.",
-  "The same holds inside one line: moving bars stand out only from flat ones between them, see bass-line-development."
+  "The same holds inside one line: moving bars stand out only from flat ones between them, see bass-line-development.",
+  "Build with the plain things that run through (a voice in key, a drum that fits). Use strange textures in small bits: they give the track its ups and downs."
  ],
  "related": [
   "energy-curve",

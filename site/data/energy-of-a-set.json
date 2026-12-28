@@ -349,6 +349,15 @@
    "above": "a jump is taken for energy, then tires",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Stay on one idea, improvised or from loops",
+   "sweet": "about 13 minutes, five short tracks for an hour",
+   "range": "5 to 30 minutes",
+   "below": "the floor finds no groove to settle in",
+   "above": "you notice with surprise how long it has been",
+   "moves": "slow, calm material holds longest",
+   "basis": "once"
   }
  ],
  "right": [
@@ -405,6 +414,10 @@
   {
    "name": "Colours by filling up",
    "change": "Percussion blocks from yellow over orange to red as they fill, white where kick and bass fade or rest. The controller then shows the curve."
+  },
+  {
+   "name": "Two pushes from the tempo alone",
+   "change": "After about 25 minutes raise the tempo slightly before any new part comes in. Later drop root and tempo in one step for groove, or go faster and darker when the sound asks for it. Inside one track the change of key is usable, the jump in tempo belongs between tracks."
   }
  ],
  "notes": [
@@ -414,7 +427,9 @@
   "What people do in a set is the test of an arrangement: which break, which drop, which sound moves whom.",
   "Test every live channel for its loudest possible sound before the show. A bare sine or 6 dB too much on one channel is dangerous on a big system.",
   "More energy in one part comes from less of the others. Small raises let the whole set creep up until no level is left, so give each stem a fixed top.",
-  "A tempo step is safest as a prepared ramp that runs once and is named by its values, for example 140 to 142."
+  "A tempo step is safest as a prepared ramp that runs once and is named by its values, for example 140 to 142.",
+  "A long improvised evening can end like this: one last full piece, then calmer, then beatless. In a night of three and a half hours the way down may take up to half an hour. The peak is not the last thing.",
+  "Moving the whole rig to another root is one move only if every voice gets its notes from one source. Write the new root down, or an hour later you guess it."
  ],
  "related": [
   "energy-curve",

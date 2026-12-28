@@ -305,7 +305,7 @@
  "variants": [
   {
    "name": "Bend only the end",
-   "change": "Raise glide or pitch bend for the last note of a lead or voice, and let the voice end together with a sweep. Overlapped notes slide, single ones do not. A last note slightly off the grid lands differently."
+   "change": "Raise glide or pitch bend for the last note of a lead or voice, and let the voice end together with a sweep. Overlapped notes slide, single ones do not. On a repeated chord with echo bend only the last one, the plain ones before keep their weight. A last note slightly off the grid lands differently."
   },
   {
    "name": "Octave flips",
@@ -337,7 +337,7 @@
   },
   {
    "name": "Breath",
-   "change": "Cut out the last bit of every bar in the plain loop. The next beat 1 is felt again. Nothing is added, only taken away."
+   "change": "Cut out the last bit of every bar in the plain loop. The next beat 1 is felt again. Nothing is added, only taken away. A bass that runs on through the end sounds sloppy, a short hole under a soft kick roll is tension and release."
   },
   {
    "name": "One marker over a bare roll",
@@ -354,6 +354,10 @@
   {
    "name": "Halving",
    "change": "Copy a slice, cut the copy to half, copy that and halve again. The pieces shrink and the line rushes to the bar line. Simple hits first, the fastest group last."
+  },
+  {
+   "name": "Wet end, dry start",
+   "change": "Keep the first stretches of the bar dry and give only the last short figure large reverb and echo. Its tail carries to the bar line, so no other fill is needed."
   }
  ],
  "notes": [
@@ -361,7 +365,8 @@
   "A plucked hit with a built-in fall in pitch is a good single mark for the last beat.",
   "In written drums the place for rolls and answers is the end of the pattern, see drum-rolls.",
   "A plain ending often beats the clever one. If a loved figure does not serve the join, take the simple version.",
-  "Choose the small sounds for bar ends after the phrases are fixed, not before."
+  "Choose the small sounds for bar ends after the phrases are fixed, not before.",
+  "A last note that rises keeps the line open and points into the next round."
  ],
  "related": [
   "fills",

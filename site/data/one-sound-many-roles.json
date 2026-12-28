@@ -411,7 +411,7 @@
   },
   {
    "name": "Runner-up as link",
-   "change": "A better lead turns up late: give it the drop, and use the older one, whole or glitched, for transitions and fills. A pattern too weak to run can give its last piece, with a long echo, as a one-shot."
+   "change": "A better lead turns up late: give it the drop, and use the older one, whole or glitched, for transitions and fills. It goes the other way too: a lead written as a link may be the strongest and become the main one. A pattern too weak to run can give its last piece, with a long echo, as a one-shot."
   },
   {
    "name": "New voice for the bars before the build",
@@ -435,11 +435,19 @@
   },
   {
    "name": "Eight states on one control",
-   "change": "Four sources through one filter in the lower half of a control, the same four through another filter in the upper half. Step it by automation and the sound changes from hit to hit. Level the two halves first, or accents fall where none are meant. Keep the empty switch as a template."
+   "change": "Four sources through one filter in the lower half of a control, the same four through another filter in the upper half. Step it by automation and the sound changes from hit to hit. Level the two halves first, or accents fall where none are meant. Keep the empty switch as a template. One melody that jumps from sound to sound this way seems to have several players, and nothing can clash."
   },
   {
    "name": "One long note, eight patterns",
    "change": "Hold the root over the section and automate which of about eight pattern states plays, with a second control for its filter movement. Give the note several bars, or cut it into shorter ones to phrase the pattern."
+  },
+  {
+   "name": "Same hit, other room",
+   "change": "Put one sound on two or three keys, each with another effect, side or filter, and play them in turn. Differences in level alone can make the groove. Works with one dub chord too."
+  },
+  {
+   "name": "Calm twin",
+   "change": "When a wild patch is too busy for a groove, lower its movement first, above all on echo time and number of repeats, before you replace the sound. Full movement is the effect, little movement the part one can follow."
   }
  ],
  "notes": [

@@ -372,7 +372,7 @@
   },
   {
    "name": "Hits to one, gaps to the other",
-   "change": "A pattern triggers the kick and its opposite triggers the bass. Change the kick and the bass fills in, which gives ready rolls. The bass then hardly needs to be pulled down by the kick."
+   "change": "A pattern triggers the kick and its opposite triggers the bass. Change the kick and the bass fills in, which gives ready rolls. By hand: wherever an extra kick lands, delete the bass note there. That solves the clash without any processing. The bass then hardly needs to be pulled down by the kick."
   },
   {
    "name": "Rules",
@@ -433,6 +433,22 @@
   {
    "name": "One tune, two rhythms",
    "change": "Two voices take the same row of notes, the second one step late, and each has its own pattern of when it sounds. Two melodies that juggle and still belong together."
+  },
+  {
+   "name": "One tune, late copies",
+   "change": "Several voices get the same line, each reaching the pitch later: bass at once, others 2 or 3 steps after. Make the distance clearly audible, slow the line if it is not. Echoes and changing chords come out of one tune."
+  },
+  {
+   "name": "One line, many players",
+   "change": "Let a single melody jump from sound to sound, note by note. It seems to have several players and nothing can clash, since one note sounds at a time. Or keep two or three voices on it and pluck some of them at a slower rate."
+  },
+  {
+   "name": "Two halves of one take",
+   "change": "A print holds two characters: split it over two tracks with their own effects, let the air of one run under the other and set a short stab of the first into the gaps of the second."
+  },
+  {
+   "name": "Same notes, other attack",
+   "change": "A horn-like sound and its bass layer play one part, but the horn swells a little after the pluck. Unison then sounds like two players. A quiet high pluck on the same notes adds sparkle."
   }
  ],
  "notes": [
@@ -447,7 +463,10 @@
   "If parts still blur although their steps differ, open all note clips of the section: often every one is written in the same octave. See free-register.",
   "Two synths at once: one in the middle, one high. Sounds with inner movement take long notes, mostly on the root. Leads take the tune. A moving sound with a busy tune is too much, a static lead on one held note too little.",
   "A sequence that runs over the seam while other parts change ties two sections together, see crossing-the-edge.",
-  "When one line jumps between several sounds, match their levels first, or accents appear where none are meant."
+  "When one line jumps between several sounds, match their levels first, or accents appear where none are meant.",
+  "Listen to chopped parts without the percussion before you use them bare in an intro or a break. Drums hide timing that is a little late.",
+  "A phrase written without drums may need no new notes, only a shift along the grid.",
+  "Place helps too: main stab in the middle, answers left and right, see call-and-response."
  ],
  "related": [
   "call-and-response",

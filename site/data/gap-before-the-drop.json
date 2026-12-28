@@ -445,7 +445,11 @@
   },
   {
    "name": "Dose of the pull",
-   "change": "One held bass note, one beat long, without ducking, printed, reversed and laid so that its swell ends exactly on the beat. Turn it down, then draw a volume curve over that beat: steep and late pulls hard, flat pulls mildly. Give each drop its own curve. A reversed kick works only with its bright start cut off, dark, faded and ending just before the line."
+   "change": "One held bass note, one beat long, without ducking, printed, reversed and laid so that its swell ends exactly on the beat. Turn it down, then draw a volume curve over that beat: steep and late pulls hard, flat pulls mildly. Give each drop its own curve. A saw at the bass pitch does the same. A reversed kick works only with its bright start cut off, dark, faded and ending just before the line, and many leave it out: its sweep through all pitches makes the first real kick dull, with or without the click."
+  },
+  {
+   "name": "Bell in the flat end",
+   "change": "Let an 8 bar climb level off right at its end and put one clear, odd sound there, with its echo landing on the beat. The last moment holds one readable event and not the loudest noise. A busy sample would not be understood."
   }
  ],
  "notes": [

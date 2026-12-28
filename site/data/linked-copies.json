@@ -320,13 +320,18 @@
   {
    "name": "Versions in one list",
    "change": "When all versions are made and named, an empty block is switched from one to another in a list, in the place where it will play. Straight against groovy bass takes seconds, and you decide by ear."
+  },
+  {
+   "name": "Same chain, other sample",
+   "change": "Copy the whole track of a part that works and load other samples into the copy. Envelopes, effects and rhythm stay, the original is untouched, and you have an A and a B for later sections."
   }
  ],
  "notes": [
   "Linking keeps a fix from being forgotten. It is no reason to repeat: the variation still has to be written, see variation-over-bars.",
   "Sounds that are already in the track, set differently, can mark a section start. No new crash is needed.",
   "Holding back the lively version is easier when its colour shows on the timeline that it has not been used yet.",
-  "Links serve best while the theme is still being written: one correction reaches all repeats. Free the fourth copy before you write a fill or an ending into it."
+  "Links serve best while the theme is still being written: one correction reaches all repeats. Free the fourth copy before you write a fill or an ending into it.",
+  "In a list of patterns call the opening pattern again at the end. Then give that last one a version of its own with a fade. The track closes with what it opened with."
  ],
  "related": [
   "two-versions-of-a-part",

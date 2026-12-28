@@ -825,7 +825,7 @@
    "page": "parts/voices-and-samples.html",
    "data": "data/voices-and-samples.json",
    "summary": "Where speech, singing, chants and other recognisable samples go in a track, how much of them to use, and how to turn them into hooks, answers and transitions.",
-   "layouts": 2,
+   "layouts": 3,
    "terms": [
     "vocal",
     "voice",
@@ -1999,7 +1999,7 @@
    "page": "live/playing-an-arrangement.html",
    "data": "data/playing-an-arrangement.json",
    "summary": "Mutes, faders and a few knobs moved while the music runs, on stage or into a recording. One loop becomes a form, and entries come out uneven and human.",
-   "layouts": 2,
+   "layouts": 3,
    "terms": [
     "jam",
     "improvise",

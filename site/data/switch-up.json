@@ -454,7 +454,7 @@
   {
    "hear": "Cheap effect",
    "cause": "only the speed changes (half, double, triplets after a break)",
-   "fix": "change what the parts do, or slip in and out of the other feel unannounced while the melody keeps its notes"
+   "fix": "change what the parts do, or slip in and out of the other feel unannounced while the melody keeps its notes. A return to straight time without warning hits hardest: only the pulse changes, the tune stays"
   },
   {
    "hear": "Main section is overfull",
@@ -486,6 +486,22 @@
   {
    "name": "Change where time is loose",
    "change": "After a stretch in which the pulses slow down and scatter nobody is counting. Any new groove can start there."
+  },
+  {
+   "name": "Fewer parts, then a guest",
+   "change": "Take many parts out at once. The change of density makes the section, also with old material. Then bring one or two new voices into the cleared room."
+  },
+  {
+   "name": "Written new on the same sounds",
+   "change": "Lay empty clips on the same tracks and write other notes, rhythms and roles, not a copy with mutes. For example one short, repeated, slightly eerie figure in place of the chords."
+  },
+  {
+   "name": "Sweeps only",
+   "change": "In a track made of stepped sixteenth lines one section of nothing but free sweeping sounds. Stepped against gliding is the contrast. Once per track."
+  },
+  {
+   "name": "Tune out, groove in",
+   "change": "After the melodic part leave the melody out and let other percussion carry a straight groove."
   }
  ],
  "notes": [
@@ -493,7 +509,9 @@
   "A key change in the bass shifts the momentum. Try other means first, see key-and-root-over-a-track.",
   "A gap between two finished sections is a good place for the turn: fill it with a stronger sound that has a real chord movement, and let it run into the next build. A preset can hold the place until the final sound exists.",
   "A detuned chord hides a rhythm. Its slow beating becomes countable hits when it is bent far down, so the way out can be made from the sound itself.",
-  "A track with a good main part and no turn in the middle is not finished, however full it is."
+  "A track with a good main part and no turn in the middle is not finished, however full it is.",
+  "At the seam the bass can tell the change: an octave bend down on its last note as the sign-off, then a gated line with jumps every third sixteenth, and a new lead in its rhythm.",
+  "As soon as triplets sound, many listeners file a track under progressive. Turn the bass to triplets as well, not only a gate or a lead."
  ],
  "related": [
   "contrast",

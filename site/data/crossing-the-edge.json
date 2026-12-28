@@ -406,7 +406,7 @@
   },
   {
    "name": "Percussive tone pitched down",
-   "change": "Lower it until its repeats nearly match the tempo, cut where it meets the grid, loop it. On the offbeat it locks the groove and percussion can join."
+   "change": "Lower it until its repeats nearly match the tempo, cut where it meets the grid, loop it. It may slow down as it falls: print it, put the point where its pulse is nearly the tempo on the grid and repeat the last piece from there. Nearly on the beat is enough. On the offbeat it locks the groove and percussion can join."
   },
   {
    "name": "Change the bass where time stands still",
@@ -426,7 +426,7 @@
   },
   {
    "name": "Tune thinned to a lead-in",
-   "change": "Keep the high notes of the existing tune where they are, remove the others, put lower rhythmic notes between."
+   "change": "Keep the high notes of the existing tune where they are, remove the others, put lower rhythmic notes between. The ear knows it by the top notes, the rhythm says that something moves on. Try the low notes alone as well."
   },
   {
    "name": "Off-key bleeps",
@@ -471,13 +471,14 @@
  ],
  "notes": [
   "Chords cut each other's tails when the pad has a single voice. Give each new chord its own voice so releases overlap.",
-  "A tail from part A over part B and one from B over A glue two parts that seem not to belong together. No foreign sound is needed.",
+  "A tail from part A over part B and one from B over A glue two parts that seem not to belong together. No foreign sound is needed. A grain effect that smears the running lead into a pad does the same live.",
   "An odd figure should come round at least twice before you build on it.",
   "Changing a whole section one bar early is on syncopation-and-surprise. Going from busy to bare with a band-pass is on transition-size.",
   "Let the build start a little before the breakdown is over, so the change is a slope. Keep hard edges for drops.",
   "To shorten a section that ends in lead-ins, cut from its middle and pull the later half to the left. Then play over the seam and mute what sounds twice.",
   "When you cut a finished track into blocks, a lead-in of a few beats belongs to the block after it. Start every layer that much earlier, by the same amount, and keep the fill at the end inside. See live-set-from-loops.",
-  "Between two tracks of a set let one synth loop play alone over the seam, so that the floor never stands in silence."
+  "Between two tracks of a set let one synth loop play alone over the seam, so that the floor never stands in silence.",
+  "A sound with its own echo is placed by its strongest repeat, not by its start. Make the clip a little longer than needed and slide it until that repeat falls on the beat. With an echo that jumps from side to side take the repeat heard on both sides."
  ],
  "related": [
   "echo-and-reverb-tails",

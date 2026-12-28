@@ -428,7 +428,7 @@
   },
   {
    "name": "Bed fades into its own source",
-   "change": "Blur a harsh lead so that each tone fades in, and let the print swell into the real lead."
+   "change": "Blur a harsh lead so that each tone fades in, and let the print swell into the real lead. The ear has met colour and pitch, the line is still unheard."
   },
   {
    "name": "Glide in place of a new chord",
@@ -493,21 +493,29 @@
   {
    "name": "Cloud of your own recording",
    "change": "Freeze a printed passage in a grain player and lay it under or after the original: a background that fits by nature. If the passage changes chords, keep to a stretch without the change. Check which key plays it at its own pitch."
+  },
+  {
+   "name": "One pad, two jobs",
+   "change": "Print a long chunk of the pad and play it in eighths in a grain player while the read place moves. The bed of one section is the rhythm part of another."
   }
  ],
  "notes": [
   "Quickest: add no pad, only lift reverb and feedback on a lead at the end of a part. Fuller, for a long intro: three bands of new sounds.",
-  "In an intro that feels empty, add a pad and move the lead later. Two root notes an octave apart are enough at first. Then double the clip, adding higher notes in the second pass: progress with one layer.",
+  "In an intro that feels empty, add a pad, best a high one, and move the lead later. Two root notes an octave apart are enough at first. Then double the clip, adding higher notes in the second pass: progress with one layer.",
   "With two pads let one hold the low mids and the sides and the other lie very high. Alone the high one seems too big a jump, so judge it with the low one playing. A pad that is too high moves by an octave, not to another note.",
   "Raise the third of a minor chord by an octave: wide, clear, and every move is heard. Slowly moving slices of the spectrum make a held chord move without new notes.",
   "A background lead with more echo than note is also a bed.",
   "A pad that stood for calm should leave slowly before the heavy layers come.",
-  "After wild glitches a pad on the root gives the key back.",
+  "After wild glitches a pad on the root gives the key back. Check after each such stretch whether the key can still be heard.",
   "A high cut drawn over the entire track, open where the pad leads, makes room without changing level. See automation-over-sections.",
   "Keep textures as the sum and as separate layers, so one can be dropped. Shifting a bed by one semitone does no harm, more is heard. The same take twice in a row is heard at once as a repeat.",
   "For a dark scene make some recordings drones, leave others as clear events on top.",
   "Give drone and lead separate swells, or they are heard as one chord.",
-  "A live long reverb starts empty at every cut and stop, so the atmosphere is missing there. Print the bed loud and draw its fades: it then begins full from any point and moves like a sample."
+  "A live long reverb starts empty at every cut and stop, so the atmosphere is missing there. Print the bed loud and draw its fades: it then begins full from any point and moves like a sample.",
+  "The busier a pad is inside, the simpler its notes: root and octave, held. A choir of random grains can stay on one note for 32 bars and never repeat.",
+  "Treated beds such as wind or gongs want a little plain wave below, plucked, for the pitch, see layering-parts.",
+  "A wide low-mid synth is a region and no lead. Cut its highs and lows and do not let it run all the time.",
+  "A sound that did not fit in key or rhythm can be a bed when reversed and faded. The bare tail of an extreme sound does it too, with a short rise over the first beat."
  ],
  "related": [
   "breakdowns",

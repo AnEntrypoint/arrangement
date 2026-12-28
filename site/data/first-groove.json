@@ -449,6 +449,10 @@
   {
    "name": "Even spread first",
    "change": "Choose the rhythm from patterns in which a number of hits is spread as evenly as possible over a number of steps, for example 5 hits over 16. Many rhythms that people like turn out to be of this kind, so the chance is high that it moves at once. Then shift or drop single hits. The example numbers are ours. See interlocking-parts."
+  },
+  {
+   "name": "Started by an effect",
+   "change": "A falling, slowing sound is caught at the tempo and goes on repeating on the offbeat, where a hat would sit. Bring in one percussion part with it. The ear joins the two and the groove locks before any kick is there."
   }
  ],
  "notes": [
@@ -456,7 +460,9 @@
   "Place an extra single hit off the beat and where nothing else speaks, for example right after a run of stabs.",
   "Try combinations as clips against each other before you draw the timeline. An hour of this can save many small edits.",
   "The open hat sits halfway between two kicks, on every counted and, and carries most of the drive. Swapping the closed hat for it is heard as more weight and not as a new rhythm. That is why it works as a step up without a new idea.",
-  "With a strong accented line on top, let the big drums double only its accents first and write lighter rhythms into the gaps later. The groove then grows out of the tune. A bass that can't follow the whole line plays the accents alone."
+  "With a strong accented line on top, let the big drums double only its accents first and write lighter rhythms into the gaps later. The groove then grows out of the tune. A bass that can't follow the whole line plays the accents alone.",
+  "Keep the main drums plain: clean kick, clap on 2 and 4, hat on the offbeat. The groove comes from small extra hits that push the main ones now and then. Alone they are obvious, in the mix hardly noticed. One that draws attention is too loud.",
+  "A phrase written before there was a beat may feel off once the drums run. Slide it along the grid until it sits, and check that the main hits of a chopped break still fall on 1 and 3, before you stack more on top."
  ],
  "related": [
   "kick-and-bass-over-a-track",

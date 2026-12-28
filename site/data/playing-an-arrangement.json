@@ -205,10 +205,100 @@
      ]
     }
    ]
+  },
+  {
+   "name": "From one echoing lead to a groove with a tune",
+   "tempo": 130,
+   "basis": "estimate",
+   "text": "Taught: one plain lead feeds a strongly moving echo that makes ever new textures, a good state is left alone for about four minutes, then it becomes the base, an older layer goes down and a melodic part comes on top. Tempo, bars and the ending are ours. At 130, 32 bars last 59 seconds.",
+   "sections": [
+    {
+     "name": "Shaping",
+     "bars": 64,
+     "energy": 3,
+     "does": "Lead into the echo. Hands on echo time and repeats until a state pleases."
+    },
+    {
+     "name": "Hands off",
+     "bars": 128,
+     "energy": 4,
+     "does": "About 4 minutes. It runs by itself while you listen and decide what it is good for."
+    },
+    {
+     "name": "Make room",
+     "bars": 8,
+     "energy": 4,
+     "does": "One older layer is mixed down."
+    },
+    {
+     "name": "Tune on top",
+     "bars": 64,
+     "energy": 6,
+     "does": "A new sequence over the running base, built in the slot left free."
+    },
+    {
+     "name": "Groove",
+     "bars": 64,
+     "energy": 8,
+     "does": "Kick and hats join, the tune changes now and then."
+    },
+    {
+     "name": "Back to the base",
+     "bars": 32,
+     "energy": 3,
+     "does": "Tune and drums out, the texture alone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Lead with moving echo",
+     "on": [
+      2,
+      3,
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Older layer",
+     "on": [
+      2,
+      2,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Melodic part",
+     "on": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Drums",
+     "on": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
   }
  ],
  "steps": [
-  "Have ready: a loop of 4 to 8 bars with kick, bass, percussion and one or two synths, all on one clock, plus a plain groove you can always return to.",
+  "Have ready: a loop of 4 to 8 bars with kick and bass on fixed players of their own, percussion and one or two synths, all on one clock so that a full stop and restart lands together, plus a plain groove you can always return to.",
   "Give each voice one role: bass ground, squelchy tune, rhythm, short hits, voice-like sounds.",
   "Put mutes on kick, dry synth, hats and reverb. Mute the trigger of a voice, not its audio: the tail rings out and the voice comes back in time.",
   "Map 2 to 4 knobs, the same for every sound: brightness, movement, echo, and one that drives two or three effect settings at once.",
@@ -340,7 +430,7 @@
   {
    "hear": "Wild fader kills the groove",
    "cause": "full range on random depth",
-   "fix": "limit its travel, give the random steps a slow falling sweep of 1 bar"
+   "fix": "limit its travel, give the random steps a slow falling sweep of 1 bar. A fader for how much moves is as useful as one for brightness"
   },
   {
    "hear": "Parts are out of step after a stutter",
@@ -405,6 +495,14 @@
   {
    "name": "One control for the groove",
    "change": "Spread the kick hits evenly over 16 steps and let the bass play every step without a kick. One control for the number of hits then changes kick and bass line together, and the two never strike at once. See kick-and-bass-over-a-track."
+  },
+  {
+   "name": "Fill behind a mute",
+   "change": "A second source of random triggers goes to the same sliced break and overrides the written one while its mute is open. Open it for a moment: the break scrambles, then the written beat goes on in place."
+  },
+  {
+   "name": "Hits thrown by switches",
+   "change": "Three switches for one voice: dry, to the echo, to the reverb. Tap for single hits, lock for the whole line. See echo-and-reverb-tails."
   }
  ],
  "notes": [
@@ -417,7 +515,10 @@
   "Echo and reverb on knobs are events, not settings.",
   "Lights that move with a roll reach an audience that does not know what they mean.",
   "Loops of other players, kept on their own channels, make the bed for the next passage. An hour and a half without a plan can work that way.",
-  "If the floor likes a groove, loop it, see live-set-from-loops."
+  "If the floor likes a groove, loop it, see live-set-from-loops.",
+  "Put the part you change most, mostly the bass, on a sequencer of its own. Drop an idea at once when it does not work.",
+  "Go in with one free slot, so that the next layer can answer what is sounding. When a state is good leave it for some minutes: a texture that moves inside carries that time, a fixed loop hardly does.",
+  "To record a live player strip the loop to beat and root bass. Play to find an idea, draw it to place it."
  ],
  "related": [
   "live-set-from-loops",

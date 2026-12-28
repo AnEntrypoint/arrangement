@@ -379,7 +379,7 @@
   },
   {
    "name": "Tone that becomes percussion",
-   "change": "Sweep a struck tonal sound lower until its repeats nearly match the tempo. Render it, cut where a hit falls on the grid, loop that piece. If the hit sits on the offbeat, where an open hat would be, bring the percussion in on it. At 145 eighths are 4.8 hits a second."
+   "change": "Sweep a struck tonal sound lower until its repeats nearly match the tempo. Render it, cut where a hit falls on the grid, loop that piece. If the hit sits on the offbeat, where an open hat would be, bring the percussion in on it. Pitch and speed may fall together: print it, set its slowest point on the grid and repeat the last piece in tempo. At 145 eighths are 4.8 hits a second."
   },
   {
    "name": "Glide or repeated bend",
@@ -387,7 +387,7 @@
   },
   {
    "name": "Intro from a single note",
-   "change": "A large hit on the root and then a tail that falls and thins out, with a flute or a soft synth on top. It can be the complete intro."
+   "change": "A large hit on the root and then a tail that falls and thins out, with a flute or a soft synth on top. It can be the complete intro. Print a second version without the low hit for places where a bass already plays."
   },
   {
    "name": "Dark low sweep",
@@ -423,7 +423,8 @@
   "The bass slide is a small change of the bass line. For larger ones see bass-line-development.",
   "One noise layer with drawn brightness and level can do splashes, falls and rises, see risers.",
   "Shape by stretching all points of the curve at once in time, faster at the front and longer at the back, not point by point.",
-  "One control that slows the movement inside a sound turns the same patch from a riser into a fall."
+  "One control that slows the movement inside a sound turns the same patch from a riser into a fall.",
+  "An accident that falls lower and lower until it is a rhythm is a gift for a drop. Mark it with that role at once, go on with the groove and build it later."
  ],
  "related": [
   "risers",

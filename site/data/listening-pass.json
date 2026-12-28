@@ -332,6 +332,10 @@
   {
    "name": "What late repairs look like",
    "change": "A stretch full of middle gets a thin, high, rhythmic line and no more melody. Repeats that speed up are moved until the last one lands. The way into a drop is trimmed, its kick filtered, the roll turned down as it quickens. A word is muted and only its echo stays. A hollow place gets a blurred print of the lead that runs into the lead. New stabs are tried outside the track over kick, bass and percussion."
+  },
+  {
+   "name": "Pass for loose samples only",
+   "change": "Go through once with an ear only for whether one-shots and samples sit on the grid. In long arrangements some drift off."
   }
  ],
  "notes": [
@@ -346,7 +350,12 @@
   "Check width and mono in as many different sections as you can and listen for sounds that vanish.",
   "A rough mastering chain shows the mood of the finished track. Judge drops and level steps between sections with it off as well, since it evens them out.",
   "Hear the hook once from a phone. It sums to mono, and a main lead with much stereo treatment can vanish there. Many people meet the track that way.",
-  "Stop detail work some minutes before the end of each session and play the whole track. Write down the two or three things it shows. The next session starts from these marks."
+  "Stop detail work some minutes before the end of each session and play the whole track. Write down the two or three things it shows. The next session starts from these marks.",
+  "Read each section in minutes and seconds as well. A short row on the screen can be a full minute for a listener.",
+  "A part that took much time seems better than it is. Judge it another day.",
+  "Do a pass standing somewhere else in the room, before you add layers. A mix that leans to one side is heard there.",
+  "If you got lost in a sound and no longer know where you are in the track, play all of it once and then add one plain part. When the session has drifted out of the style, end it.",
+  "If a loop seems done, play other music. What is missing, often the highs, shows at once and may want a part, not a tone control."
  ],
  "related": [
   "finishing",

@@ -403,7 +403,7 @@
   },
   {
    "name": "Bass follows the lead",
-   "change": "Find the lead's moving line first and let the bass take the same steps. One section on a static note, the next on the progression. In a melodic track the four roots can be the one thing that never changes from first bar to last. Choose them first: they show the scale, and leads, pads and effects may vary freely above them. Quickest form for a sketch: double the lead, take its swells of level away and drop the copy two octaves. Both move together and cannot clash in harmony. For a dance track give the copy its own rhythm later."
+   "change": "Find the lead's moving line first and let the bass take the same steps. One section on a static note, the next on the progression. In a melodic track the four roots can be the one thing that never changes from first bar to last. Choose them first: they show the scale, and leads, pads and effects may vary freely above them. Quickest form for a sketch: double the lead, take its swells of level away and drop the copy two octaves. Both move together and cannot clash in harmony. For a dance track give the copy its own rhythm later. Over a busy break beat keep the lead's notes but cut them short: both are heard as one figure and the drums keep their room."
   },
   {
    "name": "Two basses taking turns",
@@ -448,6 +448,22 @@
   {
    "name": "Shift the blocks",
    "change": "For a small change along the track move the place of one or two changed beats and keep the rest. It is plainly the same line, only the groove turns a little."
+  },
+  {
+   "name": "Sign-off and new groove",
+   "change": "At the seam let the last bass note bend down an octave, then start a gated line in which every third sixteenth jumps up, with a slide now and then. If the jumps reach so high that the bass sounds like a lead, go back to mostly the root."
+  },
+  {
+   "name": "Second line with slides",
+   "change": "Beside the steady bass a second one that glides between notes, held long enough for the full tone to bend and ducked under the kick. In a further version the slide runs up into the high register and turns into a lead."
+  },
+  {
+   "name": "Growl slowed to a held note",
+   "change": "Design a wobble at the speed you imagine, then slow it well down, or let it move once per note and rest at its end. It becomes a low lead that holds. Wins in downtempo and bass music."
+  },
+  {
+   "name": "Scraps in the holes",
+   "change": "Processed scraps of the bass go into the gaps of the riff, never over it. Slide a scrap along the grid until it fits: another place in the bar is another rhythm. Often only the last piece of a take is good."
   }
  ],
  "notes": [
@@ -460,8 +476,12 @@
   "A key change in the bass shifts the momentum, so place it after a break.",
   "A sketch that bores you feels like another track with only the bass rewritten.",
   "In a reference track look at key and note pattern first, the bass sound is mostly the usual one. Keep approved one-beat clips in C and transpose them to each track.",
-  "A bass one or two steps late may groove better. Listen first.",
-  "To find notes, loop the root pattern and move single notes to other steps of the scale until it grooves. Write everything as if in C and let the track transpose it (root A: three semitones down), then you need to know one layout only. In the Phrygian mode on C: C, C sharp, D sharp, F, G, G sharp, A sharp."
+  "A bass one or two steps late, or a beat or two off, may groove better. Judge it with the drums and the other parts running.",
+  "To find notes, loop the root pattern and move single notes to other steps of the scale until it grooves. Write everything as if in C and let the track transpose it (root A: three semitones down), then you need to know one layout only. In the Phrygian mode on C: C, C sharp, D sharp, F, G, G sharp, A sharp.",
+  "A bass linked to the lead is fine for a sketch. Under many pads replace it by a plain sub of few notes with glide: the lead moves, the bass is the ground.",
+  "Three or four notes are enough for a long improvised line. The variety comes from length, slides, attack and order. Mix clipped and held notes of one sound for the same reason.",
+  "A plain line at the start, a varied one late and the plain one again for the outro frames a track with two clips.",
+  "Choose the root so that the sub speaks: about F to G. Below D sharp it is felt more than heard, above A it is high. See key-and-root-over-a-track."
  ],
  "related": [
   "kick-and-bass-over-a-track",

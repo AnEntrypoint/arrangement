@@ -365,7 +365,7 @@
   "Copy it backwards in blocks of 32 and take out one thing per 16 bars: lead first, then hat, clap, growls. The short melody stays.",
   "Cut the front to kick and room for 16 to 32 bars.",
   "Before the full state choose one: longer melody to its end and a bar of silence, or 8 bars without kick.",
-  "After it strip for 24 to 32 bars. Go down to reverb and little else for 8 to 16 bars, and enter with the main melody and the beat at once.",
+  "After it strip for 24 to 32 bars. Go down to reverb and little else for 8 to 16 bars, and enter with the main melody and the beat at once. The emptiness gives the force, no riser is needed.",
   "Draw one slow curve per block (filter, echo or decay). Shift or shorten one pattern by a step when a new block needs life and you don't want a new sound.",
   "End with 32 bars that a DJ can use."
  ],
@@ -518,6 +518,10 @@
   {
    "name": "Tool for DJs",
    "change": "240 bars without any fall, 5 parts, three changes. Wins only in the mix, see dj-friendly-tracks."
+  },
+  {
+   "name": "Echo as the base layer",
+   "change": "One plain lead into a strongly moving echo. When a state pleases, let it run about four minutes untouched, then treat it as the base: mix an older layer down and build a melodic part on top. Worked layout on playing-an-arrangement."
   }
  ],
  "notes": [

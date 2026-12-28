@@ -409,7 +409,7 @@
  "variants": [
   {
    "name": "Sketch on one note track",
-   "change": "Bass, horns and high pluck all play the same notes with slightly random force. You hear the full range from a few notes. The horns open a little later than the bass. Then split them and give the bass a simpler line of its own."
+   "change": "Bass, horns and high pluck all play the same notes with slightly random force. You hear the full range from a few notes. The horns open a little later than the bass, so one part sounds like two players. Then split them and give the bass a simpler line of its own."
   },
   {
    "name": "One pattern shared out",
@@ -417,7 +417,7 @@
   },
   {
    "name": "Same row in all heights",
-   "change": "Copy one row to bass, middle and top, an octave apart, thin the copies and slow some down. Or start each voice some steps later, see interlocking-parts."
+   "change": "Copy one row to bass, middle and top, an octave apart, thin the copies and slow some down. A copy two octaves up may sound only now and then. Keep to octaves, other intervals easily sound awkward here. Or start each voice some steps later, see interlocking-parts."
   },
   {
    "name": "Drums in two layers",
@@ -474,6 +474,10 @@
   {
    "name": "Swinging stack",
    "change": "Lay a few long sounds that fit under each other on the timeline, print them, sort the prints into about three groups and let the level of each group drift slowly at random. The stack swings between its colours, so one held chord carries a long passage."
+  },
+  {
+   "name": "Processed bed with a plain wave",
+   "change": "Wind, gongs or other treated beds need a little plain sine or saw below to give a pitch. Opposite shapes: the plain one plucked into an echo, the bed swelling slowly into a reverb. One held note first marks the beat, then opens up."
   }
  ],
  "notes": [

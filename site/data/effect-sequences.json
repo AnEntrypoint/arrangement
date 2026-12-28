@@ -382,7 +382,7 @@
   },
   {
    "name": "A new sound on every note",
-   "change": "Place one-shots (single short printed sounds) of several patches on the root one after another in a fixed rhythm. A muted row of notes serves as the guide for the places: drag the hits onto its steps by ear while it loops. Once every step has its sound leave the guide: double some hits, add some, reverse some. That makes the line your own. Copy it for a longer section and change more in the copy. Or switch 4 sources and 2 filters by chance, which gives 8 states."
+   "change": "Place one-shots (single short printed sounds) of several patches on the root one after another in a fixed rhythm. A muted row of notes serves as the guide for the places: drag the hits onto its steps by ear while it loops. Once every step has its sound leave the guide: double some hits, add some, reverse some. That makes the line your own. Copy it for a longer section and change more in the copy. Or switch 4 sources and 2 filters by chance, which gives 8 states. Give each layer under such a line its own velocity curve and echo. Choose by chance first, by hand or program later: edit the notes and all layers follow."
   },
   {
    "name": "Tape-stop drums",
@@ -435,6 +435,14 @@
   {
    "name": "Switch between two loops",
    "change": "Two printed loops at the tempo of the track run in time together, and one switch, moved by hand or by chance, chooses which one is heard. A break changes its character without losing its place in the bar."
+  },
+  {
+   "name": "Stepped figure, then a tune",
+   "change": "One bar in three stretches: a figure of random filter steps, the same again, then a short melodic answer with large reverb and echo to the end of the bar. Take turns between two versions of the figure and change the answer from pass to pass."
+  },
+  {
+   "name": "Passes against repetition",
+   "change": "A line repeats for long: record it several times through a glitch effect, put all takes on one track, delete most, even out the levels and spread the rest between plain rounds. The tune stays."
   }
  ],
  "notes": [

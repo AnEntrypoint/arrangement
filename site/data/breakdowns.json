@@ -370,7 +370,7 @@
   },
   {
    "name": "Down to reverb, then the melody",
-   "change": "Techno way, no build upon build: 8 bars of closing filter and rising reverb, 4 bars of nothing but the room, then the main melody whole at once. Write the melody first."
+   "change": "Techno way, no build upon build: 8 bars of closing filter and rising reverb, 4 bars of nothing but the room, then the main melody whole at once. No riser is needed, the emptiness gives the entry its force, also inside a psytrance track. Write the melody first, else you can't shape the way to it."
   },
   {
    "name": "Fall, climb, fall, climb, drop",
@@ -439,13 +439,17 @@
   {
    "name": "No voice fits",
    "change": "A break planned round a voice that never came: take the space for the voice out of your head and listen. Single metallic hits, treated copies of them, reversed echoes as lead-ins and one long falling note can carry it. A break needs an event in front, and that need not be a voice."
+  },
+  {
+   "name": "Built from a print",
+   "change": "Print the running track, move the next part along to open the gap and make the break out of the print. It can be cut, stretched and drowned without touching the parts, and it holds only sounds of the track."
   }
  ],
  "notes": [
   "The choice of sounds matters less than the flow. Ask of each bar whether it brings the drop nearer.",
   "A closing low-pass makes the track dark and far, a rising high-pass makes it thin and prepares for the bass. Combine them differently in each break (filter-transitions). An echo throw works twice: the first leads out, the second says that something returns.",
   "Other ways in: a lead that melts into its echo, a burst into a nearly endless echo, a stab whose reverb opens (echo-and-reverb-tails). One hit of a harsh signature lead at the border says more than a line of it.",
-  "A section full of melody wants a short, purely rhythmic part before the atmospheric break. A groove can end by fading in extra stabs, with the pattern changed at once at the break.",
+  "A section full of melody wants a short, purely rhythmic part of 8 or 16 bars before the atmospheric break. Move a lead that stands there. A groove can end by fading in extra stabs, with the pattern changed at once at the break.",
   "Record two takes of a wild patch: the calm one for the tune of the break, the wild one cut up for its effects. Random slices also fall into a sparse and a busy phrase: the busy one for the energetic parts, the sparse one for the break. Same material, other density, so both sections belong together.",
   "Harmonic loops printed outside the project are raw material for breaks. A sample that holds a melody drags it through every chord: use one note, or root and fifth, unless you want it sour. An atmosphere one semitone off the key hardly hurts if it is quiet.",
   "One sound with movement of its own can hold a thin section alone, where it would crowd a full one. Start from the sound that already carries the break, imagine what should answer it, and only then look for that. A few placed events beat another running pattern.",
@@ -453,9 +457,10 @@
   "After the first section give a short release, then the real break with its build. That cures a track that runs from one full section into the next, and gives a DJ two places to mix.",
   "If a voice speaks over the climb, shift it so that its last word ends with the riser.",
   "Large single hits belong here, where kick and percussion leave them room. A drum loop cut in 16 gives both: the running loop for the groove, its big hits for the break.",
-  "A chord part that is good but disturbs the main groove, for example with an older or softer colour, may live only in the breaks. There the difference is contrast.",
+  "A top melody that the opening does not need can wait, muted, for the break. A chord part that is good but disturbs the main groove, for example with an older or softer colour, may live only in the breaks. There the difference is contrast.",
   "New texture is heard best where the rest has just left, so the hollow after a build is the place to try it, for example a sample scrubbed slowly by hand in single, sparse grains.",
-  "One long event for a break is a clear note in the key that falls and dissolves into a slowing wobble, see falling-effects."
+  "One long event for a break is a clear note in the key that falls and dissolves into a slowing wobble, see falling-effects.",
+  "Wild, glitching echoes of a lead go on a channel of their own here, where the rest is thin. A good sound that finds no place in the break is kept for another day."
  ],
  "related": [
   "build-ups",

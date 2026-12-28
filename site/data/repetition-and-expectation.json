@@ -210,7 +210,7 @@
  ],
  "steps": [
   "Have ready: one short idea (1 or 2 bars) that you like after hearing it 20 times. If it came from a random source, print it first and keep the best 1 to 4 bars.",
-  "Repeat it four times. Leave three passes alone and change only the last beats of the fourth: a shifted accent, one other note, a rest.",
+  "Repeat it four times. Leave three passes alone and change only the last beats of the fourth: a shifted accent, one other note, a rest, or a small group of its own notes played twice.",
   "Give the ear one thing that never moves while others do: a decay pattern that repeats every bar, a bend always on the same step, a hit at every eighth bar.",
   "Choose the signs that mark a section end and put them in the same place three times. Now the listener knows them.",
   "Break one promise per 32 bars: give the sign one bar early, change the last chord where the return home is due, or move a one-shot (a sound played once) that has come twice in one place.",
@@ -227,7 +227,7 @@
    "below": "no pattern is learned",
    "above": "loop is noticed",
    "moves": "longer in hypnotic styles",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "One-shot in the same place before you move it",
@@ -377,7 +377,7 @@
   },
   {
    "name": "Leave it alone",
-   "change": "When a loop with delay has become a texture you love, let it run for minutes and only listen. In slow music this can be the section."
+   "change": "When a loop with delay has become a texture you love, let it run for minutes and only listen. In slow music this can be the section, for four minutes and more. Static loops do not carry that."
   },
   {
    "name": "Shown, taken, returned",
@@ -415,7 +415,11 @@
   "The moment of recognising a pattern is an event in itself. Place an entry there, not before.",
   "Every plain sign for bar one, a crash above all, makes people count, and then they notice the same bars going round. In a long track use few of them, see impacts-and-crashes.",
   "Most listeners follow the main idea, makers of music listen for the unusual. Serve both: an idea simple enough to stand beside the plainest tracks, with the detail in small changes beneath it.",
-  "When a style has gone round its own ideas, an element from a neighbour style is heard as new and reaches more people. The price: its most faithful listeners may find the character gone, too happy or too hard."
+  "When a style has gone round its own ideas, an element from a neighbour style is heard as new and reaches more people. The price: its most faithful listeners may find the character gone, too happy or too hard.",
+  "Inserts made from notes the listener knows are heard as riffs on what is there, so every gap may take one. The same number with unknown notes is too much.",
+  "A striking gesture needs waiting time. If it comes too often, delete two of its places and shift one, do not change the sound.",
+  "Little chance keeps a tune alive over many rounds: a start point that moves slightly per note, a slower drift over all. The tune itself does not change.",
+  "One loop in normal, double and half time with breaks between changes speed and develops nothing. Let the parts tell the story."
  ],
  "related": [
   "variation-over-bars",

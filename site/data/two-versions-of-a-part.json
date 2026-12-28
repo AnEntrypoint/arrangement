@@ -348,7 +348,7 @@
   {
    "hear": "Random take is too much for the melodic section",
    "cause": "It never settles and plays on every step",
-   "fix": "Use the simple take as the main version, the wild one now and then for a moment, after 8 or 16 melodic bars, or in the break. Narrow its range and let some steps rest."
+   "fix": "Lower the movement of the patch first, above all on echo time and repeats, before you replace it. Use the simple take as the main version, the wild one now and then for a moment, after 8 or 16 melodic bars, or in the break. Narrow its range and let some steps rest."
   }
  ],
  "variants": [
@@ -426,7 +426,7 @@
   },
   {
    "name": "Plain loop and treated twin",
-   "change": "Copy a loop to a second track, cut the copy into hits with an effect on each, leave the other as it was. Then choose for each section which of the two plays. Extreme stacks of effects are for finding ideas."
+   "change": "Copy a loop to a second track, cut the copy into hits with an effect on each, leave the other as it was. Then choose for each section which of the two plays. Extreme stacks of effects are for finding ideas. If a line runs long, spread a few of its treated passes between plain ones, levels evened by hand."
   },
   {
    "name": "Same line, one odd note out",
@@ -455,6 +455,22 @@
   {
    "name": "Copy, vary, mirror",
    "change": "For a line of stabs: copy it, vary the copy, then turn the order of the hits round for the third, and bend a few notes. Hold one or two hits longer so that something breathes. Three that belong together out of one."
+  },
+  {
+   "name": "One sound hands over to another",
+   "change": "Copy the pattern, give a few scattered notes to a second sound, more in each next copy, until the whole line has changed."
+  },
+  {
+   "name": "Same figure in three heights",
+   "change": "One version goes down, one up, one lies much lower. An octave up is the cheapest second version of all."
+  },
+  {
+   "name": "Same chain, other sounds",
+   "change": "Copy the track, keep notes, envelopes and effects and load other samples, or step through other sets tuned to the same root. Related at once."
+  },
+  {
+   "name": "Two halves of one print",
+   "change": "A take with two characters: each on its own track with its own effects, a short stab of the first in the gaps of the second."
   }
  ],
  "notes": [
@@ -469,7 +485,9 @@
   "Write a glitched lead rich first, then copy it, give it another colour and take the glitches out for the calm sections. Bare from full is easier than the reverse.",
   "A player that runs through a loop in order with a little randomness makes a transition from known material that never repeats exactly.",
   "Even a slow drum part needs two patterns in turn. The quickest second one: run other samples through the same cut pattern.",
-  "Make the change rare: the copy with the altered second half comes every now and then, not on each round."
+  "Make the change rare: the copy with the altered second half comes every now and then, not on each round.",
+  "Two bass clips, rolling and groovy, over one kick are the largest change that a jam without written sections has.",
+  "Same line in two clips with another rate of chance, plain, random, plain. Print the pass you like."
  ],
  "related": [
   "variation-over-bars",

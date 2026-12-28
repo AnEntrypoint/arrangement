@@ -407,10 +407,14 @@
   {
    "name": "Run-up dry, event wet",
    "change": "Two shots joined: the first fades out while the second fades in, or a filter hands over. Echo and reverb only on the second. The first is then the run-up. Try the other order too. A shot with a strong bend at its start is a poor partner."
+  },
+  {
+   "name": "Sound that rises already",
+   "change": "Listen through your prints for one that swells at its end. Add a reversed reverb of it and it is a lead-in."
   }
  ],
  "notes": [
-  "Practice differs on the reversed kick. One view: cutting off its click and high part is enough. The other: the ear is caught by the pitch sweep and not by the click, so softening does not cure it, and a tight row of kicks does the same harm. Try the bass note first and nothing second.",
+  "Practice differs on the reversed kick. One view: cutting off its click and high part is enough. The other: the ear is caught by the pitch sweep and not by the click, so softening does not cure it, and a tight row of kicks does the same harm. Try the bass note first and nothing second. A saw at the pitch of the bass does the same job.",
   "Before you render the bass note, shape its fall with its own envelopes: soft or steep decides the pull.",
   "Render the source at a slower tempo and the echo lasts longer.",
   "A pair of one hit and its reversed copy serves both sides of a border. Keep both in one group, see impacts-and-crashes.",
@@ -419,7 +423,9 @@
   "A rendered pad or choir has its own tail. Cut that and reverse it, no extra reverb needed.",
   "Muting every second note of a lead gives its echo room for a clean long tail. Keep the full version.",
   "A common device is not wrong because it is common. Ask whether it does its job here, and whether you shaped it for this track. A stock one dropped in out of haste can be heard.",
-  "Keep a second track only for reversed copies and leave the originals as they are. Any print with its reverb can then become a swell later, its loud end on the start of a bar."
+  "Keep a second track only for reversed copies and leave the originals as they are. Any print with its reverb can then become a swell later, its loud end on the start of a bar.",
+  "Switch off sends and ducking and print the groove dry before you reverse or cut it. The space comes after, timed to the track.",
+  "One long evolving print cut and reversed can give two rises, stacked at a large join or used apart."
  ],
  "related": [
   "risers",

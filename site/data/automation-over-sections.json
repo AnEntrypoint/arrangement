@@ -424,6 +424,10 @@
   {
    "name": "Open where it leads",
    "change": "One high cut on a long sound, drawn over the whole track: full range where that sound is the main character, the top pulled away where others play beside it. The same notes are foreground in one section and background in the next."
+  },
+  {
+   "name": "Chaos into key",
+   "change": "Start a noisy or atonal sound untuned and raise the amount of tuning slowly over an intro or a build. Tension then comes from how much pitch there is, not from level or cutoff. The other way round is the variant on tuned to raw."
   }
  ],
  "notes": [
@@ -438,10 +442,14 @@
   "A 13-step gate over a drone with a hand-moved filter shifts its accents each round until you reset it. See odd-lengths.",
   "Raise the tone of a bass line a little on its higher notes and vary it slightly between sections. For a voice, moving the formant (the vowel colour) sweeps without losing level.",
   "One control for how much the layers wander lets a sound sit still behind a vocal and stand alone in a break.",
-  "Filter steps limited to notes of the key become a second melody. Take it back if it takes over.",
+  "Filter steps limited to notes of the key become a second melody. Take it back if it takes over. A random stepped figure tuned to the key can so turn into an arpeggio inside one part. Keep its tones above the octave of kick and bass.",
   "Keep the moves inside the note clip while you still copy sections, so notes and tone travel together. A small fast motion on top of a long slow sweep makes it livelier.",
   "Let two changes peak together, for example an octave jump just as the wobble speeds up. One event reads as a gesture, two at different moments as restless.",
-  "Let the colour change by itself while the hands do the rhythm: a new random value each eighth on the timbre, gate patterns played by hand. Two layers of change let one held note carry a longer stretch. In the same way let the send levels wander a little at random, only where texture is needed."
+  "Let the colour change by itself while the hands do the rhythm: a new random value each eighth on the timbre, gate patterns played by hand. Two layers of change let one held note carry a longer stretch. Give each voice its own random source, one source for all opens and closes them together. In the same way let the send levels wander a little at random, only where texture is needed.",
+  "Bend or glide only the last bit of a phrase and leave the rest straight: it marks the end without a fill.",
+  "Up or down for a sweep is not a rule. Draw it in a clip, reverse a copy and compare both in place. A level rise beside it lets it fade in while it opens.",
+  "A background made live from slow random values has no seam, where a recorded loop shows one. See game-music.",
+  "Tools that work in patterns make long moves awkward: sketch there, draw the moves that cross patterns on a timeline."
  ],
  "related": [
   "variation-over-bars",

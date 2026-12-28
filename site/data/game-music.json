@@ -524,7 +524,9 @@
   "Set the musical range of each control by ear inside the sound. Then the game may change its numbers without breaking the music.",
   "Filters can follow the value as well as volume, which often sounds more natural for bass and pads.",
   "Update the value by a clock a few times a second, not with every picture, if the machine is short of power.",
-  "The price of an open order: no part may count on what came just before it."
+  "The price of an open order: no part may count on what came just before it.",
+  "Backgrounds such as fire or birds can be made live by a patch from slow random values. They run without an end and without a seam, and a few values from the game can change them.",
+  "Stuttering, strongly modulated samples suit interface and science fiction sounds. In a track they are short events, not lines."
  ],
  "related": [
   "trailer-and-score",

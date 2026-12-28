@@ -371,7 +371,7 @@
   {
    "hear": "Random melody wanders",
    "cause": "all notes are equally likely",
-   "fix": "open only 2 to 4 notes, make root and one colour tone more likely, play some beats on the root between. Set the limits first (scale, number of notes), chance after"
+   "fix": "open only 2 to 4 notes, make root and one colour tone more likely, play some beats on the root between. Set the limits first (scale, number of notes, about 30 to 50 percent of the full range), chance after"
   },
   {
    "hear": "Notes land between the scale",
@@ -421,7 +421,7 @@
   },
   {
    "name": "Random, then lock",
-   "change": "Raise the chance of change until a good loop comes, set it to zero. Freeze pitch, rhythm and accents separately. Or keep random notes only in a sparse rhythm (note, two empty, note, one empty) and put all other steps on the root. See random-to-phrases."
+   "change": "Raise the chance of change until a good loop comes, set it to zero. Freeze pitch, rhythm and accents separately. Then develop the frozen phrase: shorten it step by step, slide to a neighbouring stretch, come back to the first. Widen or narrow its range while it repeats. Or keep random notes only in a sparse rhythm (note, two empty, note, one empty) and put all other steps on the root. See random-to-phrases."
   },
   {
    "name": "Growing scale",
@@ -478,6 +478,10 @@
   {
    "name": "Surface only",
    "change": "For the return of a known line keep the notes and add quick glides and fast changes with the semitone beside a note. Record many passes, keep the best."
+  },
+  {
+   "name": "Top notes stay",
+   "change": "For a link between two parts keep the high notes of the tune in place, replace the rest by lower, rhythmic ones, then choose the sound. Try each half alone too."
   }
  ],
  "notes": [
@@ -500,7 +504,12 @@
   "A plain sound will do if no two stretches have quite the same notes. One good line repeated is not yet a finished track.",
   "Same tune from other starting points: keys choose where the sequence begins, pitch unchanged. Jam with it over the track and record. More human than drawing, and you can stay on one part of the phrase for a while. See playing-an-arrangement.",
   "A pattern of three notes that takes its root from the held note works as an arpeggio you steer by chord roots. Shift the last note of a gliding phrase a hair off the grid for another ending.",
-  "To write arpeggios by hand print those of an arpeggiator, stretch them and look which note falls on which sixteenth, until you can draw such figures from memory. Keep yours so simple that it could still pass for the device."
+  "To write arpeggios by hand print those of an arpeggiator, stretch them and look which note falls on which sixteenth, until you can draw such figures from memory. Keep yours so simple that it could still pass for the device.",
+  "A last note that rises keeps a phrase open. A free run should come to rest on the root: shift it until it does.",
+  "With three or four notes the variety lies in length, slides, attack and order.",
+  "Decide what carries a part. A flat sound needs notes that change often, a sound that moves inside may keep its notes.",
+  "The cheapest second version is the same line an octave up. A quick flick to the octave and back enlivens a phrase.",
+  "Acid lines: few octaves and a short step row are part of the character. Riff generators serve such patterns, chord helpers serve film and songs."
  ],
  "related": [
   "hooks-and-themes",

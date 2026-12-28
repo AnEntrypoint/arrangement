@@ -455,7 +455,7 @@
   }
  ],
  "notes": [
-  "If the next section has a very different low end, put a few bars of filtered kick and bass before it. It leads the change in. Used a second time in the track it is a known signal.",
+  "If the next section has a very different low end, put a few bars of filtered kick and bass before it. It leads the change in. Used a second time in the track it is a known signal. The same high-pass on kick and bass fits three places: just before a part starts, at the very beginning and in the breakdown. The returning low end marks each entry.",
   "High-pass before a distortion makes it bite, low-pass after it hides or shows the harmonics. Both moved slowly over a section are a build by themselves.",
   "Leave the fast filter movement inside a patch alone. It is the sound. Bring the lead in and out with a second filter on the channel.",
   "One high cut on a pad, drawn over the entire track, is its arrangement: open where it leads, down as others join.",
@@ -463,7 +463,8 @@
   "Build effect chains that are silent at zero, with the main control in the same place. One curve then fits all and chains can be swapped.",
   "Do the sweeps late in the work, when the order of sections stands. Before that you do not know what they lead to.",
   "After a sweep into a break one single strong lead hit says more than a line of them.",
-  "One printed clip of kick, bass and percussion gives the filtered intro groove, and cut in slices it gives fills."
+  "One printed clip of kick, bass and percussion gives the filtered intro groove, and cut in slices it gives fills.",
+  "Direction is not a rule. Draw the sweep up, reverse a copy, compare both in place, and let the level rise beside it so that it fades in as it opens."
  ],
  "related": [
   "build-ups",

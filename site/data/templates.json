@@ -254,6 +254,14 @@
   {
    "name": "Scene as one sound",
    "change": "Drums, pulse, pad and lead in one multi-layer sound to try an intro in several projects, see first-sketch."
+  },
+  {
+   "name": "Small store beside the large one",
+   "change": "One store with everything, one with only what goes into nearly every project, leftovers printed from own tracks included. Work from the small one. The search is short, and a returning set of sounds gives a voice of your own."
+  },
+  {
+   "name": "Printed basses",
+   "change": "A few good basses, printed note by note over two or three octaves from the lowest D, serve many tracks. The time goes into notes and phrases. Only the fit with the kick, phase and timing are checked anew."
   }
  ],
  "notes": [
@@ -264,8 +272,9 @@
   "A sound earns its place in the template if it fills the space alone, has a few useful controls, plays from one held note and needs no heavy processing.",
   "Freezing tracks is for the mix, switching off for composing.",
   "Renew by adding what worked in the last track. A good template serves for years.",
-  "Keep a bank of sounds you made yourself. When you hear a gap and picture the sound for it, you place one at once.",
-  "A macro that spreads a loop to full length by your usual steps can belong to the template. The variations are still made by hand, see loop-to-track."
+  "Keep a bank of sounds you made yourself: at the end of every project save presets and print drums, also those that did not fit there. One base preset per synth, improved a little each day, saves the 10 to 20 minutes that a kick or patch from nothing costs. When you hear a gap and picture the sound for it, you place one at once.",
+  "A macro that spreads a loop to full length by your usual steps can belong to the template. The variations are still made by hand, see loop-to-track.",
+  "Gaps of 10 or 20 minutes are for this work: sort folders, remove unused devices and packs. The next session starts at once."
  ],
  "related": [
   "order-of-work",

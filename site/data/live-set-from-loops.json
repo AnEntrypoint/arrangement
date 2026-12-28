@@ -406,7 +406,8 @@
   "Keep one empty row or track, to prepare the next part silently. Controls for clips in one half, effects in the other, all on one page.",
   "Preparing is slow but needed once per track. Do not aim for exactness before the first show.",
   "First lay out all rows with their empty clips in place: copy the row of stems down and move its start on. Delete the empty ones later, but keep a few as quick mutes.",
-  "Write tempo and scale beside the stems of every track, automatic detection may be wrong. A last block can end the track by itself: kick and bass stop after 8 bars, their loop is halved, and the block runs twice."
+  "Write tempo and scale beside the stems of every track, automatic detection may be wrong. A last block can end the track by itself: kick and bass stop after 8 bars, their loop is halved, and the block runs twice.",
+  "Let started clips wait for the next bar, or for the next two. Then you may press at any moment and every change lands in time. A wait of one beat is for quick fills. When a key is released the clip stops or plays to its end: choose before the show."
  ],
  "related": [
   "playing-an-arrangement",

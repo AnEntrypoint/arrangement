@@ -421,6 +421,14 @@
   {
    "name": "Stab and sub as one hook",
    "change": "Let the sub (lowest bass) play the same roots as the stab chord at its own places. Set where each bass note stops as carefully as where it starts: held where wanted, silent where the drums need room. Wins in slow, sparse beats."
+  },
+  {
+   "name": "Mute and swap",
+   "change": "One melody for two leads: mute on the first track what the partner shall play, copy it and invert all mutes. No note lost, none doubled. Split by gesture (slides here, short notes there), not at random."
+  },
+  {
+   "name": "Tail under the next phrase",
+   "change": "Put every second repeat of a synth phrase on a second lane and lengthen each, so that one tail runs on under the next. Closes an unwanted hole without a new part."
   }
  ],
  "notes": [
@@ -432,7 +440,10 @@
   "If similar hits come too often, leave the first and replace the second with another sound.",
   "Two routes to one groove: alternate, or share one rhythm. Mixing both on the same steps is what gets crowded.",
   "A row of different one-shots on one rhythm is on one-shots-and-ear-candy.",
-  "If parts still blur although their steps differ, open all note clips of the section: often every one is written in the same octave. See free-register."
+  "If parts still blur although their steps differ, open all note clips of the section: often every one is written in the same octave. See free-register.",
+  "Two synths at once: one in the middle, one high. Sounds with inner movement take long notes, mostly on the root. Leads take the tune. A moving sound with a busy tune is too much, a static lead on one held note too little.",
+  "A sequence that runs over the seam while other parts change ties two sections together, see crossing-the-edge.",
+  "When one line jumps between several sounds, match their levels first, or accents appear where none are meant."
  ],
  "related": [
   "call-and-response",

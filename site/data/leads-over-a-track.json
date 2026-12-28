@@ -502,19 +502,19 @@
  "variants": [
   {
    "name": "Swap hidden in dirt",
-   "change": "Send both leads through the same crush and low-pass. The first closes over about 4 beats while the second opens. Crushed they sound alike, so the change is not heard."
+   "change": "Both leads through the same crush and low-pass. The first closes over about 4 beats while the second opens. Crushed they sound alike."
   },
   {
    "name": "Echo becomes the next synth",
-   "change": "Two or three notes into a dotted quarter echo with very high feedback ring for minutes. Give the pattern of the echoes to another synth and fade it in below."
+   "change": "Two or three notes ring for minutes in a dotted quarter echo with very high feedback. Give the pattern of the echoes to another synth and fade it in below."
   },
   {
    "name": "One held note",
-   "change": "A single root note with changing gate patterns: 4 bars, a break, another pattern. Wins in hypnotic tracks. Four sounds crossfaded on the note also work."
+   "change": "A single root note with changing gate patterns: about 4 bars, a break, another pattern. The hole announces each new version, the same sound keeps them one part. The gate opens and closes fully, start with every second sixteenth left out. Wins in hypnotic and night styles. Four sounds crossfaded on the note also work."
   },
   {
    "name": "Lead alone in the gap",
-   "change": "End pad, bass and most else 1 or 2 bars before the drop, leave one lead with long echoes. Creep a second one in below, so the gap does not seem a mistake. See gap-before-the-drop."
+   "change": "One lead with long echoes, all else out for 1 or 2 bars, see gap-before-the-drop."
   },
   {
    "name": "Echo as chords",
@@ -522,11 +522,11 @@
   },
   {
    "name": "Melody turns into rhythm",
-   "change": "End on a long note that slows until its wave is one bar long, then set the drums on its clicks."
+   "change": "End on a long note that slows to one wave per bar, then set the drums on its clicks."
   },
   {
    "name": "Acoustic instrument",
-   "change": "Flute or reed: short phrases over a static key, one or two notes changed at each return."
+   "change": "Flute or reed: short phrases, one or two notes changed at each return."
   },
   {
    "name": "Same patch as transition",
@@ -534,11 +534,11 @@
   },
   {
    "name": "Voice of the lead",
-   "change": "Let speech shape the lead group, see voices-and-samples."
+   "change": "Speech shapes the lead group, see voices-and-samples."
   },
   {
    "name": "Two or three stabs in place of a running line",
-   "change": "For a stretch of atmosphere: a few notes with long echo, then pitched rises and falls that keep the thread, then slightly other notes. Keep the running pattern for transitions or a peak."
+   "change": "For atmosphere: a few notes with long echo, pitched rises and falls that keep the thread, then slightly other notes. The running pattern waits for transitions or a peak."
   },
   {
    "name": "Two runs, down then up",
@@ -546,7 +546,7 @@
   },
   {
    "name": "Old lead as link",
-   "change": "When a later lead beats the first, give it the drop and use the old one, whole or glitched, for transitions and fills. Decide with both in the track."
+   "change": "When a later lead beats the first, give it the drop and use the old one for transitions and fills."
   },
   {
    "name": "Zap, then the new lead",
@@ -558,35 +558,48 @@
   },
   {
    "name": "Notes first or rhythm first",
-   "change": "Notes first: a row of all allowed notes, thinned to about five, then the rhythm. It gives a tune to hum. Rhythm first: accents, softer low notes leading into them, pitches last. It gives an acid line that drives. If a line fails, start again in the other order. For a sparse early section keep only the accents."
+   "change": "Notes first: a row of all allowed notes, thinned to about five, then the rhythm. It gives a tune to hum. Rhythm first: accents, softer low notes leading into them, pitches last. It gives an acid line that drives: tap the accents on one note, fill between them with softer notes an octave lower, change pitches last, then shape it by hand. If a line fails, start again in the other order. For a sparse early section keep only the accents."
   },
   {
    "name": "Lead that becomes the way out",
-   "change": "Before adding a transition effect, break up the lead that is ending: one held note through an arpeggiator is enough. The join then belongs to the track."
+   "change": "Break up the lead that is ending, one held note through an arpeggiator is enough. The join then belongs to the track."
   },
   {
    "name": "Flourishes on the return",
-   "change": "Quick glides between overlapping notes and fast changes with the semitone beside a note. Record many passes, use the best at the repeat of a known line."
+   "change": "Quick glides and fast changes with the semitone beside a note at the repeat of a known line. Record many passes, keep the best."
   },
   {
    "name": "Practice over a finished track",
-   "change": "Loop 16 bars of a finished track, find its root by ear, put a short line on that one note over it: free rhythm, a few notes an octave or more up, cutoff rising once over the loop. Then move it to another track by transposing."
+   "change": "Put a short line on the root over 16 bars of a finished track, see first-sketch."
+  },
+  {
+   "name": "Plain copy, moving copy",
+   "change": "A raw version for the full, gated passages, one with a band filter for sweeps, or one control from no filter to the sweep. Level both, or the change is a jump. How a stepped filter pattern gives way to a sweep is on automation-over-sections."
+  },
+  {
+   "name": "One line, two talkers",
+   "change": "Slides on one synth, wobbling notes on the other, filters in opposite ways, more space on the slides. See call-and-response."
+  },
+  {
+   "name": "Loop shorter than the bar",
+   "change": "Three quarters of a bar, or an odd number of steps: a short acid line starts elsewhere each time and stretches over a section. See odd-lengths."
   }
  ],
  "notes": [
-  "When a bar feels empty decide which is missing: a lead with tune or character, or a small effect that makes the step into the next bar.",
-  "Leave the fast movement inside the sound fixed and do the long sweeps with a second filter. A plain driven sound gives room to develop along with the track. A slow movement that starts anywhere at each note makes every return differ without drawing.",
+  "Empty bar: decide which is missing, a lead with character or a small effect that steps into the next bar.",
+  "Leave the fast movement inside the sound fixed and do the long sweeps with a second filter. A slow movement that starts anywhere at each note makes every return differ without drawing.",
   "Keep a lead in the centre and throw only a few hits left and right.",
   "A quiet unfiltered attack layer keeps the rhythm during a sweep.",
-  "Brightness that rises with pitch makes the highest note the climax.",
+  "Brightness that rises with pitch makes the top note the climax.",
   "A line that is weak on a held sound may work on a pluck. Busy rhythms want a plain sound, rich sounds want few notes, metallic ones a single note or a gate.",
-  "Acid order: tap the accents on one note, fill between them with softer notes an octave lower, change pitches last. Then let it run and shape it by hand.",
-  "Record a hard line slow (75 instead of 130 beats a minute), then return to tempo.",
   "Overlapped notes let one filter sweep run over the whole phrase, separate notes restart the accent.",
-  "A lead with small flaws stands out in an exact mix. A third lead should be something different, not another variation.",
-  "A signature lick that returns unchanged tires. A few times in the track, not every time, render several passes, cut out a note, turn one backwards so that it lands where the original was.",
-  "Set cutoff, detune and vibrato per note while writing, then scale the amounts down a little.",
-  "Run all versions of a lead through one group with one reverb and one tone control and spread them over the whole track. Place, order and energy change, the colour does not."
+  "A lead with small flaws stands out in an exact mix. A third lead should be something different.",
+  "A signature lick that returns unchanged tires. A few times in the track cut out a note or turn one backwards, see print-and-cut.",
+  "Set cutoff, detune and vibrato per note, then scale them down a little.",
+  "Run all versions of a lead through one group with one reverb and one tone control: place and energy change, the colour does not.",
+  "Tune first: lock the notes and step through sounds while the track plays. Old, plain presets do well, since the sequence brings the movement. Sounds with much inner movement want one long root note, not a tune.",
+  "On a repeating acid line soften all notes but the accents, join some high notes into slides, partly to the fifth, and draw a filter move over the loop. Pan and tone per note change only slightly.",
+  "Last note of a gliding phrase a hair off the grid: the slide falls differently and the repeat has another ending. One slow movement may drive pitch and filter in opposite ways."
  ],
  "related": [
   "hooks-and-themes",

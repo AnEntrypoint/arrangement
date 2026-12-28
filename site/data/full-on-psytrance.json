@@ -421,7 +421,7 @@
   "Copy the loop backwards and take away: open hat first, then the hook, then loops, then clap. Leave cut-out single stabs of the hook in the first groove, so that the tone of the track is told early.",
   "Build the first break in bars 97 to 120. Long kick tail on beat 1, pad, half of the voice phrase. From bar 113 let kick and snare rolls double their speed. Take the bass out for the last 2 bars and leave 2 to 4 beats empty.",
   "Drop at bar 121 with kick, bass and open hat only. The hook comes on the second pass, at bar 129. After a smaller break bring percussion in halfway through the first 16 bars, once, see after-the-drop. Then make one change every 8 bars.",
-  "In the main part let three characters take turns: the running line all the time, one acid stab, one vowel-like stab. One hit of each per phrase is enough.",
+  "In the main part let three characters take turns: the running line all the time, one acid stab, one vowel-like stab. One hit of each per phrase is enough. A safe frame: a long one-shot on the root on beat 1, the lead answers from beat 2.",
   "Main break at bar 169: allow melody, chords, even sweetness. Use chords that all hold the root, for example minor key chord and an inverted major chord sharing two of its notes, then the bass can stay on its one note. Go back to dry groove at once after the build.",
   "Final part: both themes over the same drums and bass, blocks of 8 bars with 1 or 2 bar breaks between them. Then the way out.",
   "Play it through and shorten: where a pass only waits for the next event, go there now. Three passes in place of four, 24 bars in place of 32."
@@ -563,63 +563,66 @@
  "variants": [
   {
    "name": "Five basses by density",
-   "change": "One long offbeat note; the same with beat 1 of every second bar given to a sliding answer; gallop (last two sixteenths); half roll (first note nearly silent); full roll. Use two or three over a track and set neighbours side by side. Details on bass-line-development."
+   "change": "One long offbeat note; the same with beat 1 of every second bar given to a sliding answer; gallop (last two sixteenths); half roll (first note nearly silent); full roll. Use two or three, see bass-line-development."
   },
   {
    "name": "Flat bass at the drop",
-   "change": "A lively moving bass sweeps through the build under a filter. The drop falls back to the plainest bass on the root, and bits of the lively one return until it stands whole. Wins when the lively bass is your best idea. Or change only the bass: copy a section, rewrite its bass with more notes and more tune, and that is the main part. One flat note early, the full line only at the end."
+   "change": "A lively bass sweeps through the build under a filter. The drop falls back to the plainest bass on the root, and bits of the lively one return until it stands whole. Wins when the lively bass is your best idea. Or change only the bass: a copied section with a denser, more tuneful bass is the main part."
   },
   {
    "name": "Blocks of 32",
-   "change": "32 bars, break, 32 bars, break and so on. Safe for a first track, bass and drums can be linked copies. Shrink late blocks if it feels even."
+   "change": "32 bars, break, 32 bars, break and so on. Safe for a first track. Shrink late blocks if it feels even."
   },
   {
    "name": "A spoken phrase as the thread",
-   "change": "At 140: bits of the phrase in a 32 bar intro, the whole phrase in a break at bar 105 (2:58), the same voice cut to the beat as hook of the drop at bar 137 (3:53). Then a tune, a chance line, an 8 bar break and a last lead that runs down first, then up. Order taught, bars ours. See voices-and-samples."
+   "change": "At 140: bits in a 32 bar intro, the whole phrase in a break at bar 105 (2:58), the voice cut to the beat as hook at bar 137 (3:53). Then a tune, a chance line, an 8 bar break, a last lead that runs down, then up. Order taught, bars ours, see voices-and-samples."
   },
   {
    "name": "Late big break",
-   "change": "Keep the first break short and spend the minute saved on a break with chords near 5:30 to 6:00, then the main drop with a new lead. The old lead serves as fill. Wins when the best tune is slow."
+   "change": "First break short, the minute saved goes into a break with chords near 5:30 to 6:00, then the main drop with a new lead, the old one as fill. Wins when the best tune is slow."
   },
   {
    "name": "Theme in two stages",
-   "change": "Before the break the theme with gaps, root held back to the last note. After it low and high roots fill the gaps."
+   "change": "Theme with gaps before the break, root held back to the last note. After it low and high roots fill the gaps."
   },
   {
    "name": "Sparse stretch",
-   "change": "Running lead out for 16 bars. One or two sliding stabs with long echo, tonal sweeps, two hits of the main lead in much reverb. A rest that keeps the beat."
+   "change": "Running lead out for 16 bars: one or two sliding stabs with long echo, tonal sweeps, two hits of the main lead in much reverb."
   },
   {
    "name": "Plain drums, odd loop",
-   "change": "Snare and open hat as a simple frame. A second layer of short digital sounds enters, leaves and varies, see main-section."
+   "change": "Snare and open hat as a simple frame. A second layer of short digital sounds, or synth hits with a new random pitch each time on odd steps, enters, leaves and varies, see main-section."
   },
   {
    "name": "Rescue of a wild, tuneless track",
-   "change": "One running melody with chords on the root, for breaks only. It leads back into the groove and serves as intro. Keep the drop clean, thin the end of the section. Then listen, set markers and work them off. About half a day."
+   "change": "One running melody with chords on the root, for breaks and intro only. Keep the drop clean, thin the end of the section, then listen, set markers and work them off. About half a day."
   },
   {
    "name": "Moving roots, several hooks",
-   "change": "Early 2000s manner: the bass repeats one row of four roots all through, for example F sharp, A, B, D, each played low and an octave up. Two lead sounds and a gated voice pad follow it. Energy drops, the row goes on alone, and after 4 bars, where the first root is due, other notes lead away. Such a track lives by its writing, a minimal one by detail of sound. Know which yours is."
+   "change": "Early 2000s manner: the bass repeats four roots all through, for example F sharp, A, B, D, each low and an octave up. Two leads and a gated voice pad follow. Energy drops, the row goes on alone, and after 4 bars, where the first root is due, other notes lead away. Such a track lives by its writing."
   },
   {
    "name": "Staircase from one sound",
-   "change": "One sound plays a bar, then again with another effect, and so on: one track, eight effects to switch between, see effect-sequences."
+   "change": "One sound, each bar another of eight effects, or a row of 5 to 10 different hits on the root that ends right before the drop, thinned out backwards. See effect-sequences."
   },
   {
    "name": "One lead in many versions",
-   "change": "A wild cut-out piece through a filter, hard cut to the main version, now and then the chaotic one, a chopped turn that slows and lands on the beat, then the next version. The last print, cut in threes, can lead into the drop, see echo-and-reverb-tails."
+   "change": "A wild piece through a filter, hard cut to the main version, now and then the chaotic one, a chopped turn that slows onto the beat, then the next version. The last print, cut in threes, can lead into the drop, see echo-and-reverb-tails."
+  },
+  {
+   "name": "Alternating shots",
+   "change": "A sparse line of half-bar effect shots over kick and bass: the second is the first with a bend of up to two octaves, at another place. After a few bars move one hit, later one new shot every 2 bars. See one-shots-and-ear-candy."
   }
  ],
  "notes": [
-  "More ways: a drop due twice before it comes (false-drops), kick and bass alone behind a moving filter (filter-transitions), a progressive first half (track-form), a visit to a slow broken bass style (switch-up).",
-  "Character comes from the bass interval: flat root is pure drive, octaves sound dark, scale notes sound melodic. The busier the leads, the flatter the bass.",
-  "The bass is plain on purpose, other parts carry the character.",
-  "Mostly synthetic sounds, with one or two alien, voice-like ones. Acoustic drums only for fills and rolls in breaks.",
-  "Crash only where a new part begins. Accents on the closed hat every 3 beats against a bar of 4 keep a plain loop alive.",
-  "A track on one root can be laid out in a day or two. Moving bass and chords take much longer. They pay off if kick and bass stay as hard as before.",
-  "A sequence cut from 8 to 6 steps gives a triplet-like roll over the straight beat, see triplets-and-other-metres.",
-  "Write a theme after the sound-led lines and before the layout. It ties the sections together, see hooks-and-themes.",
-  "From nothing: empty blocks, lead notes, kick, bass, percussion, print of the groove for the intro, high arpeggio, order of sections, effects, main part as a copy with a new bass, break last."
+  "More ways: a drop due twice before it comes (false-drops), kick and bass alone behind a moving filter (filter-transitions), a progressive first half (track-form), a visit to a slow broken bass style (switch-up), a simple melody that runs faster and faster through the build (build-ups).",
+  "Bass intervals set the character: flat root drives, octaves sound dark, scale notes melodic. The busier the leads, the flatter the bass.",
+  "Mostly synthetic sounds, one or two of them alien, voice-like. Acoustic drums only for fills and rolls in breaks.",
+  "Crash only where a new part begins. Closed hat accents every 3 beats keep a plain loop alive.",
+  "A track on one root can be laid out in a day or two, moving bass and chords take much longer and pay off only if kick and bass stay as hard.",
+  "A sequence cut from 8 to 6 steps rolls like triplets over the beat, see triplets-and-other-metres.",
+  "Write a theme after the sound-led lines, before the layout, see hooks-and-themes.",
+  "From nothing: empty blocks, lead notes, kick, bass, percussion, print of the groove for the intro, high arpeggio, order of sections, effects, main part as a copy with a new bass, break last. Or sequences on one long root note before the leads, see first-sketch."
  ],
  "related": [
   "track-form",

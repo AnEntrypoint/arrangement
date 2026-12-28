@@ -382,7 +382,7 @@
   },
   {
    "name": "Endless riser",
-   "change": "Stacked octaves that fade in below and out above seem to rise for ever. Render it and draw the swell with level alone. Mixed low under pads it only gives a push, see tension-tools."
+   "change": "Stacked octaves that fade in below and out above seem to rise for ever. It never arrives, so it can be as long as the build. Render it and draw the swell with level alone: that gives it a start and a goal. Mixed low under pads it only gives a push, see tension-tools."
   },
   {
    "name": "Two drums in turn",
@@ -411,6 +411,18 @@
   {
    "name": "Run of notes",
    "change": "In place of noise a figure in the scale: three steps up, one down, start again one higher. Play it on strings or keys over what is there, only in the last bar or two before the new part. Or limit a whole draft to piano and drums, and solve each climb with a run up the keys or one reversed note."
+  },
+  {
+   "name": "Wash turned round",
+   "change": "Print a wash of the track with its reverb, reverse it on a track of its own, and let its loud end meet the downbeat. See reverse-lead-ins."
+  },
+  {
+   "name": "Order out of chance",
+   "change": "A filter that jumps at random in the groove loses its randomness while the sweep comes up. The free wobble turns into one direction, which is a sign by itself. See filter-transitions."
+  },
+  {
+   "name": "Layer of a pad",
+   "change": "If a pad has its own sweep layer, raise only the level of that layer. No new track is needed."
   }
  ],
  "notes": [

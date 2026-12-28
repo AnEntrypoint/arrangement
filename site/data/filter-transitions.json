@@ -360,7 +360,7 @@
   {
    "hear": "Level jumps somewhere in the sweep",
    "cause": "an even line on the cutoff is not even for the ear",
-   "fix": "draw against it with gain after rendering"
+   "fix": "draw against it with gain after rendering. A long rising synth grows louder as it opens: find the point, about halfway, where it starts to be too much, judged on the last bar, and hold the level from there, gently"
   },
   {
    "hear": "Energy falls out when going to a bare part",
@@ -444,6 +444,14 @@
   {
    "name": "Wild print faded in",
    "change": "Run the lead through random effects with a limiter behind, record, take the craziest stretch and open a filter on it until the main part takes over. Too much as a loop, right as a lead-in."
+  },
+  {
+   "name": "Out, effect, in",
+   "change": "For a larger join keep three moves apart and draw each alone: how the loop is filtered away, what the effect does in between, how it is filtered back in. With a low-pass plus distortion this makes a bridge out of the running loop."
+  },
+  {
+   "name": "From random to directed",
+   "change": "A filter that jumps at random in the groove loses its randomness as the sweep comes up. The part wobbles freely, then moves one way: the order itself says that something comes. The other way round, a little chance inside a long sweep keeps it alive."
   }
  ],
  "notes": [

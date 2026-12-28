@@ -338,7 +338,7 @@
   }
  ],
  "steps": [
-  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing. Ask which role it has: an open, tuneful lead may belong to the build, a dense rhythmic one to the drop. If so, the main part is still to be written.",
+  "Have ready: an 8 bar loop A with kick, bass, hats and clap, one percussion loop, a hook, a pad and one effect, each on its own channel, all in one key. Finish it as well as you can in one sitting. Let it run for two minutes. Then save a copy and stop polishing. Ask which role it has: an open, tuneful lead may belong to the build, a dense rhythmic one to the drop. If so, the main part is still to be written. Making sounds and laying out are two kinds of session. If you never leave the loop, keep the second one free of sound design: only throw your stock into the track by the taste of the day.",
   "Make loop B in an empty place to the right: 8 bars, same key and tempo, new hook or bass pattern, nothing copied. Keep kick and hats if time is short. Then let A and B borrow one part from each other. Print 3 or 4 versions of the hook (thin, normal, busy, only echo), see bank-of-variations.",
   "Decide the form in a few minutes with empty blocks (blank-blocks-and-markers) or take the plan above. Move all old material far to the right as a store. Put A at bar 121 (3:23 at 142) and call it the main drop.",
   "Lay out the peak. Bars 121 to 128: kick, bass and open hat alone. Bars 129 to 168: A in full, five passes of 8 bars, with one small change per pass (variation-over-bars), parts of B as answers from bar 145.",
@@ -512,6 +512,10 @@
   {
    "name": "Routine by one press",
    "change": "If you always spread a loop by the same steps, store them as a macro. It gets you past the empty timeline, not to a track: the variations stay handwork."
+  },
+  {
+   "name": "Seed from a generator",
+   "change": "One held note on a source that shuffles hits, kick, snare and samples under it. Copy the section and try melodies and a drawn squelch on the copy. Raise and lower echo and reverb as the way across. New part: a long one-shot on the root on beat 1, the lead answers from beat 2. Swap both sounds until they fit, bass sounds last. A few minutes are enough for a first draft."
   }
  ],
  "notes": [

@@ -7,12 +7,12 @@
  "why": "Making and judging pull against each other. Judging too early kills ideas, and inventing during the mix breaks what already works. Work done on the fullest section first also gives every earlier bar something to point at.",
  "steps": [
   "Have ready: a mood in one sentence or a small picture board, the style, a tempo, a key and a rough length. For commissioned work read the brief two or three times and ask about anything unclear before the first note. Length, mood and any sound that must be used are settled there.",
-  "On another day, without a beat and without a track in mind, make stock: single sounds, 5 to 10 transition effects, a set of drums in 20 to 30 minutes. Sort it the next day with fresh ears and keep about a fifth. In a later technical session turn the takes into presets and named files.",
+  "On another day, without a beat and without a track in mind, make stock: single sounds, 5 to 10 transition effects, a set of drums in 20 to 30 minutes. Sort it the next day with fresh ears and keep about a fifth. In a later technical session turn the takes into presets and named files. Render drums and good sounds of every project, also those that did not fit, and keep one base preset per synth that you improve a little each day: rebuilding a kick or patch from nothing costs 10 to 20 minutes each time.",
   "Find the idea and the hook (the short figure people remember) over a quick stand-in beat, so you hear at once whether it fits. Develop the one or two strongest sounds into the theme. Use plain sounds and one short note length, and think only of pitch and place. Lengths, slides and effects come in a second pass.",
   "Set kick and sub (the lowest part of the bass) in an 8 bar loop. Go on when the two alone make you move. Put every held or repeating sound on the same root note at first. Add one or two parts with a changing melody only when the loop works on that single note.",
   "Add percussion, then stabs (short chord hits) and atmosphere. Lay out hits with plain sounds first: their place in the bar matters more than their tone. Stop when the 8 bars feel like the high point of the track.",
-  "Make two or more versions of the full loop and of its main parts, and name them (straight bass, busy bass). Print (render to audio) the pads and atmospheres. See bank-of-variations and print-and-cut.",
-  "Lay out the track from the peak: full section at about 3 minutes, thinner copies to the left, then breaks, final part and outro. Write the intro last, because it needs hints of what the rest contains. loop-to-track has the bars.",
+  "Make two or more versions of the full loop and of its main parts, and name them (straight bass, busy bass). Print (render to audio) the pads and atmospheres. See bank-of-variations and print-and-cut. Take the simplest layout near the first idea and develop later.",
+  "Lay out the track from the peak: full section at about 3 minutes, thinner copies to the left, then breaks, final part and outro. Write the intro last, because it needs hints of what the rest contains. loop-to-track has the bars. Falls first, then risers.",
   "Now build the joins and only then decorate: filter moves, fills and effects make sense once you know what they lead to. Start each joining section as a simpler copy of its neighbour.",
   "Replace the stand-ins against the full track. Give the main lead a session of its own, the stand-in keeps its slot, notes and role until then. Set the balance of kick and bass again with everything playing.",
   "Mix when notes, sounds and form are done, in fixed steps you don't reopen: tidy and route, timing of kick and bass, cuts by EQ, rest and compare, dynamics, rest and compare, width, mono check, levels. One return to the EQ step after the comparison is allowed. At the end export the best hits and stabs for later tracks."
@@ -105,7 +105,7 @@
    "range": "-18 to -6 dB",
    "below": "fine, only quiet",
    "above": "no room for layers to come, everything must be turned down later",
-   "moves": "one fader for all percussion. Get near and go on, fine work comes in the mix. Turn each new channel down as it is loaded",
+   "moves": "kick a little over the bass, the two alone near -12 dB is safer still. One fader for all percussion. Get near and go on, fine work comes in the mix. Turn each new channel down as it is loaded",
    "basis": "once"
   }
  ],
@@ -232,6 +232,22 @@
   {
    "name": "Clips or timeline",
    "change": "Launch loops freely and join them later, or build on the timeline from the start with the whole track in view. Both work. Some programs let you try a loop over the timeline without writing it in, a safe test for an added part."
+  },
+  {
+   "name": "One part a day",
+   "change": "Kick and bass until they are good, next day percussion, next day leads, extra synths only if time is left. No thought for later parts meanwhile. The next session starts from something finished."
+  },
+  {
+   "name": "Frame first, sound second",
+   "change": "Settle rhythm, key and roles, then step through sounds while the track plays: one-shots for the call, leads for the answer, old plain presets for a sequence that moves by itself. The only question left is which sound carries it."
+  },
+  {
+   "name": "Bass from sound to notes",
+   "change": "Make the sound without thinking of notes, settle phase and basic processing, print it note by note over two or three octaves from the lowest D, load it in the track, only now choose notes and progression, fine EQ against this kick, last check of phase and timing. Heavy EQ waits, since it depends on the track."
+  },
+  {
+   "name": "Two kinds of session",
+   "change": "If you design sounds for ages and never string them together: one session only for a stock of sounds, the next only for throwing them into a track."
   }
  ],
  "notes": [
@@ -250,7 +266,12 @@
   "Decide how a join will work before you process the lead for it. Set up two channels at once, the live synth and a dry print to cut, in one group with the same echo and reverb.",
   "Pick samples while the section they are for runs, in tempo and key, and prefer one that needs little transposing. After placing, play the whole section once: a forgotten shift shows only there.",
   "Give a part its octave when it comes in, from the bottom up. Several nice sounds in one octave are one mass, see free-register.",
-  "If a part is right in tone and still does nothing, look at its length and its place before its settings. A printed hit in a plain sampler leaves only these two questions."
+  "If a part is right in tone and still does nothing, look at its length and its place before its settings. A printed hit in a plain sampler leaves only these two questions.",
+  "Kick, sub and groove settled, the rest falls into place. If a sketch won't grow, go back to these two.",
+  "Short gaps of 10 or 20 minutes and dull days are for sorting samples, removing unused devices, setting up controls. The first hour of the morning, before phone and work, is for writing.",
+  "Working for someone, send a short piece for the mood first and make the whole after the reply.",
+  "A rough mastering chain while producing keeps the mood up. It is a reference only, see finishing.",
+  "Tiny fades of about a millisecond on all cut pieces come once, when nothing moves any more."
  ],
  "related": [
   "loop-to-track",

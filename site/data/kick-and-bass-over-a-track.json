@@ -254,7 +254,7 @@
  "steps": [
   "Have ready: one kick, one bass loop of 1 or 2 bars, one hat, each on its own track, plus an empty second kick track for fills. Loop kick, bass and hat for 8 bars. If that alone does not make you move, repair it before adding anything.",
   "Fix who plays where. For a rolling bass divide the bar into 16 steps (sixteenths): kick on steps 1, 5, 9 and 13, bass on the other 12. The two then never start together.",
-  "Give the first bass note after each kick no sub, or play it softly. The kick's tail can end and the loudness seems unchanged.",
+  "Give the first bass note after each kick no sub, or play it softly. The kick's tail can end and the loudness seems unchanged. If it sticks out, duck it lightly, not fully: the other two carry the most energy.",
   "Make a thinned copy of the kick for the intro and the builds: 3 to 6 dB softer, lows cut below about 120 Hz. Lay it from bar 17 to 32 and open the filter slowly, stopping before it sounds like the real kick.",
   "Bring the clean kick and a simple bass at bar 33. What you hold back from here on is the full bass pattern, not the kick.",
   "Take kick and bass out at the break. In the build let the kick return thinned, then silence the bass for the last 2 bars while the kick goes on so that the pulse is not lost.",
@@ -319,11 +319,11 @@
   },
   {
    "name": "Length of a rolling bass note",
-   "sweet": "just under one sixteenth: 15000 / tempo in ms (106 ms at 142, 103 at 145)",
+   "sweet": "just under one sixteenth: 15000 / tempo in ms (106 ms at 142, 103 at 145), tail at zero before the next hit",
    "range": "half to all of a sixteenth",
    "below": "thin, no weight",
    "above": "notes merge and cover the kick",
-   "moves": "change it when the tempo changes",
+   "moves": "change it when the tempo changes. Short is tight, a little longer rolls more: then print the bass to control its tail. Shorten the note first, release second",
    "basis": "several"
   },
   {
@@ -332,7 +332,7 @@
    "range": "one sixteenth to one eighth",
    "below": "a click without body",
    "above": "runs into the bass and booms",
-   "moves": "longer tails fit progressive patterns with more room",
+   "moves": "short and tight in newer psytrance, longer in progressive patterns with more room. Decide before you write the bass, since a long tail takes the sixteenth after the kick",
    "basis": "once"
   },
   {
@@ -444,12 +444,13 @@
   }
  ],
  "notes": [
-  "A kick and sub that sound good and groove together are half of the work or more. Settle them before writing on top.",
+  "A kick and sub that sound good and groove together are half of the work or more. Settle them before writing on top. Then the parts above can change from section to section while these two hold the track together. If a sketch does not grow, go back to them. A bad sound stays bad, the groove does not rescue it.",
   "The bass note that meets the kick stays on the root (the key note) for at least two sixteenths. What moves can sit on a second, quieter track.",
   "In drum and bass the bass sound is the attraction. In psytrance it is plain on purpose and other parts carry the character. At slow tempos each bass note must carry more.",
   "Keep the lows mono while kick and bass play. In intros and breaks wide lows do no harm.",
   "Decide now which later part needs the space just above the bass. If low growling synths will come, roll off the top of the bass already at this stage.",
-  "Group kick and bass, since they leave together: a break is then one move."
+  "Group kick and bass, since they leave together: a break is then one move.",
+  "Choose the root so that every later move of the bass stays between about 37 and 73 Hz, see key-and-root-over-a-track."
  ],
  "related": [
   "bass-line-development",

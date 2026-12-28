@@ -218,7 +218,7 @@
   "Pick what stays and what may change. Keep two of notes, rhythm and tone. Lock what is right (rate, loop length, trigger) and change only one thing per version.",
   "Copy the part over 16 to 32 bars with kick, bass and percussion running. Ride one control by hand (filter, decay, bend) and record audio.",
   "Change one thing and record again: an octave, a rest, another scale note, another gate pattern, a different source sound in the same movement, chorus before the distortion. Four or five rounds.",
-  "Print a dry one and one with echo or reverb of the best. Put all copies in one group with one EQ, colour and name them: thin, normal, busy, echo only, broken. Keep the muted original in the same group, in case you want to go back.",
+  "Print a dry one and one with echo or reverb of the best. Put all copies in one group with one EQ, colour and name them: thin, normal, busy, echo only, broken. Keep the muted original in the same group, in case you want to go back. Shots and squelches: print them dry and at equal level, then give each channel its own echo and tone, so that they differ in space as well.",
   "Come back the next day. Cut out the best bars, glue each to a clip of 1, 2, 4 or 8 bars. Keep about one in five on top, move the rest to a store at the right end of the timeline.",
   "Do the same for joins: three bass slides, a few snare, tom and kick rolls, risers of 4 and 8 bars with and without rising pitch, made from the lead or the kick of the track. Two versions per break are enough to have a choice.",
   "Clear the working area. For each section ask which version it needs and put only that one there. Thin in intro and break, normal in the main part, busy in the final part. Sort the store by where each clip leads: driving, melodic, strange, empty. A strange, spacey one is no hook but closes a half well, because the ear is then already on the way into the break.",
@@ -232,7 +232,7 @@
    "range": "2 to 10",
    "below": "the second half repeats the first",
    "above": "choice takes longer than playing",
-   "moves": "",
+   "moves": "6 to 12 clips when the bank is only a list to switch between",
    "basis": "several"
   },
   {
@@ -420,12 +420,28 @@
   {
    "name": "Marry two half tracks",
    "change": "A track almost done with a weak bass and a sketch with only a good kick and bass, same key and tempo: drag the pair across and listen. The more you stay at one tempo, the more often it works."
+  },
+  {
+   "name": "Best of several takes",
+   "change": "A sound with a random start differs at each hit. Print several takes in a low and a high octave and arrange with the best only. Of a siren or whoop print a short one, one with a long echo tail and one with a large reverb: calls, answers and endings from one sound."
+  },
+  {
+   "name": "Record the hunt",
+   "change": "Let the whole session run to audio while you roll and play, and cut out the good moments afterwards. A few sounds are enough, a minimal track needs far fewer than 25."
+  },
+  {
+   "name": "Swap inside the block",
+   "change": "When all versions are named, switch an empty block on the timeline from one to the next in a list, in the place where it will play. Straight against groovy bass then takes seconds, and the ear decides in context."
+  },
+  {
+   "name": "Four phrases from few clips",
+   "change": "One flat clip and a few with moved notes. Lay a row of flat ones with gaps, drop the varied ones in at random, glue. Make four such phrases, compare, swap single clips. Making is careless, choosing careful. They share their bricks, so they fit different sections. See bass-line-development."
   }
  ],
  "notes": [
   "Versions with other notes, slides between them or more reverb make the atmosphere where the lead is silent. All go through one group with common reverb and EQ, so place, order and filter change over the track and the tone does not.",
   "Rolls printed once can be cut, pitched, filtered and faded many times. Placement and combination give different drops from the same few elements. A family of fills: skip a note, double the last hits, change how the velocity (how hard a note is played) ends. Mute the first two notes of a slide or roll and it is the late half of a fill.",
-  "Copies of one clip with one change each (an octave up, another scale note, a rest) can serve as verse, fill and answer.",
+  "Copies of one clip with one change each (an octave up, another scale note, a rest) can serve as verse, fill and answer, or as steps towards one that is right.",
   "Reversed prints and single hits can come in as events while the bass goes on.",
   "Two versions of a riff that both work belong in two places, not in a contest. Whenever a pattern goes to a new channel, change something in it at once.",
   "Store shapes apart from sounds: gate curves, drawn melody steps in whole semitones, filter patterns. Any pair gives a new sequence, and one table can hold over a hundred to step or morph between.",
@@ -435,7 +451,10 @@
   "In a track with only two or three leads, versions of versions (another filter move, an octave, a faster wobble) of one short sound, spread out, keep the space between the leads alive.",
   "Record the notes of a lucky generator loop into a clip at once, after saving and reopening it is gone.",
   "The first hour of a track can be nothing but collecting and trying which clips go together. Then the layout takes minutes, see loop-to-track.",
-  "One to three extra tracks that lie muted in the groove from the start are stored steps for later sections."
+  "One to three extra tracks that lie muted in the groove from the start are stored steps for later sections.",
+  "Give the plain clip its own colour: rhythm of plain and moving bars, gaps and crowding show at a glance.",
+  "Write all clips of a bank in C and transpose the whole player once to the key of the track. You can jump between clips at any time, and a move of root is one control. Single clips may still shift by an octave.",
+  "Printing a few variations each time you render also softens the loss of control over the sound."
  ],
  "related": [
   "two-versions-of-a-part",

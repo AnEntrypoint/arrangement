@@ -280,7 +280,7 @@
    "range": "none to 8 bars",
    "below": "entries off the beat",
    "above": "reacts too late",
-   "moves": "",
+   "moves": "on a bar grid you can press at any moment and still land in time. Decide too whether a clip stops on release or plays to its end",
    "basis": "once"
   },
   {
@@ -368,7 +368,7 @@
   },
   {
    "name": "Start point as an instrument",
-   "change": "Keys choose where a sequence starts, pitch stays. Phrases are always in key. Several start points in a drum recording re-order it on the spot."
+   "change": "Keys choose where a sequence starts, pitch stays. Phrases are always in key, sound more human than drawn ones, and you can stay on one part of the phrase for a while. Several start points in a drum recording re-order it on the spot."
   },
   {
    "name": "Split keyboard",

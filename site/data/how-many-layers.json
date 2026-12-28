@@ -387,6 +387,11 @@
    "hear": "Extra synth sounds like the first one",
    "cause": "the same notes on another sound",
    "fix": "give it its own rhythm or delete it"
+  },
+  {
+   "hear": "Groove turns to mud when the percussion enters",
+   "cause": "a layered snare or clap adds low body on the bass",
+   "fix": "compare with kick and bass alone, cut the lows of all percussion, open hats below about 3.5 kHz"
   }
  ],
  "variants": [
@@ -433,6 +438,10 @@
   {
    "name": "Three kinds of layer",
    "change": "Groove (kick, bass, percussion), short rhythmic lines in the key of the bass, and noises without pitch on top. A section with one of each is complete, two parts of one kind are a reason to check."
+  },
+  {
+   "name": "Strong base, changing top",
+   "change": "When kick, sub and groove stand, almost anything works above them. Keep these the same and swap the parts on top from section to section."
   }
  ],
  "notes": [
@@ -444,7 +453,8 @@
   "Limits give a period sound: few layers, one drum set, short samples played fast is how early jungle came about.",
   "A ghost layer so quiet that muting changes nothing may stay as air or go. It is never the fix for a weak groove.",
   "Fill from the bottom: kick and bass, mid synth, voice or texture, pads, percussion on top. Before each addition look which stretch of height and width is still empty, and try sounds until one lands there by itself. Two pads share the width when one is very wide and the other keeps some middle. When nothing is empty the section is full.",
-  "Leave the stretch just above kick and bass thin. A low, thick pad belongs where these two are silent."
+  "Leave the stretch just above kick and bass thin. A low, thick pad belongs where these two are silent.",
+  "A one-shot with much effect is neither lead nor running rhythm. It comes after the leads and main parts, is used sparsely, has its lows cut and gives way to them."
  ],
  "related": [
   "taking-away",

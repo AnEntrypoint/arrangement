@@ -469,6 +469,10 @@
   {
    "name": "Straight here, broken there",
    "change": "The same kick and snare serve two sections: straight in the main part, strongly shifted with soft extra hits in the break. The return to the steady kick is then felt more."
+  },
+  {
+   "name": "Wide against narrow",
+   "change": "A track sounds wide when the bass stays in the centre and the parts around it are wide. If all are at full width, nothing is. To let the bass itself grow in a section, widen only an added higher layer of it, or add saturation."
   }
  ],
  "notes": [
@@ -478,7 +482,8 @@
   "One slightly wrong or loose part in an exact mix gets attention without more level.",
   "Something from outside the style can refresh it, such as a straight techno loop in psytrance.",
   "Sounds of one family, such as wooden flutes and reeds, give a theme at once. What counts is what a sound makes people think of. See one-palette.",
-  "The same rule works for a row of tracks, see energy-of-a-set."
+  "The same rule works for a row of tracks, see energy-of-a-set.",
+  "The same holds inside one line: moving bars stand out only from flat ones between them, see bass-line-development."
  ],
  "related": [
   "energy-curve",

@@ -115,7 +115,7 @@
   "Lay down 8 bars of ready kick, bass and percussion, in about two minutes, from a small trusted set: searching a large library in the middle of an idea turns making into comparing. With a tune in mind load a finished beat, don't build one. Kick and bass need only hold together here, their fine tuning waits until other sounds stand around them, even if the snare is a stand-in.",
   "Write the hook over it with the nearest sound you have. Too fast to play? Drop the tempo to about 60 percent, for example 75 instead of 130, play it in one go, then set the tempo back.",
   "Jam over the loop without pressing record, then fetch the last notes and knob moves from the program's memory. Snap them to the grid afterwards.",
-  "Put stand-ins for all the rest: one pad, any riser over 16 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on.",
+  "Put stand-ins for all the rest: one pad, any riser over 16 bars, any falling effect, one hit on beat 1 of the new part. Put each sound straight into the section it suits, and delete what is not used before you go on. Take the simplest layout near the first idea and go on. Change it later as the track grows. Good by-products, such as a reversed wash, stay on their own track without a place for now.",
   "Spread it as in the plan above: groove, tune, air, lift, everything. Listen once through.",
   "Decide: does it become a track? If yes, take the 12 full bars to loop-to-track. If no, save the hook and the sounds under a name and close it.",
   "Later, one by one, swap the borrowed parts: mute the ready kick and use yours, then the bass, snare and main hats. Match the level after each swap, since a new kick can be much louder."
@@ -257,7 +257,7 @@
   },
   {
    "name": "Generator first",
-   "change": "Let one random glitch loop run, add kick, snare and hats, then bass, then an answer to the bass. A usable part in minutes."
+   "change": "Let one random glitch loop run, add kick, snare and hats, then bass, then an answer to the bass. A usable part in minutes. The source may be one held note on a shuffled row of hits, or a looped sequence with a randomise control. Then copy the section and work on the copy."
   },
   {
    "name": "Played pads first",
@@ -306,6 +306,18 @@
   {
    "name": "Two instruments only",
    "change": "Piano and drums, or drums and one string instrument, for all jobs. A climb is a run up the keys or a reversed note. You find joins that no sample pack offers."
+  },
+  {
+   "name": "Row of copies",
+   "change": "Write one simple lead loop, copy the clip again and again and change something in each: notes an octave up, others to further steps of the scale. Either refine until one is right, or use the row as different parts. See bank-of-variations."
+  },
+  {
+   "name": "Grown from the kick",
+   "change": "A psytrance order at 140: kick, bass fitted to it, a plain percussion loop with a line of random pitched hits, one sequence on a long root note (about four bars, break, changed pattern, break, changed again), two pads, a second sequence that runs over the seam, two or three more lines as lead choices. Then order the parts, then falls and risers, leads on top last."
+  },
+  {
+   "name": "Mood first",
+   "change": "Working for or with someone, send a short piece that shows the mood and make the full track only after the reply. A wrong direction then costs a loop and not an arrangement."
   }
  ],
  "notes": [

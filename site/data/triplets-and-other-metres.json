@@ -330,6 +330,10 @@
   {
    "name": "Triplet figures in a straight part",
    "change": "In drums on sixteenths put quick single accents in sixteenth triplets here and there, or a roll at the end of a row of hits, each hit with its own force. Never as a constant layer. Not every division suits a track, try it against what plays."
+  },
+  {
+   "name": "Echoes in their own time",
+   "change": "Cut a hit with free-running echoes so that the hit itself is exactly on the beat, and let the tails run against the grid for a few beats. The anchored hit makes it sound meant, too long and it is only wrong."
   }
  ],
  "notes": [
@@ -337,7 +341,8 @@
   "At the same tempo an eighth triplet is a third longer than a sixteenth: 0.138 against 0.103 s at 145. The part sounds slower although the kick is the same.",
   "Sixteen bars of 3/4 take the time of 12 bars of 4/4. A block of 4 such bars meets the 4/4 bar again after 3 bars.",
   "For the held vowel: play the natural start once, then loop inside the steady part with a short crossfade. Raise the attack of the loop so that it slips in under the end of the phrase. Tune it to the bass.",
-  "Hints help the change: single vowels of the chant, not yet gated, in the straight part before. Not everyone likes this device in psytrance, so use it knowingly. True 3/4 is rarer there than triplets."
+  "Hints help the change: single vowels of the chant, not yet gated, in the straight part before. Not everyone likes this device in psytrance, so use it knowingly. True 3/4 is rarer there than triplets.",
+  "A theme sounds plain: look at its rhythm before its sound. Notes slightly off the grid and a triplet end turn a sine tone into a theme, and the triplets announce the turn."
  ],
  "related": [
   "odd-lengths",

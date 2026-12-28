@@ -321,7 +321,7 @@
   },
   {
    "name": "Shorten, slide, double",
-   "change": "Cut a loop to less than a bar so that it gallops against the kick, slide the window until the accents suit, then double the length and change the end of the second half. Wins when you want the gallop but a fixed bar. Long form early in the track, short one where it should run faster."
+   "change": "Cut a loop to less than a bar so that it gallops against the kick, slide the window until the accents suit, then double the length and change the end of the second half. Three quarters of a bar is home after 3 bars and stretches a short acid line over a section. Wins when you want the gallop but a fixed bar. Long form early in the track, short one where it should run faster."
   },
   {
    "name": "Stutter at the end",
@@ -358,6 +358,10 @@
   {
    "name": "Short tune over a long row of chords",
    "change": "Repeat one short melody of a length that does not divide the bar over the whole chord row. The chords change below it and it falls on other beats. It works as long as tune and chords stay in one scale."
+  },
+  {
+   "name": "Free sweep, strict gate",
+   "change": "A slow movement on the pitch, tied neither to the tempo nor to the note start, under a gate on the grid. Each opening catches another pitch: irregular and still rhythmical. Only one of the two may be loose, or the pulse goes."
   }
  ],
  "notes": [

@@ -415,6 +415,11 @@
    "hear": "The second drop does nothing",
    "cause": "the first one showed everything",
    "fix": "make the first one bare and hold back lead, loop and second bass"
+  },
+  {
+   "hear": "Kick and bass groove alone, but the drop turns to mud when the percussion enters",
+   "cause": "a layered snare or clap piles up low body on the bass",
+   "fix": "compare the full entry with kick and bass alone. Percussion brings no lows with it, open hats are cut below about 3.5 kHz"
   }
  ],
  "variants": [

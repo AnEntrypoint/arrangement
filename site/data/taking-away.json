@@ -449,6 +449,11 @@
    "hear": "You can't bring yourself to delete",
    "cause": "work spent on the sound",
    "fix": "move it to the folder, save a version, compare both by ear next day"
+  },
+  {
+   "hear": "The bars before the drop seem full though little plays",
+   "cause": "one synth is a little loud and holds lows and low mids",
+   "fix": "listen to these bars alone, cut lows and low mids of what is left, then remove parts"
   }
  ],
  "variants": [
@@ -503,6 +508,10 @@
   {
    "name": "Lower the rest",
    "change": "For more energy in the bass turn the other parts down in place of the bass up. Small raises creep up until no room is left. Give each group a ceiling and stay under it."
+  },
+  {
+   "name": "Glitches out",
+   "change": "Make the rich version first, with double hits and chops, copy it in another colour and take the decoration out for a more minimal section. Same tune, less detail, a minute of work. From full to bare is easier than the reverse."
   }
  ],
  "notes": [

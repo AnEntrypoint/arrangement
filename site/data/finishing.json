@@ -107,6 +107,15 @@
    "above": "new wishes",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Daily dose",
+   "sweet": "30 to 60 minutes every day, even if only one sound comes of it",
+   "range": "10 minutes to 3 hours",
+   "below": "the thread is lost",
+   "above": "tired ears, skipped days",
+   "moves": "beside it a fixed release day, for example the first of the month",
+   "basis": "once"
   }
  ],
  "right": [
@@ -124,7 +133,7 @@
   {
    "hear": "You tire of a good sound and change it",
    "cause": "notes and synth stayed open",
-   "fix": "print it when it feels right"
+   "fix": "print it when it feels right. After a week of hearing it nothing feels fresh, though it is still good. Reworking then hurts your mood, not a fault in the sound"
   },
   {
    "hear": "Everything was printed at once and the track feels dead",
@@ -182,6 +191,14 @@
   {
    "name": "Rough loudness while writing",
    "change": "A light chain on the output shows about how the end result will sound and keeps the mood up. It is a reference, so remove it before the mix."
+  },
+  {
+   "name": "One part done before the next",
+   "change": "Kick and bass until they are good, next day percussion, next day leads, extra synths if time is left. No thought for later parts while on the earlier one. The next session starts from something finished."
+  },
+  {
+   "name": "Closed stages",
+   "change": "Decide that the track gets nailed down. Mix only when sounds and form please you, take the steps in order, and do not go back to one that is ticked off. Wins when a track has lain around because you keep asking whether it is good."
   }
  ],
  "notes": [
@@ -192,7 +209,10 @@
   "Judge three things apart: are the sounds liked, does the mix stand, do the parts lead into one another. The third comes last and takes longest.",
   "Order of a polishing pass that works: the very first sound, rises that land on nothing, spots for a fill, main line in full at the end of the phrase, simple version at the drop, a short echo-like figure as the way out, return of the full line, a fresh drum loop for the bare parts.",
   "The sense for form comes from doing it often. Finish many arrangements, also of modest loops, and rebuild a known track once as a way in.",
-  "The start of a session is the real hurdle: promise 5 minutes, see getting-unstuck."
+  "The start of a session is the real hurdle: promise 5 minutes, see getting-unstuck.",
+  "Printing forces a decision. As long as every part is still notes and devices the tweaking never stops. See print-and-cut.",
+  "Check width and mono on pieces from as many sections as you can, not only the drop: one section says nothing about the others.",
+  "Save a copy under a new name before every drastic step and listen again after some hours or the next morning. A bad choice then costs nothing, see versions-and-deleting."
  ],
  "related": [
   "listening-pass",

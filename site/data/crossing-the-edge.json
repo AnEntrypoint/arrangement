@@ -422,7 +422,7 @@
   },
   {
    "name": "Theme melts into a pad",
-   "change": "Send a theme to an echo whose speed rises smoothly, the echo into a growing reverb. The dry theme stays. Record both returns on their own tracks."
+   "change": "Send a theme to an echo whose speed rises smoothly, the echo into a growing reverb. Smooth the curve, since steps are heard. The dry theme stays. Record both returns on their own tracks."
   },
   {
    "name": "Tune thinned to a lead-in",
@@ -446,11 +446,23 @@
   },
   {
    "name": "Melody or sequence that crosses the line",
-   "change": "The running line of the break goes on into the first bars of the groove, or a sequence of the main part runs into the break while the lead filters keep moving over the line. The section dissolves, and no riser has to do the work alone."
+   "change": "The running line of the break goes on into the first bars of the groove, or a sequence of the main part runs into the break while the lead filters keep moving over the line. Copy the long note of the first sequence for it and the key is right. The section dissolves, and no riser has to do the work alone."
   },
   {
    "name": "Change one, hold one",
    "change": "With two leads, put the dissolving effect on one of them and leave the other untouched. The same with a mangling effect: on the glitches, not on the pads."
+  },
+  {
+   "name": "One control for the wash",
+   "change": "Draw one line over the whole transition. From its start echo mix, feedback and reverb rise. Only in the last part a low cut behind them climbs, and a compressor pushes the dry sound down until almost only its cloud is left. At zero all is dry."
+  },
+  {
+   "name": "Up, then down",
+   "change": "Echo and reverb stand as sends beside the dry sound. Raise them, take them down before the line: the part is dry at once while the tail sounds on over the seam."
+  },
+  {
+   "name": "Off-time echoes on a short leash",
+   "change": "Cut a hit whose echoes ignore the tempo so that the hit is exactly on the beat, and let its tail run free around it for a few beats. The anchored hit makes it sound meant, a long stretch sounds wrong."
   }
  ],
  "notes": [

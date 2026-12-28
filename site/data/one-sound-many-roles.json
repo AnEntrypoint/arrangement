@@ -424,6 +424,22 @@
   {
    "name": "Wild pass as the way in",
    "change": "Record the sound with its movement speed pushed over the top, cut small pieces and put one just before the main part, so that it cuts straight into the lead. A relative of the lead, not a stock effect."
+  },
+  {
+   "name": "Groove figure and turn",
+   "change": "The same filtered sound plays the rhythmic pattern in the groove and, at a change, just two stepping notes as the transition."
+  },
+  {
+   "name": "Intro sound as low end",
+   "change": "Pitch one of the intro's sounds down for the bass, or print an acid-like lead into the bass line. One family from background to lows. Weight then needs work of its own."
+  },
+  {
+   "name": "Eight states on one control",
+   "change": "Four sources through one filter in the lower half of a control, the same four through another filter in the upper half. Step it by automation and the sound changes from hit to hit. Level the two halves first, or accents fall where none are meant. Keep the empty switch as a template."
+  },
+  {
+   "name": "One long note, eight patterns",
+   "change": "Hold the root over the section and automate which of about eight pattern states plays, with a second control for its filter movement. Give the note several bars, or cut it into shorter ones to phrase the pattern."
   }
  ],
  "notes": [

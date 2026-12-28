@@ -390,7 +390,7 @@
   {
    "hear": "Stutters are full of holes",
    "cause": "repeats catch the pauses between words",
-   "fix": "join phrases without gaps and align word starts first"
+   "fix": "stretch the speech so that syllables start on beats or steps, repeat it until the bar is full, then chop. Leave out words with a strong pitch movement if it should be a plain repeat"
   },
   {
    "hear": "A tuned vocal sounds stiff",
@@ -421,7 +421,7 @@
   },
   {
    "name": "Speech as notes",
-   "change": "Repeat tiny slices so fast that they have a pitch. Low octaves stutter, high ones sing. Use the fifth of the bass root through several octaves."
+   "change": "Repeat tiny slices so fast that they have a pitch. Low octaves stutter, high ones sing: each octave up doubles the rate, from about 1/32 to 1/64 and on until it is a tone. A climb thus leads from word to lead sound and is a rise by itself. Use the root or the fifth of the bass through several octaves."
   },
   {
    "name": "Mouth sounds as a rhythm layer",
@@ -437,7 +437,7 @@
   },
   {
    "name": "Pitch jump on the voice",
-   "change": "A sudden jump of the talking voice can be the drop itself. A slow version of the chops suits the drop, the wildest one the bars before it."
+   "change": "A sudden jump of the talking voice can be the drop itself. Make several prints of one phrase (plain repeat, tone-like, with stepped pan and filter). Begin the run-up with the barest, end it with the wildest, and print one with slower movement for the drop. Place only small bits, echo fills between."
   },
   {
    "name": "One choir in four roles",
@@ -470,6 +470,10 @@
   {
    "name": "Gap first, voice second",
    "change": "Make the build and the silence before the drop first, then ask what single thing may stand in it. Nothing competes there, so it is the best room for a chant. It may also stay empty, see gap-before-the-drop."
+  },
+  {
+   "name": "Shift the words",
+   "change": "Keep the rhythm of the chops and move the voice clip by a sixteenth or an eighth: other syllables are caught, one version per repeat."
   }
  ],
  "notes": [
@@ -480,7 +484,7 @@
   "One held note can speak a phrase: one curve of 1 bar on the vowel, one of 2 bars on the filter.",
   "Slow movement of the throat size is a sweep that keeps the level.",
   "For chops that are always in key use a sampler that flattens pitch, and choose the syllable by the force of the note. Write the hook in that lane.",
-  "Seldom keep the whole chopped sequence. A whispered repeat or a two-beat stutter is a hint. Place bits first and the whole phrase later, with some reversed.",
+  "Seldom keep the whole chopped sequence, only when it has the main role. A whispered repeat or a two-beat stutter is a hint. Place bits first and the whole phrase later, with some reversed.",
   "Bend pitch only at the end of a phrase, ending with the sweep.",
   "A sound whose movement is turned to zero can sit behind a vocal, turned up it stands alone in a break.",
   "Moving a few notes of a phrase gives a second ending. Sing chants in long lines, they can still be chopped later. Voice as a drone is on pads-and-atmospheres."

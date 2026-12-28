@@ -161,7 +161,7 @@
   "Copy it to 8 bars. Leave bars 1 to 3 and 5 to 7 exactly as they are. Then make the altered bar from the loop's own notes, so that it needs no new sound.",
   "In bar 4 change one thing only: move one hit to a place where it is not expected, change two notes, or lift one note by an octave. Keep the change in beats 3 and 4.",
   "In bar 8 make a different and slightly bigger change: an octave, a reversed hit, a doubled hit or a roll of 1/32 notes over the last half beat.",
-  "Go through the velocities (how hard each note is struck). Lower every note that is not an accent by 10 to 30 percent and let velocity move the filter or the note length as well as the level. Tiny timing differences help too. Keep the accents the same in all plain bars.",
+  "Go through the velocities (how hard each note is struck). Lower every note that is not an accent by 10 to 30 percent, join a few high ones into slides and let velocity move the filter or the note length as well as the level. Tiny timing differences help too. Keep the accents the same in all plain bars.",
   "Add one slow movement across all 8 bars, such as a filter that opens a little, so that the plain bars differ in colour. A movement that is not restarted by each note does the same without drawing. If it also lengthens the decay of the quick movement on each note, the line seems to build without new notes. See automation-over-sections.",
   "Make 3 or 4 such versions of the phrase. Print any random one to audio, so it stays the same on every play, and throw away the weak ones.",
   "Lay them out over 32 bars: the plain version first and most often, the wildest once, in the last 4 bars.",
@@ -210,7 +210,7 @@
    "range": "2 to 8",
    "below": "the pair is seen through within a minute",
    "above": "no version is known well enough to be missed",
-   "moves": "eight states suit a gate or trigger pattern, where only the rhythm differs",
+   "moves": "four to eight states suit a gate, trigger or filter rhythm, where only the rhythm differs. Draw one plain pattern, copy it, change a few steps per copy",
    "basis": "several"
   },
   {
@@ -372,6 +372,18 @@
   {
    "name": "Quick repeats on chosen hits",
    "change": "On breaks and hats replace a few hits by repeats of different speeds: slow ones sound like glitches, very fast ones like a tone. Plain hits stay the majority."
+  },
+  {
+   "name": "Play, hole, new rhythm",
+   "change": "A lead plays about four bars, rests, comes back with another trigger rhythm and filter movement, rests, changes again. Sound and root stay. The hole announces each version."
+  },
+  {
+   "name": "Slide the source under the pattern",
+   "change": "Keep the trigger rhythm and move the chopped clip by a sixteenth or an eighth. Other syllables or hits are caught, so the same rhythm says something else at each repeat."
+  },
+  {
+   "name": "Odd one on the second pass",
+   "change": "Repeat the stretch with one hit swapped for a slightly inharmonic one. See two-versions-of-a-part."
   }
  ],
  "notes": [
@@ -387,7 +399,8 @@
   "An old version that lost as main lead is spare material. Use it as the way into the new one or as a rare visitor. See bank-of-variations. One clip of chosen glitch edits, copied and with a few pieces moved, serves every return.",
   "Swapping only the click of a kick changes its era or style and keeps its weight.",
   "A part that stays flat: cut the sound in pieces and leave gaps before you add a layer. If the edits keep getting worse, stop. The first version often wins.",
-  "Lock kick and bass before you try random versions: over one steady rhythm changes read as development, not as another track. A simple sound will do if no two segments have quite the same notes."
+  "Lock kick and bass before you try random versions: over one steady rhythm changes read as development, not as another track. A simple sound will do if no two segments have quite the same notes.",
+  "Let the send levels of a repeating line wander a little at random: its space changes and nothing is drawn. For textures, not as the normal state."
  ],
  "related": [
   "two-versions-of-a-part",

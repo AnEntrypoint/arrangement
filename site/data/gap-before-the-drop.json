@@ -391,6 +391,11 @@
    "hear": "The drum fill is a mess",
    "cause": "whole beat plus real cymbals",
    "fix": "only the fill, without its crashes, and your own short crash on beat 1"
+  },
+  {
+   "hear": "The bars before the drop feel full although few parts play",
+   "cause": "one synth a little too loud, with much low end and low mids",
+   "fix": "listen to these bars alone, cut lows and low mids of what is left, lower it, and remove parts only after that"
   }
  ],
  "variants": [

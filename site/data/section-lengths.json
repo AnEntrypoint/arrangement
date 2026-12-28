@@ -359,7 +359,7 @@
    "range": "8 to 64 bars",
    "below": "the hook is not learned",
    "above": "loop is noticed",
-   "moves": "32 is the plain default, 24 if three passes say it all. Spare time goes here and not into breaks",
+   "moves": "32 is the plain default, 24 if three passes say it all. The simplest form of the style is 32 bars, breakdown, 32 bars, breakdown, with largely the same clips. Spare time goes here and not into breaks",
    "basis": "several"
   },
   {
@@ -482,7 +482,7 @@
   "At 174: 1 bar 1.38 s, 4 bars 5.5 s, 8 bars 11.0 s, 16 bars 22 s, 32 bars 44 s, 64 bars 1:28. 7 minutes = 304 bars.",
   "Quick check in the head: at 120 a bar is 2 seconds. At 142 to 145, 32 bars are a little under a minute, and 36 bars a full one.",
   "A clock time is a guide. The feeling that a change is due is the other half, and where the two differ the feeling wins.",
-  "A section of 24 bars can seem wrong on paper. Count the lengths in two or three finished tracks of your style, see reference-tracks."
+  "A section of 24 bars can seem wrong on paper. Count the lengths in two or three finished tracks of your style, see reference-tracks. When a break cuts one long section into two, check that linked copies still follow each other, see linked-copies."
  ],
  "related": [
   "track-form",

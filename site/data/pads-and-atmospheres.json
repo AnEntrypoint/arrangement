@@ -481,6 +481,10 @@
   {
    "name": "Bed from the lead, in several prints",
    "change": "Print a hit of the lead a few times: other reverb, other note patterns, one with glides. Place them wherever the leads are silent. The lead stays the only foreground and the track keeps one colour."
+  },
+  {
+   "name": "Sweep inside the pad",
+   "change": "A pad with a separate sweep layer: automate only the level of that layer, and the pad already in the arrangement becomes the riser or the falling wash. No new track for the join."
   }
  ],
  "notes": [

@@ -378,6 +378,10 @@
   {
    "name": "Figure moved off the root",
    "change": "Shift a whole pattern to a scale note that is not the bass root, for example 3 semitones up, and correct the single notes that leave the scale. More pull for a repeat, without a new line."
+  },
+  {
+   "name": "Odd one out in a row of hits",
+   "change": "When all effect shots sit on the root or bend a whole octave, let one bend around the root to no exact note. Give it a cleaner, less distorted sound. Most stay in key, the odd one answers them, and the loop goes round without sounding looped."
   }
  ],
  "notes": [

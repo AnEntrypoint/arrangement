@@ -258,6 +258,24 @@
    "above": "the pulse is lost",
    "moves": "up for flowing, down for percussive",
    "basis": "estimate"
+  },
+  {
+   "name": "Echoing one-shots",
+   "sweet": "a new one every 2 bars (3.4 s at 142)",
+   "range": "every bar to every 8 bars",
+   "below": "sounds looped, echoes have no room",
+   "above": "the thread is lost",
+   "moves": "judge it with the echoes on",
+   "basis": "once"
+  },
+  {
+   "name": "Length of rolling bass notes",
+   "sweet": "just short enough that the tail is at zero before the next hit, a little longer to roll more",
+   "range": "half a sixteenth to nearly a full sixteenth",
+   "below": "ticks without weight",
+   "above": "tails run into the next note and the kick",
+   "moves": "shorten the note first, then the release. Print the bass if you want the longer form and a clean end",
+   "basis": "once"
   }
  ],
  "right": [
@@ -364,12 +382,20 @@
   {
    "name": "Uneven chords",
    "change": "Make the first chord twice as long, the others equal, and leave the last one hanging. Set the proportions while the row is short, then stretch it as a whole. See chords-over-a-track."
+  },
+  {
+   "name": "Other step size, same part",
+   "change": "Let an arpeggiator or a small step row trigger the repeats instead of a drawn clip. Switching between eighths and shorter steps gives a calm or a fast version at once, while the track plays. A row whose length differs from the bar shifts against it."
+  },
+  {
+   "name": "Steps that glide",
+   "change": "The same stepped arpeggio with a slide between its steps: hard in one section, smooth in the next."
   }
  ],
  "notes": [
   "Work on density before loudness. More notes and faster steps raise tension, fewer and slower calm it.",
   "In dub the missing notes make the groove as much as the slides do.",
-  "Print an arpeggio to notes, check that it sounds the same, then mute some and lengthen every second or third note of one pitch. An untouched arpeggiator sounds mechanical.",
+  "Leave no row of equal square pieces after cutting: lengthen one a little, shorten another. Print an arpeggio to notes, check that it sounds the same, then mute some and lengthen every second or third note of one pitch. An untouched arpeggiator sounds mechanical.",
   "A held note whose tone steps on the clock is heard as melody: calm on quarters, a riff on sixteenths. Let the volume follow the same clock.",
   "For a background lead write for the tail: echo mix above half, feedback until the repeats just reach the next phrase, and gaps left on purpose. For a front lead the note is louder than its tail. See space-and-tails.",
   "Bright metallic sounds are often more use as short sixteenth hits than held.",

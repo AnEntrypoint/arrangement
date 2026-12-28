@@ -210,7 +210,7 @@
   "Delete half of the length of each running part. In what stays, open gaps of 3 to 4 grid steps.",
   "Slide the pieces so that part A and part B alternate. No two of them speak at once, apart from a short overlap.",
   "No second part yet? Write the whole rhythm as one line on a plain sound over kick and bass, then split it over two or more channels: slides to one sound, short notes to a copy of it with another filter and more echo. Let chance pick sounds, never the places of the hits.",
-  "Let the call start on beat 1 on the root (the key note) and the answer on beat 2 or later. Swap the two sounds and keep the better order.",
+  "Let the call start on beat 1 on the root (the key note) and the answer on beat 2 or later. Swap the two sounds and keep the better order. Settle rhythm and roles first. Then, with both looping on their own tracks, step through one-shots for the call and leads for the answer until the pair fits.",
   "Shape the ends: down the first time, up the second time.",
   "Lengthen the echo on the group until it fills the gaps, about 6 sixteenths with more feedback (repeats). Then raise both parts a little, since they no longer add up.",
   "Write version two while version one plays. Keep it only if it answers. If it merely repeats, change its register, length or ending.",
@@ -358,7 +358,7 @@
  "variants": [
   {
    "name": "One line, two hands",
-   "change": "One melody split by gesture over two similar sounds. They stay one voice, and different filter movement and space keep them apart. Wins when a second idea is missing."
+   "change": "One melody split by gesture over two similar sounds. They stay one voice, and different filter movement and space keep them apart. Quick way: mute on the first track the notes the partner shall play, copy the track, invert all mutes. Nothing is lost or doubled. Move their filters in opposite ways, and give the sliding one clearly more echo and reverb. Wins when a second idea is missing."
   },
   {
    "name": "Chord asks, bleep answers",
@@ -366,7 +366,7 @@
   },
   {
    "name": "Alternate cuts of one take",
-   "change": "Copy a recording, delete every other piece in each copy, treat the copies differently, and let the reverb of one run into the other."
+   "change": "Copy a recording, delete every other piece in each copy, treat the copies differently, and let the reverb of one run into the other. A hand-played run of about 40 s is enough."
   },
   {
    "name": "Prints that answer",
@@ -419,6 +419,14 @@
   {
    "name": "Both lines on a piano",
    "change": "Write call and answer into one clip on a piano sound, which covers every height. One leaves space where the other moves. Each must stand alone and both together be better. Then pick the instruments: strings and choir for a dark mood, brass for a bright one."
+  },
+  {
+   "name": "Two events, two sides",
+   "change": "One squelch as a pair: first left, second right, filter and pitch moving between, no effects. A version without the side move is the variation. See one-shots-and-ear-candy."
+  },
+  {
+   "name": "Busy pair, bare pair",
+   "change": "Finish the two-voice lead with stutters and double hits, copy it, take the glitches out. The bare copy serves a more minimal section."
   }
  ],
  "notes": [
@@ -430,7 +438,8 @@
   "When a bass takes over the rhythm and filter of another, fade the borrowed version out towards the join, so that the raw one leads on.",
   "A noise filtered to the notes of the scale can answer in key. It may take over as a second tune, so keep it short.",
   "One held note through several sounds that switch each other on and off can give almost a full track to remove from.",
-  "Put two sounds that answer each other on opposite sides, so that the exchange crosses the room. Choose the side by who answers whom while the groove plays, not by the order of the tracks. With many small hits give each its own place and band."
+  "Put two sounds that answer each other on opposite sides, so that the exchange crosses the room. Choose the side by who answers whom while the groove plays, not by the order of the tracks. With many small hits give each its own place and band.",
+  "The call needs no tune: one hit or long note on the root that opens the bar, and room behind it. The answer has the melody, so they do not fight."
  ],
  "related": [
   "interlocking-parts",

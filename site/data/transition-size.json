@@ -352,12 +352,17 @@
   {
    "name": "Different jobs for different risers",
    "change": "Give one small riser the entry of the filtered kick and save the stack of riser and atmospheres for the end of the intro."
+  },
+  {
+   "name": "Wash as a size control",
+   "change": "Give the reverb wash at the end of a join its own amount: little for a turn inside a section, much between sections. A quick join is one effect alone, a large one is combined with what else happens there."
   }
  ],
  "notes": [
   "Taking percussion out for a bar and bringing it back is a habit of full-on. In goa the wish is a build that never seems to end, so percussion runs through.",
   "A ready-made trick sounds like one. The same trick done with sounds of your own track takes a few steps more and has its own character.",
-  "Test filler loops by muting them. If you hardly miss them they may stay very low or go."
+  "Test filler loops by muting them. If you hardly miss them they may stay very low or go.",
+  "Keep a few ready joins within reach. When the loop goes round and no next part comes, throw one on: a way out that is heard brings the next idea. Start with one that only switches on and off, go to those with controls once you know what you want."
  ],
  "related": [
   "announcing-a-change",

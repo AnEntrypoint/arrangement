@@ -454,6 +454,10 @@
   {
    "name": "Micro break",
    "change": "Between two stretches of kick and bass a very short stop with a splash at its start, filled with pieces of glitch loops: one swept up, one down, next time changed. It breaks the run without spending the main breakdown."
+  },
+  {
+   "name": "Double hit before a note",
+   "change": "On the dry print cut a tiny slice right before an important note and repeat it. The note is reached by a stutter, the tune is untouched. Echo and reverb go on after the cuts."
   }
  ],
  "notes": [
@@ -466,7 +470,7 @@
   "Let small fills use notes of the later main part, see hinting-at-the-hook. A drum loop from a sparse section, used again as a transition, sounds planned. An early one may show the rhythm or the tone of what is to come, never the feature that is the surprise.",
   "An empty gap between two phrases takes a high plain tone on random sixteenth pitches, a phrase with long delay, or one drum from another place. A plucked sound that falls in pitch is a good single mark at the end of a bar.",
   "A few hits in sixteenth triplets make an accent, not a habit. Effect samples kept without printed sweeps give many fills each.",
-  "Quick relatives of a sound: copy a hit and move its start point, give each note a random pitch, or let one kick repeat very fast inside its step (as a fill, not on the main pulse). A rhythmic one-note line turns with two stepped notes at its end.",
+  "Quick relatives of a sound: copy a hit and move its start point, give each note a random pitch, or let one kick repeat very fast inside its step (as a fill, not on the main pulse). A rhythmic one-note line turns with two stepped notes at its end: a fill from a sound that already lives in the track holds together better than a foreign effect.",
   "The riff thinned by a high-pass for a fill also serves as an intro.",
   "Strong effects need not wait for the main break. Short ones also suit small breaks and running sections.",
   "Fills come last, when lengths and phrases are fixed, since every cut would move or break them. Keep a store of printed ones and make short versions by muting the first two notes. Then go along the track and replace only the weakest."

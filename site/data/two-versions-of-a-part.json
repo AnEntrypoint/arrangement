@@ -427,6 +427,26 @@
   {
    "name": "Plain loop and treated twin",
    "change": "Copy a loop to a second track, cut the copy into hits with an effect on each, leave the other as it was. Then choose for each section which of the two plays. Extreme stacks of effects are for finding ideas."
+  },
+  {
+   "name": "Same line, one odd note out",
+   "change": "Second pass equal to the first except for one hit or note slightly outside the harmony. The idea is known, the detail is news. The smallest change that makes two rounds out of one."
+  },
+  {
+   "name": "Two endings",
+   "change": "Print a wash or echo tail twice: cut dead for the bar before a break, fading slowly where the music goes on. Own colours, so you choose by eye."
+  },
+  {
+   "name": "Raw and filtered lead",
+   "change": "A plain version without filter for gated, full passages, one with a band filter for sweeps. One control can hold both: zero is no filter, the first small turn mixes it in, the rest sweeps. Level the two, or the change is a jump in volume."
+  },
+  {
+   "name": "Fast before, slow at the drop",
+   "change": "Print a chopped loop twice: quick and wild for the bars before the drop, with a slower movement rate for the drop itself. One idea in two states, and more room when kick and bass are back."
+  },
+  {
+   "name": "Rhythms in slots",
+   "change": "One plain gate pattern, copied to five more slots, a few steps raised or dropped in each. All share a base, so you can jump between them at any time. The same with a control in four zones: no movement, then three different filter rhythms. The set also works on another sound and gives the second lead."
   }
  ],
  "notes": [
@@ -438,7 +458,7 @@
   "For an answer, strip a copy of the stab down to fewer oscillators and shorter envelopes. Relatives fit each other. See one-sound-many-roles.",
   "One patch can be a pad on long notes and a riff on short single notes with an odd high one. A dense rhythm with little echo is a drop part, three hits in a bar with much echo a background.",
   "If both recorded takes of a riff work, use both in different places. See bank-of-variations.",
-  "Keep a clean second version of any glitched lead for the calm sections.",
+  "Write a glitched lead rich first, then copy it, give it another colour and take the glitches out for the calm sections. Bare from full is easier than the reverse.",
   "A player that runs through a loop in order with a little randomness makes a transition from known material that never repeats exactly.",
   "Even a slow drum part needs two patterns in turn. The quickest second one: run other samples through the same cut pattern.",
   "Make the change rare: the copy with the altered second half comes every now and then, not on each round."

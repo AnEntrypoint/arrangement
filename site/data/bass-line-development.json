@@ -257,7 +257,7 @@
   "Have ready: a kick, one bass sound, the key, and a drum loop to judge against.",
   "Write the richest line first. Take 2 bars with three sixteenths after each kick, all on the root, and cut them into 8 clips of one beat.",
   "Keep one clip flat. In each of the others move one note, at most two: by +1, -2, +2, +3 or +7 semitones or an octave, inside the scale. +1 and -2 are the safest. Leave the first note after the kick on the root.",
-  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority. Keep the flat clip as home: return to it again and again and vary what stands between.",
+  "Chain the clips by ear while the loop plays, for example A A B A or A B C B. Let the changed spot wander: third, second, third, none, then one downward. The same spot in every beat soon tires. Build about four phrases of 4 to 8 bars and keep the best, with flat beats in the majority. Keep the flat clip as home: return to it again and again and vary what stands between. To get there fast, lay a row of flat clips with gaps, drop changed ones into the gaps at random, glue, and choose by ear afterwards.",
   "Make a true separate copy of the winner, not a linked one, and give it its own colour. Flat and moving stretches can then be seen at a glance.",
   "Work backwards. In the main part replace most changed beats by flat ones. For the second groove keep only the last two sixteenths of each beat, for the first groove one long note between the kicks. Taking away keeps every early change a piece of the later line. Writing forwards you would have to invent more and more.",
   "Lay the ladder: offbeat from bar 33, gallop from bar 65, flat roll on the first drop at bar 121, the moving line in full only from bar 217.",
@@ -304,12 +304,12 @@
   },
   {
    "name": "Share of flat beats",
-   "sweet": "about three quarters",
+   "sweet": "one flat clip between two changed ones, up to about three quarters flat for calm (that share is our estimate)",
    "range": "half to all",
    "below": "restless, changes stop counting",
    "above": "static, fine under busy leads",
-   "moves": "lower in the final part. Use it as a dial: more flat beats calm the line, fewer lift it",
-   "basis": "estimate"
+   "moves": "lower in the final part, higher in hypnotic styles. Even alternation is not needed: two or three flat ones, then one changed. Use it as a dial: more flat beats calm the line, fewer lift it",
+   "basis": "once"
   },
   {
    "name": "Change at the phrase end",
@@ -460,7 +460,8 @@
   "A key change in the bass shifts the momentum, so place it after a break.",
   "A sketch that bores you feels like another track with only the bass rewritten.",
   "In a reference track look at key and note pattern first, the bass sound is mostly the usual one. Keep approved one-beat clips in C and transpose them to each track.",
-  "A bass one or two steps late may groove better. Listen first."
+  "A bass one or two steps late may groove better. Listen first.",
+  "To find notes, loop the root pattern and move single notes to other steps of the scale until it grooves. Write everything as if in C and let the track transpose it (root A: three semitones down), then you need to know one layout only. In the Phrygian mode on C: C, C sharp, D sharp, F, G, G sharp, A sharp."
  ],
  "related": [
   "kick-and-bass-over-a-track",

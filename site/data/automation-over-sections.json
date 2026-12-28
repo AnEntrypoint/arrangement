@@ -351,7 +351,7 @@
   },
   {
    "name": "Choose a pattern by automation",
-   "change": "Hold one long note and automate which of 4, 8 or 16 stored patterns or curves is read: four bars, a break, another pattern. The change of section is one line. A few milliseconds of fade between states avoids clicks."
+   "change": "Hold one long note and automate which of 4, 8 or 16 stored patterns or curves is read: four bars, a break, another pattern. The change of section is one line. Give the held note several bars, since the inner movement may need them before it repeats, or cut it into shorter notes to phrase the pattern. A few milliseconds of fade between states avoids clicks."
   },
   {
    "name": "One gesture across several sounds",
@@ -400,6 +400,26 @@
   {
    "name": "How hard the last beat pulls",
    "change": "On the reversed sound before a drop draw the volume over one beat: steep and late pulls hard, flat pulls mildly. Give each drop of a track its own curve. See gap-before-the-drop."
+  },
+  {
+   "name": "Reverb that swells within the bar",
+   "change": "A short plain note, reverb mix rising to about 75% over one bar and starting again with each note. The dry pluck speaks first, the space blooms behind it. One note fills a bar as a wash between other parts. Keep the pluck short, or the reverb has nothing to fill."
+  },
+  {
+   "name": "Opposite moves",
+   "change": "Two leads that sound alike become two players when one filter is high where the other is low. Draw it over the phrase, not per note. Or let one slow cycle push pitch up while it closes a band filter: the line changes as a unit over many bars. Balance centre, filter depth and pitch depth."
+  },
+  {
+   "name": "Pattern, then sweep",
+   "change": "A stepped filter pattern runs by itself through the section. Near the end one control switches it off within its first small turn and sweeps the filter. Both at once muddle each other, so make the changeover steep."
+  },
+  {
+   "name": "Steps instead of a slide",
+   "change": "One control in eight zones, for example four sounds through two filters. Automate it in steps and the line jumps from sound to sound: one lane in place of eight tracks. Level the zones first. See one-sound-many-roles."
+  },
+  {
+   "name": "Hard steps, then gliding steps",
+   "change": "Smooth the steps of a stepped arpeggio in the next section, with only a touch on its volume shape. A variation without new notes."
   }
  ],
  "notes": [
@@ -410,13 +430,14 @@
   "A filter that opens over a phrase can lengthen the notes at the same time: line and density rise together. One quick movement per note plus one slow one free of the notes keeps even a one-note loop alive.",
   "Change the speed of movements, echoes and envelopes in multiples of the beat and they always land on the grid.",
   "One steady noise part with its level at zero lets two lines, brightness and volume, draw every splash, fall and riser of an intro. Set it lower than seems right.",
-  "Let the lowest few percent of an effect control also fade its mix, so zero is truly off and one line does both jobs. One filter control per layer fades voices in and out through the track.",
+  "Let the lowest few percent of an effect control also fade its mix, so zero is truly off and one line does both jobs. A closing move for the last bars (echo, reverb, low cut, compression on one control) needs that dry zero too: the change is large only if it starts from nothing. One filter control per layer fades voices in and out through the track.",
   "A 13-step gate over a drone with a hand-moved filter shifts its accents each round until you reset it. See odd-lengths.",
   "Raise the tone of a bass line a little on its higher notes and vary it slightly between sections. For a voice, moving the formant (the vowel colour) sweeps without losing level.",
   "One control for how much the layers wander lets a sound sit still behind a vocal and stand alone in a break.",
   "Filter steps limited to notes of the key become a second melody. Take it back if it takes over.",
   "Keep the moves inside the note clip while you still copy sections, so notes and tone travel together. A small fast motion on top of a long slow sweep makes it livelier.",
-  "Let two changes peak together, for example an octave jump just as the wobble speeds up. One event reads as a gesture, two at different moments as restless."
+  "Let two changes peak together, for example an octave jump just as the wobble speeds up. One event reads as a gesture, two at different moments as restless.",
+  "Let the colour change by itself while the hands do the rhythm: a new random value each eighth on the timbre, gate patterns played by hand. Two layers of change let one held note carry a longer stretch. In the same way let the send levels wander a little at random, only where texture is needed."
  ],
  "related": [
   "variation-over-bars",

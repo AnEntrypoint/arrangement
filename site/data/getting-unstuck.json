@@ -351,6 +351,11 @@
    "hear": "Building sequencers and odd patches while a track is open",
    "cause": "tool making feels like progress",
    "fix": "give it sessions of its own. When a sound drifts from its job, stop, name what was wanted, start again"
+  },
+  {
+   "hear": "A good part bores you after a week",
+   "cause": "you have heard it too often, the sound has no fault",
+   "fix": "fix it as audio and go on with the track, whether it excites you today or not"
   }
  ],
  "variants": [
@@ -393,15 +398,28 @@
   {
    "name": "Change the first decision",
    "change": "Chords that were there first need not stay. If another row is much better, throw the old one away and move the tune to its key, for example 2 semitones. Tune first or chords first, both work."
+  },
+  {
+   "name": "Machine-made seed",
+   "change": "Hold one note on a generator that shuffles hits, or let a looped sequence randomise. Add drums, copy the section and work on the copy. One such layer can carry a whole track."
+  },
+  {
+   "name": "Dull days for tidying",
+   "change": "Ideas can't be ordered. Use the time without them to sort and name samples and presets and to set up the controls you want each time. When the idea comes nothing stands in its way."
+  },
+  {
+   "name": "Morning hour",
+   "change": "The first hour of the day belongs to writing, before work and phone. A notepad by the bed catches thoughts and dreams, and they need not be about music."
   }
  ],
  "notes": [
-  "Three transition effects worth keeping ready: one that does all by switch, simple ones to combine, one with separate controls for filter in, filter out and the effect.",
+  "Three transition effects worth keeping ready: one that does all by switch, simple ones to combine, one with separate controls for filter in, filter out and the effect. Start with the switch: a way out that you can hear brings the next idea.",
   "An idea may lie around for months. Do not force an arrangement out of loose ideas. When you suddenly see the whole, rebuild fast.",
   "Free sound design is a good rest for the ears and leaves material for this or another track.",
   "Playing an instrument trains you to hear fills and lines over anything. Making a riser teaches more than browsing for one.",
   "No phone in the room, no more tutorials than work.",
-  "Time per track runs from hours to months between people. Compare how you work, not how long. With half an hour free, choose from a table of open projects what fits the mood, see finishing. A track without a good bass and a sketch with nothing else, same key and tempo, may complete each other."
+  "Time per track runs from hours to months between people. Compare how you work, not how long. With half an hour free, choose from a table of open projects what fits the mood, see finishing. A track without a good bass and a sketch with nothing else, same key and tempo, may complete each other.",
+  "Regular beats long: 30 to 60 minutes a day and a fixed release day, see finishing."
  ],
  "related": [
   "loop-to-track",

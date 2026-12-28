@@ -373,6 +373,14 @@
   {
    "name": "Small figure to a peak",
    "change": "Carry a short rhythm upward in steps, play it at double density, loop that piece until it is expected, change it slightly, resolve on the last notes. See melody-development."
+  },
+  {
+   "name": "Tune that runs faster",
+   "change": "A simple melody whose speed is free of the beat steps goes slowly faster through the build and returns to normal at the drop. See build-ups."
+  },
+  {
+   "name": "From word to tone",
+   "change": "Repeat a slice of speech. Low notes repeat slowly and it stays a word, each octave up doubles the rate, until the repeats melt into a tone. Going up is a ready rise in one sample. End on the root or its fifth. See voices-and-samples."
   }
  ],
  "notes": [

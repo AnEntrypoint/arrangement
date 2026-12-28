@@ -415,7 +415,7 @@
   {
    "hear": "The sweep leaps in the middle",
    "cause": "filter controls are not even, so the level bulges",
-   "fix": "print it and draw the gain down where the wave bulges"
+   "fix": "print it and draw the gain down where the wave bulges. If it only gets too loud late, hold the level from about halfway on, judged on the last bar, and gently, or the climb is squashed"
   },
   {
    "hear": "The riser snaps back before the drop",
@@ -439,7 +439,7 @@
   },
   {
    "name": "Quicker instead of louder",
-   "change": "Free a simple riff from the grid and raise its speed until the drop. Or gate a hat with a pulse that speeds up, or change the number of steps of a sequence while it plays, so that it shifts against the bar."
+   "change": "Free a simple riff from fixed steps so that its speed moves without jumps, raise it slowly until the drop, then return to normal. Or gate a hat with a pulse that speeds up, or change the number of steps of a sequence while it plays, so that it shifts against the bar."
   },
   {
    "name": "Wilder instead of higher",
@@ -488,6 +488,18 @@
   {
    "name": "Creep, then jump",
    "change": "On a repeated slice or echo let the filter creep on from about 70% of its way, so that each repeat is a little thinner, and jump the rest at once on the drop. The slow part says that something ends, the jump gives the hard edge."
+  },
+  {
+   "name": "Hits thinned backwards",
+   "change": "Take the full row of changing synth hits, set it right before the drop, copy it leftward and remove more pieces the further back you go. Or keep the row and add effects to single hits towards the end. Works before a break as well. See effect-sequences."
+  },
+  {
+   "name": "Riser without an end",
+   "change": "Stacked octaves that fade in below and out above seem to climb for ever, for any length. Such a riser has no goal of its own, so print it and draw a level curve that gives it a start and an arrival."
+  },
+  {
+   "name": "Voice as the way up",
+   "change": "From a plain chopped word to ever wilder pieces of the same phrase, small bits with echo between them. The drop gets a slower version. See voices-and-samples."
   }
  ],
  "notes": [

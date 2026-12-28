@@ -178,7 +178,7 @@
   "Build a transition 8 bars before its final place, where there is room.",
   "To move it, select all tracks of that stretch and the group and master automation with them, then drag by whole bars.",
   "Play from 4 bars before the old place and from 4 bars before the new place to 4 bars after it. Listen for a filter or mix level that acts in the wrong bar.",
-  "Test the links: change one note of the plain bass, look at the last main section, undo."
+  "Test the links, above all where a break was put between two sections, since the gap can cut the bond: change one note of the plain bass, look at the last main section, undo."
  ],
  "settings": [
   {
@@ -316,6 +316,10 @@
   {
    "name": "Glue, then copy",
    "change": "When a cut-up loop works, join its slices to one block and copy the block over the passage. You hear whether it holds up, and stops can be cut into single copies without touching the rhythm."
+  },
+  {
+   "name": "Versions in one list",
+   "change": "When all versions are made and named, an empty block is switched from one to another in a list, in the place where it will play. Straight against groovy bass takes seconds, and you decide by ear."
   }
  ],
  "notes": [

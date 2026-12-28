@@ -474,6 +474,10 @@
   {
    "name": "Melody notes across a drum break",
    "change": "A break of drums and effects loses the key. Play a few notes of the melody just before it and let an echo in dotted quarters (0.63 s at 142) carry them across. The repeats fall off the beat and make a rhythm of their own against the drums. Good as long as they still say something before the drop."
+  },
+  {
+   "name": "Hole that announces a variant",
+   "change": "Let the main line play about four bars, leave a break, bring it back with another rhythm or filter movement, same sound and root, break again. The hole announces each new version. Four bars is a loose start value."
   }
  ],
  "notes": [

@@ -435,7 +435,7 @@
   },
   {
    "name": "Printed tails",
-   "change": "Print the line with echo, cut it in unequal pieces and spread them. Each piece ends in its own tail. Or keep a dry and a wet print with the same cuts and switch between them."
+   "change": "Put the echo on the printed line, cut it, mute every other piece or spread them, and make some longer, some shorter: no equal squares. Each piece ends in its own tail, and other parts can answer. Or keep a dry and a wet print with the same cuts and switch between them."
   },
   {
    "name": "Echo as chords",
@@ -468,6 +468,18 @@
   {
    "name": "One ping in the silence",
    "change": "Music stops, silence, one hit, beat."
+  },
+  {
+   "name": "Two lanes for one phrase",
+   "change": "Put every second repeat on a second lane and lengthen each, so that one tail runs on under the next phrase. A hole closes without a new part. Only where the hole is not wanted."
+  },
+  {
+   "name": "Space that blooms in the bar",
+   "change": "A short plain note, reverb mix from dry to about 75% over one bar, starting again at each note. The dry pluck first, the space behind it. One note fills a bar between other parts."
+  },
+  {
+   "name": "Near and far twin",
+   "change": "Of two similar leads the sliding one gets clearly more echo and reverb, the short-note one stays drier. One stands behind the other, although range and tone are alike. Long gestures bear the space, busy ones blur."
   }
  ],
  "notes": [
@@ -480,7 +492,8 @@
   "The same long echo for each synth that leaves gives a track one way to change scenes and a bed nobody had to write.",
   "When a loop with echoes is already lovely, let it run for a minute or more and add nothing.",
   "Notes with a softer start leave more room for the repeats. Few long squelches, each with slightly other speed, tone or octave, never sound copied.",
-  "If cut slices already play an echo rhythm, keep the real echo behind them almost unheard, only for width. Two audible echo rhythms blur each other."
+  "If cut slices already play an echo rhythm, keep the real echo behind them almost unheard, only for width. Two audible echo rhythms blur each other.",
+  "Print hits with their reverb if you like, but never with their echo. Clean ends can be cut, reversed and moved, and echo on chosen hits is then a means to build up."
  ],
  "related": [
   "echo-and-reverb-tails",

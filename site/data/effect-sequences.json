@@ -307,7 +307,7 @@
    "range": "3 to 16",
    "below": "the order is learned at once",
    "above": "no family sound",
-   "moves": "",
+   "moves": "collect all before you place any. A patch that sounds different at soft and hard notes counts twice. No echo tails, low cut around 250 Hz over the whole row",
    "basis": "once"
   },
   {
@@ -345,7 +345,7 @@
   {
    "hear": "Some steps jump out",
    "cause": "Loops and resonant steps are louder than plain ones",
-   "fix": "Turn those steps down one by one."
+   "fix": "Turn those steps down one by one, in one pass made only for this, with the other instruments running."
   },
   {
    "hear": "Processed hits smear the rhythm",
@@ -382,7 +382,7 @@
   },
   {
    "name": "A new sound on every note",
-   "change": "Place one-shots (single short printed sounds) of several patches on the root one after another in a fixed rhythm. Reverse some, double some, leave the grid in places. Or switch 4 sources and 2 filters by chance, which gives 8 states."
+   "change": "Place one-shots (single short printed sounds) of several patches on the root one after another in a fixed rhythm. A muted row of notes serves as the guide for the places: drag the hits onto its steps by ear while it loops. Once every step has its sound leave the guide: double some hits, add some, reverse some. That makes the line your own. Copy it for a longer section and change more in the copy. Or switch 4 sources and 2 filters by chance, which gives 8 states."
   },
   {
    "name": "Tape-stop drums",
@@ -419,6 +419,18 @@
   {
    "name": "From crushed to clean",
    "change": "Let a percussion loop enter under strong sample-rate reduction that clears up. As a fixed effect use less and lift the highs after it."
+  },
+  {
+   "name": "Way up to a drop or break",
+   "change": "Put the full row right before the drop, copy it leftward, remove more pieces the further back you go. Or add effects to single hits toward the end. How many bars is open, 8 is our start value. See build-ups."
+  },
+  {
+   "name": "Row on a clock",
+   "change": "Let an arpeggiator or a short step row trigger the repeats. Its step size (eighth or shorter) gives a calm or fast version while the track plays. A length unlike the bar gives a shifting accent."
+  },
+  {
+   "name": "Wild effect behind a gate",
+   "change": "A sound effect with a very random pattern gets a rhythmic gate behind it. Its content stays chaotic, its on and off follows the beat, so it can run longer."
   }
  ],
  "notes": [

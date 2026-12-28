@@ -369,7 +369,7 @@
    "sweet": "3: bass, plucks, atmosphere",
    "range": "1 to all",
    "below": "they vanish in the drop",
-   "above": "power may be missing: keep a plain kick",
+   "above": "weight may be missing in a bass made this way: keep a plain kick",
    "moves": "",
    "basis": "once"
   },
@@ -423,6 +423,11 @@
    "hear": "All natural sounds blend to one colour",
    "cause": "no contrast of material",
    "fix": "one plainly digital sound. In a digital track one played instrument"
+  },
+  {
+   "hear": "Intro and drop belong to different tracks",
+   "cause": "the sounds that set the mood are gone when the beat comes",
+   "fix": "at least one of them stays in the drop. Best make bass or lead from it: pitch one down for the bass, print an acid-like lead into the bass line"
   }
  ],
  "variants": [
@@ -457,6 +462,14 @@
   {
    "name": "Joins from the cast",
    "change": "Before the drop: one held bass note a beat long whose filter falls but does not close, reversed. Before a lead or a voice: its first note, dry, into a very long reverb, reversed. For a longer rise: the steadiest slice of the lead looped on one note while its pitch climbs. White noise has no pitch, so use it as the neutral lift. See reverse-lead-ins and risers."
+  },
+  {
+   "name": "Same gate patterns, other sound",
+   "change": "Give the second lead the pattern bank of the first. The two are related by rhythm and different in colour, good for answers and later sections."
+  },
+  {
+   "name": "Two stores",
+   "change": "One store with everything, one small one with what goes into nearly every project, leftovers of own tracks included. Work from the small one. It is quicker and the returning sounds become your voice. A few printed basses serve many tracks: only the fit with the kick is checked anew."
   }
  ],
  "notes": [

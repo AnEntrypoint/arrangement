@@ -257,10 +257,10 @@
  "steps": [
   "Have ready: a section with kick, bass and main parts in place, and the root (the key note). Listen through once and mark every bar that feels empty. Make sounds for those places only.",
   "Decide per place what is missing. A melody or character belongs to the leads, a step into the next bar is a small effect.",
-  "Lay out the pattern with one plain sound first. Try it on the beat, on the off-beat (halfway between beats) and in the last beat. If the place is wrong, a better sound will not save it.",
+  "Lay out the pattern with one plain sound first. Try it on the beat, on the off-beat (halfway between beats) and in the last beat. Fix how long it lasts, then shape filter or pitch to fill just that length: a sweep longer than its note never arrives, a much shorter one leaves a dead end. If the place is wrong, a better sound will not save it.",
   "Tune every sound so that the same key gives the root. Then any shot can take the place of another.",
   "Render the shots dry and at equal peak level, turn the channel down, cut the lows and put an echo on the channel.",
-  "Place one hit per 2 bars. After two hits in the same place move the next by a half beat or more, or change its length.",
+  "Place one hit per 2 bars. After two hits in the same place move the next by a half beat or more, or change its length. Judge the spacing only with the echoes on.",
   "Add a second shot elsewhere in the bar so that the two alternate.",
   "Every 4 bars add one exception: a doubled hit, a reversed one, an octave jump or an empty place.",
   "Solo kick, bass and shots. Remove every hit that covers a snare fill, a vocal end or the first beat of a drop (the return of the full groove)."
@@ -373,6 +373,15 @@
    "above": "wears out, or becomes a feature of its own",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Length of a shot",
+   "sweet": "half a bar (0.85 s at 142), its movement just as long",
+   "range": "1 beat to 2 bars",
+   "below": "a tick, no gesture",
+   "above": "takes the place of a lead",
+   "moves": "1 bar for a slow filter opening. Start it on a quarter note over a kick on every beat",
+   "basis": "once"
   }
  ],
  "right": [
@@ -474,6 +483,26 @@
   {
    "name": "Buzz as the last thing before the drop",
    "change": "From the end of the printed lead cut the tail, keep a cut at every second sixteenth and fill each with one very short slice copied many times. Another slice length per group changes pitch and speed of the buzz. Print the groups and swap their order. Best kept for the last beats, see gap-before-the-drop."
+  },
+  {
+   "name": "Off-key answer",
+   "change": "Most shots sit on the root or bend a whole octave. Now and then one bends around the root to no exact note, with a cleaner, less distorted sound. The loop goes round without sounding looped. See tension-notes."
+  },
+  {
+   "name": "Pair left and right",
+   "change": "One squelch in two events, first left, second right, filter and pitch moving between them, dry. Without the side move and with another curve it is the variation."
+  },
+  {
+   "name": "Opening hit",
+   "change": "A call-like hit, for example guitar-like in an old manner, works best as the main hit at the head of the bar. Leave room behind it. See call-and-response."
+  },
+  {
+   "name": "Slices placed by ear",
+   "change": "Mute the raw take, copy chosen slices to a second track and set them sparsely while the track runs, until they catch the groove. Echo and reverb after that. The unused slices wait for later parts."
+  },
+  {
+   "name": "Slight hint",
+   "change": "From a long printed sequence, a voice for instance, use only a fragment such as one repeated whisper. The whole busy loop runs only when it has the main role."
   }
  ],
  "notes": [
@@ -481,7 +510,7 @@
   "Print one large stab with its reverb as a short sample and keep it aside for the strongest places. Whether it is used is decided last.",
   "Split a small figure over several sounds, some dry and short, some long, one with echo, and double single hits for stress. Each can then enter or leave by itself, and one group control fades them all.",
   "A recorded sweep of a minute is raw material: take one or two seconds. Of a hit with random movement render several passes and place the one that fits, else the track changes at every play. Reversed it is also a small riser.",
-  "A formless noise fits once it has a pulse: chop part of it with a gate, or put it on one long note with two curves of 1 to 2 bars.",
+  "A formless noise fits once it has a pulse: chop it with a gate on the grid (the content stays wild, the on and off follows the beat, and it can run longer), or put it on one long note with two curves of 1 to 2 bars.",
   "Sparkles at a free rate sound like a cloud, locked to the grid they belong to the groove.",
   "Failed notes, squeaks and breath from recordings give a moment of tension. Keep them in a folder.",
   "Copy the movement of a natural call (long sweep, short shake, pause, jump), not its sound.",
@@ -489,7 +518,9 @@
   "Drop short pieces of a lead tuned down an octave around a section with another curve each time. Two sounds give many hits.",
   "A nearly empty break may hold one tiny drop sound that comes nowhere else. Judge it with the whole part looped, best with a fresh ear.",
   "Sort what plays into three kinds: the groove (kick, bass, percussion), short rhythmic lead lines in the key of the bass, and noisy random hits. If one kind is missing or two parts do the same job, you know what to add or mute. Only the noisy hits may ignore the key.",
-  "A random pattern may renew itself on every loop or every second to eighth one. For noisy hits every loop is fine. For anything heard as a line wait for a good one, then switch the chance off."
+  "A random pattern may renew itself on every loop or every second to eighth one. For noisy hits every loop is fine. For anything heard as a line wait for a good one, then switch the chance off. The same for effects or sounds picked anew at each note: half of it may be unusable, so record long, for effects and for melodic lines, and keep the good moments.",
+  "Do not judge effect material alone. Drum hits through echoes with random times sound bad solo, and cut, reversed and set before a change they work. Mangled and resampled loops are raw material too, not finished parts.",
+  "Sounds with much inner movement (rows of changing hits, one-shots) want long notes on the root and little tune. One-shots come after leads and main parts and give way to them."
  ],
  "related": [
   "call-and-response",

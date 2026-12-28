@@ -391,6 +391,11 @@
    "hear": "Muddy bed",
    "cause": "wide detuned layers share the low middle",
    "fix": "give each layer its own band and only one of them the lows"
+  },
+  {
+   "hear": "Intro and drop seem to be from two tracks",
+   "cause": "the plucks and airs that set the mood in the intro are not heard in the drop",
+   "fix": "keep at least one of them as a part of the drop, or make bass or lead from it, see one-palette"
   }
  ],
  "variants": [

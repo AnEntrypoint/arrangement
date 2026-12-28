@@ -431,6 +431,10 @@
   {
    "name": "Tune that does not fit the bar",
    "change": "Over two rounds of a three-chord row lay a short tune whose length doesn't divide into the bar. It meets the chords in new places each time. In the groove only the root chord stays and the tune runs on."
+  },
+  {
+   "name": "Out and back into the same loop",
+   "change": "Three moves drawn apart: how the loop is filtered away, what the effect does in between, how it is filtered back in. A low-pass with distortion suits it. A small break without a new part, see filter-transitions."
   }
  ],
  "notes": [
@@ -438,7 +442,7 @@
   "A closing low-pass makes the track dark and far, a rising high-pass makes it thin and prepares for the bass. Combine them differently in each break (filter-transitions). An echo throw works twice: the first leads out, the second says that something returns.",
   "Other ways in: a lead that melts into its echo, a burst into a nearly endless echo, a stab whose reverb opens (echo-and-reverb-tails). One hit of a harsh signature lead at the border says more than a line of it.",
   "A section full of melody wants a short, purely rhythmic part before the atmospheric break. A groove can end by fading in extra stabs, with the pattern changed at once at the break.",
-  "Record two takes of a wild patch: the calm one for the tune of the break, the wild one cut up for its effects.",
+  "Record two takes of a wild patch: the calm one for the tune of the break, the wild one cut up for its effects. Random slices also fall into a sparse and a busy phrase: the busy one for the energetic parts, the sparse one for the break. Same material, other density, so both sections belong together.",
   "Harmonic loops printed outside the project are raw material for breaks. A sample that holds a melody drags it through every chord: use one note, or root and fifth, unless you want it sour. An atmosphere one semitone off the key hardly hurts if it is quiet.",
   "One sound with movement of its own can hold a thin section alone, where it would crowd a full one. Start from the sound that already carries the break, imagine what should answer it, and only then look for that. A few placed events beat another running pattern.",
   "Chord stabs work as an answer to the main phrase, with one squelch after them.",

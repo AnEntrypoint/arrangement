@@ -601,6 +601,10 @@
   {
    "name": "Voice into riser",
    "change": "A held chant plain, then chopped on the beat, then broken up by filter and bit reduction until its overtones climb. One control for all of it. The filter carries most, the crusher little."
+  },
+  {
+   "name": "Sample that writes the line",
+   "change": "Let an ornate chant with much vibrato drive a synth voice that may only play the notes of the track. Its wobble turns into quick jumps between fitting notes, with hardly any glide, and a foreign sample becomes a line of the track. Choose the octave by the free place, often middle to high. A slow change of throat size (formant) over the line replaces a filter sweep."
   }
  ],
  "notes": [
@@ -614,7 +618,7 @@
   "Seldom keep the whole chopped sequence, only when it has the main role. A whispered repeat or a two-beat stutter is a hint. Place bits first and the whole phrase later, with some reversed.",
   "Bend pitch only at the end of a phrase, ending with the sweep. Place a voice that leads into a change by its end: last word and peak of the riser together.",
   "A sound whose movement is turned to zero can sit behind a vocal, turned up it stands alone in a break.",
-  "Moving a few notes of a phrase gives a second ending. Sing or play chants in long lines, they can still be chopped later: a held call in the break, a rhythmic one in the groove. Print the voice when it serves as pad or texture, leave it as notes while the tune may still change. Voice as a drone is on pads-and-atmospheres.",
+  "Moving a few notes of a phrase gives a second ending. In a cut flute or reed line single notes can also be stretched to hold: ending on the fifth leaves the phrase open. Sing or play chants in long lines, they can still be chopped later: a held call in the break, a rhythmic one in the groove. Print the voice when it serves as pad or texture, leave it as notes while the tune may still change. Voice as a drone is on pads-and-atmospheres.",
   "A synthetic voice may need one note only, bent slowly by at most a semitone. Shorten its notes by hand where the exact end matters.",
   "One phrase with all slices pulled to the root gives calls, fills and a held choir for several sections, wherever they fall."
  ],

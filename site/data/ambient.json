@@ -588,7 +588,7 @@
   {
    "hear": "Busy fog",
    "cause": "layer on layer",
-   "fix": "mute half, set play chance to 50 percent, use effects on what stays"
+   "fix": "mute half, set play chance to 50 percent, use effects on what stays. In front of a dense echo thin the source: some notes missing by chance, a slower attack, an octave higher. The repeats fill the holes"
   },
   {
    "hear": "Random notes, no sense",
@@ -649,6 +649,10 @@
   {
    "name": "Soft opening that breaks into a beat",
    "change": "Grain texture, pad and piano chords first, top melody muted and kept for the break. Then a broken beat with a short bass that takes the notes of the plucked line. Later a second part on the same instruments with one still, repeated rhythm in place of the chords."
+  },
+  {
+   "name": "Backdrop out of what is there",
+   "change": "Send a plain loop, or a single pluck, into an echo with eight repeats, each at its own time, pitch and place from left to right, with feedback round the whole. Each round is changed again, so the bed develops and does not loop. A grain effect inside the same feedback lets one event go on for minutes. Fills a sparse passage with no new layer."
   }
  ],
  "notes": [
@@ -657,7 +661,8 @@
   "To multiply a voice, copy it and change one thing in each copy: direction, speed, octave, place left to right, decay or chance. Don't write new sequences.",
   "Set a time limit for one stubborn sound, for example 45 minutes, and then leave it out.",
   "More on beds and drones on pads-and-atmospheres, on tails on space-and-tails, on slow moves on automation-over-sections.",
-  "One soft ping on beat 1 is enough to give the ear a hold in music without drums. Nothing louder is needed."
+  "One soft ping on beat 1 is enough to give the ear a hold in music without drums. Nothing louder is needed.",
+  "Keep one treatment and change what goes in: a saw first, later a looped recording in grains through the same tuned resonator and reverb. Intro and break then share a colour while the material differs."
  ],
  "related": [
   "psydub-and-psybient",

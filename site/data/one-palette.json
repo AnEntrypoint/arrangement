@@ -461,7 +461,7 @@
   },
   {
    "name": "Joins from the cast",
-   "change": "Before the drop: one held bass note a beat long whose filter falls but does not close, reversed. Before a lead or a voice: its first note, dry, into a very long reverb, reversed. For a longer rise: the steadiest slice of the lead looped on one note while its pitch climbs. White noise has no pitch, so use it as the neutral lift. See reverse-lead-ins and risers."
+   "change": "Before the drop: one held bass note a beat long whose filter falls but does not close, reversed. Before a lead or a voice: its first note, dry, into a very long reverb, reversed. For a longer rise: the steadiest slice of the lead looped on one note while its pitch climbs. White noise has no pitch, so use it as the neutral lift. Sweeps too: play the low root on the synth of the leads, sweep its filter at random for a while, print with much reverb and keep the ones you like. They fit every join of the track. See reverse-lead-ins and risers. A crash can come from the cast too: the snare in a very large reverb, printed, forward or reversed (impacts-and-crashes)."
   },
   {
    "name": "Same gate patterns, other sound",
@@ -482,6 +482,18 @@
   {
    "name": "Bells and metal over electronics",
    "change": "Sampled bells and gongs lend an electronic piece much colour. Let them ring out, or they sound cut. A very short moving echo makes them unreal, a little chance per note makes each hit differ."
+  },
+  {
+   "name": "Few sources, much treatment",
+   "change": "A saw or a square, one filter, dirt in several stages, for all leads. The variety comes from playing and treating and not from hundreds of waveforms."
+  },
+  {
+   "name": "Partner from the same patch",
+   "change": "Beside a chord stab run a small line of octaves made from a copy of it, with fewer oscillators and plain envelopes. Of several stabs one may be a mere ghost note: mix it so that it fills and nobody notices it."
+  },
+  {
+   "name": "One room for all pieces",
+   "change": "Print the variants of a sound dry and keep reverb, the dip for the kick and the shaping of the attack on the group they lie in. However you cut and swap them, they share one space, and a short clip doesn't cut its reverb."
   }
  ],
  "notes": [
@@ -494,7 +506,9 @@
   "A lead with the notes and rhythm of the bass fits at once. Change some notes, or it is only a doubling.",
   "Go for a sound you have in mind, by kind or region, in one sorted store. Browsing dries the idea up. Make stock on other days than tracks, kicks and stabs on all twelve notes included.",
   "Old analogue colours beside brand new ones are a contrast that carries a track. One sound worked out well tells more than a hundred small ones.",
-  "A track with a subject can be looked up by those who heard it. One that only resembles its neighbours serves the set and is forgotten."
+  "A track with a subject can be looked up by those who heard it. One that only resembles its neighbours serves the set and is forgotten.",
+  "Tuned hand drums, with a resonator on the root of the track, ring in key with the bass and belong to the harmony.",
+  "Copy the running melody to each new lead sound before you judge it. The theme stays while the colour changes."
  ],
  "related": [
   "one-sound-many-roles",

@@ -387,7 +387,7 @@
   },
   {
    "name": "Long and short",
-   "change": "Held notes are the pad. Short single notes with one odd high note are the riff. Same patch, two tracks. Held, some patches are an effect, shot in quick short notes a figure like a lead. Low they give atmosphere, high a small extra."
+   "change": "Held notes are the pad. Short single notes with one odd high note are the riff. Same patch, two tracks. Held, some patches are an effect, shot in quick short notes a figure like a lead. Low they give atmosphere, high a small extra. An acid sound gives a squeaky lead without lows and, in a plainer wave with less resonance, a calm bass line."
   },
   {
    "name": "Pieces that answer",
@@ -419,7 +419,7 @@
   },
   {
    "name": "One chant, three things",
-   "change": "The phrase, an endless note looped from its steadiest syllable, and single vowels. The long note, gated, is the rhythm of the drop, the vowels are hints before it. See voices-and-samples."
+   "change": "The phrase, an endless note looped from its steadiest syllable, and single vowels. The long note, gated, is the rhythm of the drop, the vowels are hints before it. See voices-and-samples. The reversed reverb of a word, level kept flat, longer and faded out, adds a drone for the break."
   },
   {
    "name": "Wild pass as the way in",
@@ -448,6 +448,30 @@
   {
    "name": "Calm twin",
    "change": "When a wild patch is too busy for a groove, lower its movement first, above all on echo time and number of repeats, before you replace the sound. Full movement is the effect, little movement the part one can follow."
+  },
+  {
+   "name": "Lead in grains",
+   "change": "For a thin section break the lead into small grains and send them through a tuned resonator, which lays a chord on the choppy rhythm. It hints at the lead where the lead is silent. Keep the grains small, or the rhythm is lost."
+  },
+  {
+   "name": "Round or sharp by the strength of a note",
+   "change": "Let how hard a note is played set the harshness of the sound and its fast envelope: soft notes stay round, hard ones cut. The change of character is then written into the notes bar by bar, with no curve and no second sound."
+  },
+  {
+   "name": "The speed of its filter tells the section",
+   "change": "One rough sound in three jobs: low octaves as ground, a simple line with a slowly opening filter as build, and the main lead with fewer effects and quick filter moves."
+  },
+  {
+   "name": "One control from pluck to cloud",
+   "change": "Raise reverb and echo slowly over a plucked, arpeggio-like melody until a wash is left. Into a break it goes from plucks to pad, out of an intro from pad to plucks. See echo-and-reverb-tails."
+  },
+  {
+   "name": "Percussion thinned into a lead",
+   "change": "Tune a busy hand drum pattern to the key, keep only a few hits, move the rest apart and let echo fill the gaps. With fewer notes the part changes its job, not only its density."
+  },
+  {
+   "name": "A window on one long pattern",
+   "change": "A drawn pattern on a held note has two controls: where its loop begins and where it ends. Three or four steps give a tight cell, all of it the whole phrase. Move the points in sixteenths between sections."
   }
  ],
  "notes": [
@@ -455,7 +479,9 @@
   "Relatives fit together with little mixing, because they share their tone.",
   "For a longer list of forms see bank-of-variations and effect-sequences. For the theme behind the sound see hooks-and-themes.",
   "A new sound that resembles one already present ties in at once. A foreign one needs a reason.",
-  "Material may come before its job. Make some without a goal, then ask what it could be here: kick, line or transition. The answers differ from the usual ones."
+  "Material may come before its job. Make some without a goal, then ask what it could be here: kick, line or transition. The answers differ from the usual ones.",
+  "Record a long run of plain sixteenths whose tone changes by chance on every hit. Chopped, it feeds the whole track, as a line or as single hits. If the range is too wild at one end, narrow it before you print.",
+  "A low distorted boom is the first event of the intro, and with the longest decay and full reverb a pad later on."
  ],
  "related": [
   "one-palette",

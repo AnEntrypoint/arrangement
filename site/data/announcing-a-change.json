@@ -183,7 +183,7 @@
   "In the last 4 bars take something away in steps: first a percussion line, then some bass notes, then change the rhythm of what is left.",
   "In the same bars let one part change its behaviour: its echo grows, its filter speed drifts, or it repeats one slice on the beat.",
   "Choose the sign by direction. Down into a break: falling effect, splash, melody that ends on the root. Up into a drop: rising effect, thickening rhythm.",
-  "If the low end will change a lot, put 2 to 4 bars of filtered kick and bass before the join, so that the change is led in and is no hole.",
+  "If the low end will change a lot, put 2 to 4 bars of filtered kick and bass before the join, so that the change is led in and is no hole. A falling zap with much echo and reverb beside its first beat tells that a break is on its way and fills the thinned bars.",
   "Put the last sign on the last bar and let it end exactly on the bar line. Place falling hits on beat 1 of the new section.",
   "Mute all signs once, then bring them back one at a time. Keep those whose absence you notice. Then play over the seam once more. If the ear is still surprised without being told, put in one short event that belongs to neither part."
  ],
@@ -387,6 +387,14 @@
   {
    "name": "Voice that ends with the sweep",
    "change": "Shift a spoken sample until its last word ends at the peak of the riser. Voice and sweep arrive at one point and the next part starts from there. In front of a change place a voice by its end, not by its start."
+  },
+  {
+   "name": "The rhythm starts to sing",
+   "change": "A sequence that ran on a single pitch gets notes in the last bars before a more tuneful section. Same sound, so nothing new enters, but the ear already hears tune."
+  },
+  {
+   "name": "Ground changes, lead stays",
+   "change": "One effect chain on the group of kick, bass and percussion, moved by one control. The lead stays outside the group and carries the ear across. See filter-transitions."
   }
  ],
  "notes": [

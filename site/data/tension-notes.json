@@ -353,7 +353,7 @@
   },
   {
    "name": "Beating",
-   "change": "Detune one note of a clean chord a little. It pulses, and the pulse comes and goes with the amount. Wide detune that grows is a build."
+   "change": "Detune one note of a clean chord a little. It pulses, and the pulse comes and goes with the amount. Wide detune that grows is a build. Raised only toward the end of a held note it sounds brassy and leans into the next chord."
   },
   {
    "name": "Guest note",
@@ -393,7 +393,8 @@
   "A repeated phrase that ends on the bass note helps the trance; an open end pulls into the next part.",
   "Stay in the scale and leave it at one chosen spot, for example sliding through the semitones between two scale notes. Leaving it everywhere sounds careless.",
   "Quarter tones and other strange lines float well over kick and bass on one root. Alone they sound random, and over a changing chord they break at the first change.",
-  "Semitone steps in the scale sound tense and eastern, whole tones plain. A swap of one note turns a known line tense in a later section, see mode-changes."
+  "Semitone steps in the scale sound tense and eastern, whole tones plain. A swap of one note turns a known line tense in a later section, see mode-changes.",
+  "Two sizes of change for a repeated stab: small bends down, less than 2 semitones, inside a section, another octave for the next step. Bends work best on low notes."
  ],
  "related": [
   "tension-tools",

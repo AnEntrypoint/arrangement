@@ -281,7 +281,7 @@
    "below": "chant, very hypnotic",
    "above": "two lines instead of one",
    "moves": "copy the real range when imitating an instrument",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Notes changed at a return",
@@ -482,11 +482,19 @@
   {
    "name": "Top notes stay",
    "change": "For a link between two parts keep the high notes of the tune in place, replace the rest by lower, rhythmic ones, then choose the sound. Try each half alone too."
+  },
+  {
+   "name": "One figure, four places",
+   "change": "Keep one short figure and move it as a whole, for example to the fifth, sixth, third and second note of the scale. With a glide between the notes and one filter sweep over the phrase this is a full lead line."
+  },
+  {
+   "name": "Three steps down and back",
+   "change": "Loop just three random steps. Lower them a little at each repeat, copy the whole passage and set it lower still, then turn a copy round so that it climbs, with wider jumps on the way. The repeats make it memorable, the slow shift gives it a direction."
   }
  ],
  "notes": [
   "Shapes that are enough for a lead: two or three notes going up, down, down, up between the kicks; or 7, 8, 12, 14, 15 semitones, up and then down again; or a riff on 3 or 4 pentatonic notes (0, 3, 5, 7, 10) where only slides and phrasing vary.",
-  "Copy one bar several times and change one thing in each: an octave, a note, a rest. The best become verse, fill and answer, see bank-of-variations.",
+  "Copy one bar several times and change one thing in each: an octave, a note, a rest. The best become verse, fill and answer, see bank-of-variations. Or shift the copy as a block and let the editor snap it to the scale. Switch the snap off for a wanted outside note.",
   "A loop that changes its length along the track evolves without new notes. The velocity of a line that stays on the root can move the tone as a second sequence.",
   "A loop added to a slower one, both about 4 steps, gives a long line that keeps its shape.",
   "One ring per note, one hit each, offset by a step, is an arpeggio. Rings of 3, 7 and 9 steps repeat only after 63 sixteenths, almost 4 bars.",
@@ -509,7 +517,8 @@
   "With three or four notes the variety lies in length, slides, attack and order.",
   "Decide what carries a part. A flat sound needs notes that change often, a sound that moves inside may keep its notes.",
   "The cheapest second version is the same line an octave up. A quick flick to the octave and back enlivens a phrase.",
-  "Acid lines: few octaves and a short step row are part of the character. Riff generators serve such patterns, chord helpers serve film and songs."
+  "Acid lines: few octaves and a short step row are part of the character. Riff generators serve such patterns, chord helpers serve film and songs.",
+  "An arpeggio that should be more tuneful: 32 steps in place of 16, few notes of the scale. On sixteenths it repeats after 2 bars over the one-bar grid of kick and bass. Let its slow filter move run free, or there is no sweep over the phrase."
  ],
  "related": [
   "hooks-and-themes",

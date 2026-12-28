@@ -580,6 +580,10 @@
   {
    "name": "Between two events that crowd each other",
    "change": "A new part comes too soon after the last one although both are good alone. Weaken neither: put a small break between them. The sign that you need it is that you know what is coming, too soon."
+  },
+  {
+   "name": "Torn top, whole floor",
+   "change": "Put a repeat effect on the whole mix but let it catch only the mids or the highs, while the lows run through. The music is torn up and the floor keeps its weight, with no part edited. Repeating the full band also catches the kick: keep that for a real stop."
   }
  ],
  "notes": [
@@ -589,7 +593,8 @@
   "A small break can also stand a little before the large one, with one kick in reverb or an echoed word, as first sign of it.",
   "Count the rests before you add one. An intro of a minute and a break of a minute are already two.",
   "Material of the intro in a mini break ties the end of the track to its start.",
-  "More of these stops towards the climax make the track feel faster at the same tempo, see energy-curve. A slide longer than a beat tends to drag. Past two beats the stop is a break of its own."
+  "More of these stops towards the climax make the track feel faster at the same tempo, see energy-curve. A slide longer than a beat tends to drag. Past two beats the stop is a break of its own.",
+  "Even a break without beat should last whole bars at the tempo of the track. If the beat returns slightly off the grid, every later entry point of a DJ is out of place."
  ],
  "related": [
   "breakdowns",

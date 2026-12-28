@@ -384,7 +384,7 @@
   },
   {
    "name": "One held note, three gates (chopped levels)",
-   "change": "Three unlike sounds on one long root note, each opened by its own step pattern, never two at once. Easy to judge as one phrase."
+   "change": "Three unlike sounds on one long root note, each opened by its own step pattern, never two at once. Easy to judge as one phrase. Go on in this order: a few hits of the first, hits of the second where the first is silent, a grinding third in the last gaps (32 steps if it should be choppier). Give each its own short echo and its own filter, so that each can be opened and closed while the rhythm runs. Loop lengths that differ from each other come last, reset at the bar."
   },
   {
    "name": "One sound, several paths",
@@ -424,7 +424,7 @@
   },
   {
    "name": "Mute and swap",
-   "change": "One melody for two leads: mute on the first track what the partner shall play, copy it and invert all mutes. No note lost, none doubled. Split by gesture (slides here, short notes there), not at random."
+   "change": "One melody for two leads: mute on the first track what the partner shall play, copy it and invert all mutes. No note lost, none doubled. Split by gesture (slides here, short notes there), not at random. Split again for single long notes that deserve a sound of their own. If a colour should come only in one half of the phrase, double the length and mute the other half."
   },
   {
    "name": "Tail under the next phrase",
@@ -449,6 +449,14 @@
   {
    "name": "Same notes, other attack",
    "change": "A horn-like sound and its bass layer play one part, but the horn swells a little after the pluck. Unison then sounds like two players. A quiet high pluck on the same notes adds sparkle."
+  },
+  {
+   "name": "Line with breath over a plucked rhythm",
+   "change": "Short plucked notes on several instruments, above them one smooth wind or legato string line whose swell is played as one gesture for the whole phrase and not per note. Rhythm and song never compete. For themed and slower music."
+  },
+  {
+   "name": "Several breaks, one row of hits",
+   "change": "Cut four breaks into the same number of equal parts and let every step choose its source: kicks from one, snares from another. The row changes colour from step to step and no layer is added. See breakbeat-and-jungle."
   }
  ],
  "notes": [

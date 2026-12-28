@@ -443,12 +443,16 @@
   {
    "name": "Built from a print",
    "change": "Print the running track, move the next part along to open the gap and make the break out of the print. It can be cut, stretched and drowned without touching the parts, and it holds only sounds of the track."
+  },
+  {
+   "name": "Same note, new rhythm",
+   "change": "A gated line on one held note changes its gate pattern exactly at the breakdown. Sound and note stay, so the part is known, yet the section has its own gait. See two-versions-of-a-part."
   }
  ],
  "notes": [
   "The choice of sounds matters less than the flow. Ask of each bar whether it brings the drop nearer.",
   "A closing low-pass makes the track dark and far, a rising high-pass makes it thin and prepares for the bass. Combine them differently in each break (filter-transitions). An echo throw works twice: the first leads out, the second says that something returns.",
-  "Other ways in: a lead that melts into its echo, a burst into a nearly endless echo, a stab whose reverb opens (echo-and-reverb-tails). One hit of a harsh signature lead at the border says more than a line of it.",
+  "Other ways in: a lead that melts into its echo, a last short burst of the echo send at about 95 percent feedback, then the send shut, so that these notes ring on alone, a stab whose reverb opens (echo-and-reverb-tails). One hit of a harsh signature lead at the border says more than a line of it.",
   "A section full of melody wants a short, purely rhythmic part of 8 or 16 bars before the atmospheric break. Move a lead that stands there. A groove can end by fading in extra stabs, with the pattern changed at once at the break.",
   "Record two takes of a wild patch: the calm one for the tune of the break, the wild one cut up for its effects. Random slices also fall into a sparse and a busy phrase: the busy one for the energetic parts, the sparse one for the break. Same material, other density, so both sections belong together.",
   "Harmonic loops printed outside the project are raw material for breaks. A sample that holds a melody drags it through every chord: use one note, or root and fifth, unless you want it sour. An atmosphere one semitone off the key hardly hurts if it is quiet.",

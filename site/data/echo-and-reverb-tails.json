@@ -156,7 +156,7 @@
   "In the last bar before the new part lower the feedback, or render the tail and cut it exactly where silence should begin.",
   "Render, turn down, take out lows and low mids. Over a busy part make it dip on every kick, or cut it at each kick with a short fade-in.",
   "Listen to the first 4 bars of the new part with and without the tail. Keep it only if the kick stays as strong.",
-  "Close every feedback channel afterwards, or a hum stays under the track and ends up in the export."
+  "Close every feedback channel afterwards, or a hum stays under the track and ends up in the export. An echo with very high feedback goes on after the music has stopped, and a button that sets all its values by chance can raise the feedback too."
  ],
  "settings": [
   {
@@ -384,6 +384,18 @@
   {
    "name": "Three switches for one voice",
    "change": "Dry, to the echo, to the reverb. Tap to send one hit to the echo and the next to the reverb while the rest stays dry, lock it to wet the whole line. Accents, answers and phrase ends without writing a note. Best with short hits."
+  },
+  {
+   "name": "Repeats that grow",
+   "change": "Turn the fade of an echo with eight separate repeats round, so that they start quiet and get louder: one pluck swells in rhythm up to a beat. Spread them evenly over 1 bar or half a bar. Repeats off the grid are texture, not rhythm."
+  },
+  {
+   "name": "Echo as a figure",
+   "change": "Switch off every second repeat, or place them centre, right, left, centre. One hit becomes a rhythm layer for the gaps."
+  },
+  {
+   "name": "Short bursts on the send",
+   "change": "Open the echo send for a couple of hits per bar and close it again, with a little smoothing. The echo answers chosen notes, the line stays clean. Raising a wet/dry mix instead brings up echoes that were already piling up, and turning it back cuts the tail. The tail lives on only with a send."
   }
  ],
  "notes": [
@@ -401,7 +413,7 @@
   "Before you add an effect track, ask whether the part that ends can carry the join itself: one held note through an arpeggiator, broken up more and more, is enough.",
   "A long echo on the few notes of an early, thin form of a tune lets them ring together almost as a chord. The later notes are then expected. All of them must lie in the scale.",
   "The same throw can lead into a break and out of it again. Any curve on feedback or filter runs once and holds its last value, a repeating one snaps back over the edge.",
-  "Print every long throw. A live echo rings into the next section for an unknown time. As audio its end and its fade are yours, so the tail's length is a choice of arrangement.",
+  "Print every long throw. A live echo rings into the next section for an unknown time. As audio its end and its fade are yours, so the tail's length is a choice of arrangement. While you write a pattern leave its echo layer muted. Bring it in once the dry phrase works.",
   "The amount of wash is the size of a change: a little at a turn inside a section, much between sections. See transition-size.",
   "If the first repeat is not what the ear takes as the hit, slide the clip until the important repeat falls on the beat, see crossing-the-edge."
  ],

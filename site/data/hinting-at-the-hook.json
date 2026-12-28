@@ -513,6 +513,10 @@
   {
    "name": "Echo that teaches the harmony",
    "change": "Play only the first few notes of the tune into a long echo. They ring into something like a chord, so the last notes feel expected when they come. All notes must belong to the scale or the tail turns muddy."
+  },
+  {
+   "name": "Bass riff without lows",
+   "change": "If the bass is the hook, play it in the intro through a high-pass, cut up and with gaps. The riff is known, its weight is not yet spent. See garage-and-house."
   }
  ],
  "notes": [

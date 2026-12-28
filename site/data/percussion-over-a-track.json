@@ -460,7 +460,7 @@
   },
   {
    "name": "Chopped break",
-   "change": "Cut the break into 16 or 32 equal parts, play them in order first, then double a kick or move a small group. The source can then be swapped under the same pattern. The running loop is for the groove, its big single hits are for the break, where they have room."
+   "change": "Cut the break into 16 or 32 equal parts, play them in order first, then double a kick or move a small group. The source can then be swapped under the same pattern. Or put it on two tracks, kick and snare on one, all hits between on the other, and change only the second: many beats on one backbone, see breakbeat-and-jungle. The running loop is for the groove, its big single hits are for the break, where they have room."
   },
   {
    "name": "Hats in three small steps",
@@ -521,6 +521,18 @@
   {
    "name": "One roll of the dice",
    "change": "Randomise the steps once, press until a good pattern comes, then it repeats exactly and can be learned. Better for odd scraping sounds than chance that goes on. One free voice with its chance in percent may run above."
+  },
+  {
+   "name": "Two unlike claps on one beat",
+   "change": "Copy the clap, take a more natural clap or a finger snap for the copy, and set the tiny left and right delay of each a little differently. Wide and full, still one hit. Keep the attack of at least one of them sharp. Bring the second in only for the main part."
+  },
+  {
+   "name": "Very fast repeats, light",
+   "change": "For dense repeats choose hats and other bright, hard sounds and shorten each to little more than its first click. They then read as ticks and stay light over kick and bass."
+  },
+  {
+   "name": "Few steps glitch, one treatment stays",
+   "change": "On the whole percussion group leave one gentle treatment on all the time and put quick repeats on a few sixteenths only. The loop gets another rhythm without a new drum. See effect-sequences."
   }
  ],
  "notes": [

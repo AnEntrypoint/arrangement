@@ -386,7 +386,7 @@
   },
   {
    "name": "Two switchable patterns",
-   "change": "Make two related patterns with the same few notes, accents and slides, and switch between them for a part. On a held note, crossfade two gate patterns, switch the melody off and on, and add extra stabs for tension."
+   "change": "Make two related patterns with the same few notes, accents and slides, and switch between them for a part. On a held note, crossfade two gate patterns, switch the melody off and on, and add extra stabs for tension. Drag the two patterns out as clips if your instrument writes them itself: each can then be edited by hand or played by another sound."
   },
   {
    "name": "Rewrite only the bass",
@@ -471,6 +471,18 @@
   {
    "name": "Two halves of one print",
    "change": "A take with two characters: each on its own track with its own effects, a short stab of the first in the gaps of the second."
+  },
+  {
+   "name": "Half speed",
+   "change": "Stretch a finished sixteenth pattern to twice its length. The same contour now runs at half the pace: a calm second version, or a way to end a phrase, with nothing new written."
+  },
+  {
+   "name": "Effect form and tuned form",
+   "change": "One sound twice: first as a free sweep that ignores the key, later with its movement tied to the played note, so that it fits the harmony. An effect and a tonal part from the same source, good for two halves of a section."
+  },
+  {
+   "name": "Tune and rhythm from two sources",
+   "change": "Let one chance source choose pitches and another only decide on or off. If the tune is good, keep it and work on the rhythm, or the other way round."
   }
  ],
  "notes": [
@@ -487,7 +499,9 @@
   "Even a slow drum part needs two patterns in turn. The quickest second one: run other samples through the same cut pattern.",
   "Make the change rare: the copy with the altered second half comes every now and then, not on each round.",
   "Two bass clips, rolling and groovy, over one kick are the largest change that a jam without written sections has.",
-  "Same line in two clips with another rate of chance, plain, random, plain. Print the pass you like."
+  "Same line in two clips with another rate of chance, plain, random, plain. Print the pass you like.",
+  "For near relatives of a sound let chance change only its movement, or everything by a slight amount. Full chance is for hunting special moments and loses the sound you had settled on.",
+  "A control that turns a one-note rhythm into a melody belongs at 0 or at 100 percent. In between it lands outside the scale. Jump at the edge of a section, never sweep."
  ],
  "related": [
   "variation-over-bars",

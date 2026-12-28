@@ -367,7 +367,7 @@
   },
   {
    "name": "Same sound, other rhythm",
-   "change": "Step through a folder of gate shapes while kick, bass and percussion play. A rhythm that is dull alone may lock in with the track. The first good one is often the best."
+   "change": "Step through a folder of gate shapes while kick, bass and percussion play. A rhythm that is dull alone may lock in with the track. The first good one is often the best. The same with ready melodies: try them over kick and bass, and when a phrase does not suit the sound, keep the phrase and change the sound."
   },
   {
    "name": "Print, slice, reorder",
@@ -453,7 +453,7 @@
   "Save the setup of a riser as well as its print: with another kick loop in it, it belongs to the next track. Know your own sounds by heart. A gap in the track then calls up one in seconds.",
   "If others arrange your material, hand over dry and wet prints and leave the order to them.",
   "In a track with only two or three leads, versions of versions (another filter move, an octave, a faster wobble) of one short sound, spread out, keep the space between the leads alive.",
-  "Record the notes of a lucky generator loop into a clip at once, after saving and reopening it is gone.",
+  "Record the notes of a lucky generator loop into a clip at once, after saving and reopening it is gone. Then switch the inner sequencer off and transpose in one place only.",
   "The first hour of a track can be nothing but collecting and trying which clips go together. Then the layout takes minutes, see loop-to-track.",
   "One to three extra tracks that lie muted in the groove from the start are stored steps for later sections.",
   "Give the plain clip its own colour: rhythm of plain and moving bars, gaps and crowding show at a glance.",
@@ -464,7 +464,9 @@
   "Give each find a role at once (drop, fill, bridge) and build it when the frame stands. Test homeless loops at the intro, the first part and the seams before you make something new: one made a week earlier may fit the intro best.",
   "An idea in another style goes to its own project. The sign: only one channel plays and it does not belong to the track.",
   "Get the sounds right first, then stop touching them and write patterns. Versions make sections only while the sounds stay the same.",
-  "A run of random notes becomes a theme only when it is caught and repeated. Record at the speed of the notes, see random-to-phrases."
+  "A run of random notes becomes a theme only when it is caught and repeated. Record at the speed of the notes, see random-to-phrases.",
+  "A ready lead with effects and movement taken off is a quick start for a version. One shared echo and reverb makes several of them one part.",
+  "Pieces for riffs: from each printed take use a couple of seconds at most, the first sweep, the start or the middle, whichever suits the place. About four related patches give a store of short zaps from which stabs are cut and laid by hand."
  ],
  "related": [
   "two-versions-of-a-part",

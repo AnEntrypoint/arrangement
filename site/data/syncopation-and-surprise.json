@@ -358,6 +358,14 @@
   {
    "name": "Back on the grid just before the drop",
    "change": "After a free glitch set its last group to a true note value, 1/64 for example. The ear gets the time back an instant before the kick, so the drop lands in time. Not every time. See gap-before-the-drop."
+  },
+  {
+   "name": "Weight on beat 2",
+   "change": "Let the bass give one short note on beat 1 and its weight on beat 2, where house and trance put it on the offbeat. Few notes, well placed, and the whole track walks differently. See garage-and-house."
+  },
+  {
+   "name": "Loop read from the wrong place",
+   "change": "Play a loop from random start points without cutting it on the beats. Some sounds begin late or in the middle and make offbeat grooves nobody would write. Record many, keep the few that fit over a firm kick and snare."
   }
  ],
  "notes": [

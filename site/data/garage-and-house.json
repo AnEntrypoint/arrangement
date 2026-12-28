@@ -1,0 +1,613 @@
+{
+ "slug": "garage-and-house",
+ "title": "Garage and house",
+ "section": "styles",
+ "summary": "Club tracks with a kick on every beat, a short bass riff and little else. Here the bass is the hook: a few notes, one clear accent and a filter carry the form, and the voice adds the memory.",
+ "choose": "Take this when a riff of a few notes makes you move and you want to repeat it, not develop it. If the track lives from slow change of tone over long blocks, take techno. If the bass should roll in sixteenths under other parts, take full-on-psytrance. If the drums should break up and lead, take breakbeat-and-jungle.",
+ "why": "With so few notes the ear stops following a tune and follows weight: where the bass lands and when it is gone. In house and trance the bass weight falls between the kicks. In garage it falls on beat 2, and this one shift gives the gait. Taking the lows away for a moment makes the same riff feel new when it returns.",
+ "layouts": [
+  {
+   "name": "Speed garage track",
+   "tempo": 132,
+   "basis": "estimate",
+   "text": "Taught: the bass phrase with its accent on beat 2, the octave run at its end, the fill with other opening notes under a high-pass (a filter that takes the lows away), and an intro made from that same thin riff. Tempo, order of the later sections and all bars are ours. At 132, 16 bars last 29 seconds.",
+   "sections": [
+    {
+     "name": "Drums",
+     "bars": 16,
+     "energy": 2,
+     "does": "Kick, swung hats, clap from bar 9. Room for a DJ."
+    },
+    {
+     "name": "Thin riff",
+     "bars": 16,
+     "energy": 4,
+     "does": "The bass riff through the high-pass, cut up and with holes. A voice word every 4 bars."
+    },
+    {
+     "name": "First main part",
+     "bars": 32,
+     "energy": 7,
+     "does": "High-pass switched off on beat 1, so the full bass lands at once. Fill at bars 8, 16 and 24 of the part, a longer one at bar 32."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick and bass out. Chord or organ stab (a short chord hit), voice line whole, the lead slightly out of tune."
+    },
+    {
+     "name": "Build",
+     "bars": 8,
+     "energy": 5,
+     "does": "Clap on every beat, then every half beat. Thin riff back. Last beat empty."
+    },
+    {
+     "name": "Second main part",
+     "bars": 32,
+     "energy": 9,
+     "does": "Bass, lead and voice pieces. The octave run now comes twice as often."
+    },
+    {
+     "name": "Stripped",
+     "bars": 16,
+     "energy": 5,
+     "does": "Drums and thin riff only, high-pass moves a little."
+    },
+    {
+     "name": "Last main part",
+     "bars": 32,
+     "energy": 9,
+     "does": "Full bass again, the fill becomes the main phrase for the second 16 bars."
+    },
+    {
+     "name": "Drums out",
+     "bars": 16,
+     "energy": 3,
+     "does": "Bass off after 8 bars, then drums alone."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      0,
+      1,
+      3,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Hats, clap",
+     "on": [
+      2,
+      2,
+      3,
+      1,
+      3,
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass, full",
+     "on": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Bass, high-passed",
+     "on": [
+      0,
+      3,
+      1,
+      0,
+      2,
+      1,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Lead or stab",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      1,
+      3,
+      0,
+      2,
+      0
+     ]
+    },
+    {
+     "name": "Voice",
+     "on": [
+      0,
+      1,
+      1,
+      3,
+      2,
+      2,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "House track",
+   "tempo": 124,
+   "basis": "estimate",
+   "text": "Taught as pieces: one bass pattern repeated all the way, percussion that only supports, one spoken clip as hook, one filter curve per bar, and the bass off the kick. The form, the tempo and the bars are ours. At 124, 32 bars last 62 seconds.",
+   "sections": [
+    {
+     "name": "Drums",
+     "bars": 32,
+     "energy": 3,
+     "does": "Kick, offbeat hat (halfway between two kicks) from bar 9, clap from bar 17, shaker from bar 25."
+    },
+    {
+     "name": "Bass in",
+     "bars": 32,
+     "energy": 5,
+     "does": "The riff on the offbeats, filter rather closed. One new percussion sound at bar 49."
+    },
+    {
+     "name": "Chords",
+     "bars": 32,
+     "energy": 7,
+     "does": "A chord stab answers the bass, voice clip once every 8 bars. The filter opens over all 32 bars."
+    },
+    {
+     "name": "Break",
+     "bars": 16,
+     "energy": 3,
+     "does": "Kick out. Chords long and filtered, the voice clip whole. Clap and hat return for the last 4 bars."
+    },
+    {
+     "name": "Main part",
+     "bars": 32,
+     "energy": 9,
+     "does": "All parts. Voice clip every 4 bars. Kick out for the last beat of bar 16."
+    },
+    {
+     "name": "Down to the riff",
+     "bars": 16,
+     "energy": 6,
+     "does": "Chords and voice out. Kick, bass, shaker."
+    },
+    {
+     "name": "Second main part",
+     "bars": 32,
+     "energy": 9,
+     "does": "Chords back with one new voicing (the same chord with its notes in other octaves)."
+    },
+    {
+     "name": "Drums out",
+     "bars": 32,
+     "energy": 3,
+     "does": "Chords leave first, bass after 16 bars, clap after 24."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      0,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Hats, clap, shaker",
+     "on": [
+      2,
+      2,
+      3,
+      1,
+      3,
+      2,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass",
+     "on": [
+      0,
+      2,
+      3,
+      0,
+      3,
+      3,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Chord stab",
+     "on": [
+      0,
+      0,
+      2,
+      3,
+      3,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "Voice clip",
+     "on": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      0,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eight bars of bass with the fill",
+   "tempo": 132,
+   "basis": "estimate",
+   "text": "Taught: same phrase again and again, octaves at its end, then a fill that changes only the opening notes while a high-pass is on. A phrase of 2 bars and the count of rounds are ours. A bar lasts 1.8 seconds.",
+   "sections": [
+    {
+     "name": "Phrase",
+     "bars": 2,
+     "energy": 7,
+     "does": "In C: F, E, C, C, then more Cs. Accent on beat 2 of each bar."
+    },
+    {
+     "name": "Phrase, octaves",
+     "bars": 2,
+     "energy": 7,
+     "does": "The same. The last 2 beats jump between low and high C."
+    },
+    {
+     "name": "Phrase again",
+     "bars": 2,
+     "energy": 7,
+     "does": "As bars 1 and 2."
+    },
+    {
+     "name": "Fill",
+     "bars": 1,
+     "energy": 5,
+     "does": "High-pass on at beat 1. F and G sharp take the place of the opening notes, the cutoff wobbles a little."
+    },
+    {
+     "name": "Tail of the fill",
+     "bars": 1,
+     "energy": 6,
+     "does": "The usual pattern goes on, still thin, octaves at the end. Filter off on beat 1 of the next bar."
+    }
+   ],
+   "parts": [
+    {
+     "name": "Kick",
+     "on": [
+      3,
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "name": "Bass lows",
+     "on": [
+      3,
+      3,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Bass mids and highs",
+     "on": [
+      2,
+      3,
+      2,
+      3,
+      3
+     ]
+    },
+    {
+     "name": "Octave run",
+     "on": [
+      0,
+      3,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  "Have ready: a kick, hats and a clap in a loop of 2 bars, one bass sound with a filter, one voice clip or stab. Set 132 for garage, 124 for house.",
+  "Write the bass riff in C, whatever key the track will have. Foreign notes then stand out at once. Later one transpose value moves all parts to the real key, plus 5 semitones for F. Voice clips and other samples don't follow, so tune those apart.",
+  "Garage: place one short note on beat 1 and the heavy one on beat 2. House: put the notes on the offbeats, between the kicks. Use 2 or 3 different notes over 2 bars and leave holes.",
+  "Repeat the low note a few times, then let the last 2 beats jump between two octaves of it. The harmony stands still, the movement grows.",
+  "With the drums running, set how fast the filter opens after each note. A slower opening makes the weight arrive later than the note, and that is the bounce. Stop before the notes lose their place.",
+  "Make the fill: copy the phrase, change only its first 2 to 4 notes, keep the rest. Switch a high-pass on for that bar, move the cutoff a little, and switch it off on beat 1. Switch, don't fade.",
+  "Place the fill at every eighth bar, a longer one before each new section.",
+  "Build the intro from the same riff: high-pass on, some notes cut out, some parts muted, 16 bars. The listener knows the riff before its lows arrive.",
+  "Lay the first main part of 32 bars, then a break of 16 without kick and bass, then the second main part. Repeat with one stripped passage between, see the first two layouts.",
+  "Place the voice clip last. In the first half once every 8 bars, later every 4."
+ ],
+ "settings": [
+  {
+   "name": "Tempo, speed garage",
+   "sweet": "130 to 135",
+   "range": "126 to 140",
+   "below": "reads as house",
+   "above": "the swing gets tight, the bass has no time to bounce",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Tempo, house",
+   "sweet": "120 to 126",
+   "range": "115 to 130",
+   "below": "sinks into a lounge feel",
+   "above": "reads as techno or garage",
+   "moves": "deeper is slower",
+   "basis": "estimate"
+  },
+  {
+   "name": "Place of the bass accent",
+   "sweet": "garage: beat 2. House: the offbeats",
+   "range": "beat 2 in every bar to every second bar",
+   "below": "no gait, a plain pumping bass",
+   "above": "accents on all beats cancel each other",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Different notes in the bass riff",
+   "sweet": "2 or 3, plus octaves",
+   "range": "1 to 5",
+   "below": "needs strong movement of tone",
+   "above": "becomes a tune and fights the voice",
+   "moves": "fewer when a voice leads",
+   "basis": "several"
+  },
+  {
+   "name": "Octave run at the end of a phrase",
+   "sweet": "last 2 beats of every second bar (0.9 s at 132)",
+   "range": "1 beat to 1 bar",
+   "below": "passes unnoticed",
+   "above": "the low end goes missing",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Notes changed in a fill",
+   "sweet": "the first 2 to 4, the rest as before",
+   "range": "1 note to half the phrase",
+   "below": "nobody hears a fill",
+   "above": "the groove stops",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Length of the high-pass fill",
+   "sweet": "1 or 2 bars (1.8 to 3.6 s at 132)",
+   "range": "2 beats to 4 bars",
+   "below": "sounds like a dropout",
+   "above": "turns into a break",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "High-pass cutoff in a fill or intro",
+   "sweet": "200 to 400 Hz, moving a little",
+   "range": "120 to 800 Hz",
+   "below": "the lows still stand, no reward later",
+   "above": "the riff can't be recognised",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Bars from fill to fill",
+   "sweet": "8 (15 s at 132 and at 124)",
+   "range": "4 to 16 bars",
+   "below": "restless",
+   "above": "a bare loop",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Filter curve on a riff that only repeats",
+   "sweet": "one rise and fall per bar, not restarted by each note",
+   "range": "half a bar to 4 bars",
+   "below": "jumpy",
+   "above": "the round is no longer felt as one",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Lead out of tune with the key",
+   "sweet": "a quarter to a half tone",
+   "range": "0 to a half tone",
+   "below": "clean, less rough",
+   "above": "sounds like a mistake",
+   "moves": "only where the rhythm carries it. Sub: 0",
+   "basis": "once"
+  },
+  {
+   "name": "Spoken clip",
+   "sweet": "2 short sentences",
+   "range": "1 word to 4 sentences",
+   "below": "no hook",
+   "above": "talks over the groove",
+   "moves": "",
+   "basis": "once"
+  },
+  {
+   "name": "Swing of hats (second sixteenth late, 50% is straight)",
+   "sweet": "garage 56 to 62%, house 50 to 56%",
+   "range": "50 to 66%",
+   "below": "stiff",
+   "above": "limps",
+   "moves": "less at higher tempo",
+   "basis": "estimate"
+  },
+  {
+   "name": "Main part before a larger change",
+   "sweet": "32 bars (58 s at 132, 62 s at 124)",
+   "range": "16 to 64 bars",
+   "below": "no time to dance into it",
+   "above": "flat without a voice or filter curve",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Break without kick",
+   "sweet": "8 to 16 bars (15 to 31 s)",
+   "range": "4 to 32 bars",
+   "below": "no rest",
+   "above": "the floor empties, this style lives from the groove",
+   "moves": "",
+   "basis": "estimate"
+  },
+  {
+   "name": "Whole length",
+   "sweet": "5:00 to 7:00 (165 to 230 bars at 132, 155 to 217 at 124)",
+   "range": "3:00 to 8:30",
+   "below": "one main part only",
+   "above": "needs another riff",
+   "moves": "",
+   "basis": "estimate"
+  }
+ ],
+ "right": [
+  "Kick and bass alone make you nod, with the voice and the lead muted.",
+  "In garage you can clap on beat 2 and always hit the heavy note.",
+  "When the high-pass goes off, the room seems to fill although no new part came in.",
+  "After one hearing you can hum the riff or say the clip."
+ ],
+ "faults": [
+  {
+   "hear": "The garage riff sounds like slow trance",
+   "cause": "the bass weight falls on every offbeat",
+   "fix": "move the long, loud note to beat 2 and thin the rest"
+  },
+  {
+   "hear": "The notes are right but nothing bounces",
+   "cause": "the filter opens at once, or it was set without drums",
+   "fix": "slow the opening in small steps while the drums run"
+  },
+  {
+   "hear": "The bass drags behind",
+   "cause": "the filter opens too slowly",
+   "fix": "shorten the opening until each note is felt on its own step"
+  },
+  {
+   "hear": "The fill kills the groove",
+   "cause": "the whole phrase was rewritten",
+   "fix": "change the opening notes only, keep the pattern from there on"
+  },
+  {
+   "hear": "The bass comes back without force",
+   "cause": "the high-pass was faded down",
+   "fix": "switch it off in one step on beat 1"
+  },
+  {
+   "hear": "A sparse track is dull and more layers don't help",
+   "cause": "the bass sound can't hold the ear by itself",
+   "fix": "work on the bass: one filter curve per bar, a short percussive tick on its notes. Then leave the layers out"
+  },
+  {
+   "hear": "The odd notes sound wrong, not cheeky",
+   "cause": "the sub is off as well, or the rhythm is weak",
+   "fix": "keep the sub in tune with the kick and let only the lead or the upper bass stray. Judge over 8 bars, not on one note"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Speech and bass, minimal",
+   "change": "Kick, percussion, one bass pattern through the whole track, and one spoken clip of two short sentences. The bass has sub, low mids, high mids and a small percussive tick on the same notes, and all of it ducks for the kick (its level dips on each hit). Wins when the clip is a line people already talk about. Such a line dates quickly and may mean nothing abroad."
+  },
+  {
+   "name": "Two notes, a semitone apart",
+   "change": "Root and the note a semitone above it, from the Phrygian scale (minor with a lowered second). Rhythm and tone do the telling, and the voice has the melody range for itself. See mode-changes."
+  },
+  {
+   "name": "Off-scale garage",
+   "change": "Let a bass note or the lead stand outside the scale where it grooves. A trait of this style, not a rule for all others, see tension-notes."
+  },
+  {
+   "name": "Chord house",
+   "change": "Keep the bass on one or two notes and let a chord stab of 1 or 2 bars carry the change. It answers the bass in the holes. Wins without a voice. See call-and-response."
+  },
+  {
+   "name": "Fill without a filter",
+   "change": "Mute the kick for the last 2 beats and let the octave run stand alone. Wins when the high-pass fill has been used three times already. See fills."
+  }
+ ],
+ "notes": [
+  "One filter curve can move several layers of the bass at once, so the loop rises and falls as one body although the notes stay the same.",
+  "Finish the bass sound only roughly by itself and settle it with the track running. The opening speed of the filter belongs to the groove, not to the sound.",
+  "The thin riff has three jobs: intro, fill and stripped passage. That is enough form for a short track, see one-sound-many-roles.",
+  "This older, plain style is a rest from overfilled productions. Before you add a part, ask what the groove gains.",
+  "Drums at both ends serve the mix, see dj-friendly-tracks."
+ ],
+ "related": [
+  "bass-line-development",
+  "filter-transitions",
+  "fills",
+  "intro-material",
+  "voices-and-samples",
+  "syncopation-and-surprise",
+  "techno",
+  "dj-friendly-tracks"
+ ],
+ "terms": [
+  "speed garage",
+  "uk garage",
+  "garage",
+  "house",
+  "deep house",
+  "bass house",
+  "four to the floor",
+  "bass riff",
+  "spoken clip",
+  "high-pass fill"
+ ]
+}

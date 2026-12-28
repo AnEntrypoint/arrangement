@@ -403,7 +403,7 @@
   },
   {
    "name": "Two floors of pads",
-   "change": "One pad in the low middle, wide at the sides, a second far higher as a sprinkle. Alone the upper one seems extreme."
+   "change": "One pad in the low middle, wide at the sides, a second far higher as a sprinkle. Alone the upper one seems extreme. One pad can be split the same way: a thin bright layer on top, a sine or a dulled detuned saw below. The low one carries the weight while the bass is out and rests when it is in."
   },
   {
    "name": "Three voices, three characters",
@@ -450,7 +450,9 @@
   "Share out width as well: one pad very wide with little middle, the next less wide. Cut the lows of a riser before you print it, so it can lie over kick and bass for 4 to 8 bars.",
   "Two synth lines at once in a full section: one takes the middle, the other the high range, with an equaliser if the notes do not do it already.",
   "A wide low-mid synth serves best as a filled region and not as a lead: lows and highs cut, much of its dry signal out. Do not let it run all the time at full range.",
-  "Before you record a live instrument strip the loop to beat, percussion and a bass on the root. Nearly any line fits over that, and the take can be used elsewhere. Check that the lows of the loop do not disturb the microphone."
+  "Before you record a live instrument strip the loop to beat, percussion and a bass on the root. Nearly any line fits over that, and the take can be used elsewhere. Check that the lows of the loop do not disturb the microphone.",
+  "Squelches need no tune: one held note whose pitch jumps or glides between root, octave up and octave down stays in key everywhere and is quickly copied and lengthened over the track.",
+  "A growl over a running bass: cut its lows and soften its attack, since the first moment is often a pure low tone. Judge it with the track."
  ],
  "related": [
   "layering-parts",

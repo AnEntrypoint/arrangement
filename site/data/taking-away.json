@@ -524,6 +524,18 @@
   {
    "name": "New section by removal",
    "change": "Take out many parts at once for the second part, then let one or two new voices into the room."
+  },
+  {
+   "name": "Restless line made usable",
+   "change": "A sequence that is too wild for the place: turn its effects down first, so that pieces cut cleanly, move the filter by hand while you print a pass, then chop and keep only some parts. The gaps matter as much as the pieces."
+  },
+  {
+   "name": "Simple notes with holes",
+   "change": "Plain repeated notes with a new filter value on each. Mute some at random until a line with gaps is left, then draw the depth of that change as one slow curve over the section. Print the best pass."
+  },
+  {
+   "name": "Lows switched off and on",
+   "change": "Take only the lows of the bass away for a bar or two with a high-pass that is switched, not faded. The riff goes on thin, and the weight returns in one step. See garage-and-house."
   }
  ],
  "notes": [

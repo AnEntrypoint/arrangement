@@ -269,7 +269,7 @@
   },
   {
    "name": "Theme as own loop",
-   "change": "Write a small theme with acoustic sounds, group it, put drums and bass under it. The notes stay editable."
+   "change": "Write a small theme with acoustic sounds, group it, put drums and bass under it. The notes stay editable. Lower the whole group for each kick by one ducking, as with a bought loop, and transpose it as one to see if it can move."
   },
   {
    "name": "One sound maker for everything",
@@ -334,6 +334,14 @@
   {
    "name": "Track of ten beats",
    "change": "A complete piece in ten beats, with a beginning, an event and an end. Parts may run in double time. It shows which parts are really needed."
+  },
+  {
+   "name": "Step through rhythms on one note",
+   "change": "Over kick, bass and percussion hold one note on the root and step through ready sequences until one suits. If the sound fits and the rhythm doesn't, change only the rhythm, or the other way round."
+  },
+  {
+   "name": "Session for chord loops",
+   "change": "Apart from any track make a handful of chord loops and print them. Later one is cut up with a break or smeared in grains into a pad. Keep the notes too, for when the timing needs work. With all parts on one chord list you can try another progression with the small arrangement playing."
   }
  ],
  "notes": [
@@ -349,7 +357,8 @@
   "Limit the first version to sounds recorded the same day, and add a synth only where they fall short, for example for the sub. Or let three elements carry it alone, such as piano, pad and beat.",
   "When you forget to turn knobs and just play, record: the idea carries.",
   "Play on keys to find the idea, draw the notes to place the part. A program that works in patterns is quick for ideas, breaks and effects. Long moves across sections want a timeline.",
-  "Even on a day for trying a tool make a backing first, about 40 minutes. Sounds made against a groove are easier to judge and have a place."
+  "Even on a day for trying a tool make a backing first, about 40 minutes. Sounds made against a groove are easier to judge and have a place.",
+  "For a sketch take a synth with few, ready wired controls: it pushes you in a direction. One that can do all asks that you know the result beforehand. A start sound with a filter sweep, or a bit of tune with echo, is mostly enough."
  ],
  "related": [
   "order-of-work",

@@ -372,7 +372,7 @@
   "Take a sequence that surely works as a frame, four chords of 2 bars, for example C minor, G# major, D# major, A# major. Write it on a plain piano, not on a finished pad.",
   "Change it by ear: swap the one chord you like least, try the order backwards so that it ends on the root chord, let the first chord last twice as long. Compare whole sequences, not single chords.",
   "Smooth the voices: move notes that jump up an octave down, so that each voice travels as little as possible. If a moved note lands a semitone beside another, put it back.",
-  "Spread the chord over two or three octaves: root low, fifth or octave above it, third on top.",
+  "Spread the chord over two or three octaves: root low, fifth or octave above it, third on top. The same notes grow large that way, so a break gains size without another layer. In a full section keep the low ones clear of the bass.",
   "Loop the running track and play the chords over it. Drop any variant with a note that rubs against the root, even if it is in the scale.",
   "Place the full progression in intro and break. For groove and drop keep only the root chord.",
   "Play every seam in both directions. If flat into moving grates, put 2 to 4 bars with a bridge chord there. Try the chords of the scale one after another on the piano between the two parts.",
@@ -515,7 +515,7 @@
   {
    "hear": "Chords from a sampled phrase clash",
    "cause": "the melody inside the sample is shifted with every key",
-   "fix": "only root and fifth, or a sample of one note. For dark, atonal parts leave it"
+   "fix": "only root and fifth, or a sample of one note. Or send the phrase through a tuned resonator whose notes follow the chords. For dark, atonal parts leave it"
   }
  ],
  "variants": [
@@ -599,7 +599,7 @@
   "Strummed piano, chord notes 20 to 40 ms apart, with a dub-like echo suits an intro when long strings are too much.",
   "Textured drones hold one note, plain pads need moving notes. Both at once gets muddled.",
   "A choir pad through several voices wants chords with the seventh, a robot lead wants one voice, or overlaps smear into chords.",
-  "Balance the level of each chord note, small changes help a dull chord. Vary velocity by 10 to 20% between repeats.",
+  "Balance the level of each chord note, small changes help a dull chord. Vary velocity by 10 to 20% between repeats. Each voice may also have its own small offset in tuning (up to about 3 cents, more sounds out of tune), brightness and decay: plain chords then hold a whole section.",
   "Random-order sixteenths over a held chord, filter stepped every eighth: some notes vanish, so phrases come and go. Slowly walking filter slices do the same to a pad.",
   "Put a named chord on each key, write progressions as single notes, save the set, shift it to any key. Or let a filter drop all notes outside the scale.",
   "Let the last chord hang for suspense. For ambient set the proportions first, then stretch the whole series to twice or four times its length. For a scene choose the job first (arriving, waiting, ending), see trailer-and-score.",
@@ -607,7 +607,8 @@
   "If a finished track feels flat although its sound is good, look at the harmony before you add layers. Music on one note without any chord change can be a picture in three colours.",
   "Allow time: a track on one note can come together in one or two days. With chords, moving roots and words go through power, hook, mood and quality section by section, and change until each is right.",
   "A pad that is busy inside needs only root and octave, held. The more a sound moves, the less its notes have to.",
-  "Pattern styles need only a riff generator. For film or orchestral writing, where harmony leads through a whole piece, a chord and scale helper serves better."
+  "Pattern styles need only a riff generator. For film or orchestral writing, where harmony leads through a whole piece, a chord and scale helper serves better.",
+  "If a progression nearly works, change only its last chord, with all parts running. Whole progressions played one after another give a quicker verdict than single chords taken out and tried again."
  ],
  "related": [
   "key-and-root-over-a-track",

@@ -239,7 +239,7 @@
    "below": "not heard as a change of energy",
    "above": "another track",
    "moves": "smaller inside a section",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Time for pulses to grow into a held note",
@@ -402,6 +402,14 @@
   {
    "name": "Fewer of the striking gesture",
    "change": "A bent lead figure that returns too fast needs no new sound. Delete two of its places and shift one. The more special a gesture, the rarer it may be."
+  },
+  {
+   "name": "Chatter against swell",
+   "change": "Under a tone that changes on every sixteenth let the notes themselves change: a stretch of short ones with gaps, then long tied ones with one slow curve over them, then a held note cut into repeats that get faster. One sound, clear phrases. Works best low, with a dotted eighth echo in the gaps."
+  },
+  {
+   "name": "Short kind, long kind",
+   "change": "Go through a line and mark each hit as short (pluck, stab) or long (sweep, glide). A phrase can move from one kind to the other. Then give each kind its own track, see interlocking-parts."
   }
  ],
  "notes": [
@@ -411,11 +419,14 @@
   "A held note whose tone steps on the clock is heard as melody: calm on quarters, a riff on sixteenths. Let the volume follow the same clock.",
   "For a background lead write for the tail: echo mix above half, feedback until the repeats just reach the next phrase, and gaps left on purpose. For a front lead the note is louder than its tail. See space-and-tails.",
   "Bright metallic sounds are often more use as short sixteenth hits than held.",
-  "A pulse dip that is made shallower calms a gated lead for a quiet section without changing a note.",
+  "A pulse dip that is made shallower calms a gated lead for a quiet section without changing a note. With the gate as an effect of its own behind the sound, one phrase has an open and a chopped form for two sections.",
   "In sound recordings, one long found moment may stay whole. Cut the rest short and let the gaps make a rhythm.",
   "Off-grid rolls such as three hits in a space or five in two beats need a thin bass. See triplets-and-other-metres.",
   "After a stretch of very short hits set the sound to hold as long as the key is down, so that one line can mix clipped and held notes.",
-  "For a synthetic voice one note bent slowly by a semitone at most may be enough. Shorten its notes by hand where the exact end of the voice matters, a gate gives less control."
+  "For a synthetic voice one note bent slowly by a semitone at most may be enough. Shorten its notes by hand where the exact end of the voice matters, a gate gives less control.",
+  "A rich lead that moves by itself wants a simple figure. Keep the busy line for a pluck.",
+  "Quickest way to more energy in a gated line: same notes, all gates twice as fast, sixteenths to thirty-seconds. Extra hits in the running pattern are the smaller step of the same kind, see tension-tools.",
+  "Ghost notes between the main hits of a squelch: one or two at a time, shorter and softer. Judge them as rhythm first, and only then let their strength move filter or level."
  ],
  "related": [
   "variation-over-bars",

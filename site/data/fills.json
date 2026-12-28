@@ -401,7 +401,7 @@
   },
   {
    "name": "Slice and reorder",
-   "change": "Cut a one-bar loop or synth fill into 16 or 32 slices and play them in a new order. Moving the whole phrase of slices by some semitones gives other drums in the same rhythm at once: main phrase three times, moved one once. Or three hits, the same three again, then a short variation."
+   "change": "Cut a one-bar loop or synth fill into 16 or 32 slices and play them in a new order. A busy percussion loop takes about 64, so that each hit is a piece of its own. Moving the whole phrase of slices by some semitones gives other drums in the same rhythm at once: main phrase three times, moved one once. Or three hits, the same three again, then a short variation."
   },
   {
    "name": "One stutter control",
@@ -417,7 +417,7 @@
   },
   {
    "name": "Bending repeats",
-   "change": "Repeat a slice with gaps that shrink or grow, let it slow, then land on the beat. A mirrored copy after it goes down and up again. Raise the level slightly, fade each slice. See drum-rolls."
+   "change": "Repeat a slice with gaps that shrink or grow, let it slow, then land on the beat. A mirrored copy after it goes down and up again. Raise the level slightly, fade each slice. See drum-rolls. Place the repeat in front of the echo, so that the echo catches it."
   },
   {
    "name": "From sequence to chance on one control",
@@ -474,6 +474,14 @@
   {
    "name": "One held key, one fill",
    "change": "A patch that plays a whole percussion fill from a held key gives another one on each key. A family for the whole track with no sample that people know. For snare fills morph one snare into several shapes."
+  },
+  {
+   "name": "New opening, old rest",
+   "change": "Change only the first two to four notes of the riff and go on with exactly the same pattern. It is noticed at once and the groove never stops. With a high-pass switched on for that bar it becomes a clear event out of very little, see garage-and-house."
+  },
+  {
+   "name": "Loose first hits, exact last one",
+   "change": "Let a drum hit (a bongo with a slowly growing length) come further and further apart. The early hits may lie slightly off the beat, which sounds played. Only the last is locked: on the offbeat between the last two kicks, where the open hat sits. The return follows on the next beat. Print it, or it can't be timed."
   }
  ],
  "notes": [

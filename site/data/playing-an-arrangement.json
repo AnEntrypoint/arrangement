@@ -301,7 +301,7 @@
   "Have ready: a loop of 4 to 8 bars with kick and bass on fixed players of their own, percussion and one or two synths, all on one clock so that a full stop and restart lands together, plus a plain groove you can always return to.",
   "Give each voice one role: bass ground, squelchy tune, rhythm, short hits, voice-like sounds.",
   "Put mutes on kick, dry synth, hats and reverb. Mute the trigger of a voice, not its audio: the tail rings out and the voice comes back in time.",
-  "Map 2 to 4 knobs, the same for every sound: brightness, movement, echo, and one that drives two or three effect settings at once.",
+  "Map 2 to 4 knobs, the same for every sound: brightness, movement, echo, and one that drives two or three effect settings at once. Two hands turn two of them at a time, the others wait for a second pass.",
   "Limit each knob to the usable part of its travel. Put a limiter behind.",
   "Learn each control alone. Choose two or three gestures and practise them like a tune.",
   "Record. Start with little, change one thing every 8 bars, and leave the hands off between changes.",
@@ -503,13 +503,17 @@
   {
    "name": "Hits thrown by switches",
    "change": "Three switches for one voice: dry, to the echo, to the reverb. Tap for single hits, lock for the whole line. See echo-and-reverb-tails."
+  },
+  {
+   "name": "Voices opened by filter",
+   "change": "Three gated layers run on one rhythm, each with its own filter, all closed at first. Open one, close another, and the movement wanders from layer to layer while the pulse stays. Controls for the length of the hits add a second hand's work. A minute and more can be played this way."
   }
  ],
  "notes": [
-  "If a lead bores you, ride it before adding layers. The patch may be simple.",
+  "If a lead bores you, ride it before adding layers. The patch may be simple. A hand sweep of its filter over the running pattern is also a rise into a change, no foreign riser needed.",
   "Repeat the note trigger for a roll, not a slice of audio. Filter and decay can still be turned while it rolls. See drum-rolls.",
   "Move everything to a new key with one control chosen by note name. A scale lock with fixed notes keeps wild lines in key. Change its notes when the key moves, see key-and-root-over-a-track.",
-  "Keep one source without pitch and one with pitch ready, to bring in under a synth for quick depth.",
+  "Keep one source without pitch and one with pitch ready, to bring in under a synth for quick depth. For example a nature recording and a synth tone in a grain player, set to the scale of the track. The material is chosen beforehand, only time and amount are played.",
   "An octave switch and an arpeggiator (plays held notes one after the other, normally off) before each voice turn a flat note into a pattern at once.",
   "One density control for hats is easier to vary and to bring back than a step grid.",
   "Echo and reverb on knobs are events, not settings.",
@@ -518,7 +522,8 @@
   "If the floor likes a groove, loop it, see live-set-from-loops.",
   "Put the part you change most, mostly the bass, on a sequencer of its own. Drop an idea at once when it does not work.",
   "Go in with one free slot, so that the next layer can answer what is sounding. When a state is good leave it for some minutes: a texture that moves inside carries that time, a fixed loop hardly does.",
-  "To record a live player strip the loop to beat and root bass. Play to find an idea, draw it to place it."
+  "To record a live player strip the loop to beat and root bass. Play to find an idea, draw it to place it.",
+  "Let a random version sound only for a moment at the end of a bar and go straight back to the written one. It must not overwrite the original."
  ],
  "related": [
   "live-set-from-loops",

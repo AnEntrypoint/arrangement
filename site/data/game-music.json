@@ -515,6 +515,10 @@
   {
    "name": "Two parts of one cue",
    "change": "For a scene that comes back often: a main part with choir chords, a second part of about 4 bars with other chords of the same key and another rhythm, then the main part with the choir singing a tune in place of its chords. No new instrument, no exact repeat. Bars and plan on orchestral-writing."
+  },
+  {
+   "name": "Chord bed of eight bars",
+   "change": "One loop of 8 bars for a place or a menu: a progression in one scale on plain strings, an accompaniment on the same chords, then change the last chord until the return pleases. Take any part out that sounds ridiculous, and loosen timing and strength at the end. No sections needed."
   }
  ],
  "notes": [

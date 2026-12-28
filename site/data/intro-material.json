@@ -425,7 +425,7 @@
   },
   {
    "name": "Chords",
-   "change": "Strummed piano, each chord note a little after the last, with a dub echo. Try it when long strings do not suit. The spread notes already make a small tune, so no melody is needed. Find the chords on a plain sound and play them over the main section to test the key, even if both will never sound together. Then move them to the front and choose the final sound, best one whose filter and tail can lead into the beat. A gated choir gives a Goa colour."
+   "change": "Strummed piano, each chord note a little after the last, with a dub echo. Try it when long strings do not suit. The spread notes already make a small tune, so no melody is needed. Find the chords on a plain sound and play them over the main section to test the key, even if both will never sound together. Then move them to the front and choose the final sound, best one whose filter and tail can lead into the beat. A gated choir gives a Goa colour and fills any empty place: with the gate it is rhythm, without it a flat pad. Leave it natural, with little movement."
   },
   {
    "name": "Figure into fog",
@@ -450,11 +450,15 @@
   {
    "name": "Only the tail",
    "change": "Print an extreme sound with its reverb, cut the notes away and keep the tail. Raise the gain over the first beat so that it sweeps in."
+  },
+  {
+   "name": "Riff without its lows",
+   "change": "The bass riff through a high-pass, cut up and repeated with holes, other parts muted. Nothing new is written, and the riff is known when its lows arrive. Taught for speed garage, see garage-and-house."
   }
  ],
  "notes": [
   "Other first hits: any single effect of your own with a long reverb, layered gongs with a very large reverb plus small bright bells, a distorted boom whose reverb is turned up until it becomes a pad, a low horn stab with falling pitch and its octave on top.",
-  "Percussion or noise through resonators set to the chord of the track is always in key.",
+  "Percussion or noise through resonators set to the chord of the track is always in key. So is a carelessly played synth. If a note track feeds the resonator, the texture can follow chords. End the chain with a long reverb.",
   "A little hiss or motor noise makes clean electronic beds pleasant. With reverb it can be an intro texture by itself.",
   "Use the same atmosphere in the breaks. It ties the calm places together. One that grows can serve as riser.",
   "Sounds too soft or odd for the drop often suit the intro or the break. So does a patch that moves by itself: it holds a thin section alone and would crowd a full one.",

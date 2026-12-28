@@ -268,6 +268,14 @@
   {
    "name": "Jam with a backbone",
    "change": "Kick and bass on players of their own, or one box for all that supports, so something runs from the first minute. Every other voice gets a job beforehand and two hands stay free. A jam gives material, no form."
+  },
+  {
+   "name": "Mood parts first, voices later",
+   "change": "Melodies, atmospheres, drums and two basses stand before the session begins, since tunes need time. In the session look only for what is missing: a main lead, an effect, some stabs. Play each candidate over the running project, then print finished parts and tidy before adding more."
+  },
+  {
+   "name": "Theme first, drums chosen to fit",
+   "change": "Pluck pattern, a second instrument, a wind line, strings: write until the theme stands by itself. Only then ask which bass and which drums would suit it. The reverse of the floor-track order, for slower, themed and heavy half-time pieces."
   }
  ],
  "notes": [
@@ -297,7 +305,9 @@
   "Pick the root with the first samples, or by the least flexible instrument, before anything is printed.",
   "Pushed, a track takes about 12 hours: 4 to make, 4 to arrange, 4 to mix. A few weeks is normal.",
   "If one sound eats half an hour, name the next missing kind of part. If you lose your place, play the whole loop and add something plain.",
-  "If all parts must stand before you arrange, set a point where adding stops, or the day ends on the loop."
+  "If all parts must stand before you arrange, set a point where adding stops, or the day ends on the loop.",
+  "Finish the tone before phrasing that depends on it. Where the strength of a note opens a filter into distortion: notes, filter range, all stages of dirt, filter range again, strengths last.",
+  "Keep echo and reverb out of the sound itself and set them when its place in the track is known: little in the drop, much in the background."
  ],
  "related": [
   "loop-to-track",

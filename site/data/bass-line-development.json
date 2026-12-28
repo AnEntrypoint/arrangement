@@ -464,6 +464,18 @@
   {
    "name": "Scraps in the holes",
    "change": "Processed scraps of the bass go into the gaps of the riff, never over it. Slide a scrap along the grid until it fits: another place in the bar is another rhythm. Often only the last piece of a take is good."
+  },
+  {
+   "name": "Same notes, other swell",
+   "change": "With low, middle and top of the bass as separate layers, leave the sub alone and move only the upper ones: hold the buzz back, open its filter or shift its swell. A second version of a section without touching a note. Wins under slow, plain notes, see psytech-and-minimal."
+  },
+  {
+   "name": "Slide that passes under the kick",
+   "change": "A high sub note sounds just before a kick and starts to slide down. The kick lands in the middle of the slide and the bass dips under it. One hears the start, the kick, the arrival: a movement across the beat. Wins in techno, where the sub has a pattern of its own."
+  },
+  {
+   "name": "Fixed on the kick, free between",
+   "change": "Split the sub into two tracks. The one under the kick stays on the root for about two sixteenths. All development happens in the other, between the kicks. See kick-and-bass-over-a-track."
   }
  ],
  "notes": [
@@ -472,7 +484,7 @@
   "Make higher notes slightly brighter.",
   "Record over half-time drums, then return them to normal speed: the phrases come out longer and lazier.",
   "Write a sub line one octave up, where small speakers show the pitch, then move it down.",
-  "In dub and psydub the groove is in what the bass leaves out. Give the gaps to the lows of another part (below about 325 Hz), and overlap notes for slides (legato on, or each slide has a second attack). Bends drawn per note give every slide its own shape and enliven a one-note line. In garage accent the second beat, with few notes.",
+  "In dub and psydub the groove is in what the bass leaves out. Give the gaps to the lows of another part (below about 325 Hz), and overlap notes for slides (legato on, or each slide has a second attack). Bends drawn per note give every slide its own shape and enliven a one-note line, best at a phrase end and not in every bar. In garage accent the second beat, with few notes, and end the phrase in alternating octaves, see garage-and-house.",
   "A key change in the bass shifts the momentum, so place it after a break.",
   "A sketch that bores you feels like another track with only the bass rewritten.",
   "In a reference track look at key and note pattern first, the bass sound is mostly the usual one. Keep approved one-beat clips in C and transpose them to each track.",

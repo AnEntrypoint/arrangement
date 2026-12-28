@@ -235,12 +235,12 @@
   },
   {
    "name": "New pattern while searching",
-   "sweet": "every 2 to 8 bars",
+   "sweet": "every 2 rounds of the loop (2 to 8 bars)",
    "range": "1 to 16 bars",
    "below": "no time to hear it",
    "above": "search takes too long",
    "moves": "for a line, stop the chance once a pattern is good. For noisy hits a new one on every loop may go on for good",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Rest between two voices that share one random source",
@@ -392,6 +392,14 @@
   {
    "name": "Drawn order of slices",
    "change": "A drawn curve one bar long picks the slices in place of chance, and a second lane says which run backwards, some of the time. Limit the choice to 16 or 32 so that each slice starts on an attack."
+  },
+  {
+   "name": "Chance stored in the notes",
+   "change": "Write random values into each note (tone, pressure, side) and let them drive the sound, in place of a random source inside it. The result repeats exactly: loop it, copy it to another section, repair a single step. Give only a few chosen notes a wide range and keep the rest tight, so that calm and wild spots appear. Quicker than printing many passes of which most is thrown away. For the main lead, which must come back the same. Side leads may be printed from live chance."
+  },
+  {
+   "name": "Chance that only falls",
+   "change": "Every fourth sixteenth a chance of 25 percent drops the sound an octave. Let it go down only, or it leaps up as often. One place in four is deeper or rougher, the line keeps its height."
   }
  ],
  "notes": [
@@ -417,7 +425,11 @@
   "Record the whole session while you roll and play, cut afterwards. Glitched and resampled loops are raw material, not finished parts. A drone with a moving filter and long echo gives a background from one note.",
   "For odd scraping percussion roll the steps once and keep the result fixed. For one free drum voice over the groove set the chance in percent by section.",
   "A random stepped figure tuned to the key can pass into an arpeggio within one part. A rare row of notes on tuned stabs, very wet, gives details behind the groove. For braked voice answers see one-shots-and-ear-candy.",
-  "One line for several voices, the bass on every trigger, others late or rare, makes a whole texture, see ambient and interlocking-parts."
+  "One line for several voices, the bass on every trigger, others late or rare, makes a whole texture, see ambient and interlocking-parts.",
+  "Decide for each clip: fixed values for what people should recognise, new ones at every pass for decoration. For the side from left to right a spread of about 100 percent is enough, 200 is a bit much.",
+  "A small random amount nudges a pattern and makes a variation, the full amount replaces it. Roll notes, sounds, envelopes and order apart from each other.",
+  "A new tone and start pitch on every note can stay in key if the ringing tail is tuned to the root. Let the start pitch jump only upward, and put it on one control, on for some bars and off for others.",
+  "Two jobs, two ways. If you don't know what you want, one long note with a moving sequence is there to surprise you. If a bass already sets the rhythm, write the notes, since only then can you lay them against the bass."
  ],
  "related": [
   "variation-over-bars",

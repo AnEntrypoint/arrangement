@@ -639,6 +639,10 @@
   {
    "name": "Effects on steps instead of new sounds",
    "change": "One bass, with a different effect on each half beat, see effect-sequences. Wins with few sounds, needs strong effects."
+  },
+  {
+   "name": "Plain drums, new answers",
+   "change": "A very simple kick and snare loop stays the same all the time. Bass one-shots and voice chops come in a new order each round, at the round's end the chop loop runs through in order as a short lift, and a washed version of the chops is the pad. Raw, it is a source of ideas: print a few minutes and build a chosen riff from the best hits."
   }
  ],
  "notes": [

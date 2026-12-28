@@ -309,7 +309,7 @@
   },
   {
    "name": "Octave flips",
-   "change": "Fast jumps to the octave and back on held notes, the last phrase ending upward. No new notes needed. Or put only the last part of a phrase in the upper octave, just before the bass changes its note: the change is announced without an effect. In chosen places only."
+   "change": "Fast jumps to the octave and back on held notes, the last phrase ending upward. No new notes needed. Or put only the last part of a phrase in the upper octave, just before the bass changes its note: the change is announced without an effect. In chosen places only. Or repeat the low note several times and let the last beats alternate between octaves: harmony stands still, movement grows. See garage-and-house."
   },
   {
    "name": "Filter flare",
@@ -358,6 +358,14 @@
   {
    "name": "Wet end, dry start",
    "change": "Keep the first stretches of the bar dry and give only the last short figure large reverb and echo. Its tail carries to the bar line, so no other fill is needed."
+  },
+  {
+   "name": "Grit only at the end",
+   "change": "A melodic line gets rougher (more distortion or more feedback inside its tone) only in the last stretch before the change. The rest of the phrase stays clean. Or let each round of a pattern open its filter just at its end, so that every repeat has a small lift of its own."
+  },
+  {
+   "name": "Gate with a rare stutter",
+   "change": "A held root note runs through two gates (level choppers): the first in even sixteenths, the second on a grid of thirty-seconds, mostly open, with a stutter figure at its end only. Double the length of the second and the mark comes half as often."
   }
  ],
  "notes": [

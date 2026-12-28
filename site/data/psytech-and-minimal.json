@@ -414,6 +414,15 @@
    "above": "one idea is stretched too far",
    "moves": "",
    "basis": "estimate"
+  },
+  {
+   "name": "Swell of the sub under one long note a beat",
+   "sweet": "starts about a quarter of a beat after the kick (0.11 s at 138), full until late in the beat",
+   "range": "right after the kick to half a beat later",
+   "below": "covers the kick",
+   "above": "gap behind the kick, the beat limps",
+   "moves": "low mids swell more slowly than the sub, the buzz on top has a shape of its own",
+   "basis": "once"
   }
  ],
  "right": [
@@ -468,6 +477,10 @@
   {
    "name": "One part of a bigger track",
    "change": "Use such a stretch of 16 to 32 bars before the break of a full psytrance track. The rest feels larger after it."
+  },
+  {
+   "name": "Groove by swells",
+   "change": "For slow psytech write only one long note for each kick, a full quarter. The groove comes from volume curves that repeat every beat, one for each layer. A tiny change of one curve can lift or upset it, so set them by ear with the kick running. For a second section leave the sub and hold back, open or shift the upper layers."
   }
  ],
  "notes": [

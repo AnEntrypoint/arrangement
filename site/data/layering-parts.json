@@ -478,6 +478,10 @@
   {
    "name": "Processed bed with a plain wave",
    "change": "Wind, gongs or other treated beds need a little plain sine or saw below to give a pitch. Opposite shapes: the plain one plucked into an echo, the bed swelling slowly into a reverb. One held note first marks the beat, then opens up."
+  },
+  {
+   "name": "Same instrument, two lengths",
+   "change": "Copy a plucked rhythm to a second track with the same instrument and let it run with another number of steps. The colour is shared, yet the pair keeps shifting. See odd-lengths."
   }
  ],
  "notes": [
@@ -494,7 +498,10 @@
   "Judge a new layer only with the section playing. What pleases alone often fails there. For a last melodic layer one stab of a loop serves better than the whole loop.",
   "Decide with everything playing whether a layer stays. A one-note line sounds empty alone and grooves against the beat. Solo only to find a fault.",
   "Duck a whole group of late layers lightly with the kick and cut its lows once for all: whatever joins moves with the groove from its first bar.",
-  "Layers that suit each other but share one octave are heard as one lump. Spread them first, see free-register."
+  "Layers that suit each other but share one octave are heard as one lump. Spread them first, see free-register.",
+  "Not every layer needs movement. With echoes or a wide pad leave left and right still and move only what is in the middle: the ear keeps an anchor while something shifts.",
+  "A single drifting line becomes music by layers taken from itself: a copy low down with a softer start as bass, then a short hit at the end of each event as rhythm. The tuning agrees by nature. See ambient.",
+  "Two different claps on one beat are treated on percussion-over-a-track."
  ],
  "related": [
   "free-register",

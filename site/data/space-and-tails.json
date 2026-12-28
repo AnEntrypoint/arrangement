@@ -498,7 +498,9 @@
   "Notes with a softer start leave more room for the repeats. Few hits, long echoes and reversed bits in the reverb between them: the space is a part of its own, no hole for a layer. Few long squelches, each with slightly other speed, tone or octave, never sound copied.",
   "If cut slices already play an echo rhythm, keep the real echo behind them almost unheard, only for width. Two audible echo rhythms blur each other.",
   "Print hits with their reverb if you like, but never with their echo. Clean ends can be cut, reversed and moved, and echo on chosen hits is then a means to build up.",
-  "If the end of one phrase needs more length, lengthen only its echo: with few notes the tail belongs to the phrase."
+  "If the end of one phrase needs more length, lengthen only its echo: with few notes the tail belongs to the phrase.",
+  "Sparse chops need a long tail: one voice piece, about three bars empty, the next piece. Raise echo level and feedback so that the repeats carry through the empty bars. See voices-and-samples.",
+  "Atmospheres take only a light dip in time with the beat, well under full depth, and more of their lows leave the middle than the sides. They breathe and stay clear of kick and bass."
  ],
  "related": [
   "echo-and-reverb-tails",

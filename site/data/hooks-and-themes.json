@@ -444,6 +444,10 @@
   {
    "name": "Hook over drums alone",
    "change": "Mute bass and synths, keep drums and a few effects and loop 8 bars, the repeats as linked copies. Lay the notes of the scale (minor: 0, 2, 3, 5, 7, 8, 10, 12) over a few octaves before the clip, seen but not heard, and place notes only from them. Move the line to the key, then bring bass and the rest back one by one and check at each step. That way back is already a first order for the arrangement."
+  },
+  {
+   "name": "Riff made of accents",
+   "change": "All notes on the root, and how hard each is played opens a very resonant filter, so every hit whistles at another height. The row of jumps is the hook. Write the strengths like a tune and repeat them exactly, chance would undo it."
   }
  ],
  "notes": [
@@ -456,7 +460,8 @@
   "When to write it: after the one-note sequences and the bed stand, before the layout. Play several free passes over the running loop and keep one. Or begin with it: a sequence or pad on one held note as backbone, then kick and bass, and each later sound is chosen by whether it fits this one.",
   "Two ways to hold a track: writing (several hooks, moving roots) or sound (few notes, much detail). Know which one yours lives by. Writing notes first gives a hook to hum, rhythm first gives one that drives, see melody-development.",
   "Hook missing? Search the links and fills of the sketch first. A lead written only to carry one section into the next may be stronger than its job, and as a bridge it has been hinted at already.",
-  "Small flourishes decorate, they are no melody. After a long jam look through the takes for the place where a real tune was played, cut that out and use it."
+  "Small flourishes decorate, they are no melody. After a long jam look through the takes for the place where a real tune was played, cut that out and use it.",
+  "What people know an acid line by is how it speaks, its accents and slides, more than its sound. So stay within few octaves and what a small step row can do. More freedom leads away from the style."
  ],
  "related": [
   "hinting-at-the-hook",

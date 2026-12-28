@@ -1482,6 +1482,27 @@
    ]
   },
   {
+   "slug": "garage-and-house",
+   "title": "Garage and house",
+   "section": "styles",
+   "page": "styles/garage-and-house.html",
+   "data": "data/garage-and-house.json",
+   "summary": "Club tracks with a kick on every beat, a short bass riff and little else. Here the bass is the hook: a few notes, one clear accent and a filter carry the form, and the voice adds the memory.",
+   "layouts": 3,
+   "terms": [
+    "speed garage",
+    "uk garage",
+    "garage",
+    "house",
+    "deep house",
+    "bass house",
+    "four to the floor",
+    "bass riff",
+    "spoken clip",
+    "high-pass fill"
+   ]
+  },
+  {
    "slug": "psydub-and-psybient",
    "title": "Psydub and psybient",
    "section": "styles",

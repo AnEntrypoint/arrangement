@@ -669,12 +669,12 @@
   },
   {
    "name": "Tempo, jungle and drum and bass",
-   "sweet": "165 to 175",
+   "sweet": "160 to 175",
    "range": "155 to 180",
    "below": "heavy breakbeat",
    "above": "slices lose their body",
    "moves": "",
-   "basis": "estimate"
+   "basis": "once"
   },
   {
    "name": "Whole length",
@@ -701,7 +701,7 @@
    "below": "no groove settles",
    "above": "a loop",
    "moves": "",
-   "basis": "once"
+   "basis": "several"
   },
   {
    "name": "Versions of the break phrase",
@@ -801,11 +801,11 @@
   },
   {
    "name": "Old jungle colour",
-   "change": "Few layers, one drum set, sped-up voices, one sampled chord moved up and down as a block (its type never changes, so leave out the steps that fall outside the key), quick repeats of that stab for an old house colour, and a sub bass an octave higher than today."
+   "change": "Few layers, one drum set, sped-up voices, one sampled chord moved up and down as a block (its type never changes, so leave out the steps that fall outside the key), quick repeats of that stab for an old house colour, and a sub bass an octave higher than today. Leads of that time come from few sources: saw or square, one filter, dirt in stages."
   },
   {
    "name": "Garage gait",
-   "change": "Put the bass accent on the second beat instead of the offbeat. Few repeated notes, then an octave jump as release."
+   "change": "Put the bass accent on the second beat instead of the offbeat. Few repeated notes, then an octave jump as release. See garage-and-house."
   },
   {
    "name": "A slice as effect",
@@ -834,6 +834,10 @@
   {
    "name": "Bass stabs that answer a loop",
    "change": "Short bass stabs reply to a recorded loop and push it aside by sidechain (level dips on a signal) in the low band. The loop keeps its flow and need not be cut."
+  },
+  {
+   "name": "Backbone and in-between",
+   "change": "Put the same cut break with the same pattern on two tracks. In one keep only kick and snare, in the other only what lies between, and change slices there alone. Many beats on one backbone, and either half can be muted."
   }
  ],
  "notes": [
@@ -843,7 +847,8 @@
   "Playing slices an octave higher on the map plays other slices, not a higher pitch. Useful for quick variations.",
   "The strong points of drum fills stand on fills and drum-rolls.",
   "Order that fills the loop: kick, snare, soft extra snares, fast hats with cuts, sliced break, stab in the empty steps with its lows cut, sub under the notes of the stab, one or two odd samples. Then main pattern, fill, group of four, intro by muting, and the form by reordering.",
-  "When the loop seems done but dull, compare it with other music. Often the highs are missing, and the cure is a part, such as a ride loop, not a tone control."
+  "When the loop seems done but dull, compare it with other music. Often the highs are missing, and the cure is a part, such as a ride loop, not a tone control.",
+  "Orders for a main phrase and its variants: three times main, then the variant, as the calm form. Variant, main, variant, main is busier. Write several variants from clones of one phrase."
  ],
  "related": [
   "percussion-over-a-track",

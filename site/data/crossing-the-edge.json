@@ -235,7 +235,7 @@
   "Rhythm. At the end of the old part let a melodic part take up the rhythm already going there and lead with it into the next.",
   "Density. Let two or three hits and one synth run into the break and start the new sequence there with a long opening of its filter.",
   "Listen to the first 4 bars of the new part with and without the carried sound. Open part: leave it. Dense part: lower it at each kick, or end it.",
-  "Clean the edge. Everything not carried on purpose ends at the bar line, printed and cut, with a few milliseconds of fade. If an echo does not die, check that no notes are still being played into it.",
+  "Clean the edge. Everything not carried on purpose ends at the bar line, printed and cut, with a few milliseconds of fade. If an echo does not die, check that no notes are still being played into it and that its feedback was taken down, since a high one goes on without end.",
   "Slide loose effects by ear until they fit, also off the grid. Kick and bass stay where they are."
  ],
  "settings": [
@@ -467,6 +467,10 @@
   {
    "name": "Nobody knows where the bar begins",
    "change": "In a floating intro or break let no filter, level or pattern start again on beat 1, since each restart gives a small jerk. The listener loses the count, and the first beat then sets it. The opposite of a groove, where beat 1 has to be plain. See ambient."
+  },
+  {
+   "name": "Hits that slow down to the offbeat",
+   "change": "One drum hit repeats with growing gaps until it runs in eighths. Its last hit stands on the offbeat between the last two kicks, the beat returns on the next one. The earlier hits may be loose, this one not: it makes the return believable. See fills."
   }
  ],
  "notes": [
@@ -478,7 +482,8 @@
   "To shorten a section that ends in lead-ins, cut from its middle and pull the later half to the left. Then play over the seam and mute what sounds twice.",
   "When you cut a finished track into blocks, a lead-in of a few beats belongs to the block after it. Start every layer that much earlier, by the same amount, and keep the fill at the end inside. See live-set-from-loops.",
   "Between two tracks of a set let one synth loop play alone over the seam, so that the floor never stands in silence.",
-  "A sound with its own echo is placed by its strongest repeat, not by its start. Make the clip a little longer than needed and slide it until that repeat falls on the beat. With an echo that jumps from side to side take the repeat heard on both sides."
+  "A sound with its own echo is placed by its strongest repeat, not by its start. Make the clip a little longer than needed and slide it until that repeat falls on the beat. With an echo that jumps from side to side take the repeat heard on both sides.",
+  "A pad with a fade-in and fade-out of about 3 seconds (nearly 2 bars at 142) has no audible entry and lies over the line by itself. Start its notes 2 bars before the place where it must be full. It marks no beat: give beat 1 to another sound. See pads-and-atmospheres."
  ],
  "related": [
   "echo-and-reverb-tails",

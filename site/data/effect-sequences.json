@@ -443,6 +443,26 @@
   {
    "name": "Passes against repetition",
    "change": "A line repeats for long: record it several times through a glitch effect, put all takes on one track, delete most, even out the levels and spread the rest between plain rounds. The tune stays."
+  },
+  {
+   "name": "Sort by role",
+   "change": "Send one dry beat through effects with chance settings and ask of each piece what it can be: dense wild stretches for a drop, pieces with a drone for an intro (a filter on top makes the build), short glitched bits for breaks and changes."
+  },
+  {
+   "name": "Row that moves with the notes",
+   "change": "A short row of values, for example 4 pitches held to the scale, goes on by one with every note played and not with the clock. Five notes over four values meet again after four rounds. More rows may drive cutoff or tone. If it gets too wild, narrow the pitch range and shorten the row."
+  },
+  {
+   "name": "Eight repeats as eight steps",
+   "change": "One short pluck into an echo with eight repeats, each with its own pitch, side and level: a line from one note. No feedback for a part that loops, more feedback for a lone note in empty space."
+  },
+  {
+   "name": "Each hit its own effect",
+   "change": "Within a bar send the first hit to the reverb and one near the end to the echo, by short openings of the sends. On a chopped break chosen slices go to a dotted eighth echo, others to a ringing comb filter tuned anew for each. Notes and pattern stay, places and colours form a second rhythm."
+  },
+  {
+   "name": "Effects on keys",
+   "change": "Put a different effect for the whole mix on each key, let the track run and press. Record a longer pass and keep the combinations that surprise. It finds joins that nobody would draw, see playing-an-arrangement."
   }
  ],
  "notes": [
@@ -458,7 +478,10 @@
   "Do not run the same effect alike in a short break and in the drop. Full in one, small in the other, and something else, such as a sweep of atmosphere, in the place left free.",
   "Try each sweep or slide from the beat and from the offbeat. If a repeating effect line is too busy, halve its rate and let the echo fill the time between.",
   "When a section changes to triplets go through all timed effects: gates on 6 or 12 steps, echoes on an eighth or an eighth triplet. See triplets-and-other-metres.",
-  "Repeats on single break or hat hits: slow ones are heard as glitches, very fast ones as a tone. Use them in few places, plain hits stay the majority."
+  "Repeats on single break or hat hits: slow ones are heard as glitches, very fast ones as a tone. Use them in few places, plain hits stay the majority.",
+  "If the settings change by chance, tie the change to 4 or 8 bars and let a new state wait for the bar line. Time stretch gets out of hand first, so allow it only in the faster direction. Hear the chance movements one at a time and keep those that earn their place.",
+  "Place the sweeps first, then swap single ones by ear until no two in the phrase are quite alike. Level and effects for each piece belong to this step, not to the making of the sound.",
+  "Values that vary per hit (level, filter, loop length) need a base near the middle. From an end position they can move one way only."
  ],
  "related": [
   "automation-over-sections",

@@ -332,8 +332,8 @@
    "range": "one sixteenth to one eighth",
    "below": "a click without body",
    "above": "runs into the bass and booms",
-   "moves": "short and tight in newer psytrance, longer in progressive patterns with more room. Decide before you write the bass, since a long tail takes the sixteenth after the kick",
-   "basis": "once"
+   "moves": "short and tight in newer psytrance, about one sixteenth in minimal tech with the sub taking over, longer in progressive patterns with more room. Decide before you write the bass, since a long tail takes the sixteenth after the kick",
+   "basis": "several"
   },
   {
    "name": "Filtered kick and bass before a part with a very different low end",
@@ -391,6 +391,16 @@
    "hear": "A jolt where the kick or bass pattern changes",
    "cause": "the ground changed in the middle of a running groove",
    "fix": "move the change behind the next break and build, where the ear has been reset. In the open allow only a small variant. A bass that changes key in the open breaks the momentum in the same way"
+  },
+  {
+   "hear": "Some bars of the bass are louder, some nearly vanish",
+   "cause": "the sub starts at a random point of its wave on each note",
+   "fix": "make every note start alike, then write the movement by notes and dips. Keep chance for higher parts"
+  },
+  {
+   "hear": "The loop runs in sixteenths but has no foundation",
+   "cause": "the running line was written as a low arpeggio, and the bass is missing",
+   "fix": "give the plain bass a part of its own, and make the arpeggio longer, higher and more tuneful"
   }
  ],
  "variants": [
@@ -441,6 +451,14 @@
   {
    "name": "Low, low, high",
    "change": "When the bass changes notes, some roots lie so deep that they are all weight and little tone. Alternate octaves, for example down, down, up, with another turn about every sixth kick. The low notes give weight, the high ones make the line heard, and the pattern can stand for a long time. Wins when kick and bass must carry a stretch without a lead."
+  },
+  {
+   "name": "Techno: sub against a straight kick",
+   "change": "Kick on every beat, no other bass. The sub starts the round on offbeat places, then moves still further off the beat, and is nearly empty at the end, so that the next round has more power. It may run over kicks. Settle each overlap with its own dip in level, not with one repeated curve. The result should seem to come from one source. See techno."
+  },
+  {
+   "name": "Two subs with two duties",
+   "change": "One sub on every kick, on the root, starting where the kick's tail stops and hardly ever changed. A second on its own track, only between the kicks and a little lower in level: here rhythm, length, pitch and slides change. A mid bass without lows then takes the accents of the second. The foundation stays while the bass develops. Suits minimal tech and techno."
   }
  ],
  "notes": [
@@ -455,7 +473,8 @@
   "The rule for rolls holds for a single extra or missing kick too: delete the bass note where the kick lands. Placing notes that way solves the clash with no processing.",
   "A fill of kicks is meant to be a little weaker than the groove on both sides of it. Groove, louder roll, groove makes the return a step down.",
   "A bright melody asks for a high root and a punchy bass. Of several bass patterns keep the one whose accents fall with those of the tune.",
-  "Under a busy break beat a short bass that takes the notes of the plucked line reads as one figure with it. Under many pads use a plain sub of few notes, with glide."
+  "Under a busy break beat a short bass that takes the notes of the plucked line reads as one figure with it. Under many pads use a plain sub of few notes, with glide.",
+  "To judge the rhythm of kick and sub on speakers without deep lows, put a distortion on both for a while, then take it off. See listening-pass."
  ],
  "related": [
   "bass-line-development",

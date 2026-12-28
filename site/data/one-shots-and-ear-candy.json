@@ -438,7 +438,7 @@
   },
   {
    "name": "One patch, a family",
-   "change": "Change one or two controls per hit, or the force of each note, and render. The hits are related and different. Make versions of versions (filter move, octave, faster movement) and spread them over the track: with only three leads they keep the space between alive. A movement that runs freely, not restarted per note, makes each placement differ by itself."
+   "change": "Change one or two controls per hit, or the force of each note, and render. The hits are related and different. Make versions of versions (filter move, octave, faster movement) and spread them over the track: with only three leads they keep the space between alive. A movement that runs freely, not restarted per note, makes each placement differ by itself. Or copy the note pattern to every place where one is wanted and roll tone, side and length anew there, with the pitch kept on the root."
   },
   {
    "name": "Second track of the same notes",
@@ -519,6 +519,18 @@
   {
    "name": "One free drum voice",
    "change": "Over the written drums one voice whose hits come by chance, with pitch and tone changing too, through a glitch effect. The percentage is a density control: low where the part should breathe, up toward a change."
+  },
+  {
+   "name": "Short, short, then a glide",
+   "change": "Two or three quick stabs at the start of a bar, then one gliding note. Short against long in one bar, an old rave figure that suits psytrance."
+  },
+  {
+   "name": "Off-beat chord, a hair late",
+   "change": "A chord stab between the kicks, delayed so slightly that nobody hears it as late. It no longer hits together with the other sounds on the grid and stands out without being louder. If you can hear the delay, it is too much."
+  },
+  {
+   "name": "Line of single notes from one lead",
+   "change": "Copy the track of a sweeping lead, leave one long note active and give that one another sweep. Two or three such notes in the old rhythm are different shots of one family. If only the start should be a gesture, let the pitch move two octaves early in the note and leave the rest to the filter."
   }
  ],
  "notes": [
@@ -542,7 +554,10 @@
   "Two alike hits do not answer each other. Take a chord, a zap, a squelch.",
   "Hand drum loops drift in pitch and play finer than the grid. Pull both toward the track or play simple hits, and keep only the loop that works.",
   "A bend only on the last chord of a phrase marks its end. The strangest sound serves best as the way out of a part, wild glitches best in the break.",
-  "Check once that loose samples still sit on the grid. A bell struck in the track must ring out."
+  "Check once that loose samples still sit on the grid. A bell struck in the track must ring out.",
+  "Splitting your own loop into stems leaves clicks, zips and stray hits in the wrong stem. Cut them out and level them: ear candy that belongs to the track already.",
+  "Fixed places for effects make rhythm too: the first hit of the bar goes to the reverb, one near its end to the echo. Identical notes then stand near and far. See effect-sequences.",
+  "A long growl over a running bass gets a softer start and no lows, else its first moment lands on the bass."
  ],
  "related": [
   "call-and-response",

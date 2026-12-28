@@ -496,6 +496,11 @@
    "hear": "The middle is thin with only sub and kick",
    "cause": "synths cut too high",
    "fix": "let synths reach down to about 100 Hz when there is no mid bass. With a full bass keep them above about 250 Hz"
+  },
+  {
+   "hear": "It sounds like slowed psytrance",
+   "cause": "kick and bass take strict turns, the mid bass is full, the kick clicks",
+   "fix": "let the sub run over the kick with its own pattern, take mid bass out, use a rounder kick, and compare part by part with finished techno, see reference-tracks"
   }
  ],
  "variants": [
@@ -522,6 +527,18 @@
   {
    "name": "Echo as the base layer",
    "change": "One plain lead into a strongly moving echo. When a state pleases, let it run about four minutes untouched, then treat it as the base: mix an older layer down and build a melodic part on top. Worked layout on playing-an-arrangement."
+  },
+  {
+   "name": "The sub has its own rhythm",
+   "change": "In place of one steady note: the kick goes straight, the sub runs over it with a pattern of its own, offbeat at first, then further off, nearly empty at the end of the round. The groove lies in both together. Write the sub first as rhythm, settle overlaps by ducking. Wins in melodic and minimal kinds. See kick-and-bass-over-a-track."
+  },
+  {
+   "name": "Short kick, long sub",
+   "change": "Keep the kick to about one sixteenth (0.12 s at 125) and let a sub on the root start where it ends. The ear hears one long kick. A second sub and a mid bass without lows then dance between the kicks. For a flowing low end, not a jagged one."
+  },
+  {
+   "name": "Dub chord with a still echo",
+   "change": "One chord pattern, echo fed from before the filter by chosen steps. The filter opens and closes over the block while the echoed plucks stay clear. A fixed and a moving element from one part, enough for 32 bars."
   }
  ],
  "notes": [

@@ -392,6 +392,22 @@
   {
    "name": "Two short counts",
    "change": "Notes on 8 steps, their sound or accent on 5: home after 2.5 bars. See odd-lengths."
+  },
+  {
+   "name": "Voices that take turns",
+   "change": "Let the notes of a plucked sequence rotate through eight voices with slightly different brightness, decay and tuning. Every note of the unchanged pattern then sounds a little different, with nothing drawn. The decay is heard most, slow sequences show it best. Wins for lines that run long in the background."
+  },
+  {
+   "name": "Double the movement, keep the first bar",
+   "change": "A gate or filter pattern of 16 steps gets stale: draw another 16 steps behind it. Speed and first bar stay, the held note needs no change, and the round lasts 2 bars."
+  },
+  {
+   "name": "Two time scales",
+   "change": "Something quick on each sixteenth and one slow round over the phrase, such as a phaser that takes 8 bars, or a curve of 1 or 2 bars on the dirt. The hits differ along the way though the pattern is the same."
+  },
+  {
+   "name": "Heard twice before it renews",
+   "change": "A pattern made by chance is renewed only after two rounds, on one chosen lane, while the rest stays. Heard twice, a random bar can be taken for a pattern."
   }
  ],
  "notes": [
@@ -412,7 +428,10 @@
   "Two or three versions and a new order each time go further than a fourth version. If the pattern is a catchy, uneven one play it four times first, then a twist from its own notes, such as a small group of three played twice.",
   "Place the change where you grow tired in listening through, not where the grid says. For played percussion repair only what disturbs and keep every hit different.",
   "A plain sound needs notes that change, a sound that moves inside may keep its notes. A start point that shifts a little per note keeps a repeated tune alive.",
-  "Bass glides drawn by hand, range one or two octaves, can differ each time. Automatic ones all have one shape."
+  "Bass glides drawn by hand, range one or two octaves, can differ each time. Automatic ones all have one shape.",
+  "Unwanted variation in the lowest part is a fault: a sub that answers differently on every hit makes bars louder and softer without anyone having decided it. Keep chance for the higher parts, see kick-and-bass-over-a-track.",
+  "A stiff hat: keep the rhythm, give every sixteenth a new small value for how loose or short it is, and a little random pan.",
+  "Longer and shorter notes on the same rhythm are a variation if the sound bears length: let a falling pitch end lower, or the long note fades into a thin whistle. See density-and-note-length."
  ],
  "related": [
   "two-versions-of-a-part",

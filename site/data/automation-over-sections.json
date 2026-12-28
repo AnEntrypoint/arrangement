@@ -179,8 +179,8 @@
  ],
  "steps": [
   "Take a part whose notes are finished. Choose one control with a clear effect: filter, reverb mix, note length, or the depth of a movement that is already there.",
-  "Turn it by hand and find the zone where it does something. Limit its lowest and highest value to that zone, so the whole travel is of use.",
-  "Tie at most three or four things that belong to the same gesture to one control, each with its own range. Listen to each alone first. You then draw one line instead of four.",
+  "Turn it by hand and find the zone where it does something. Limit its lowest and highest value to that zone, so the whole travel is of use. A filter that is part of the tone stays where it is: put a second one after the sound and move only that.",
+  "Tie at most three or four things that belong to the same gesture to one control, each with its own range. Listen to each alone first. You then draw one line instead of four. Playing live, two controls are what two hands can turn: take the others in a second pass.",
   "Write the values for the start of each section: low in one place, high in another. Then join them. Each move takes 8 to 32 bars.",
   "Loop 8 bars and record the control by hand, several takes. Keep the best and repair slips. Riding only the decay of a two-note percussion gives it a phrase. Try one at half tempo to shape every accent. For a lead one wide hand sweep of the filter over the section may be all it needs.",
   "Add a small drift inside the bar on long leads: a little pan or filter, below the point where one notices an effect.",
@@ -335,7 +335,7 @@
  "variants": [
   {
    "name": "Move the depth, not the target",
-   "change": "Leave a fixed movement running and automate how much of it is heard. One line fades a whole set of movements in and out. Also for a chop that grows out of a held note: a gate on a voice fades in from nothing, since switched on at once it sounds wrong. On a hand control use only about 40 percent of the range, so small moves stay precise."
+   "change": "Leave a fixed movement running and automate how much of it is heard. One line fades a whole set of movements in and out. Also for a chop that grows out of a held note: a gate on a voice fades in from nothing, since switched on at once it sounds wrong. On a hand control use only about 40 percent of the range, so small moves stay precise. Begin a section below full, so that something is left to open, and return to zero where it shall be clean."
   },
   {
    "name": "Performed takes",
@@ -375,7 +375,7 @@
   },
   {
    "name": "Fades that cross",
-   "change": "Give each layer its own level curve against one intensity control instead of a switch. The heaviest starts low and is full at about 90%, what must make room falls against it. Then sweep the control slowly from bottom to top and correct the crossings by ear."
+   "change": "Give each layer its own level curve against one intensity control instead of a switch. The heaviest starts low and is full at about 90%, what must make room falls against it. Then sweep the control slowly from bottom to top and correct the crossings by ear. Let the incoming filter lag a little behind the outgoing one, lift the sum where both are half closed and catch the peaks with a limiter."
   },
   {
    "name": "One move, many effects",
@@ -415,7 +415,7 @@
   },
   {
    "name": "Steps instead of a slide",
-   "change": "One control in eight zones, for example four sounds through two filters. Automate it in steps and the line jumps from sound to sound: one lane in place of eight tracks. Level the zones first. See one-sound-many-roles."
+   "change": "One control in eight zones, for example four sounds through two filters. Automate it in steps and the line jumps from sound to sound: one lane in place of eight tracks. Level the zones first. See one-sound-many-roles. For a glide in place of steps let one lead close as the next opens, under long tied notes and in one octave: a single held note passes through four characters."
   },
   {
    "name": "Hard steps, then gliding steps",
@@ -428,6 +428,14 @@
   {
    "name": "Chaos into key",
    "change": "Start a noisy or atonal sound untuned and raise the amount of tuning slowly over an intro or a build. Tension then comes from how much pitch there is, not from level or cutoff. The other way round is the variant on tuned to raw."
+  },
+  {
+   "name": "Plain loop into glitch",
+   "change": "Slice a loop so that at 0 every slice plays whole and at 100 percent the slices stutter. Repeat it over some bars and draw only that amount: the part starts known and dissolves by degrees. Neither end may be a half-way state."
+  },
+  {
+   "name": "Still echo under a moving filter",
+   "change": "Feed the echo from before the filter, in chosen steps. The filter opens and closes over the section while the echoed notes stay clear and constant. A second send after the filter gives echoes that follow it. One chord pattern then holds still and moves at once, see techno."
   }
  ],
  "notes": [
@@ -443,13 +451,14 @@
   "Raise the tone of a bass line a little on its higher notes and vary it slightly between sections. For a voice, moving the formant (the vowel colour) sweeps without losing level.",
   "One control for how much the layers wander lets a sound sit still behind a vocal and stand alone in a break.",
   "Filter steps limited to notes of the key become a second melody. Take it back if it takes over. A random stepped figure tuned to the key can so turn into an arpeggio inside one part. Keep its tones above the octave of kick and bass.",
-  "Keep the moves inside the note clip while you still copy sections, so notes and tone travel together. A small fast motion on top of a long slow sweep makes it livelier.",
+  "Keep the moves inside the note clip while you still copy sections, so notes and tone travel together. Treat filter, detune and vibrato as part of the note: one note opens slowly, the next sweeps down, a vibrato fades in late. Repeated chords gain a line that way. A small fast motion on top of a long slow sweep makes it livelier.",
   "Let two changes peak together, for example an octave jump just as the wobble speeds up. One event reads as a gesture, two at different moments as restless.",
   "Let the colour change by itself while the hands do the rhythm: a new random value each eighth on the timbre, gate patterns played by hand. Two layers of change let one held note carry a longer stretch. Give each voice its own random source, one source for all opens and closes them together. In the same way let the send levels wander a little at random, only where texture is needed.",
   "Bend or glide only the last bit of a phrase and leave the rest straight: it marks the end without a fill.",
   "Up or down for a sweep is not a rule. Draw it in a clip, reverse a copy and compare both in place. A level rise beside it lets it fade in while it opens.",
   "A background made live from slow random values has no seam, where a recorded loop shows one. See game-music.",
-  "Tools that work in patterns make long moves awkward: sketch there, draw the moves that cross patterns on a timeline."
+  "Tools that work in patterns make long moves awkward: sketch there, draw the moves that cross patterns on a timeline.",
+  "Draw the moves that must land on a section line and leave the life between them to a slow random glide. For one long line under a downward sweep tie the notes, so that nothing restarts."
  ],
  "related": [
   "variation-over-bars",

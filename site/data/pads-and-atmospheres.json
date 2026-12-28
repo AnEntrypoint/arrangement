@@ -260,7 +260,7 @@
  ],
  "steps": [
   "Have ready: the main part with kick, bass, one lead or arpeggio (chord notes played one by one), and the key. Mark the bars where kick and bass are silent. These are the places for long sounds.",
-  "Make the bed from what is there. Render 4 to 8 bars of the lead or the whole synth group, stretch it to between 2 and 20 times its length, and add reverb. Or send a short piece of any sound into a synced echo with much feedback (repeats) and record that. Or let a grain player scan a long recording at random places, pitch untouched, and keep the best bits. Render it without reverb too, and choose the amount per place.",
+  "Make the bed from what is there. Render 4 to 8 bars of the lead or the whole synth group, stretch it to between 2 and 20 times its length, and add reverb. Or send a short piece of any sound into a synced echo with much feedback (repeats) and record that. Or let a grain player scan a long recording at random places, pitch untouched, and keep the best bits. Render it without reverb too, and choose the amount per place. Several such prints, one in the middle, one a little left, one a little right, blend into one bed, and the print of the intro gives the break its material without repeating it.",
   "Lay the bed across the whole track, cut it every 8 bars, and mute blocks until the track breathes. Keep it in the intro, the breaks and the outro first.",
   "In the intro and breaks hold one low root note (the key note) under it, about C2 or the nearest root. End it on the bar where kick or bass returns.",
   "For the main break copy the arpeggio's chords, hold them as long notes, move single notes by an octave and open a filter (tone goes from dark to bright) over 8 to 16 bars.",
@@ -368,6 +368,15 @@
    "above": "no harm",
    "moves": "",
    "basis": "once"
+  },
+  {
+   "name": "Fade-in and fade-out of a pad",
+   "sweet": "3 to 4 s each (about 2 bars at 142)",
+   "range": "0.5 to 12 s",
+   "below": "heard as an entry, more chord than air",
+   "above": "the pad is not there when its section begins",
+   "moves": "start the notes that much before the bar where it must be full. It marks no beat",
+   "basis": "several"
   }
  ],
  "right": [
@@ -497,6 +506,18 @@
   {
    "name": "One pad, two jobs",
    "change": "Print a long chunk of the pad and play it in eighths in a grain player while the read place moves. The bed of one section is the rhythm part of another."
+  },
+  {
+   "name": "Darker or brighter by spread",
+   "change": "The same chord within one octave is dark, spread over several it is bright. Open the spread slowly over an intro or break and the energy rises without a new chord. If it turns harsh take out some of the middle, which also leaves room for a lead."
+  },
+  {
+   "name": "Arpeggio as glitter",
+   "change": "Lay an arpeggio of the same chord over the sounding pad. Free of the tempo it glitters, for an intro without a beat. Locked to the tempo it is a pattern, for the bars before the groove."
+  },
+  {
+   "name": "Swell behind the drop",
+   "change": "A large rough sound may lie over a running drop if its filter takes 0.5 to 1 s to open and closes again, and if it is turned down and deep in reverb. With an instant start it is a second lead and fights the first."
   }
  ],
  "notes": [
@@ -515,7 +536,9 @@
   "The busier a pad is inside, the simpler its notes: root and octave, held. A choir of random grains can stay on one note for 32 bars and never repeat.",
   "Treated beds such as wind or gongs want a little plain wave below, plucked, for the pitch, see layering-parts.",
   "A wide low-mid synth is a region and no lead. Cut its highs and lows and do not let it run all the time.",
-  "A sound that did not fit in key or rhythm can be a bed when reversed and faded. The bare tail of an extreme sound does it too, with a short rise over the first beat."
+  "A sound that did not fit in key or rhythm can be a bed when reversed and faded. The bare tail of an extreme sound does it too, with a short rise over the first beat.",
+  "A tiny, slow drift is enough for a bed, for example of echo times. Strong fast movement turns alien and suits an effect, not a floor. If a pad is too dark add one quiet high overtone that drifts in and out before you write a new part.",
+  "With a tuned resonator holding the pitch, the pitch of the source changes only the rhythm: low saw notes beat slowly and give a held chord a pulse of its own."
  ],
  "related": [
   "breakdowns",

@@ -241,7 +241,7 @@
   "Have ready: a kick, a bass, one theme or lead, even if it is one long note, all as notes and not as audio. The bass often shows only when it is played that the key does not suit, so stay with notes until then.",
   "Write in one key you know, C minor (C D D# F G G# A#) or C phrygian (C C# D# F G G# A#).",
   "Choose the root by ear with all parts running: move theme and bass together by semitones, starting at A and going down. If the bass matters most stop between E and G; if the lead matters most take the key where it sounds best. Move the kick last and not too exactly. Tuned down it may lose its click, so give it some attack back.",
-  "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips, except by an octave. Then clips of a bank can swap at any time and a move of root is one control. Set audio samples by hand, since they don't follow.",
+  "Set the shift in one place for all parts: from C, D is +2, D# +3, F +5, F# +6, G +7 or -5, G# +8, A# -2. Don't also shift single clips, except by an octave. Then clips of a bank can swap at any time and a move of root is one control. Set audio samples by hand, since they don't follow. Tuned resonators and ringing filters must follow as well, or their tail stays in the old key.",
   "Tune the kick to the root, or try its fifth (7 semitones up). Then tune hits, impacts and resonating percussion to the root or fifth in different octaves.",
   "Put every repeating or held sound on the root and make the whole track work like this, with interest from rhythm, tone and layers. Pads and other held parts may go up or down by whole octaves without any harm to the harmony.",
   "Add one or two parts whose notes change. Keep them inside the scale; held notes need more care than passing ones.",
@@ -450,7 +450,9 @@
   "To find bass notes, loop the root pattern and move single notes along the scale until it grooves, see bass-line-development.",
   "When a melody or moving roots come in, leave kick, bass and rhythm exactly as strong as before and put the feeling into what lies above. Then even a very sweet tune sounds grown-up. The usual fault is a drive that goes soft with the chords.",
   "For a sub in slower bass music aim at F to G too. Below D sharp it is felt more than heard, from A up it is high, and the C above (near 70 Hz) is the top for most subs. Check in the room and on headphones, since a room can show G and hide F.",
-  "A run that ends on a held tone must end on the root. Shift it until it does: that last tone stays in the ear."
+  "A run that ends on a held tone must end on the root. Shift it until it does: that last tone stays in the ear.",
+  "In a pad passage without bass let only one note of the chord carry a sub layer, then fade that sub over to another note. The bass line is so written inside the chords.",
+  "One transposition in front of a whole theme makes a key change a single move. Drums played from the same track shift too and change their sound, so split them off first."
  ],
  "related": [
   "mode-changes",

@@ -499,7 +499,7 @@
   },
   {
    "name": "Voice as the way up",
-   "change": "From a plain chopped word to ever wilder pieces of the same phrase, small bits with echo between them. The drop gets a slower version. See voices-and-samples."
+   "change": "From a plain chopped word to ever wilder pieces of the same phrase, small bits with echo between them. The drop gets a slower version. See voices-and-samples. Or hold a voice, cut it into tiny grains and let its pitch climb again and again. With random pitch in place of the climb the same grains are an atmosphere."
   },
   {
    "name": "All into one point",
@@ -516,7 +516,8 @@
   "The rise may flatten at the very end of its 8 bars, so that one small signature sound (a bell, a word) is heard clearly right before the drop. A sound that still climbs would cover it.",
   "Reversed hats add some sizzle to a sweep. Risers only support, the music has to say that this is the peak.",
   "Let a second movement grow with the rise, such as a phaser or flanger whose speed and feedback follow the same curve. Speeding up towards the landing works better than slowing down. Keep feedback below 100%, and do not use both at once.",
-  "The kick of the track, printed at double speed, cut exactly to tempo and held for 8 bars while its pitch only rises, starts as a beat and ends as a tone, so the riser begins with something known. Such a loop breaks into digital dirt near the top. Over 8 bars its rise takes 12 to 14 s. Make the rise longer than the bars you have so that it never gets there, lower its range, or keep the dirt as the last moment of madness."
+  "The kick of the track, printed at double speed, cut exactly to tempo and held for 8 bars while its pitch only rises, starts as a beat and ends as a tone, so the riser begins with something known. Such a loop breaks into digital dirt near the top. Over 8 bars its rise takes 12 to 14 s. Make the rise longer than the bars you have so that it never gets there, lower its range, or keep the dirt as the last moment of madness.",
+  "Played by hand a build needs three controls: filter cutoff, echo send, reverb send. Move the filter while you throw small bursts into the two effects, see playing-an-arrangement."
  ],
  "related": [
   "risers",

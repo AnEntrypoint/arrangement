@@ -388,7 +388,7 @@
   },
   {
    "name": "Re-roll effect steps",
-   "change": "Random steps in an effect sequencer, new roll after new roll. Refine afterwards, not while you search."
+   "change": "Random steps in an effect sequencer, new roll after new roll. Refine afterwards, not while you search. With notes likewise: renew the random pattern by hand or every bar or so, with its own amount of chance for each lane, until something good turns up. Then write it down as fixed notes and go on with that."
   },
   {
    "name": "Leftovers library",
@@ -400,7 +400,7 @@
   },
   {
    "name": "Remix yourself",
-   "change": "Take the one good loop out of a weak track, delete the rest, build again, see versions-and-deleting."
+   "change": "Take the one good loop out of a weak track, delete the rest, build again: effects on the theme first, then new drums, then a darker bass under it. In minutes you hear whether the theme carries another style, see versions-and-deleting."
   },
   {
    "name": "Three basics",

@@ -444,6 +444,14 @@
   {
    "name": "Texture placed by its end",
    "change": "Print a live noise texture, stretch it to the length needed and slide it until it leads up to the change."
+  },
+  {
+   "name": "One channel for each layer",
+   "change": "Several layers of one sequence: record them one by one, each to its own channel, not all through one group. They are easier to cut later, and pieces of one sound, short or long, share one balance."
+  },
+  {
+   "name": "Grid of takes from one gritty lead",
+   "change": "If a lead lives from its changing tone, draw no long curve. Play its controls, print a few passes, lay the pieces in a grid and let them take turns."
   }
  ],
  "notes": [
@@ -467,7 +475,9 @@
   "Takes of an instrument that was retuned in between clash later. Note which belong together and retune the older ones.",
   "The last effect of a join can go back into the sampler and become the next bed, see one-palette.",
   "A break can be made from a print of the running track, see breakdowns. Bass fills: see fills.",
-  "Print some seconds past the end of a clip, or the tail is cut and can't cross an edge."
+  "Print some seconds past the end of a clip, or the tail is cut and can't cross an edge.",
+  "A frozen or growing texture is often best late in its take. Record long, skip the first stretch and lay only the good part.",
+  "Your own theme can be treated like a bought loop: one group, one dip for the kick. The gain is that every note in it can still be changed."
  ],
  "related": [
   "bank-of-variations",

@@ -406,6 +406,10 @@
   {
    "name": "Long, short, long, short",
    "change": "A stab with a huge reverb rings out once, the next one is cut off sharply. After the first the ear expects the length again and gets less. Two states in turn keep a repeated stab interesting. Works with any trait that can be guessed: length, pitch, filter."
+  },
+  {
+   "name": "Rare state as the event",
+   "change": "Let a sound stay in its plain, steady tone and fall into its second state (a wobble, a growl) only now and then. Draw it by hand: an even back and forth turns the event into a pattern. Once in 4 to 8 bars is our starting point."
   }
  ],
  "notes": [

@@ -4,6 +4,7 @@ import html, json, os, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent / 'site'
 DATA = ROOT / 'data'
 MAP = json.loads((DATA / '_map.json').read_text())
+FILMS = json.loads((DATA / '_films.json').read_text())
 BASIS = {'several': 'taught in several lessons', 'once': 'taught once', 'estimate': 'our estimate'}
 WHERE = {s: sec for sec, slugs in MAP['pages'].items() for s in slugs}
 SECT = {x: y for x, y, _ in MAP['sections']}
@@ -72,7 +73,7 @@ def shell(title, body, up, desc='', script=False):
 <link rel="stylesheet" href="{up}style.css">
 </head>
 <body>
-<header><a class="home" href="{up}index.html">arrangement</a><nav>{nav}</nav></header>
+<header><a class="home" href="{up}index.html">arrangement</a><nav>{nav}<a href="{up}videos.html">Videos</a></nav></header>
 <main>
 {body}
 </main>
@@ -115,6 +116,14 @@ def page(p, pages):
     b.append(f'<p class="raw"><a href="../data/{p["slug"]}.json">This page as JSON</a></p>')
     return shell(p['title'] + ' | arrangement', '\n'.join(b), '../', p['summary'])
 
+def films():
+    out = []
+    for i, f in enumerate(FILMS, 1):
+        for end in ('mp4', 'vtt', 'webp'):
+            if not (ROOT / 'films' / f'{f["file"]}.{end}').is_file(): print('FAIL films/' + f'{f["file"]}.{end}', 'is missing'); sys.exit(1)
+        out.append(f'<li class="film" id="lesson-{i}"><h2>{i}. {e(f["title"])}</h2><p>{e(f["says"])} {f["seconds"] // 60}:{f["seconds"] % 60:02d}</p><video controls preload="none" width="1920" height="1080" poster="films/{f["file"]}.webp" src="films/{f["file"]}.mp4" aria-label="{e(f["title"])}"><track kind="captions" srclang="en" label="English" src="films/{f["file"]}.vtt"></video></li>')
+    return '<h1>Videos</h1><p class="lead">Twelve short lessons, in order. They take one example track from a single loop to a finished piece.</p><p class="key">The words are in the picture too. For small text, use the full-screen button.</p><ol class="films">' + ''.join(out) + '</ol><script src="films.js" defer></script>'
+
 def main():
     pages, bad = load()
     TITLES.update({k: p['title'] for k, p in pages.items()})
@@ -127,7 +136,7 @@ def main():
         if any(x in pages for x in MAP['pages'][sec]): d.mkdir(exist_ok=True)
     for s, p in pages.items(): (ROOT / p['section'] / f'{s}.html').write_text(page(p, pages))
     start = [(q, [s for s in l if s in pages]) for q, l in MAP.get('start', [])]
-    body = ['<h1>Arrangement</h1><p class="lead">How to turn sounds and loops into a finished track: what comes when, for how many bars, how far each choice can be pushed, and what goes wrong past the ends.</p>',
+    body = ['<h1>Arrangement</h1><p class="lead">How to turn sounds and loops into a finished track: what comes when, for how many bars, how far each choice can be pushed, and what goes wrong past the ends.</p><p>New to this? <a href="videos.html">Twelve short videos</a> take one track from a loop to the end.</p>',
             '<h2 id="start">Start from what you need</h2><dl class="start">' + ''.join(f'<dt>{e(q)}</dt><dd>' + ', '.join(f'<a href="{WHERE[s]}/{s}.html">{e(pages[s]["title"])}</a>' for s in l) + '</dd>' for q, l in start if l) + '</dl>' if any(l for _, l in start) else '',
             '<p><label for="q">Find a section, technique or fault</label><input id="q" type="search" autocomplete="off" placeholder="breakdown, 16 bars, boring, outro"></p>',
             '<p class="key">Each value says what it rests on: ' + ' '.join(f'{basis(k)} {v}.' for k, v in BASIS.items()) + ' It counts for the sweet spot. The furthest usable ends are our estimate.</p>']
@@ -144,6 +153,7 @@ def main():
         body.append('</ul></section>')
     body.append('<p id="none" hidden>Nothing here holds all of these words. Try one word.</p><h2>For programs</h2><p><a href="data/index.json">data/index.json</a> lists every page with its search words, <a href="llms.txt">llms.txt</a> says how to read them, and each page has a JSON file of the same content.</p>')
     (ROOT / 'index.html').write_text(shell('Arrangement', '\n'.join(body), '', 'How to turn loops into finished tracks: sections in bars, sweet spots, ranges, faults and worked layouts by style.', True))
+    (ROOT / 'videos.html').write_text(shell('Videos | arrangement', films(), '', 'Twelve short lessons, in order. They take one example track from a single loop to a finished piece.'))
     (DATA / 'index.json').write_text(json.dumps({'basis': BASIS, 'pages': index}, ensure_ascii=False, indent=1) + '\n')
     (ROOT / 'llms.txt').write_text('# arrangement\n\nGuide to arranging tracks. Fetch data/index.json, pick pages by title and terms, then read data/<slug>.json.\nIn `settings`, `sweet` is the value to start from, `range` the furthest usable ends (our estimate), `below` and `above` what goes wrong past them, `basis` what the sweet spot rests on (' + ', '.join(f'{k}: {v}' for k, v in BASIS.items()) + ').\nIn `layouts`, `sections` run in order with their length in bars of 4/4 and energy from 1 to 10; each part has one value per section: 0 silent, 1 hint, 2 on, 3 full.\n\n' + '\n'.join(f'- [{i["title"]}]({i["page"]}): {i["summary"]}' for i in index) + '\n')
     todo = [s for s in WHERE if s not in pages]
